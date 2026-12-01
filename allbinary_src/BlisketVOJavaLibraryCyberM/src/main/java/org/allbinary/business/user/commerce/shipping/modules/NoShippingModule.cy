@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.business.user.commerce.shipping.modules
+-- jclass NoShippingModule extends Object implements ShippingInterface
+-- jfield NoShippingModule commonStrings name description
+var .NoShippingModule__sinit int = 0
+func NoShippingModule__clinit() int:
+    if (0 != NoShippingModule__sinit):
+        return 0
+    NoShippingModule__sinit = 1
+    Object__clinit()
+    return 0
+func NoShippingModule__initFields(this int) int:
+    NoShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    NoShippingModule__uset_name(this, jr_str('No Shipping'))
+    if (0 != jexc):
+        return 0
+    NoShippingModule__uset_description(this, jr_str('This shipping method is for items that are not shipped.'))
+    if (0 != jexc):
+        return 0
+    return 0
+func NoShippingModule__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    NoShippingModule__initFields(this)
+    return 0
+func NoShippingModule__new_0() int:
+    NoShippingModule__clinit()
+    var this int = jnew(jcid_NoShippingModule, jsize_NoShippingModule)
+    NoShippingModule__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func NoShippingModule__m_getCost_1__pO(this int, p_order int) int:
+    var l_order int = p_order
+    return Money__new_0()
+func NoShippingModule__m_getDescription_0(this int) int:
+    return NoShippingModule__uget_description(this)
+func NoShippingModule__m_getName_0(this int) int:
+    return NoShippingModule__uget_name(this)
+

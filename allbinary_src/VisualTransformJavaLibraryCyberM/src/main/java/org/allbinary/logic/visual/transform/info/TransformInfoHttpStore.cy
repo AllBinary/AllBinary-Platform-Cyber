@@ -1,0 +1,127 @@
+-- jpackage org.allbinary.logic.visual.transform.info
+-- jclass TransformInfoHttpStore extends TransformInfoHttp implements TransformInfoHttpStoreInterface
+-- jfield TransformInfoHttpStore logUtil
+var .TransformInfoHttpStore__sinit int = 0
+func TransformInfoHttpStore__clinit() int:
+    if (0 != TransformInfoHttpStore__sinit):
+        return 0
+    TransformInfoHttpStore__sinit = 1
+    TransformInfoHttp__clinit()
+    return 0
+func TransformInfoHttpStore__initFields(this int) int:
+    TransformInfoHttpStore__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func TransformInfoHttpStore__init_2(this int, p_propertiesHashMap int, p_pageContext int) int:
+    var l_propertiesHashMap int = p_propertiesHashMap
+    var l_pageContext int = p_pageContext
+    TransformInfoHttp__init_3(this, l_propertiesHashMap, l_pageContext, 1)
+    if (0 != jexc):
+        return 0
+    TransformInfoHttpStore__initFields(this)
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))):
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str('Properties HashMap: '), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+    return 0
+func TransformInfoHttpStore__new_2(p_propertiesHashMap int, p_pageContext int) int:
+    TransformInfoHttpStore__clinit()
+    var this int = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore)
+    TransformInfoHttpStore__init_2(this, p_propertiesHashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func TransformInfoHttpStore__init_3(this int, p_databaseHashMap int, p_propertiesHashMap int, p_pageContext int) int:
+    var l_databaseHashMap int = p_databaseHashMap
+    var l_propertiesHashMap int = p_propertiesHashMap
+    var l_pageContext int = p_pageContext
+    TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
+    if (0 != jexc):
+        return 0
+    TransformInfoHttpStore__initFields(this)
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))):
+        var l_stringBuffer int = StringMaker__new_0()
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str('Database HashMap: '))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_databaseHashMap))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str((runestr(10) + 'Properties HashMap: ')))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_propertiesHashMap))
+        if (0 != jexc):
+            return 0
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('Constructor(HashMap, HashMap , PageContext)'))
+        if (0 != jexc):
+            return 0
+    jm_setStoreName_1__hO(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+    if (0 != jexc):
+        return 0
+    return 0
+func TransformInfoHttpStore__new_3(p_databaseHashMap int, p_propertiesHashMap int, p_pageContext int) int:
+    TransformInfoHttpStore__clinit()
+    var this int = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore)
+    TransformInfoHttpStore__init_3(this, p_databaseHashMap, p_propertiesHashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func TransformInfoHttpStore__init_b_3(this int, p_storeFrontInterface int, p_propertiesHashMap int, p_pageContext int) int:
+    var l_storeFrontInterface int = p_storeFrontInterface
+    var l_propertiesHashMap int = p_propertiesHashMap
+    var l_pageContext int = p_pageContext
+    TransformInfoHttp__init_2(this, l_propertiesHashMap, l_pageContext)
+    if (0 != jexc):
+        return 0
+    TransformInfoHttpStore__initFields(this)
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))):
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str('Properties HashMap: '), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+    jm_setStoreName_1__hS(this, jm_getName_0(l_storeFrontInterface))
+    if (0 != jexc):
+        return 0
+    return 0
+func TransformInfoHttpStore__new_b_3(p_storeFrontInterface int, p_propertiesHashMap int, p_pageContext int) int:
+    TransformInfoHttpStore__clinit()
+    var this int = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore)
+    TransformInfoHttpStore__init_b_3(this, p_storeFrontInterface, p_propertiesHashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func TransformInfoHttpStore__m_getPath_0(this int) int:
+    var l_stringBuffer int = StringMaker__new_0()
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0())
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return jm_toString_0(l_stringBuffer)
+func TransformInfoHttpStore__m_getTemplateFilePath_0(this int) int:
+    return AbPath__new_2(jm_getPath_0(this), jm_getTemplateFile_0(this))
+func TransformInfoHttpStore__m_getObjectConfigFilePath_0(this int) int:
+    return AbPath__new_2(jm_getPath_0(this), jm_getObjectConfigFile_0(this))
+func TransformInfoHttpStore__m_getDataFilePath_0(this int) int:
+    return AbPath__new_2(jm_getPath_0(this), jm_getDataFile_0(this))
+func TransformInfoHttpStore__m_setStoreName_1__pS(this int, p_value int) int:
+    var l_value int = p_value
+    TransformInfoHttp__m_setStoreName_1__hS(this, l_value)
+    if (0 != jexc):
+        return 0
+    return 0
+func TransformInfoHttpStore__m_getStoreName_0(this int) int:
+    return TransformInfoHttp__m_getStoreName_0(this)
+

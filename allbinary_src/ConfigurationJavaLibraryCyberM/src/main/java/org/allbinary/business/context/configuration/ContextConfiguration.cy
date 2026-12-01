@@ -1,0 +1,64 @@
+-- jpackage org.allbinary.business.context.configuration
+-- jclass ContextConfiguration extends Object implements ContextConfigurationInterface
+-- jfield ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
+var .ContextConfiguration__sinit int = 0
+func ContextConfiguration__clinit() int:
+    if (0 != ContextConfiguration__sinit):
+        return 0
+    ContextConfiguration__sinit = 1
+    Object__clinit()
+    return 0
+func ContextConfiguration__initFields(this int) int:
+    ContextConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ContextConfiguration__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func ContextConfiguration__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ContextConfiguration__initFields(this)
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str('ContextConfiguration'))
+    if (0 != jexc):
+        return 0
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func ContextConfiguration__new_0() int:
+    ContextConfiguration__clinit()
+    var this int = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration)
+    ContextConfiguration__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ContextConfiguration__init_1(this int, p_hashMap int) int:
+    var l_hashMap int = p_hashMap
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ContextConfiguration__initFields(this)
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str('ContextConfiguration(HashMap)'))
+    if (0 != jexc):
+        return 0
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_1(l_hashMap))
+    if (0 != jexc):
+        return 0
+    return 0
+func ContextConfiguration__new_1(p_hashMap int) int:
+    ContextConfiguration__clinit()
+    var this int = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration)
+    ContextConfiguration__init_1(this, p_hashMap)
+    if (0 != jexc):
+        return 0
+    return this
+func ContextConfiguration__m_getEmailServerConfigurationInterface_0(this int) int:
+    return ContextConfiguration__uget_emailServerConfigurationInterface(this)
+func ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(this int, p_emailServerConfigurationInterface int) int:
+    var l_emailServerConfigurationInterface int = p_emailServerConfigurationInterface
+    ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
+    return 0
+

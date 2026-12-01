@@ -1,0 +1,100 @@
+-- jpackage org.allbinary.media.image.comparison.motion
+-- jclass SaveMotionRectanglesResultsWorker extends Object implements MotionRectanglesResultsListener
+-- jfield SaveMotionRectanglesResultsWorker logUtil commonStrings running motionRectanglesVector
+var .SaveMotionRectanglesResultsWorker__sinit int = 0
+func SaveMotionRectanglesResultsWorker__clinit() int:
+    if (0 != SaveMotionRectanglesResultsWorker__sinit):
+        return 0
+    SaveMotionRectanglesResultsWorker__sinit = 1
+    Object__clinit()
+    return 0
+func SaveMotionRectanglesResultsWorker__initFields(this int) int:
+    SaveMotionRectanglesResultsWorker__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    SaveMotionRectanglesResultsWorker__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func SaveMotionRectanglesResultsWorker__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    SaveMotionRectanglesResultsWorker__initFields(this)
+    SaveMotionRectanglesResultsWorker__uset_motionRectanglesVector(this, BasicArrayListD__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func SaveMotionRectanglesResultsWorker__new_0() int:
+    SaveMotionRectanglesResultsWorker__clinit()
+    var this int = jnew(jcid_SaveMotionRectanglesResultsWorker, jsize_SaveMotionRectanglesResultsWorker)
+    SaveMotionRectanglesResultsWorker__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0(this int) int:
+    return SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector(this)
+func SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(this int, p_motionRectanglesResultsEvent int) int:
+    var l_motionRectanglesResultsEvent int = p_motionRectanglesResultsEvent
+    jm_add_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent)
+    if (0 != jexc):
+        return 0
+    jm_run_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func SaveMotionRectanglesResultsWorker__m_onEvent_1__pO(this int, p_allBinaryEventObject int) int:
+    var l_allBinaryEventObject int = p_allBinaryEventObject
+    jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject)
+    if (0 != jexc):
+        return 0
+    return 0
+func SaveMotionRectanglesResultsWorker__m_isRunning_0(this int) int:
+    return SaveMotionRectanglesResultsWorker__uget_running(this)
+func SaveMotionRectanglesResultsWorker__m_setRunning_1__pZ(this int, p_running int) int:
+    var l_running int = p_running
+    SaveMotionRectanglesResultsWorker__uset_running(this, l_running)
+    return 0
+func SaveMotionRectanglesResultsWorker__m_run_0(this int) int:
+    while true:
+        jm_putF_3__hSOS(SaveMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_START(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)))
+        if (0 != jexc):
+            break
+        jm_setRunning_1__hZ(this, 1)
+        if (0 != jexc):
+            break
+        var l_timeHelper int = TimeDelayHelper__new_1(1000)
+        if (0 != jexc):
+            break
+        jm_setStartTimeTNT_0(l_timeHelper)
+        if (0 != jexc):
+            break
+        var l_motionRectanglesResultsEvent int = jm_get_1__hI(jm_getMotionRectanglesVector_0(this), 0)
+        if (0 != jexc):
+            break
+        var l_motionRectangles int = jm_getMotionRectangles_0(l_motionRectanglesResultsEvent)
+        if (0 != jexc):
+            break
+        jm_save_2__hOU(MotionRectanglesImageInputOutput__new_0(), l_motionRectangles, jm_getFrame_0(l_motionRectanglesResultsEvent))
+        if (0 != jexc):
+            break
+        jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles)
+        if (0 != jexc):
+            break
+        jm_putF_3__hSOS(SaveMotionRectanglesResultsWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)))
+        if (0 != jexc):
+            break
+        jm_putF_3__hSOS(SaveMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_END(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)))
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(SaveMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_EXCEPTION(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveMotionRectanglesResultsWorker__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+

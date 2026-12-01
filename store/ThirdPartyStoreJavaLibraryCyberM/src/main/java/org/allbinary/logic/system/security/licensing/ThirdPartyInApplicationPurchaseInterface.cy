@@ -1,0 +1,21 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jinterface ThirdPartyInApplicationPurchaseInterface
+-- jabstract ThirdPartyInApplicationPurchaseInterface isPurchased_1
+-- jabstract ThirdPartyInApplicationPurchaseInterface onCreate_2
+-- jabstract ThirdPartyInApplicationPurchaseInterface onDestroy_0
+-- jabstract ThirdPartyInApplicationPurchaseInterface onStart_0
+-- jabstract ThirdPartyInApplicationPurchaseInterface onActivityResult_3
+-- jabstract ThirdPartyInApplicationPurchaseInterface onSaveInstanceState_1
+-- jabstract ThirdPartyInApplicationPurchaseInterface onStop_0
+-- jabstract ThirdPartyInApplicationPurchaseInterface requestPurchase_1
+-- jabstract ThirdPartyInApplicationPurchaseInterface requestReceipts_0
+-- jabstract ThirdPartyInApplicationPurchaseInterface add_1
+-- jabstract ThirdPartyInApplicationPurchaseInterface getUserName_0
+-- jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
+var .ThirdPartyInApplicationPurchaseInterface__sinit int = 0
+func ThirdPartyInApplicationPurchaseInterface__clinit() int:
+    if (0 != ThirdPartyInApplicationPurchaseInterface__sinit):
+        return 0
+    ThirdPartyInApplicationPurchaseInterface__sinit = 1
+    return 0
+

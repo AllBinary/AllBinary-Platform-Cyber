@@ -1,0 +1,30 @@
+-- jpackage org.allbinary.logic.system.hardware.components
+-- jclass Component extends Object
+-- jfield Component name
+var .Component__sinit int = 0
+func Component__clinit() int:
+    if (0 != Component__sinit):
+        return 0
+    Component__sinit = 1
+    Object__clinit()
+    return 0
+func Component__initFields(this int) int:
+    return 0
+func Component__init_1(this int, p_componentName int) int:
+    var l_componentName int = p_componentName
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    Component__initFields(this)
+    Component__uset_name(this, l_componentName)
+    return 0
+func Component__new_1(p_componentName int) int:
+    Component__clinit()
+    var this int = jnew(jcid_Component, jsize_Component)
+    Component__init_1(this, p_componentName)
+    if (0 != jexc):
+        return 0
+    return this
+func Component__m_toString_0(this int) int:
+    return Component__uget_name(this)
+

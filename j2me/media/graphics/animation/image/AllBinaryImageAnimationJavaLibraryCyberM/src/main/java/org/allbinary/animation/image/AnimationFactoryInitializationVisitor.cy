@@ -1,0 +1,59 @@
+-- jpackage org.allbinary.animation.image
+-- jclass AnimationFactoryInitializationVisitor extends Object
+-- jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
+var .AnimationFactoryInitializationVisitor__sinit int = 0
+func AnimationFactoryInitializationVisitor__clinit() int:
+    if (0 != AnimationFactoryInitializationVisitor__sinit):
+        return 0
+    AnimationFactoryInitializationVisitor__sinit = 1
+    Object__clinit()
+    return 0
+func AnimationFactoryInitializationVisitor__initFields(this int) int:
+    return 0
+func AnimationFactoryInitializationVisitor__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return AnimationFactoryInitializationVisitor__initFields(this)
+func AnimationFactoryInitializationVisitor__new_0() int:
+    AnimationFactoryInitializationVisitor__clinit()
+    var this int = jnew(jcid_AnimationFactoryInitializationVisitor, jsize_AnimationFactoryInitializationVisitor)
+    AnimationFactoryInitializationVisitor__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AnimationFactoryInitializationVisitor__m_visit_0(this int) int:
+    return 0
+func AnimationFactoryInitializationVisitor__m_toString_0(this int) int:
+    var l_commonSeps int = CommonSeps__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_commonLabels int = CommonLabels__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_stringBuffer int = StringMaker__new_0()
+    if (0 != jexc):
+        return 0
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dx(this))))
+    if (0 != jexc):
+        return 0
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dy(this))))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
+    if (0 != jexc):
+        return 0
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
+    if (0 != jexc):
+        return 0
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this))
+    if (0 != jexc):
+        return 0
+    return jm_toString_0(l_stringBuffer)
+

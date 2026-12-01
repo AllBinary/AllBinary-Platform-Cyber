@@ -1,0 +1,39 @@
+-- jpackage org.allbinary.platform.graphics
+-- jclass PlatformBitmapBaseFactory extends Object
+var .PlatformBitmapBaseFactory__sinit int = 0
+var .PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY int = 0
+func PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY() int:
+    PlatformBitmapBaseFactory__clinit()
+    return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY
+func PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY(v int) int:
+    PlatformBitmapBaseFactory__clinit()
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = v
+    return v
+func PlatformBitmapBaseFactory__clinit() int:
+    if (0 != PlatformBitmapBaseFactory__sinit):
+        return 0
+    PlatformBitmapBaseFactory__sinit = 1
+    Object__clinit()
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = PlatformBitmapBaseFactory__new_0()
+    return 0
+func PlatformBitmapBaseFactory__initFields(this int) int:
+    return 0
+func PlatformBitmapBaseFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return PlatformBitmapBaseFactory__initFields(this)
+func PlatformBitmapBaseFactory__new_0() int:
+    PlatformBitmapBaseFactory__clinit()
+    var this int = jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory)
+    PlatformBitmapBaseFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PlatformBitmapBaseFactory__m_createBitmap_1__pO(this int, p_image int) int:
+    var l_image int = p_image
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+

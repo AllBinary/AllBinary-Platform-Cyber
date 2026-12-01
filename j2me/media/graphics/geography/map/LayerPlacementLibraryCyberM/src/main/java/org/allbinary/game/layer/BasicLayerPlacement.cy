@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.game.layer
+-- jclass BasicLayerPlacement extends Object
+-- jfield BasicLayerPlacement layerType width height
+var .BasicLayerPlacement__sinit int = 0
+func BasicLayerPlacement__clinit() int:
+    if (0 != BasicLayerPlacement__sinit):
+        return 0
+    BasicLayerPlacement__sinit = 1
+    Object__clinit()
+    return 0
+func BasicLayerPlacement__initFields(this int) int:
+    return 0
+func BasicLayerPlacement__init_3(this int, p_layerType int, p_width int, p_height int) int:
+    var l_layerType int = p_layerType
+    var l_width int = p_width
+    var l_height int = p_height
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    BasicLayerPlacement__initFields(this)
+    BasicLayerPlacement__uset_layerType(this, l_layerType)
+    BasicLayerPlacement__uset_width(this, l_width)
+    BasicLayerPlacement__uset_height(this, l_height)
+    return 0
+func BasicLayerPlacement__new_3(p_layerType int, p_width int, p_height int) int:
+    BasicLayerPlacement__clinit()
+    var this int = jnew(jcid_BasicLayerPlacement, jsize_BasicLayerPlacement)
+    BasicLayerPlacement__init_3(this, p_layerType, p_width, p_height)
+    if (0 != jexc):
+        return 0
+    return this
+func BasicLayerPlacement__m_getWidth_0(this int) int:
+    return BasicLayerPlacement__uget_width(this)
+func BasicLayerPlacement__m_getHeight_0(this int) int:
+    return BasicLayerPlacement__uget_height(this)
+func BasicLayerPlacement__m_getLayerType_0(this int) int:
+    return BasicLayerPlacement__uget_layerType(this)
+func BasicLayerPlacement__m_setLayerType_1__pO(this int, p_layerType int) int:
+    var l_layerType int = p_layerType
+    BasicLayerPlacement__uset_layerType(this, l_layerType)
+    return 0
+

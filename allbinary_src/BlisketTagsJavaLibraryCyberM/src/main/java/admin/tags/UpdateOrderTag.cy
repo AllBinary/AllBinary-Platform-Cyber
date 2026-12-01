@@ -1,0 +1,31 @@
+-- jpackage admin.tags
+-- jclass UpdateOrderTag extends TableTag
+var .UpdateOrderTag__sinit int = 0
+func UpdateOrderTag__clinit() int:
+    if (0 != UpdateOrderTag__sinit):
+        return 0
+    UpdateOrderTag__sinit = 1
+    TableTag__clinit()
+    return 0
+func UpdateOrderTag__initFields(this int) int:
+    return 0
+func UpdateOrderTag__init_0(this int) int:
+    TableTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    UpdateOrderTag__initFields(this)
+    jm_setTagHelperFactory_1__hO(this, UpdateOrderHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    jm_setTagRequestHelperFactory_1__hO(this, UpdateOrderHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func UpdateOrderTag__new_0() int:
+    UpdateOrderTag__clinit()
+    var this int = jnew(jcid_UpdateOrderTag, jsize_UpdateOrderTag)
+    UpdateOrderTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

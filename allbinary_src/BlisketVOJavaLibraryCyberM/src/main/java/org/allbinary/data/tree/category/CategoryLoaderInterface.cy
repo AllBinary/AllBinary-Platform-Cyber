@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.data.tree.category
+-- jinterface CategoryLoaderInterface extends CategoryModifierTreeInterface
+-- jabstract CategoryLoaderInterface getDoc_1
+-- jabstract CategoryLoaderInterface get_1
+-- jabstract CategoryLoaderInterface getAll_1
+var .CategoryLoaderInterface__sinit int = 0
+func CategoryLoaderInterface__clinit() int:
+    if (0 != CategoryLoaderInterface__sinit):
+        return 0
+    CategoryLoaderInterface__sinit = 1
+    return 0
+

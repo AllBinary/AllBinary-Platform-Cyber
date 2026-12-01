@@ -1,0 +1,30 @@
+-- jpackage org.allbinary.android
+-- jclass ActivityFractureUtil extends Object
+var .ActivityFractureUtil__sinit int = 0
+func ActivityFractureUtil__clinit() int:
+    if (0 != ActivityFractureUtil__sinit):
+        return 0
+    ActivityFractureUtil__sinit = 1
+    Object__clinit()
+    return 0
+func ActivityFractureUtil__initFields(this int) int:
+    return 0
+func ActivityFractureUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ActivityFractureUtil__initFields(this)
+func ActivityFractureUtil__new_0() int:
+    ActivityFractureUtil__clinit()
+    var this int = jnew(jcid_ActivityFractureUtil, jsize_ActivityFractureUtil)
+    ActivityFractureUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ActivityFractureUtil__m_process_1__pO(this int, p_activity int) int:
+    var l_activity int = p_activity
+    return 0
+func ActivityFractureUtil__m_setFullScreen_1__pO(this int, p_activity int) int:
+    var l_activity int = p_activity
+    return 0
+

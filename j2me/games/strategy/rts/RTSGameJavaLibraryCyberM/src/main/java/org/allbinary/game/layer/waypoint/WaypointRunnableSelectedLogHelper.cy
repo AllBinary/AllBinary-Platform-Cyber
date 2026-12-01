@@ -1,0 +1,55 @@
+-- jpackage org.allbinary.game.layer.waypoint
+-- jclass WaypointRunnableSelectedLogHelper extends WaypointRunnableLogHelper
+-- jfield WaypointRunnableSelectedLogHelper logUtil commonStrings
+var .WaypointRunnableSelectedLogHelper__sinit int = 0
+var .WaypointRunnableSelectedLogHelper__sv_instanceC int = 0
+func WaypointRunnableSelectedLogHelper__sget_instanceC() int:
+    WaypointRunnableSelectedLogHelper__clinit()
+    return WaypointRunnableSelectedLogHelper__sv_instanceC
+func WaypointRunnableSelectedLogHelper__sset_instanceC(v int) int:
+    WaypointRunnableSelectedLogHelper__clinit()
+    WaypointRunnableSelectedLogHelper__sv_instanceC = v
+    return v
+func WaypointRunnableSelectedLogHelper__clinit() int:
+    if (0 != WaypointRunnableSelectedLogHelper__sinit):
+        return 0
+    WaypointRunnableSelectedLogHelper__sinit = 1
+    WaypointRunnableLogHelper__clinit()
+    WaypointRunnableSelectedLogHelper__sv_instanceC = WaypointRunnableSelectedLogHelper__new_0()
+    return 0
+func WaypointRunnableSelectedLogHelper__initFields(this int) int:
+    WaypointRunnableSelectedLogHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    WaypointRunnableSelectedLogHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func WaypointRunnableSelectedLogHelper__init_0(this int) int:
+    WaypointRunnableLogHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    return WaypointRunnableSelectedLogHelper__initFields(this)
+func WaypointRunnableSelectedLogHelper__new_0() int:
+    WaypointRunnableSelectedLogHelper__clinit()
+    var this int = jnew(jcid_WaypointRunnableSelectedLogHelper, jsize_WaypointRunnableSelectedLogHelper)
+    WaypointRunnableSelectedLogHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func WaypointRunnableSelectedLogHelper__s_getInstance_0() int:
+    WaypointRunnableSelectedLogHelper__clinit()
+    return WaypointRunnableSelectedLogHelper__sget_instanceC()
+func WaypointRunnableSelectedLogHelper__m_start_1__pO(this int, p_pathFindingLayerInterface int) int:
+    var l_pathFindingLayerInterface int = p_pathFindingLayerInterface
+    jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_START_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))), this, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))
+    if (0 != jexc):
+        return 0
+    return 0
+func WaypointRunnableSelectedLogHelper__m_end_1__pO(this int, p_pathFindingLayerInterface int) int:
+    var l_pathFindingLayerInterface int = p_pathFindingLayerInterface
+    jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_END_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))), this, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))
+    if (0 != jexc):
+        return 0
+    return 0
+

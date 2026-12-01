@@ -1,0 +1,185 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jclass ClientInformation extends Object implements AbeClientInformationInterface
+-- jfield ClientInformation operatingSystemInterface tsUtil name shortName version specialName hardSale licenseId licenseServers
+var .ClientInformation__sinit int = 0
+func ClientInformation__clinit() int:
+    if (0 != ClientInformation__sinit):
+        return 0
+    ClientInformation__sinit = 1
+    Object__clinit()
+    return 0
+func ClientInformation__initFields(this int) int:
+    ClientInformation__uset_operatingSystemInterface(this, NoOperatingSystem__sget_NO_OPERATING_SYSTEM())
+    if (0 != jexc):
+        return 0
+    ClientInformation__uset_tsUtil(this, TsUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ClientInformation__uset_hardSale(this, 1)
+    if (0 != jexc):
+        return 0
+    ClientInformation__uset_licenseId(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    ClientInformation__uset_licenseServers(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func ClientInformation__init_4(this int, p_name int, p_version int, p_specialName int, p_shortName int) int:
+    var l_name int = p_name
+    var l_version int = p_version
+    var l_specialName int = p_specialName
+    var l_shortName int = p_shortName
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ClientInformation__initFields(this)
+    ClientInformation__uset_name(this, l_name)
+    ClientInformation__uset_version(this, l_version)
+    ClientInformation__uset_specialName(this, l_specialName)
+    ClientInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version)))
+    if (0 != jexc):
+        return 0
+    jm_init_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func ClientInformation__new_4(p_name int, p_version int, p_specialName int, p_shortName int) int:
+    ClientInformation__clinit()
+    var this int = jnew(jcid_ClientInformation, jsize_ClientInformation)
+    ClientInformation__init_4(this, p_name, p_version, p_specialName, p_shortName)
+    if (0 != jexc):
+        return 0
+    return this
+func ClientInformation__m_init_0(this int) int:
+    return 0
+func ClientInformation__m_getOperatingSystemInterface_0(this int) int:
+    return ClientInformation__uget_operatingSystemInterface(this)
+func ClientInformation__m_getName_0(this int) int:
+    return ClientInformation__uget_name(this)
+func ClientInformation__m_getSpecialName_0(this int) int:
+    return ClientInformation__uget_specialName(this)
+func ClientInformation__m_getVersion_0(this int) int:
+    return ClientInformation__uget_version(this)
+func ClientInformation__m_getLicenseId_0(this int) int:
+    return ClientInformation__uget_licenseId(this)
+func ClientInformation__m_getLicenseServers_0(this int) int:
+    return ClientInformation__uget_licenseServers(this)
+func ClientInformation__m_getLicenseServer_1__pI(this int, p_index int) int:
+    var l_index int = p_index
+    return jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
+func ClientInformation__m_getNumberOfLicenseServers_0(this int) int:
+    return jm_size_0(ClientInformation__uget_licenseServers(this))
+func ClientInformation__m_toHashtable_0(this int) int:
+    var l_abeClientInformationData int = AbeClientInformationData__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_genericOperatingSystem int = jm_getOperatingSystemInterface_0(this)
+    if (0 != jexc):
+        return 0
+    var l_clientInfoHashtable int = jm_createHashtable_0(StdUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_NAME(l_abeClientInformationData), ClientInformation__uget_name(this))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_VERSION(l_abeClientInformationData), ClientInformation__uget_version(this))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_SPECIALNAME(l_abeClientInformationData), ClientInformation__uget_specialName(this))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSO(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSNAME(l_abeClientInformationData), jm_getName_0(l_genericOperatingSystem))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSARCH(l_abeClientInformationData), jm_getArch_0(l_genericOperatingSystem))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem))
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem))
+    if (0 != jexc):
+        return 0
+    var l_hardwareInterface int = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    if (0 != jexc):
+        return 0
+    var l_hardwareString int = jm_toString_0(l_hardwareInterface)
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_HARDWARE(l_abeClientInformationData), l_hardwareString)
+    if (0 != jexc):
+        return 0
+    return l_clientInfoHashtable
+func ClientInformation__m_isSameId_1__pS(this int, p_alicenseId int) int:
+    var l_alicenseId int = p_alicenseId
+    if jt(jb((0 == jm_compareTo_2__hOS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId)))):
+        return 1
+    else:
+        return 0
+    return 0
+func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this int, p_list int) int:
+    var l_list int = p_list
+    var l_size int = ji((jm_size_0(l_list) - 1))
+    if (0 != jexc):
+        return 0
+    var l_currentSize int = ji((jm_size_0(ClientInformation__uget_licenseServers(this)) - 1))
+    if (0 != jexc):
+        return 0
+    if jt(jb((l_size > l_currentSize))):
+        return 1
+    if true:
+        var l_index int = l_size
+        var jfirst_N89900 bool = true
+        while true:
+            if (not jfirst_N89900):
+                l_index = ji((l_index - 1))
+            jfirst_N89900 = false
+            if (not jt(jb((l_index >= 0)))):
+                break
+            var l_newServerName int = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (0 != jexc):
+                break
+            if true:
+                var l_index2 int = l_currentSize
+                var jfirst_N89982 bool = true
+                while true:
+                    if (not jfirst_N89982):
+                        l_index2 = ji((l_index2 - 1))
+                    jfirst_N89982 = false
+                    if (not jt(jb((l_index2 >= 0)))):
+                        break
+                    var l_nextOldServerName int = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
+                    if (0 != jexc):
+                        break
+                    if jt(jb((0 != jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName)))):
+                        return 1
+            if (0 != jexc):
+                break
+    if (0 != jexc):
+        return 0
+    return 0
+func ClientInformation__m_setHardSale_1__pZ(this int, p_hardSale int) int:
+    var l_hardSale int = p_hardSale
+    ClientInformation__uset_hardSale(this, l_hardSale)
+    return 0
+func ClientInformation__m_isHardSale_0(this int) int:
+    return ClientInformation__uget_hardSale(this)
+func ClientInformation__m_setOperatingSystemInterface_1__pO(this int, p_operatingSystemInterface int) int:
+    var l_operatingSystemInterface int = p_operatingSystemInterface
+    ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
+    return 0
+func ClientInformation__m_setLicenseId_1__pS(this int, p_licenseId int) int:
+    var l_licenseId int = p_licenseId
+    ClientInformation__uset_licenseId(this, l_licenseId)
+    return 0
+func ClientInformation__m_setLicenseServers_1__pO(this int, p_licenseServers int) int:
+    var l_licenseServers int = p_licenseServers
+    ClientInformation__uset_licenseServers(this, l_licenseServers)
+    return 0
+func ClientInformation__m_toShortString_0(this int) int:
+    return ClientInformation__uget_shortName(this)
+

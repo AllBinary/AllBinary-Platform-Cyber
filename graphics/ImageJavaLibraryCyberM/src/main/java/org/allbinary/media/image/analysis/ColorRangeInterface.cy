@@ -1,0 +1,22 @@
+-- jpackage org.allbinary.media.image.analysis
+-- jinterface ColorRangeInterface
+-- jabstract ColorRangeInterface getMinRed_0
+-- jabstract ColorRangeInterface setMinRed_1
+-- jabstract ColorRangeInterface getMaxRed_0
+-- jabstract ColorRangeInterface setMaxRed_1
+-- jabstract ColorRangeInterface getMinGreen_0
+-- jabstract ColorRangeInterface setMinGreen_1
+-- jabstract ColorRangeInterface getMaxGreen_0
+-- jabstract ColorRangeInterface setMaxGreen_1
+-- jabstract ColorRangeInterface getMinBlue_0
+-- jabstract ColorRangeInterface setMinBlue_1
+-- jabstract ColorRangeInterface getMaxBlue_0
+-- jabstract ColorRangeInterface setMaxBlue_1
+-- jabstract ColorRangeInterface isInRange_1
+var .ColorRangeInterface__sinit int = 0
+func ColorRangeInterface__clinit() int:
+    if (0 != ColorRangeInterface__sinit):
+        return 0
+    ColorRangeInterface__sinit = 1
+    return 0
+

@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMCyber</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMCyber</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryCyberM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryCyberM</module>
+
+        <module>../../../physics/MovementJavaLibraryCyberM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryCyberM</module>
+        <module>../../games/PickupGameJavaLibraryCyberM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryCyberM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryCyberM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryCyberM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryCyberM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryCyberM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryCyberM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryCyberM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryCyberM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryCyberM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryCyberM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryCyberM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryCyberM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCyberM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryCyberM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryCyberM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryCyberM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryCyberM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryCyberM</module>
+        <module>../../games/CollisionLibraryCyberM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryCyberM</module>
+
+        <module>../../games/PickupLayerJavaLibraryCyberM</module>
+
+        <module>../../games/DamageGameJavaLibraryCyberM</module>
+        <module>../../games/DropJavaLibraryCyberM</module>
+        <module>../../games/WeaponLayerJavaLibraryCyberM</module>
+
+        <module>../../games/CombatGameJavaLibraryCyberM</module>
+        <module>../../games/LifeJavaLibraryCyberM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryCyberM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryCyberM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryCyberM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryCyberM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryCyberM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryCyberM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryCyberM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryCyberM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackCyberP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workcyber/j2me/games/strategy/rts/RTSGameJavaLibraryCyberP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryCyberP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryCyberM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryCyberM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryCyberM</module>
+
+        <module>../../input/TrackingEventJavaLibraryCyberM</module>
+        <module>../../../game/behavior/BehaviorLibraryCyberP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryCyberP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryCyberM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryCyberM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryCyberM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryCyberM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchButtonStrafeRightResource extends TouchButtonResource
+var .TouchButtonStrafeRightResource__sinit int = 0
+var .TouchButtonStrafeRightResource__sv_instance int = 0
+func TouchButtonStrafeRightResource__sget_instance() int:
+    TouchButtonStrafeRightResource__clinit()
+    return TouchButtonStrafeRightResource__sv_instance
+func TouchButtonStrafeRightResource__sset_instance(v int) int:
+    TouchButtonStrafeRightResource__clinit()
+    TouchButtonStrafeRightResource__sv_instance = v
+    return v
+func TouchButtonStrafeRightResource__clinit() int:
+    if (0 != TouchButtonStrafeRightResource__sinit):
+        return 0
+    TouchButtonStrafeRightResource__sinit = 1
+    TouchButtonResource__clinit()
+    TouchButtonStrafeRightResource__sv_instance = TouchButtonStrafeRightResource__new_0()
+    return 0
+func TouchButtonStrafeRightResource__initFields(this int) int:
+    return 0
+func TouchButtonStrafeRightResource__s_getInstance_0() int:
+    TouchButtonStrafeRightResource__clinit()
+    return TouchButtonStrafeRightResource__sget_instance()
+func TouchButtonStrafeRightResource__init_0(this int) int:
+    TouchButtonResource__init_2(this, jr_str('/touch_button_strafe_right_arrow_64_by_64.png'), jr_str('/touch_button_strafe_right_arrow_hint_64_by_64.png'))
+    if (0 != jexc):
+        return 0
+    TouchButtonStrafeRightResource__initFields(this)
+    return 0
+func TouchButtonStrafeRightResource__new_0() int:
+    TouchButtonStrafeRightResource__clinit()
+    var this int = jnew(jcid_TouchButtonStrafeRightResource, jsize_TouchButtonStrafeRightResource)
+    TouchButtonStrafeRightResource__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

@@ -1,0 +1,54 @@
+-- jpackage org.allbinary.game.view
+-- jclass StaticTileLayerIntoPositionViewPosition extends ViewPosition
+var .StaticTileLayerIntoPositionViewPosition__sinit int = 0
+var .StaticTileLayerIntoPositionViewPosition__sv_tiledLayer int = 0
+func StaticTileLayerIntoPositionViewPosition__sget_tiledLayer() int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    return StaticTileLayerIntoPositionViewPosition__sv_tiledLayer
+func StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(v int) int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = v
+    return v
+var .StaticTileLayerIntoPositionViewPosition__sv_layer int = 0
+func StaticTileLayerIntoPositionViewPosition__sget_layer() int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    return StaticTileLayerIntoPositionViewPosition__sv_layer
+func StaticTileLayerIntoPositionViewPosition__sset_layer(v int) int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    StaticTileLayerIntoPositionViewPosition__sv_layer = v
+    return v
+func StaticTileLayerIntoPositionViewPosition__clinit() int:
+    if (0 != StaticTileLayerIntoPositionViewPosition__sinit):
+        return 0
+    StaticTileLayerIntoPositionViewPosition__sinit = 1
+    ViewPosition__clinit()
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = NullLayer__s_getInstance_0()
+    StaticTileLayerIntoPositionViewPosition__sv_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
+    return 0
+func StaticTileLayerIntoPositionViewPosition__initFields(this int) int:
+    return 0
+func StaticTileLayerIntoPositionViewPosition__init_0(this int) int:
+    ViewPosition__init_3(this, 0, 0, 0)
+    if (0 != jexc):
+        return 0
+    StaticTileLayerIntoPositionViewPosition__initFields(this)
+    return 0
+func StaticTileLayerIntoPositionViewPosition__new_0() int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    var this int = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition)
+    StaticTileLayerIntoPositionViewPosition__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func StaticTileLayerIntoPositionViewPosition__m_getX_0(this int) int:
+    return ji((ViewPosition__m_getX_0(this) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+func StaticTileLayerIntoPositionViewPosition__m_getY_0(this int) int:
+    return ji((ViewPosition__m_getY_0(this) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+func StaticTileLayerIntoPositionViewPosition__m_getZ_0(this int) int:
+    return ji((ViewPosition__m_getZ_0(this) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())))
+func StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO(p_tiledLayer int) int:
+    StaticTileLayerIntoPositionViewPosition__clinit()
+    var l_tiledLayer int = p_tiledLayer
+    StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer)
+    return 0
+

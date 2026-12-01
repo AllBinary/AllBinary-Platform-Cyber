@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.media.audio
+-- jclass GameYouWinSound extends CompositeSound
+var .GameYouWinSound__sinit int = 0
+var .GameYouWinSound__sv_soundInterface int = 0
+func GameYouWinSound__sget_soundInterface() int:
+    GameYouWinSound__clinit()
+    return GameYouWinSound__sv_soundInterface
+func GameYouWinSound__sset_soundInterface(v int) int:
+    GameYouWinSound__clinit()
+    GameYouWinSound__sv_soundInterface = v
+    return v
+func GameYouWinSound__clinit() int:
+    if (0 != GameYouWinSound__sinit):
+        return 0
+    GameYouWinSound__sinit = 1
+    CompositeSound__clinit()
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0()
+    return 0
+func GameYouWinSound__initFields(this int) int:
+    return 0
+func GameYouWinSound__init_0(this int) int:
+    CompositeSound__init_1(this, jr_str('resource:/wav/youwin.wav'))
+    if (0 != jexc):
+        return 0
+    GameYouWinSound__initFields(this)
+    return 0
+func GameYouWinSound__new_0() int:
+    GameYouWinSound__clinit()
+    var this int = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound)
+    GameYouWinSound__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func GameYouWinSound__s_getInstance_0() int:
+    GameYouWinSound__clinit()
+    return GameYouWinSound__sget_soundInterface()
+

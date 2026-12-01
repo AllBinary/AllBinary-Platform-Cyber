@@ -1,0 +1,52 @@
+-- jpackage org.allbinary.business.user.modules.configuration
+-- jclass UserConfigurationData extends Object
+var .UserConfigurationData__sinit int = 0
+var .UserConfigurationData__sv_NAME int = 0
+func UserConfigurationData__sget_NAME() int:
+    UserConfigurationData__clinit()
+    return UserConfigurationData__sv_NAME
+func UserConfigurationData__sset_NAME(v int) int:
+    UserConfigurationData__clinit()
+    UserConfigurationData__sv_NAME = v
+    return v
+var .UserConfigurationData__sv_UNCRYPTED_EXTENSION int = 0
+func UserConfigurationData__sget_UNCRYPTED_EXTENSION() int:
+    UserConfigurationData__clinit()
+    return UserConfigurationData__sv_UNCRYPTED_EXTENSION
+func UserConfigurationData__sset_UNCRYPTED_EXTENSION(v int) int:
+    UserConfigurationData__clinit()
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = v
+    return v
+var .UserConfigurationData__sv_ENCRYPTED_EXTENSION int = 0
+func UserConfigurationData__sget_ENCRYPTED_EXTENSION() int:
+    UserConfigurationData__clinit()
+    return UserConfigurationData__sv_ENCRYPTED_EXTENSION
+func UserConfigurationData__sset_ENCRYPTED_EXTENSION(v int) int:
+    UserConfigurationData__clinit()
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = v
+    return v
+func UserConfigurationData__clinit() int:
+    if (0 != UserConfigurationData__sinit):
+        return 0
+    UserConfigurationData__sinit = 1
+    Object__clinit()
+    UserConfigurationData__sv_NAME = jr_str('USER_CONFIGURATION_NAME')
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0())
+    return 0
+func UserConfigurationData__initFields(this int) int:
+    return 0
+func UserConfigurationData__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    UserConfigurationData__initFields(this)
+    return 0
+func UserConfigurationData__new_0() int:
+    UserConfigurationData__clinit()
+    var this int = jnew(jcid_UserConfigurationData, jsize_UserConfigurationData)
+    UserConfigurationData__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

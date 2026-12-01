@@ -1,0 +1,54 @@
+-- jpackage org.allbinary.business.user.commerce.inventory.order
+-- jclass OrderHistoryFactory extends Object
+-- jfield OrderHistoryFactory logUtil
+var .OrderHistoryFactory__sinit int = 0
+func OrderHistoryFactory__clinit() int:
+    if (0 != OrderHistoryFactory__sinit):
+        return 0
+    OrderHistoryFactory__sinit = 1
+    Object__clinit()
+    return 0
+func OrderHistoryFactory__initFields(this int) int:
+    OrderHistoryFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderHistoryFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    OrderHistoryFactory__initFields(this)
+    return 0
+func OrderHistoryFactory__new_0() int:
+    OrderHistoryFactory__clinit()
+    var this int = jnew(jcid_OrderHistoryFactory, jsize_OrderHistoryFactory)
+    OrderHistoryFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func OrderHistoryFactory__s_getInstance_1__pS(p_id int) int:
+    OrderHistoryFactory__clinit()
+    var l_id int = p_id
+    var l_logUtil int = LogUtil__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    while true:
+        var l_orderHistoryEntityInterface int = OrderHistoryEntity__new_0()
+        if (0 != jexc):
+            break
+        return jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id)
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
+        if (0 != jexc):
+            return 0
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str('OrderHistoryFactory'), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (0 != jexc):
+                return 0
+        return 0
+    if (0 != jexc):
+        return 0
+    return 0
+

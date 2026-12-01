@@ -1,0 +1,14 @@
+-- jpackage org.allbinary.data.tables.user.quoterequest
+-- jinterface QuoteRequestEntityInterface extends BasicDataTableInterface
+-- jabstract QuoteRequestEntityInterface get_2
+-- jabstract QuoteRequestEntityInterface getIds_1
+-- jabstract QuoteRequestEntityInterface deleteWhere_2
+-- jabstract QuoteRequestEntityInterface insert_1
+-- jabstract QuoteRequestEntityInterface update_2
+var .QuoteRequestEntityInterface__sinit int = 0
+func QuoteRequestEntityInterface__clinit() int:
+    if (0 != QuoteRequestEntityInterface__sinit):
+        return 0
+    QuoteRequestEntityInterface__sinit = 1
+    return 0
+

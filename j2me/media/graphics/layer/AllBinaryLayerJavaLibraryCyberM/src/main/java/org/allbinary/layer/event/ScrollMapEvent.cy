@@ -1,0 +1,45 @@
+-- jpackage org.allbinary.layer.event
+-- jclass ScrollMapEvent extends AllBinaryEventObject
+-- jfield ScrollMapEvent dx dy
+var .ScrollMapEvent__sinit int = 0
+func ScrollMapEvent__clinit() int:
+    if (0 != ScrollMapEvent__sinit):
+        return 0
+    ScrollMapEvent__sinit = 1
+    AllBinaryEventObject__clinit()
+    return 0
+func ScrollMapEvent__initFields(this int) int:
+    return 0
+func ScrollMapEvent__init_1(this int, p_anyType int) int:
+    var l_anyType int = p_anyType
+    AllBinaryEventObject__init_1(this, l_anyType)
+    if (0 != jexc):
+        return 0
+    ScrollMapEvent__initFields(this)
+    return 0
+func ScrollMapEvent__new_1(p_anyType int) int:
+    ScrollMapEvent__clinit()
+    var this int = jnew(jcid_ScrollMapEvent, jsize_ScrollMapEvent)
+    ScrollMapEvent__init_1(this, p_anyType)
+    if (0 != jexc):
+        return 0
+    return this
+func ScrollMapEvent__m_setDx_1__pI(this int, p_dx int) int:
+    var l_dx int = p_dx
+    ScrollMapEvent__uset_dx(this, l_dx)
+    return 0
+func ScrollMapEvent__m_getDx_0(this int) int:
+    return ScrollMapEvent__uget_dx(this)
+func ScrollMapEvent__m_setDy_1__pI(this int, p_dy int) int:
+    var l_dy int = p_dy
+    ScrollMapEvent__uset_dy(this, l_dy)
+    return 0
+func ScrollMapEvent__m_getDy_0(this int) int:
+    return ScrollMapEvent__uget_dy(this)
+func ScrollMapEvent__m_setDxDy_2__pII(this int, p_dx int, p_dy int) int:
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    ScrollMapEvent__uset_dx(this, l_dx)
+    ScrollMapEvent__uset_dy(this, l_dy)
+    return 0
+

@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.android.view
+-- jclass BaseViewWrapper extends Object
+var .BaseViewWrapper__sinit int = 0
+var .BaseViewWrapper__sv_NULL_VIEW_WRAPPER int = 0
+func BaseViewWrapper__sget_NULL_VIEW_WRAPPER() int:
+    BaseViewWrapper__clinit()
+    return BaseViewWrapper__sv_NULL_VIEW_WRAPPER
+func BaseViewWrapper__sset_NULL_VIEW_WRAPPER(v int) int:
+    BaseViewWrapper__clinit()
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = v
+    return v
+func BaseViewWrapper__clinit() int:
+    if (0 != BaseViewWrapper__sinit):
+        return 0
+    BaseViewWrapper__sinit = 1
+    Object__clinit()
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = BaseViewWrapper__new_0()
+    return 0
+func BaseViewWrapper__initFields(this int) int:
+    return 0
+func BaseViewWrapper__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return BaseViewWrapper__initFields(this)
+func BaseViewWrapper__new_0() int:
+    BaseViewWrapper__clinit()
+    var this int = jnew(jcid_BaseViewWrapper, jsize_BaseViewWrapper)
+    BaseViewWrapper__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func BaseViewWrapper__m_invalidate_0(this int) int:
+    return 0
+func BaseViewWrapper__m_postInvalidate_0(this int) int:
+    return 0
+

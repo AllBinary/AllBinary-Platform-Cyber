@@ -1,0 +1,66 @@
+-- jpackage org.allbinary.game.layer.special
+-- jclass SpecialGameInput extends Object implements SpecialGameInputInterface
+var .SpecialGameInput__sinit int = 0
+func SpecialGameInput__clinit() int:
+    if (0 != SpecialGameInput__sinit):
+        return 0
+    SpecialGameInput__sinit = 1
+    Object__clinit()
+    return 0
+func SpecialGameInput__initFields(this int) int:
+    return 0
+func SpecialGameInput__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return SpecialGameInput__initFields(this)
+func SpecialGameInput__new_0() int:
+    SpecialGameInput__clinit()
+    var this int = jnew(jcid_SpecialGameInput, jsize_SpecialGameInput)
+    SpecialGameInput__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func SpecialGameInput__m_up_0(this int) int:
+    return 0
+func SpecialGameInput__m_down_0(this int) int:
+    return 0
+func SpecialGameInput__m_right_0(this int) int:
+    return 0
+func SpecialGameInput__m_left_0(this int) int:
+    return 0
+func SpecialGameInput__m_strafeLeft_0(this int) int:
+    return 0
+func SpecialGameInput__m_strafeRight_0(this int) int:
+    return 0
+func SpecialGameInput__m_fire_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_special1_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_special2_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_special3_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_special4_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_special5_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+    var l_layerManager int = p_layerManager
+    var l_gameKeyEvent int = p_gameKeyEvent
+    return 0
+func SpecialGameInput__m_paint_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    return 0
+func SpecialGameInput__m_paintThreed_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    return 0
+

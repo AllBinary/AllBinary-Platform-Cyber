@@ -1,0 +1,31 @@
+-- jpackage admin.tags
+-- jclass WorkFlowTag extends TableTag
+var .WorkFlowTag__sinit int = 0
+func WorkFlowTag__clinit() int:
+    if (0 != WorkFlowTag__sinit):
+        return 0
+    WorkFlowTag__sinit = 1
+    TableTag__clinit()
+    return 0
+func WorkFlowTag__initFields(this int) int:
+    return 0
+func WorkFlowTag__init_0(this int) int:
+    TableTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    WorkFlowTag__initFields(this)
+    jm_setTagHelperFactory_1__hO(this, WorkFlowHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    jm_setTagRequestHelperFactory_1__hO(this, WorkFlowHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func WorkFlowTag__new_0() int:
+    WorkFlowTag__clinit()
+    var this int = jnew(jcid_WorkFlowTag, jsize_WorkFlowTag)
+    WorkFlowTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+-- jinterface UserEmailEventsConfigurationInterface
+-- jabstract UserEmailEventsConfigurationInterface getEventConfigurationHashMap_0
+-- jabstract UserEmailEventsConfigurationInterface addUserEmailEventConfiguration_1
+-- jabstract UserEmailEventsConfigurationInterface getEventListener_3
+var .UserEmailEventsConfigurationInterface__sinit int = 0
+func UserEmailEventsConfigurationInterface__clinit() int:
+    if (0 != UserEmailEventsConfigurationInterface__sinit):
+        return 0
+    UserEmailEventsConfigurationInterface__sinit = 1
+    return 0
+

@@ -1,0 +1,40 @@
+-- jpackage org.allbinary.graphics.displayable.screen
+-- jclass FullScreenPaintableFactory extends Object
+-- jfield FullScreenPaintableFactory paintable
+var .FullScreenPaintableFactory__sinit int = 0
+var .FullScreenPaintableFactory__sv_instance int = 0
+func FullScreenPaintableFactory__sget_instance() int:
+    FullScreenPaintableFactory__clinit()
+    return FullScreenPaintableFactory__sv_instance
+func FullScreenPaintableFactory__sset_instance(v int) int:
+    FullScreenPaintableFactory__clinit()
+    FullScreenPaintableFactory__sv_instance = v
+    return v
+func FullScreenPaintableFactory__clinit() int:
+    if (0 != FullScreenPaintableFactory__sinit):
+        return 0
+    FullScreenPaintableFactory__sinit = 1
+    Object__clinit()
+    FullScreenPaintableFactory__sv_instance = FullScreenPaintableFactory__new_0()
+    return 0
+func FullScreenPaintableFactory__initFields(this int) int:
+    FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func FullScreenPaintableFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return FullScreenPaintableFactory__initFields(this)
+func FullScreenPaintableFactory__new_0() int:
+    FullScreenPaintableFactory__clinit()
+    var this int = jnew(jcid_FullScreenPaintableFactory, jsize_FullScreenPaintableFactory)
+    FullScreenPaintableFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func FullScreenPaintableFactory__s_getInstance_0() int:
+    FullScreenPaintableFactory__clinit()
+    return FullScreenPaintableFactory__sget_instance()
+

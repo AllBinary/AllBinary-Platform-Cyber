@@ -1,0 +1,43 @@
+-- jpackage org.allbinary.graphics.form
+-- jclass ItemIndexPaintable extends Object
+var .ItemIndexPaintable__sinit int = 0
+var .ItemIndexPaintable__sv_instance int = 0
+func ItemIndexPaintable__sget_instance() int:
+    ItemIndexPaintable__clinit()
+    return ItemIndexPaintable__sv_instance
+func ItemIndexPaintable__sset_instance(v int) int:
+    ItemIndexPaintable__clinit()
+    ItemIndexPaintable__sv_instance = v
+    return v
+func ItemIndexPaintable__clinit() int:
+    if (0 != ItemIndexPaintable__sinit):
+        return 0
+    ItemIndexPaintable__sinit = 1
+    Object__clinit()
+    ItemIndexPaintable__sv_instance = ItemIndexPaintable__new_0()
+    return 0
+func ItemIndexPaintable__initFields(this int) int:
+    return 0
+func ItemIndexPaintable__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ItemIndexPaintable__initFields(this)
+func ItemIndexPaintable__new_0() int:
+    ItemIndexPaintable__clinit()
+    var this int = jnew(jcid_ItemIndexPaintable, jsize_ItemIndexPaintable)
+    ItemIndexPaintable__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ItemIndexPaintable__s_getInstance_0() int:
+    ItemIndexPaintable__clinit()
+    return ItemIndexPaintable__sget_instance()
+func ItemIndexPaintable__m_paint_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+    var l_graphics int = p_graphics
+    var l_index int = p_index
+    var l_item int = p_item
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    return 0
+

@@ -1,0 +1,41 @@
+-- jpackage org.allbinary.game.tick
+-- jclass OptimizedTickableLayerProcessor extends LayerProcessor
+var .OptimizedTickableLayerProcessor__sinit int = 0
+func OptimizedTickableLayerProcessor__clinit() int:
+    if (0 != OptimizedTickableLayerProcessor__sinit):
+        return 0
+    OptimizedTickableLayerProcessor__sinit = 1
+    LayerProcessor__clinit()
+    return 0
+func OptimizedTickableLayerProcessor__initFields(this int) int:
+    return 0
+func OptimizedTickableLayerProcessor__init_0(this int) int:
+    LayerProcessor__init_1(this, OptimizedTickableLayerManager__new_0())
+    if (0 != jexc):
+        return 0
+    OptimizedTickableLayerProcessor__initFields(this)
+    return 0
+func OptimizedTickableLayerProcessor__new_0() int:
+    OptimizedTickableLayerProcessor__clinit()
+    var this int = jnew(jcid_OptimizedTickableLayerProcessor, jsize_OptimizedTickableLayerProcessor)
+    OptimizedTickableLayerProcessor__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this int, p_allBinaryLayerManager int, p_layerInterface int, p_index int) int:
+    var l_allBinaryLayerManager int = p_allBinaryLayerManager
+    var l_layerInterface int = p_layerInterface
+    var l_index int = p_index
+    var l_tickableInterface int = l_layerInterface
+    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
+    if (0 != jexc):
+        return 0
+    return 0
+func OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO(this int, p_layerInterface int) int:
+    var l_layerInterface int = p_layerInterface
+    if jt(jm_implmentsTickableInterface_0(l_layerInterface)):
+        return 1
+    else:
+        return 0
+    return 0
+

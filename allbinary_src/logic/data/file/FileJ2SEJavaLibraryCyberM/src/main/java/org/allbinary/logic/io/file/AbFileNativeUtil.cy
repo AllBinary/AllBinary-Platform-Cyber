@@ -1,0 +1,28 @@
+-- jpackage org.allbinary.logic.io.file
+-- jclass AbFileNativeUtil extends Object
+var .AbFileNativeUtil__sinit int = 0
+func AbFileNativeUtil__clinit() int:
+    if (0 != AbFileNativeUtil__sinit):
+        return 0
+    AbFileNativeUtil__sinit = 1
+    Object__clinit()
+    return 0
+func AbFileNativeUtil__initFields(this int) int:
+    return 0
+func AbFileNativeUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return AbFileNativeUtil__initFields(this)
+func AbFileNativeUtil__new_0() int:
+    AbFileNativeUtil__clinit()
+    var this int = jnew(jcid_AbFileNativeUtil, jsize_AbFileNativeUtil)
+    AbFileNativeUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AbFileNativeUtil__s_get_1__pO(p_file int) int:
+    AbFileNativeUtil__clinit()
+    var l_file int = p_file
+    return jm_getFile_0(l_file)
+

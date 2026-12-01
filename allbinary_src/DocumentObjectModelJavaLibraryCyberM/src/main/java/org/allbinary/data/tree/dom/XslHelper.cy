@@ -1,0 +1,185 @@
+-- jpackage org.allbinary.data.tree.dom
+-- jclass XslHelper extends Object
+var .XslHelper__sinit int = 0
+var .XslHelper__sv_instance int = 0
+func XslHelper__sget_instance() int:
+    XslHelper__clinit()
+    return XslHelper__sv_instance
+func XslHelper__sset_instance(v int) int:
+    XslHelper__clinit()
+    XslHelper__sv_instance = v
+    return v
+func XslHelper__clinit() int:
+    if (0 != XslHelper__sinit):
+        return 0
+    XslHelper__sinit = 1
+    Object__clinit()
+    XslHelper__sv_instance = XslHelper__new_0()
+    return 0
+func XslHelper__initFields(this int) int:
+    return 0
+func XslHelper__s_getInstance_0() int:
+    XslHelper__clinit()
+    return XslHelper__sget_instance()
+func XslHelper__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    XslHelper__initFields(this)
+    return 0
+func XslHelper__new_0() int:
+    XslHelper__clinit()
+    var this int = jnew(jcid_XslHelper, jsize_XslHelper)
+    XslHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func XslHelper__m_translate_3__pOOO(this int, p_xsltStreamSource int, p_xmlStreamSource int, p_streamResult int) int:
+    var l_xsltStreamSource int = p_xsltStreamSource
+    var l_xmlStreamSource int = p_xmlStreamSource
+    var l_streamResult int = p_streamResult
+    while true:
+        var l_transformerFactory int = TransformerFactory__s_newInstance_0()
+        if (0 != jexc):
+            break
+        var l_transformer int = jm_newTransformer_1__hO(l_transformerFactory, l_xsltStreamSource)
+        if (0 != jexc):
+            break
+        jm_transform_2__hOO(l_transformer, l_xmlStreamSource, l_streamResult)
+        if (0 != jexc):
+            break
+        return jm_getOutputStream_0(l_streamResult)
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_translate_4__pOOOO(this int, p_resolver int, p_xsltStreamSource int, p_xmlStreamSource int, p_streamResult int) int:
+    var l_resolver int = p_resolver
+    var l_xsltStreamSource int = p_xsltStreamSource
+    var l_xmlStreamSource int = p_xmlStreamSource
+    var l_streamResult int = p_streamResult
+    while true:
+        var l_tFactory int = TransformerFactory__s_newInstance_0()
+        if (0 != jexc):
+            break
+        jm_setURIResolver_1__hO(l_tFactory, l_resolver)
+        if (0 != jexc):
+            break
+        var l_transformer int = jm_newTransformer_1__hO(l_tFactory, l_xsltStreamSource)
+        if (0 != jexc):
+            break
+        jm_transform_2__hOO(l_transformer, l_xmlStreamSource, l_streamResult)
+        if (0 != jexc):
+            break
+        return jm_getOutputStream_0(l_streamResult)
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_translateTemplate_2__pOO(this int, p_templates int, p_xmlStreamSource int) int:
+    var l_templates int = p_templates
+    var l_xmlStreamSource int = p_xmlStreamSource
+    while true:
+        var l_outputStream int = ByteArrayOutputStream__new_0()
+        if (0 != jexc):
+            break
+        var l_streamResult int = StreamResult__new_1(l_outputStream)
+        if (0 != jexc):
+            break
+        jm_transform_2__hOO(jm_newTransformer_0(l_templates), l_xmlStreamSource, l_streamResult)
+        if (0 != jexc):
+            break
+        return jm_toString_0(jm_getOutputStream_0(l_streamResult))
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_translate_2__pOO(this int, p_xsltStreamSource int, p_xmlDocument int) int:
+    var l_xsltStreamSource int = p_xsltStreamSource
+    var l_xmlDocument int = p_xmlDocument
+    while true:
+        var l_outputStream int = ByteArrayOutputStream__new_0()
+        if (0 != jexc):
+            break
+        return jm_toString_0(jm_translate_3__hOOO(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputStream)))
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_translate_2__pOO(this int, p_xsltStreamSource int, p_xmlStreamSource int) int:
+    var l_xsltStreamSource int = p_xsltStreamSource
+    var l_xmlStreamSource int = p_xmlStreamSource
+    while true:
+        var l_outputStream int = ByteArrayOutputStream__new_0()
+        if (0 != jexc):
+            break
+        return jm_toString_0(jm_translate_3__hOOO(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_translate_3__pOOO(this int, p_resolver int, p_xsltStreamSource int, p_xmlStreamSource int) int:
+    var l_resolver int = p_resolver
+    var l_xsltStreamSource int = p_xsltStreamSource
+    var l_xmlStreamSource int = p_xmlStreamSource
+    while true:
+        var l_outputStream int = ByteArrayOutputStream__new_0()
+        if (0 != jexc):
+            break
+        return jm_toString_0(jm_translate_4__hOOOO(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func XslHelper__m_export_3__pOSO(this int, p_outputFile int, p_xsltFilePath int, p_xmlDocument int) int:
+    var l_outputFile int = p_outputFile
+    var l_xsltFilePath int = p_xsltFilePath
+    var l_xmlDocument int = p_xmlDocument
+    while true:
+        jm_createNewFile_0(l_outputFile)
+        if (0 != jexc):
+            break
+        jm_translate_3__hOOO(this, StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputFile))
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+

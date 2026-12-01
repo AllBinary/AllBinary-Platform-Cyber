@@ -1,0 +1,10 @@
+-- jpackage org.allbinary.logic.util.cache
+-- jinterface J2SECacheInterface extends AutomaticCacheInterface
+-- jabstract J2SECacheInterface keySet_0
+var .J2SECacheInterface__sinit int = 0
+func J2SECacheInterface__clinit() int:
+    if (0 != J2SECacheInterface__sinit):
+        return 0
+    J2SECacheInterface__sinit = 1
+    return 0
+

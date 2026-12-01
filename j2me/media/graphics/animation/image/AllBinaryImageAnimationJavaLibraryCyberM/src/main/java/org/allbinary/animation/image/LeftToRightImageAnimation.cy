@@ -1,0 +1,85 @@
+-- jpackage org.allbinary.animation.image
+-- jclass LeftToRightImageAnimation extends ImageSegmentAnimation
+-- jfield LeftToRightImageAnimation currentWidth anchor
+var .LeftToRightImageAnimation__sinit int = 0
+func LeftToRightImageAnimation__clinit() int:
+    if (0 != LeftToRightImageAnimation__sinit):
+        return 0
+    LeftToRightImageAnimation__sinit = 1
+    ImageSegmentAnimation__clinit()
+    return 0
+func LeftToRightImageAnimation__initFields(this int) int:
+    LeftToRightImageAnimation__uset_anchor(this, Anchor__sget_TOP_LEFT())
+    if (0 != jexc):
+        return 0
+    return 0
+func LeftToRightImageAnimation__init_3(this int, p_image int, p_sequenceArray int, p_animationBehavior int) int:
+    var l_image int = p_image
+    var l_sequenceArray int = p_sequenceArray
+    var l_animationBehavior int = p_animationBehavior
+    ImageSegmentAnimation__init_3(this, l_image, l_sequenceArray, l_animationBehavior)
+    if (0 != jexc):
+        return 0
+    LeftToRightImageAnimation__initFields(this)
+    LeftToRightImageAnimation__uset_currentWidth(this, 0)
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+        jm_setFrame_1__hI(this, ji((jm_getSize_0(this) - 1)))
+        if (0 != jexc):
+            return 0
+    return 0
+func LeftToRightImageAnimation__new_3(p_image int, p_sequenceArray int, p_animationBehavior int) int:
+    LeftToRightImageAnimation__clinit()
+    var this int = jnew(jcid_LeftToRightImageAnimation, jsize_LeftToRightImageAnimation)
+    LeftToRightImageAnimation__init_3(this, p_image, p_sequenceArray, p_animationBehavior)
+    if (0 != jexc):
+        return 0
+    return this
+func LeftToRightImageAnimation__m_nextFrame_0(this int) int:
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+        ImageSegmentAnimation__m_previousFrame_0(this)
+        if (0 != jexc):
+            return 0
+    else:
+        ImageSegmentAnimation__m_nextFrame_0(this)
+        if (0 != jexc):
+            return 0
+    jm_update_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func LeftToRightImageAnimation__m_previousFrame_0(this int) int:
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+        ImageSegmentAnimation__m_nextFrame_0(this)
+        if (0 != jexc):
+            return 0
+    else:
+        ImageSegmentAnimation__m_previousFrame_0(this)
+        if (0 != jexc):
+            return 0
+    jm_update_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func LeftToRightImageAnimation__m_setFrame_1__pI(this int, p_index int) int:
+    var l_index int = p_index
+    ImageSegmentAnimation__m_setFrame_1__hI(this, l_index)
+    if (0 != jexc):
+        return 0
+    jm_update_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func LeftToRightImageAnimation__m_update_0(this int) int:
+    LeftToRightImageAnimation__uset_currentWidth(this, jidiv(ji((jm_getDrawWidth_0(this) * jm_getFrame_0(this))), jm_getSize_0(this)))
+    if (0 != jexc):
+        return 0
+    return 0
+func LeftToRightImageAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+    var l_graphics int = p_graphics
+    var l_x int = p_x
+    var l_y int = p_y
+    jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), LeftToRightImageAnimation__uget_currentWidth(this), jm_getDrawHeight_0(this), Sprite__sget_TRANS_NONE(), l_x, l_y, LeftToRightImageAnimation__uget_anchor(this))
+    if (0 != jexc):
+        return 0
+    return 0
+

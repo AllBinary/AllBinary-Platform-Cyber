@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.graphics.form
+-- jclass ScrollSelectionFormVerticalPaintable extends ItemIndexPaintable
+-- jfield ScrollSelectionFormVerticalPaintable scrollSelectionForm
+var .ScrollSelectionFormVerticalPaintable__sinit int = 0
+func ScrollSelectionFormVerticalPaintable__clinit() int:
+    if (0 != ScrollSelectionFormVerticalPaintable__sinit):
+        return 0
+    ScrollSelectionFormVerticalPaintable__sinit = 1
+    ItemIndexPaintable__clinit()
+    return 0
+func ScrollSelectionFormVerticalPaintable__initFields(this int) int:
+    return 0
+func ScrollSelectionFormVerticalPaintable__init_1(this int, p_scrollSelectionForm int) int:
+    var l_scrollSelectionForm int = p_scrollSelectionForm
+    ItemIndexPaintable__init_0(this)
+    if (0 != jexc):
+        return 0
+    ScrollSelectionFormVerticalPaintable__initFields(this)
+    ScrollSelectionFormVerticalPaintable__uset_scrollSelectionForm(this, l_scrollSelectionForm)
+    return 0
+func ScrollSelectionFormVerticalPaintable__new_1(p_scrollSelectionForm int) int:
+    ScrollSelectionFormVerticalPaintable__clinit()
+    var this int = jnew(jcid_ScrollSelectionFormVerticalPaintable, jsize_ScrollSelectionFormVerticalPaintable)
+    ScrollSelectionFormVerticalPaintable__init_1(this, p_scrollSelectionForm)
+    if (0 != jexc):
+        return 0
+    return this
+func ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+    var l_graphics int = p_graphics
+    var l_index int = p_index
+    var l_item int = p_item
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    return jm_paintItemVertical_5__hOIOII(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
+

@@ -1,0 +1,57 @@
+-- jpackage org.allbinary.business.user.commerce.shipping.modules
+-- jclass BasicWeightShippingModule extends Object implements ShippingInterface
+-- jfield BasicWeightShippingModule commonStrings name description
+var .BasicWeightShippingModule__sinit int = 0
+func BasicWeightShippingModule__clinit() int:
+    if (0 != BasicWeightShippingModule__sinit):
+        return 0
+    BasicWeightShippingModule__sinit = 1
+    Object__clinit()
+    return 0
+func BasicWeightShippingModule__initFields(this int) int:
+    BasicWeightShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    BasicWeightShippingModule__uset_name(this, jr_str('Basic Shipping (5 to 7 working days)'))
+    if (0 != jexc):
+        return 0
+    BasicWeightShippingModule__uset_description(this, jr_str('We will soon provide a variety of shipping methods.'))
+    if (0 != jexc):
+        return 0
+    return 0
+func BasicWeightShippingModule__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    BasicWeightShippingModule__initFields(this)
+    return 0
+func BasicWeightShippingModule__new_0() int:
+    BasicWeightShippingModule__clinit()
+    var this int = jnew(jcid_BasicWeightShippingModule, jsize_BasicWeightShippingModule)
+    BasicWeightShippingModule__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func BasicWeightShippingModule__m_getCost_1__pO(this int, p_order int) int:
+    var l_order int = p_order
+    var l_basket int = jm_getBasket_0(l_order)
+    if (0 != jexc):
+        return 0
+    var l_money int = Money__new_0()
+    if (0 != jexc):
+        return 0
+    jm_add_1__hS(l_money, jm_getTotalWeight_0(l_basket))
+    if (0 != jexc):
+        return 0
+    jm_multiply_1__hI(l_money, 1)
+    if (0 != jexc):
+        return 0
+    jm_add_1__hS(l_money, jr_str('3.50'))
+    if (0 != jexc):
+        return 0
+    return l_money
+func BasicWeightShippingModule__m_getDescription_0(this int) int:
+    return BasicWeightShippingModule__uget_description(this)
+func BasicWeightShippingModule__m_getName_0(this int) int:
+    return BasicWeightShippingModule__uget_name(this)
+

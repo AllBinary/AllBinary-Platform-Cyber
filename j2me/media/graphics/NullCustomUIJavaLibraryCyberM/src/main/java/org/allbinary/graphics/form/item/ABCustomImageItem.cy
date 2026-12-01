@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.graphics.form.item
+-- jclass ABCustomImageItem extends ABCustomItem
+-- jfield ABCustomImageItem yOffset
+var .ABCustomImageItem__sinit int = 0
+func ABCustomImageItem__clinit() int:
+    if (0 != ABCustomImageItem__sinit):
+        return 0
+    ABCustomImageItem__sinit = 1
+    ABCustomItem__clinit()
+    return 0
+func ABCustomImageItem__initFields(this int) int:
+    ABCustomImageItem__uset_yOffset(this, 0)
+    if (0 != jexc):
+        return 0
+    return 0
+func ABCustomImageItem__init_6(this int, p_label int, p_image int, p_layout int, p_altText int, p_basicColor int, p_yOffset int) int:
+    var l_label int = p_label
+    var l_image int = p_image
+    var l_layout int = p_layout
+    var l_altText int = p_altText
+    var l_basicColor int = p_basicColor
+    var l_yOffset int = p_yOffset
+    ABCustomItem__init_3(this, l_label, l_basicColor, l_basicColor)
+    if (0 != jexc):
+        return 0
+    ABCustomImageItem__initFields(this)
+    return 0
+func ABCustomImageItem__new_6(p_label int, p_image int, p_layout int, p_altText int, p_basicColor int, p_yOffset int) int:
+    ABCustomImageItem__clinit()
+    var this int = jnew(jcid_ABCustomImageItem, jsize_ABCustomImageItem)
+    ABCustomImageItem__init_6(this, p_label, p_image, p_layout, p_altText, p_basicColor, p_yOffset)
+    if (0 != jexc):
+        return 0
+    return this
+func ABCustomImageItem__m_getImage_0(this int) int:
+    return NullImage__sget_NULL_IMAGE()
+

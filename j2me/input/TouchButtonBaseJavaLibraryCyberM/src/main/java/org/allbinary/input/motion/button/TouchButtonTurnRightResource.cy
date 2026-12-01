@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchButtonTurnRightResource extends TouchButtonResource
+var .TouchButtonTurnRightResource__sinit int = 0
+var .TouchButtonTurnRightResource__sv_instance int = 0
+func TouchButtonTurnRightResource__sget_instance() int:
+    TouchButtonTurnRightResource__clinit()
+    return TouchButtonTurnRightResource__sv_instance
+func TouchButtonTurnRightResource__sset_instance(v int) int:
+    TouchButtonTurnRightResource__clinit()
+    TouchButtonTurnRightResource__sv_instance = v
+    return v
+func TouchButtonTurnRightResource__clinit() int:
+    if (0 != TouchButtonTurnRightResource__sinit):
+        return 0
+    TouchButtonTurnRightResource__sinit = 1
+    TouchButtonResource__clinit()
+    TouchButtonTurnRightResource__sv_instance = TouchButtonTurnRightResource__new_0()
+    return 0
+func TouchButtonTurnRightResource__initFields(this int) int:
+    return 0
+func TouchButtonTurnRightResource__s_getInstance_0() int:
+    TouchButtonTurnRightResource__clinit()
+    return TouchButtonTurnRightResource__sget_instance()
+func TouchButtonTurnRightResource__init_0(this int) int:
+    TouchButtonResource__init_2(this, jr_str('/touch_button_turn_right_arrow_64_by_64.png'), jr_str('/touch_button_turn_right_arrow_hint_64_by_64.png'))
+    if (0 != jexc):
+        return 0
+    TouchButtonTurnRightResource__initFields(this)
+    return 0
+func TouchButtonTurnRightResource__new_0() int:
+    TouchButtonTurnRightResource__clinit()
+    var this int = jnew(jcid_TouchButtonTurnRightResource, jsize_TouchButtonTurnRightResource)
+    TouchButtonTurnRightResource__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

@@ -1,0 +1,47 @@
+-- jpackage admin.taghelpers
+-- jclass WorkFlowHelperFactory extends Object implements TagHelperFactoryInterface
+var .WorkFlowHelperFactory__sinit int = 0
+var .WorkFlowHelperFactory__sv_CLASSNAME int = 0
+func WorkFlowHelperFactory__sget_CLASSNAME() int:
+    WorkFlowHelperFactory__clinit()
+    return WorkFlowHelperFactory__sv_CLASSNAME
+func WorkFlowHelperFactory__sset_CLASSNAME(v int) int:
+    WorkFlowHelperFactory__clinit()
+    WorkFlowHelperFactory__sv_CLASSNAME = v
+    return v
+var .WorkFlowHelperFactory__sv_FACTORYNAME int = 0
+func WorkFlowHelperFactory__sget_FACTORYNAME() int:
+    WorkFlowHelperFactory__clinit()
+    return WorkFlowHelperFactory__sv_FACTORYNAME
+func WorkFlowHelperFactory__sset_FACTORYNAME(v int) int:
+    WorkFlowHelperFactory__clinit()
+    WorkFlowHelperFactory__sv_FACTORYNAME = v
+    return v
+func WorkFlowHelperFactory__clinit() int:
+    if (0 != WorkFlowHelperFactory__sinit):
+        return 0
+    WorkFlowHelperFactory__sinit = 1
+    Object__clinit()
+    WorkFlowHelperFactory__sv_CLASSNAME = jr_str('admin.taghelpers.WorkFlowHelper')
+    WorkFlowHelperFactory__sv_FACTORYNAME = jr_str('WorkFlowHelperFactory')
+    return 0
+func WorkFlowHelperFactory__initFields(this int) int:
+    return 0
+func WorkFlowHelperFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    WorkFlowHelperFactory__initFields(this)
+    return 0
+func WorkFlowHelperFactory__new_0() int:
+    WorkFlowHelperFactory__clinit()
+    var this int = jnew(jcid_WorkFlowHelperFactory, jsize_WorkFlowHelperFactory)
+    WorkFlowHelperFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func WorkFlowHelperFactory__m_getInstance_2__pOO(this int, p_hashMap int, p_pageContext int) int:
+    var l_hashMap int = p_hashMap
+    var l_pageContext int = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(WorkFlowHelperFactory__uget_FACTORYNAME(this), WorkFlowHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+

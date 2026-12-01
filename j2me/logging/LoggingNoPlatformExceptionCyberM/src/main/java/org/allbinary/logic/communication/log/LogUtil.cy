@@ -1,0 +1,62 @@
+-- jpackage org.allbinary.logic.communication.log
+-- jclass LogUtil extends Object
+var .LogUtil__sinit int = 0
+var .LogUtil__sv_instance int = 0
+func LogUtil__sget_instance() int:
+    LogUtil__clinit()
+    return LogUtil__sv_instance
+func LogUtil__sset_instance(v int) int:
+    LogUtil__clinit()
+    LogUtil__sv_instance = v
+    return v
+func LogUtil__clinit() int:
+    if (0 != LogUtil__sinit):
+        return 0
+    LogUtil__sinit = 1
+    Object__clinit()
+    LogUtil__sv_instance = LogUtil__new_0()
+    return 0
+func LogUtil__initFields(this int) int:
+    return 0
+func LogUtil__s_getInstance_0() int:
+    LogUtil__clinit()
+    return LogUtil__sget_instance()
+func LogUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    LogUtil__initFields(this)
+    return 0
+func LogUtil__new_0() int:
+    LogUtil__clinit()
+    var this int = jnew(jcid_LogUtil, jsize_LogUtil)
+    LogUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func LogUtil__m_putL_1__pO(this int, p_log int) int:
+    var l_log int = p_log
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func LogUtil__m_putF_3__pSOS(this int, p_specialMessage int, p_anyType int, p_functionName int) int:
+    var l_specialMessage int = p_specialMessage
+    var l_anyType int = p_anyType
+    var l_functionName int = p_functionName
+    return 0
+func LogUtil__m_putFS_3__pSSS(this int, p_specialMessage int, p_className int, p_functionName int) int:
+    var l_specialMessage int = p_specialMessage
+    var l_className int = p_className
+    var l_functionName int = p_functionName
+    return 0
+func LogUtil__m_put_4__pSOSO(this int, p_specialMessage int, p_anyType int, p_functionName int, p_exception int) int:
+    var l_specialMessage int = p_specialMessage
+    var l_anyType int = p_anyType
+    var l_functionName int = p_functionName
+    var l_exception int = p_exception
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+

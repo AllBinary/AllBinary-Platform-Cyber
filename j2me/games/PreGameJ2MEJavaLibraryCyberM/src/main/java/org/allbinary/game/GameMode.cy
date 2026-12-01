@@ -1,0 +1,68 @@
+-- jpackage org.allbinary.game
+-- jclass GameMode extends Object
+-- jfield GameMode name
+var .GameMode__sinit int = 0
+var .GameMode__sv_NONE int = 0
+func GameMode__sget_NONE() int:
+    GameMode__clinit()
+    return GameMode__sv_NONE
+func GameMode__sset_NONE(v int) int:
+    GameMode__clinit()
+    GameMode__sv_NONE = v
+    return v
+var .GameMode__sv_SERVER int = 0
+func GameMode__sget_SERVER() int:
+    GameMode__clinit()
+    return GameMode__sv_SERVER
+func GameMode__sset_SERVER(v int) int:
+    GameMode__clinit()
+    GameMode__sv_SERVER = v
+    return v
+var .GameMode__sv_CLIENT int = 0
+func GameMode__sget_CLIENT() int:
+    GameMode__clinit()
+    return GameMode__sv_CLIENT
+func GameMode__sset_CLIENT(v int) int:
+    GameMode__clinit()
+    GameMode__sv_CLIENT = v
+    return v
+func GameMode__clinit() int:
+    if (0 != GameMode__sinit):
+        return 0
+    GameMode__sinit = 1
+    Object__clinit()
+    GameMode__sv_NONE = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()))
+    GameMode__sv_SERVER = GameMode__new_1(jr_str('Server'))
+    GameMode__sv_CLIENT = GameMode__new_1(jr_str('Client'))
+    return 0
+func GameMode__initFields(this int) int:
+    GameMode__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func GameMode__init_1(this int, p_name int) int:
+    var l_name int = p_name
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    GameMode__initFields(this)
+    jm_setName_1__hS(this, l_name)
+    if (0 != jexc):
+        return 0
+    return 0
+func GameMode__new_1(p_name int) int:
+    GameMode__clinit()
+    var this int = jnew(jcid_GameMode, jsize_GameMode)
+    GameMode__init_1(this, p_name)
+    if (0 != jexc):
+        return 0
+    return this
+func GameMode__m_setName_1__pS(this int, p_name int) int:
+    var l_name int = p_name
+    GameMode__uset_name(this, l_name)
+    return 0
+func GameMode__m_getName_0(this int) int:
+    return GameMode__uget_name(this)
+func GameMode__m_toString_0(this int) int:
+    return jm_getName_0(this)
+

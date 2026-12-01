@@ -1,0 +1,57 @@
+-- jpackage org.allbinary.game.layer.waypoint.event
+-- jclass WaypointEventHandlerFactory extends Object
+var .WaypointEventHandlerFactory__sinit int = 0
+var .WaypointEventHandlerFactory__sv_eventHandlerArray int = 0
+func WaypointEventHandlerFactory__sget_eventHandlerArray() int:
+    WaypointEventHandlerFactory__clinit()
+    return WaypointEventHandlerFactory__sv_eventHandlerArray
+func WaypointEventHandlerFactory__sset_eventHandlerArray(v int) int:
+    WaypointEventHandlerFactory__clinit()
+    WaypointEventHandlerFactory__sv_eventHandlerArray = v
+    return v
+func WaypointEventHandlerFactory__clinit() int:
+    if (0 != WaypointEventHandlerFactory__sinit):
+        return 0
+    WaypointEventHandlerFactory__sinit = 1
+    Object__clinit()
+    WaypointEventHandlerFactory__sv_eventHandlerArray = jr_arrayOf(List[any]{WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0()})
+    return 0
+func WaypointEventHandlerFactory__initFields(this int) int:
+    return 0
+func WaypointEventHandlerFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return WaypointEventHandlerFactory__initFields(this)
+func WaypointEventHandlerFactory__new_0() int:
+    WaypointEventHandlerFactory__clinit()
+    var this int = jnew(jcid_WaypointEventHandlerFactory, jsize_WaypointEventHandlerFactory)
+    WaypointEventHandlerFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func WaypointEventHandlerFactory__s_getInstance_1__pO(p_groupInterface int) int:
+    WaypointEventHandlerFactory__clinit()
+    var l_groupInterface int = p_groupInterface
+    var l_groupId int = jm_getGroupId_0(l_groupInterface)
+    if (0 != jexc):
+        return 0
+    return jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId)
+func WaypointEventHandlerFactory__s_removeAll_0() int:
+    WaypointEventHandlerFactory__clinit()
+    if true:
+        var l_index int = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
+        var jfirst_N67895 bool = true
+        while true:
+            if (not jfirst_N67895):
+                l_index = ji((l_index - 1))
+            jfirst_N67895 = false
+            if (not jt(jb((l_index >= 0)))):
+                break
+            jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
+            if (0 != jexc):
+                break
+    if (0 != jexc):
+        return 0
+    return 0
+

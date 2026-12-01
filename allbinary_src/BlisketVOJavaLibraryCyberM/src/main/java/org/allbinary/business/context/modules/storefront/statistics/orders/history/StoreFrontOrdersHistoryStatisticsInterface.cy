@@ -1,0 +1,14 @@
+-- jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+-- jinterface StoreFrontOrdersHistoryStatisticsInterface extends TableMappingInterface
+-- jabstract StoreFrontOrdersHistoryStatisticsInterface getNumberOfOrders_0
+-- jabstract StoreFrontOrdersHistoryStatisticsInterface getSubTotal_0
+-- jabstract StoreFrontOrdersHistoryStatisticsInterface getShippingCost_0
+-- jabstract StoreFrontOrdersHistoryStatisticsInterface getTaxes_0
+-- jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
+var .StoreFrontOrdersHistoryStatisticsInterface__sinit int = 0
+func StoreFrontOrdersHistoryStatisticsInterface__clinit() int:
+    if (0 != StoreFrontOrdersHistoryStatisticsInterface__sinit):
+        return 0
+    StoreFrontOrdersHistoryStatisticsInterface__sinit = 1
+    return 0
+

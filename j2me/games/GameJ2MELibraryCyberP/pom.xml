@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMCyber</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMCyber</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryCyberM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryCyberM</module>
+        <!--
+        <module>../../../../working_thirdpartycyber/security/BouncyCastleDESJavaLibraryCyberM</module>
+        <module>../../../../working_thirdpartycyber/communication/XmlRpc/XmlRpcJavaLibraryCyberM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryCyberM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryCyberM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryCyberM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryCyberM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryCyberM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryCyberM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryCyberM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryCyberM</module>
+
+        <module>../../DebugJavaLibraryCyberM</module>             
+        <module>../../ResourceLibraryCyberM</module>
+        <module>../../ResourceJ2MEJavaLibraryCyberM</module>
+        <!--<module>../../AndroidResourceLibraryCyberM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryCyberM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryCyberM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryCyberM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryCyberM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryCyberM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryCyberM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryCyberM</module>
+
+        <module>../../games/GameInputLibraryCyberM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryCyberM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCyberM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryCyberM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryCyberM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryCyberM</module>   
+        <module>../../games/GameConfigurationJavaLibraryCyberM</module>
+
+        <module>../../games/GameIntermissionLibraryCyberM</module>
+
+        <module>../../GroupLibraryCyberM</module>
+
+        <module>../../input/NoSensorJavaLibraryCyberM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryCyberM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryCyberM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryCyberM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryCyberM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryCyberM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryCyberM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryCyberM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryCyberM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryCyberM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryCyberM</module>
+        <module>../../input/MotionGestureJavaLibraryCyberM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryCyberM</module>
+
+        <module>../../games/GameInputPersistanceLibraryCyberM</module>
+        <module>../../games/GameInputNoPersistanceLibraryCyberM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryCyberM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryCyberM</module>
+        <module>../../input/NoGyroSensorJavaLibraryCyberM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryCyberM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryCyberM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryCyberM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryCyberM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryCyberM</module>
+        <module>../../media/sound/SoundJ2MELibraryCyberM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryCyberM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryCyberM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryCyberM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryCyberM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryCyberM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryCyberM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryCyberM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryCyberM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryCyberM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryCyberM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryCyberM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryCyberM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryCyberM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryCyberM</module>
+        <module>../../games/GameResourceJavaLibraryCyberM</module>
+        <module>../../games/GameSoundsJavaLibraryCyberM</module>
+
+        <module>../../input/TouchInputLibraryCyberP</module>
+
+        <module>../../media/MediaDataCyberM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryCyberM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryCyberM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryCyberM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryCyberM</module>
+
+        <module>../../FullScreenNoneJavaLibraryCyberM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryCyberM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryCyberM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryCyberM</module>
+
+        <module>../../lib/TrigJ2MELibraryCyberM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryCyberM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryCyberM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryCyberM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryCyberM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryCyberM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryCyberM</module>
+
+        <module>../GameNotificationJavaLibraryCyberM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryCyberM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryCyberM</module>
+        <module>../SWTJavaLibraryCyberM</module>
+        <module>../GameJ2MELibraryCyberM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOCyberM</module>
+        -->
+    
+    </modules>
+
+</project>
+

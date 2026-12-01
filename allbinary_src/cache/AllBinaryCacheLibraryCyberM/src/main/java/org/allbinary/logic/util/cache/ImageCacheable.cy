@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.logic.util.cache
+-- jclass ImageCacheable extends Object
+-- jfield ImageCacheable name
+var .ImageCacheable__sinit int = 0
+func ImageCacheable__clinit() int:
+    if (0 != ImageCacheable__sinit):
+        return 0
+    ImageCacheable__sinit = 1
+    Object__clinit()
+    return 0
+func ImageCacheable__initFields(this int) int:
+    ImageCacheable__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func ImageCacheable__init_2(this int, p_name int, p_anyType int) int:
+    var l_name int = p_name
+    var l_anyType int = p_anyType
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ImageCacheable__initFields(this)
+    return 0
+func ImageCacheable__new_2(p_name int, p_anyType int) int:
+    ImageCacheable__clinit()
+    var this int = jnew(jcid_ImageCacheable, jsize_ImageCacheable)
+    ImageCacheable__init_2(this, p_name, p_anyType)
+    if (0 != jexc):
+        return 0
+    return this
+func ImageCacheable__m_getKey_0(this int) int:
+    return ImageCacheable__uget_name(this)
+func ImageCacheable__m_toString_0(this int) int:
+    return ImageCacheable__uget_name(this)
+

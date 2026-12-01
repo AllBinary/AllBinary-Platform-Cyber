@@ -1,0 +1,100 @@
+-- jpackage org.allbinary.media.audio
+-- jclass AllBinaryMediaManager extends Object
+var .AllBinaryMediaManager__sinit int = 0
+var .AllBinaryMediaManager__sv_THIS int = 0
+func AllBinaryMediaManager__sget_THIS() int:
+    AllBinaryMediaManager__clinit()
+    return AllBinaryMediaManager__sv_THIS
+func AllBinaryMediaManager__sset_THIS(v int) int:
+    AllBinaryMediaManager__clinit()
+    AllBinaryMediaManager__sv_THIS = v
+    return v
+func AllBinaryMediaManager__clinit() int:
+    if (0 != AllBinaryMediaManager__sinit):
+        return 0
+    AllBinaryMediaManager__sinit = 1
+    Object__clinit()
+    AllBinaryMediaManager__sv_THIS = jr_str('AllBinaryMediaManagerNoMIPD2')
+    return 0
+func AllBinaryMediaManager__initFields(this int) int:
+    return 0
+func AllBinaryMediaManager__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    AllBinaryMediaManager__initFields(this)
+    return 0
+func AllBinaryMediaManager__new_0() int:
+    AllBinaryMediaManager__clinit()
+    var this int = jnew(jcid_AllBinaryMediaManager, jsize_AllBinaryMediaManager)
+    AllBinaryMediaManager__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AllBinaryMediaManager__s_isMuted_0() int:
+    AllBinaryMediaManager__clinit()
+    return 0
+func AllBinaryMediaManager__s_setMuted_1__pZ(p_aMuted int) int:
+    AllBinaryMediaManager__clinit()
+    var l_aMuted int = p_aMuted
+    return 0
+func AllBinaryMediaManager__s_update_0() int:
+    AllBinaryMediaManager__clinit()
+    return 1
+func AllBinaryMediaManager__s_init_1__pO(p_soundsFactoryInterface int) int:
+    AllBinaryMediaManager__clinit()
+    var l_soundsFactoryInterface int = p_soundsFactoryInterface
+    var l_logUtil int = LogUtil__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_commonString int = CommonStrings__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString))
+    if (0 != jexc):
+        return 0
+    jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str('Media Manager'))
+    if (0 != jexc):
+        return 0
+    jm_init_0(Sounds__new_1(l_soundsFactoryInterface))
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface int) int:
+    AllBinaryMediaManager__clinit()
+    var l_soundsFactoryInterface int = p_soundsFactoryInterface
+    jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface))
+    if (0 != jexc):
+        return 0
+    jm_closeAll_0(Sounds__new_1(l_soundsFactoryInterface))
+    if (0 != jexc):
+        return 0
+    jm_gc_0(TsUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMediaManager__s_createPlayer_1__pS(p_resource int) int:
+    AllBinaryMediaManager__clinit()
+    var l_resource int = p_resource
+    if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))):
+        if jt(jb((0 == jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR())))):
+            return Manager__s_createPlayer_1__hS(l_resource)
+        else:
+            var l_inputStream int = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource)
+            if (0 != jexc):
+                return 0
+            return jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())))
+    else:
+        return NoPlayer__sget_NO_PLAYER()
+    return 0
+func AllBinaryMediaManager__s_playTone_3__pIII(p_frequency int, p_time int, p_volume int) int:
+    AllBinaryMediaManager__clinit()
+    var l_frequency int = p_frequency
+    var l_time int = p_time
+    var l_volume int = p_volume
+    if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))):
+        Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume)
+        if (0 != jexc):
+            return 0
+    return 0
+

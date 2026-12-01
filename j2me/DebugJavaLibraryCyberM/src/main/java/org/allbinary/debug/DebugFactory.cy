@@ -1,0 +1,27 @@
+-- jpackage org.allbinary.debug
+-- jclass DebugFactory extends Object
+var .DebugFactory__sinit int = 0
+func DebugFactory__clinit() int:
+    if (0 != DebugFactory__sinit):
+        return 0
+    DebugFactory__sinit = 1
+    Object__clinit()
+    return 0
+func DebugFactory__initFields(this int) int:
+    return 0
+func DebugFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return DebugFactory__initFields(this)
+func DebugFactory__new_0() int:
+    DebugFactory__clinit()
+    var this int = jnew(jcid_DebugFactory, jsize_DebugFactory)
+    DebugFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func DebugFactory__s_getInstance_0() int:
+    DebugFactory__clinit()
+    return NoDebug__s_getInstance_0()
+

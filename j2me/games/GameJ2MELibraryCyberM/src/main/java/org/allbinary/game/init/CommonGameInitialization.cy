@@ -1,0 +1,81 @@
+-- jpackage org.allbinary.game.init
+-- jclass CommonGameInitialization extends BaseGameInitialization
+-- jfield CommonGameInitialization commonStrings
+var .CommonGameInitialization__sinit int = 0
+func CommonGameInitialization__clinit() int:
+    if (0 != CommonGameInitialization__sinit):
+        return 0
+    CommonGameInitialization__sinit = 1
+    BaseGameInitialization__clinit()
+    return 0
+func CommonGameInitialization__initFields(this int) int:
+    CommonGameInitialization__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func CommonGameInitialization__init_2(this int, p_resourceInitializationArray int, p_portion int) int:
+    var l_resourceInitializationArray int = p_resourceInitializationArray
+    var l_portion int = p_portion
+    BaseGameInitialization__init_2(this, l_resourceInitializationArray, l_portion)
+    if (0 != jexc):
+        return 0
+    CommonGameInitialization__initFields(this)
+    return 0
+func CommonGameInitialization__new_2(p_resourceInitializationArray int, p_portion int) int:
+    CommonGameInitialization__clinit()
+    var this int = jnew(jcid_CommonGameInitialization, jsize_CommonGameInitialization)
+    CommonGameInitialization__init_2(this, p_resourceInitializationArray, p_portion)
+    if (0 != jexc):
+        return 0
+    return this
+func CommonGameInitialization__m_init_3__pOOI(this int, p_abeClientInformation int, p_commandListener int, p_level int) int:
+    var l_abeClientInformation int = p_abeClientInformation
+    var l_commandListener int = p_commandListener
+    var l_level int = p_level
+    BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+    if (0 != jexc):
+        return 0
+    var l_resourceLoadingLevelFactory int = ResourceLoadingLevelFactory__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    if jt(jb((jt(jnot(jm_isGameInitialized_0(this))) and jt(jb(jr_ieq(l_level, jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))):
+        jm_setGameInitialized_1__hZ(this, 1)
+        if (0 != jexc):
+            return 0
+        var l_progressCanvas int = ProgressCanvasFactory__s_getInstance_0()
+        if (0 != jexc):
+            return 0
+        jm_init_0(SmallIntegerSingletonFactory__s_getInstance_0())
+        if (0 != jexc):
+            return 0
+        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str('Integers'))
+        if (0 != jexc):
+            return 0
+        jm_init_0(PointFactory__s_getInstance_0())
+        if (0 != jexc):
+            return 0
+        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str('Points'))
+        if (0 != jexc):
+            return 0
+        AngleFactory__s_getInstance_0()
+        if (0 != jexc):
+            return 0
+        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str('Angles'))
+        if (0 != jexc):
+            return 0
+        jm_initGame_0(this)
+        if (0 != jexc):
+            return 0
+        jm_init_0(jr_aget(CommonGameInitialization__uget_resourceInitializationArray(this), CommonGameInitialization__uget_GAME_RESOURCES(this)))
+        if (0 != jexc):
+            return 0
+    BaseGameInitialization__m_resourceInitialization_1__hI(this, l_level)
+    if (0 != jexc):
+        return 0
+    return 0
+func CommonGameInitialization__m_initGame_0(this int) int:
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonGameInitialization__uget_commonStrings(this))))
+    if (0 != jexc):
+        return 0
+    return 0
+

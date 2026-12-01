@@ -1,0 +1,153 @@
+-- jpackage org.allbinary.midlet
+-- jclass AllBinaryMidlet extends MIDlet implements CommandListener
+-- jfield AllBinaryMidlet logUtil commonStrings SET_DISPLAY SETTING_ _DISPLAY_ SETTING_NO_TITLE hashtable midletDestroyed
+var .AllBinaryMidlet__sinit int = 0
+var .AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET int = 0
+func AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() int:
+    AllBinaryMidlet__clinit()
+    return AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET
+func AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(v int) int:
+    AllBinaryMidlet__clinit()
+    AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = v
+    return v
+func AllBinaryMidlet__clinit() int:
+    if (0 != AllBinaryMidlet__sinit):
+        return 0
+    AllBinaryMidlet__sinit = 1
+    MIDlet__clinit()
+    AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+func AllBinaryMidlet__initFields(this int) int:
+    AllBinaryMidlet__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_SET_DISPLAY(this, jr_str('setDisplay'))
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_SETTING_(this, jr_str('Setting: '))
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset__DISPLAY_(this, jr_str(' Display: '))
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_SETTING_NO_TITLE(this, jr_str('Setting: No Title, Display: '))
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__s_getNullInstance_0() int:
+    AllBinaryMidlet__clinit()
+    if jt(jb(jr_ieq(AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET(), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))):
+        AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(AllBinaryMidlet__new_0())
+        if (0 != jexc):
+            return 0
+    return AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET()
+func AllBinaryMidlet__init_0(this int) int:
+    MIDlet__init_0(this)
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__initFields(this)
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str('AllBinaryMidlet::AllBinaryMidlet'))
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__new_0() int:
+    AllBinaryMidlet__clinit()
+    var this int = jnew(jcid_AllBinaryMidlet, jsize_AllBinaryMidlet)
+    AllBinaryMidlet__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AllBinaryMidlet__m_setDisplay_1__pO(this int, p_newDisplay int) int:
+    var l_newDisplay int = p_newDisplay
+    var l_title int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    if jt(jb((not jr_ieq(l_newDisplay, NullCanvas__sget_NULL_CANVAS())))):
+        l_title = jm_getTitle_0(l_newDisplay)
+        if (0 != jexc):
+            return 0
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
+        if (0 != jexc):
+            return 0
+    var l_display int = jm_getDisplay_0(this)
+    if (0 != jexc):
+        return 0
+    jm_setCurrent_1__hO(l_display, l_newDisplay)
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__m_getDisplay_0(this int) int:
+    return Display__s_getDisplay_1__hO(this)
+func AllBinaryMidlet__m_getCurrentDisplayable_0(this int) int:
+    return jm_getCurrent_0(Display__s_getDisplay_1__hO(this))
+func AllBinaryMidlet__m_setDestroyed_1__pZ(this int, p_destroyed int) int:
+    var l_destroyed int = p_destroyed
+    AllBinaryMidlet__uset_midletDestroyed(this, l_destroyed)
+    return 0
+func AllBinaryMidlet__m_isDestroyed_0(this int) int:
+    return AllBinaryMidlet__uget_midletDestroyed(this)
+func AllBinaryMidlet__m_startApp_0(this int) int:
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__m_pauseApp_0(this int) int:
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__m_destroyAppInRunnable_2__pZZ(this int, p_unconditional int, p_isProgress int) int:
+    var l_unconditional int = p_unconditional
+    var l_isProgress int = p_isProgress
+    return 0
+func AllBinaryMidlet__m_destroyApp_1__pZ(this int, p_unconditional int) int:
+    var l_unconditional int = p_unconditional
+    var l_METHOD_NAME int = jr_str('AllBinaryMidlet::destroyApp')
+    while true:
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME)
+        if (0 != jexc):
+            break
+        PreLogUtil__s_put_3__hSOS(Memory__s_getInfo_0(), this, l_METHOD_NAME)
+        if (0 != jexc):
+            break
+        jm_setDestroyed_1__hZ(this, 1)
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func AllBinaryMidlet__m_setStartStateHashtable_1__pO(this int, p_hashtable int) int:
+    var l_hashtable int = p_hashtable
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str('setStartStateHashtable'))
+    if (0 != jexc):
+        return 0
+    AllBinaryMidlet__uset_hashtable(this, l_hashtable)
+    return 0
+func AllBinaryMidlet__m_getStartStateHashtable_0(this int) int:
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str('getStartStateHashtable'))
+    if (0 != jexc):
+        return 0
+    return AllBinaryMidlet__uget_hashtable(this)
+func AllBinaryMidlet__m_getCurrentStateHashtable_0(this int) int:
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str('getStateHashtable'))
+    if (0 != jexc):
+        return 0
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+func AllBinaryMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable int) int:
+    var l_command int = p_command
+    var l_displayable int = p_displayable
+    return 0
+

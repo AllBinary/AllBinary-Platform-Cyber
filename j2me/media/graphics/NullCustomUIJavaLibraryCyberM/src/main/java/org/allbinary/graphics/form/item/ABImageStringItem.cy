@@ -1,0 +1,24 @@
+-- jpackage org.allbinary.graphics.form.item
+-- jclass ABImageStringItem extends Object
+var .ABImageStringItem__sinit int = 0
+func ABImageStringItem__clinit() int:
+    if (0 != ABImageStringItem__sinit):
+        return 0
+    ABImageStringItem__sinit = 1
+    Object__clinit()
+    return 0
+func ABImageStringItem__initFields(this int) int:
+    return 0
+func ABImageStringItem__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ABImageStringItem__initFields(this)
+func ABImageStringItem__new_0() int:
+    ABImageStringItem__clinit()
+    var this int = jnew(jcid_ABImageStringItem, jsize_ABImageStringItem)
+    ABImageStringItem__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

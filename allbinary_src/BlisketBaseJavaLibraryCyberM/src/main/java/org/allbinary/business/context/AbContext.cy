@@ -1,0 +1,46 @@
+-- jpackage org.allbinary.business.context
+-- jclass AbContext extends Object
+-- jfield AbContext logUtil commonStrings propertiesHashMap pageContext
+var .AbContext__sinit int = 0
+func AbContext__clinit() int:
+    if (0 != AbContext__sinit):
+        return 0
+    AbContext__sinit = 1
+    Object__clinit()
+    return 0
+func AbContext__initFields(this int) int:
+    AbContext__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AbContext__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func AbContext__init_2(this int, p_propertiesHashMap int, p_pageContext int) int:
+    var l_propertiesHashMap int = p_propertiesHashMap
+    var l_pageContext int = p_pageContext
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    AbContext__initFields(this)
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))):
+        jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_str('Properties HashMap: '), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+    AbContext__uset_propertiesHashMap(this, l_propertiesHashMap)
+    AbContext__uset_pageContext(this, l_pageContext)
+    return 0
+func AbContext__new_2(p_propertiesHashMap int, p_pageContext int) int:
+    AbContext__clinit()
+    var this int = jnew(jcid_AbContext, jsize_AbContext)
+    AbContext__init_2(this, p_propertiesHashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func AbContext__m_getWeblisketSession_0(this int) int:
+    return WeblisketSession__new_2(AbContext__uget_propertiesHashMap(this), AbContext__uget_pageContext(this))
+func AbContext__m_getPageContext_0(this int) int:
+    return AbContext__uget_pageContext(this)
+func AbContext__m_getPropertiesHashMap_0(this int) int:
+    return AbContext__uget_propertiesHashMap(this)
+

@@ -1,0 +1,50 @@
+-- jpackage org.allbinary.logic.util.cache
+-- jclass CachePolicy extends Object
+-- jfield CachePolicy name maxTime maxSize
+var .CachePolicy__sinit int = 0
+func CachePolicy__clinit() int:
+    if (0 != CachePolicy__sinit):
+        return 0
+    CachePolicy__sinit = 1
+    Object__clinit()
+    return 0
+func CachePolicy__initFields(this int) int:
+    return 0
+func CachePolicy__init_3(this int, p_name int, p_maxTime int, p_maxSize int) int:
+    var l_name int = p_name
+    var l_maxTime int = p_maxTime
+    var l_maxSize int = p_maxSize
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    CachePolicy__initFields(this)
+    CachePolicy__uset_name(this, l_name)
+    jm_setMaxTime_1__hL(this, l_maxTime)
+    if (0 != jexc):
+        return 0
+    jm_setMaxSize_1__hL(this, l_maxSize)
+    if (0 != jexc):
+        return 0
+    return 0
+func CachePolicy__new_3(p_name int, p_maxTime int, p_maxSize int) int:
+    CachePolicy__clinit()
+    var this int = jnew(jcid_CachePolicy, jsize_CachePolicy)
+    CachePolicy__init_3(this, p_name, p_maxTime, p_maxSize)
+    if (0 != jexc):
+        return 0
+    return this
+func CachePolicy__m_getMaxTime_0(this int) int:
+    return CachePolicy__uget_maxTime(this)
+func CachePolicy__m_setMaxTime_1__pL(this int, p_maxTime int) int:
+    var l_maxTime int = p_maxTime
+    CachePolicy__uset_maxTime(this, l_maxTime)
+    return 0
+func CachePolicy__m_getMaxSize_0(this int) int:
+    return CachePolicy__uget_maxSize(this)
+func CachePolicy__m_setMaxSize_1__pL(this int, p_maxSize int) int:
+    var l_maxSize int = p_maxSize
+    CachePolicy__uset_maxSize(this, l_maxSize)
+    return 0
+func CachePolicy__m_getName_0(this int) int:
+    return CachePolicy__uget_name(this)
+

@@ -1,0 +1,69 @@
+-- jpackage bundle.input.automation
+-- jclass ServiceReferenceMap extends Object implements Map
+-- jfield ServiceReferenceMap serviceReference
+var .ServiceReferenceMap__sinit int = 0
+func ServiceReferenceMap__clinit() int:
+    if (0 != ServiceReferenceMap__sinit):
+        return 0
+    ServiceReferenceMap__sinit = 1
+    Object__clinit()
+    return 0
+func ServiceReferenceMap__initFields(this int) int:
+    return 0
+func ServiceReferenceMap__init_1(this int, p_serviceReference int) int:
+    var l_serviceReference int = p_serviceReference
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ServiceReferenceMap__initFields(this)
+    ServiceReferenceMap__uset_serviceReference(this, l_serviceReference)
+    return 0
+func ServiceReferenceMap__new_1(p_serviceReference int) int:
+    ServiceReferenceMap__clinit()
+    var this int = jnew(jcid_ServiceReferenceMap, jsize_ServiceReferenceMap)
+    ServiceReferenceMap__init_1(this, p_serviceReference)
+    if (0 != jexc):
+        return 0
+    return this
+func ServiceReferenceMap__m_size_0(this int) int:
+    return ((-1))
+func ServiceReferenceMap__m_isEmpty_0(this int) int:
+    return 0
+func ServiceReferenceMap__m_containsKey_1__pO(this int, p_key int) int:
+    var l_key int = p_key
+    return 0
+func ServiceReferenceMap__m_containsValue_1__pO(this int, p_value int) int:
+    var l_value int = p_value
+    return 0
+func ServiceReferenceMap__m_get_1__pO(this int, p_key int) int:
+    var l_key int = p_key
+    return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key)
+func ServiceReferenceMap__m_put_2__pOO(this int, p_key int, p_value int) int:
+    var l_key int = p_key
+    var l_value int = p_value
+    return 0
+func ServiceReferenceMap__m_remove_1__pO(this int, p_key int) int:
+    var l_key int = p_key
+    return 0
+func ServiceReferenceMap__m_putAll_1__pO(this int, p_m int) int:
+    var l_m int = p_m
+    return 0
+func ServiceReferenceMap__m_clear_0(this int) int:
+    return 0
+func ServiceReferenceMap__m_keySet_0(this int) int:
+    var l_keyStringArray int = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func ServiceReferenceMap__m_values_0(this int) int:
+    return 0
+func ServiceReferenceMap__m_entrySet_0(this int) int:
+    return 0
+func ServiceReferenceMap__s_toString_1__pO(p_map int) int:
+    ServiceReferenceMap__clinit()
+    var l_map int = p_map
+    var l_stringBuffer int = StringMaker__new_0()
+    if (0 != jexc):
+        return 0
+    return jm_toString_0(l_stringBuffer)
+

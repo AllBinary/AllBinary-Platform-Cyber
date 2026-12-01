@@ -1,0 +1,63 @@
+-- jpackage org.allbinary.game.ag.ai.scroller
+-- jclass RandomPatrolAI extends BasePatrolAI
+-- jfield RandomPatrolAI changedDirection
+var .RandomPatrolAI__sinit int = 0
+func RandomPatrolAI__clinit() int:
+    if (0 != RandomPatrolAI__sinit):
+        return 0
+    RandomPatrolAI__sinit = 1
+    BasePatrolAI__clinit()
+    return 0
+func RandomPatrolAI__initFields(this int) int:
+    RandomPatrolAI__uset_changedDirection(this, 1)
+    if (0 != jexc):
+        return 0
+    return 0
+func RandomPatrolAI__init_3(this int, p_hashtable int, p_ownerLayerInterface int, p_gameInput int) int:
+    var l_hashtable int = p_hashtable
+    var l_ownerLayerInterface int = p_ownerLayerInterface
+    var l_gameInput int = p_gameInput
+    BasePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput)
+    if (0 != jexc):
+        return 0
+    RandomPatrolAI__initFields(this)
+    jm_updateRandomDistance_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func RandomPatrolAI__new_3(p_hashtable int, p_ownerLayerInterface int, p_gameInput int) int:
+    RandomPatrolAI__clinit()
+    var this int = jnew(jcid_RandomPatrolAI, jsize_RandomPatrolAI)
+    RandomPatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+    if (0 != jexc):
+        return 0
+    return this
+func RandomPatrolAI__m_updateRandomDistance_0(this int) int:
+    RandomPatrolAI__uset_currentDistance(this, jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_intValue_0(RandomPatrolAI__uget_maxDistance(this))))
+    if (0 != jexc):
+        return 0
+    return 0
+func RandomPatrolAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+    var l_allBinaryLayerManager int = p_allBinaryLayerManager
+    BasePatrolAI__m_update_0(this)
+    if (0 != jexc):
+        return 0
+    BasePatrolAI__m_processKeyAI_1__hU(this, RandomPatrolAI__uget_keyDirection(this))
+    if (0 != jexc):
+        return 0
+    if jt(RandomPatrolAI__uget_changedDirection(this)):
+        BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1())
+        if (0 != jexc):
+            return 0
+        jm_updateRandomDistance_0(this)
+        if (0 != jexc):
+            return 0
+        RandomPatrolAI__uset_changedDirection(this, 0)
+    return 0
+func RandomPatrolAI__m_nextDirection_0(this int) int:
+    BasePatrolAI__m_nextDirection_0(this)
+    if (0 != jexc):
+        return 0
+    RandomPatrolAI__uset_changedDirection(this, 1)
+    return 0
+

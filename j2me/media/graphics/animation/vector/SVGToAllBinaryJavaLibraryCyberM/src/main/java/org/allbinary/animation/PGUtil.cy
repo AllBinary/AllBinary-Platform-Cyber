@@ -1,0 +1,97 @@
+-- jpackage org.allbinary.animation
+-- jclass PGUtil extends Object
+var .PGUtil__sinit int = 0
+var .PGUtil__sv_instance int = 0
+func PGUtil__sget_instance() int:
+    PGUtil__clinit()
+    return PGUtil__sv_instance
+func PGUtil__sset_instance(v int) int:
+    PGUtil__clinit()
+    PGUtil__sv_instance = v
+    return v
+func PGUtil__clinit() int:
+    if (0 != PGUtil__sinit):
+        return 0
+    PGUtil__sinit = 1
+    Object__clinit()
+    PGUtil__sv_instance = PGUtil__new_0()
+    return 0
+func PGUtil__initFields(this int) int:
+    return 0
+func PGUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return PGUtil__initFields(this)
+func PGUtil__new_0() int:
+    PGUtil__clinit()
+    var this int = jnew(jcid_PGUtil, jsize_PGUtil)
+    PGUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PGUtil__s_getInstance_0() int:
+    PGUtil__clinit()
+    return PGUtil__sget_instance()
+func PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(this int, p_x0 int, p_y0 int, p_x1 int, p_y1 int, p_x2 int, p_y2 int, p_x3 int, p_y3 int, p_outX int, p_outY int, p_count int, p_maxPoints int) int:
+    var l_x0 int = p_x0
+    var l_y0 int = p_y0
+    var l_x1 int = p_x1
+    var l_y1 int = p_y1
+    var l_x2 int = p_x2
+    var l_y2 int = p_y2
+    var l_x3 int = p_x3
+    var l_y3 int = p_y3
+    var l_outX int = p_outX
+    var l_outY int = p_outY
+    var l_count int = p_count
+    var l_maxPoints int = p_maxPoints
+    var l_fixedPoint int = FixedPoint__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_steps int = 10
+    if true:
+        var l_i int = 1
+        var jfirst_N65848 bool = true
+        while true:
+            if (not jfirst_N65848):
+                l_i = ji((l_i + 1))
+            jfirst_N65848 = false
+            if (not jt(jb((l_i <= l_steps)))):
+                break
+            var l_t int = jm_div_2__hII(l_fixedPoint, jm_toFixed_1__hD(l_fixedPoint, jl2d(l_i)), jm_toFixed_1__hI(l_fixedPoint, l_steps))
+            if (0 != jexc):
+                break
+            var l_mt int = ji((jgetf_ONE(l_fixedPoint) - l_t))
+            var l_mt3 int = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_mt)
+            if (0 != jexc):
+                break
+            var l_mt2t3 int = ji((3 * jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_t)))
+            if (0 != jexc):
+                break
+            var l_mtt23 int = ji((3 * jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_t), l_t)))
+            if (0 != jexc):
+                break
+            var l_t3 int = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_t, l_t), l_t)
+            if (0 != jexc):
+                break
+            var l_x int = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_x0) + jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_x1))) + jm_mul_2__hII(l_fixedPoint, l_mtt23, l_x2))) + jm_mul_2__hII(l_fixedPoint, l_t3, l_x3)))
+            if (0 != jexc):
+                break
+            var l_y int = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_y0) + jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_y1))) + jm_mul_2__hII(l_fixedPoint, l_mtt23, l_y2))) + jm_mul_2__hII(l_fixedPoint, l_t3, l_y3)))
+            if (0 != jexc):
+                break
+            if jt(jb((jr_aget(l_count, 0) < l_maxPoints))):
+                jr_aset(l_outX, jr_aget(l_count, 0), l_x)
+                if (0 != jexc):
+                    break
+                jr_aset(l_outY, jr_aget(l_count, 0), l_y)
+                if (0 != jexc):
+                    break
+                jr_aset(l_count, 0, ji((jr_aget(l_count, 0) + 1)))
+                if (0 != jexc):
+                    break
+    if (0 != jexc):
+        return 0
+    return 0
+

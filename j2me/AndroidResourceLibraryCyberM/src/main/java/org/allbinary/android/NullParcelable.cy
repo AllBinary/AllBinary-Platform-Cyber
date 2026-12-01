@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.android
+-- jclass NullParcelable extends Object implements Parcelable
+var .NullParcelable__sinit int = 0
+var .NullParcelable__sv_NULL_PARCELABLE int = 0
+func NullParcelable__sget_NULL_PARCELABLE() int:
+    NullParcelable__clinit()
+    return NullParcelable__sv_NULL_PARCELABLE
+func NullParcelable__sset_NULL_PARCELABLE(v int) int:
+    NullParcelable__clinit()
+    NullParcelable__sv_NULL_PARCELABLE = v
+    return v
+func NullParcelable__clinit() int:
+    if (0 != NullParcelable__sinit):
+        return 0
+    NullParcelable__sinit = 1
+    Object__clinit()
+    NullParcelable__sv_NULL_PARCELABLE = NullParcelable__new_0()
+    return 0
+func NullParcelable__initFields(this int) int:
+    return 0
+func NullParcelable__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return NullParcelable__initFields(this)
+func NullParcelable__new_0() int:
+    NullParcelable__clinit()
+    var this int = jnew(jcid_NullParcelable, jsize_NullParcelable)
+    NullParcelable__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func NullParcelable__m_describeContents_0(this int) int:
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func NullParcelable__m_writeToParcel_2__pOI(this int, p_dest int, p_flags int) int:
+    var l_dest int = p_dest
+    var l_flags int = p_flags
+    return 0
+

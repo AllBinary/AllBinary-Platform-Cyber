@@ -1,0 +1,57 @@
+-- jpackage org.allbinary.util
+-- jclass ABHashtable extends Hashtable
+var .ABHashtable__sinit int = 0
+func ABHashtable__clinit() int:
+    if (0 != ABHashtable__sinit):
+        return 0
+    ABHashtable__sinit = 1
+    Hashtable__clinit()
+    return 0
+func ABHashtable__initFields(this int) int:
+    return 0
+func ABHashtable__init_0(this int) int:
+    Hashtable__init_0(this)
+    if (0 != jexc):
+        return 0
+    ABHashtable__initFields(this)
+    return 0
+func ABHashtable__new_0() int:
+    ABHashtable__clinit()
+    var this int = jnew(jcid_ABHashtable, jsize_ABHashtable)
+    ABHashtable__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ABHashtable__m_size_0(this int) int:
+    return Hashtable__m_size_0(this)
+func ABHashtable__m_isEmpty_0(this int) int:
+    return Hashtable__m_isEmpty_0(this)
+func ABHashtable__m_elements_0(this int) int:
+    return Hashtable__m_elements_0(this)
+func ABHashtable__m_contains_1__pO(this int, p_value int) int:
+    var l_value int = p_value
+    return Hashtable__m_contains_1__hO(this, l_value)
+func ABHashtable__m_containsValue_1__pO(this int, p_value int) int:
+    var l_value int = p_value
+    return Hashtable__m_containsValue_1__hO(this, l_value)
+func ABHashtable__m_containsKey_1__pO(this int, p_key int) int:
+    var l_key int = p_key
+    return Hashtable__m_containsKey_1__hO(this, l_key)
+func ABHashtable__m_get_1__pO(this int, p_key int) int:
+    var l_key int = p_key
+    return Hashtable__m_get_1__hO(this, l_key)
+func ABHashtable__m_clear_0(this int) int:
+    Hashtable__m_clear_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func ABHashtable__m_clone_0(this int) int:
+    return Hashtable__m_clone_0(this)
+func ABHashtable__m_toString_0(this int) int:
+    return Hashtable__m_toString_0(this)
+func ABHashtable__m_equals_1__pO(this int, p_obj int) int:
+    var l_obj int = p_obj
+    return Hashtable__m_equals_1__hO(this, l_obj)
+func ABHashtable__m_hashCode_0(this int) int:
+    return Hashtable__m_hashCode_0(this)
+

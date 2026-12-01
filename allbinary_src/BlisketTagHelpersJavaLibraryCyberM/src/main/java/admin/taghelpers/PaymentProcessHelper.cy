@@ -1,0 +1,36 @@
+-- jpackage admin.taghelpers
+-- jclass PaymentProcessHelper extends TagHelper
+-- jfield PaymentProcessHelper paymentProcessorComponent
+var .PaymentProcessHelper__sinit int = 0
+func PaymentProcessHelper__clinit() int:
+    if (0 != PaymentProcessHelper__sinit):
+        return 0
+    PaymentProcessHelper__sinit = 1
+    TagHelper__clinit()
+    return 0
+func PaymentProcessHelper__initFields(this int) int:
+    return 0
+func PaymentProcessHelper__init_2(this int, p_propertiesHashMap int, p_pageContext int) int:
+    var l_propertiesHashMap int = p_propertiesHashMap
+    var l_pageContext int = p_pageContext
+    TagHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    PaymentProcessHelper__initFields(this)
+    var l_transformInfoInterface int = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+    if (0 != jexc):
+        return 0
+    PaymentProcessHelper__uset_paymentProcessorComponent(this, PaymentProcessorComponent__new_1(l_transformInfoInterface))
+    if (0 != jexc):
+        return 0
+    return 0
+func PaymentProcessHelper__new_2(p_propertiesHashMap int, p_pageContext int) int:
+    PaymentProcessHelper__clinit()
+    var this int = jnew(jcid_PaymentProcessHelper, jsize_PaymentProcessHelper)
+    PaymentProcessHelper__init_2(this, p_propertiesHashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func PaymentProcessHelper__m_process_0(this int) int:
+    return jm_view_0(PaymentProcessHelper__uget_paymentProcessorComponent(this))
+

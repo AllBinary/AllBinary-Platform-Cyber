@@ -1,0 +1,124 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jclass AbeLicenseInterfaceFactory extends Object
+-- jfield AbeLicenseInterfaceFactory logUtil commonStrings time check checkPeriod abeLicenseInterface
+var .AbeLicenseInterfaceFactory__sinit int = 0
+var .AbeLicenseInterfaceFactory__sv_SINGLETON int = 0
+func AbeLicenseInterfaceFactory__sget_SINGLETON() int:
+    AbeLicenseInterfaceFactory__clinit()
+    return AbeLicenseInterfaceFactory__sv_SINGLETON
+func AbeLicenseInterfaceFactory__sset_SINGLETON(v int) int:
+    AbeLicenseInterfaceFactory__clinit()
+    AbeLicenseInterfaceFactory__sv_SINGLETON = v
+    return v
+func AbeLicenseInterfaceFactory__clinit() int:
+    if (0 != AbeLicenseInterfaceFactory__sinit):
+        return 0
+    AbeLicenseInterfaceFactory__sinit = 1
+    Object__clinit()
+    AbeLicenseInterfaceFactory__sv_SINGLETON = AbeLicenseInterfaceFactory__new_0()
+    return 0
+func AbeLicenseInterfaceFactory__initFields(this int) int:
+    AbeLicenseInterfaceFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__uset_time(this, 0)
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__uset_check(this, 0)
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__uset_checkPeriod(this, 36000000)
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, 0)
+    if (0 != jexc):
+        return 0
+    return 0
+func AbeLicenseInterfaceFactory__s_getInstance_0() int:
+    AbeLicenseInterfaceFactory__clinit()
+    return AbeLicenseInterfaceFactory__sget_SINGLETON()
+func AbeLicenseInterfaceFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    AbeLicenseInterfaceFactory__initFields(this)
+    return 0
+func AbeLicenseInterfaceFactory__new_0() int:
+    AbeLicenseInterfaceFactory__clinit()
+    var this int = jnew(jcid_AbeLicenseInterfaceFactory, jsize_AbeLicenseInterfaceFactory)
+    AbeLicenseInterfaceFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this int, p_abeClientInformation int) int:
+    var l_abeClientInformation int = p_abeClientInformation
+    if jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this)):
+        return jm_get_1__hO(this, l_abeClientInformation)
+    else:
+        return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)
+    return 0
+func AbeLicenseInterfaceFactory__m_get_1__pO(this int, p_abeClientInformation int) int:
+    var l_abeClientInformation int = p_abeClientInformation
+    while true:
+        jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str('Getting Keys'), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)))
+        if (0 != jexc):
+            break
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, AbeNoLicense__s_getInstance_0())
+        if (0 != jexc):
+            break
+        var l_licenseClient int = AbeLicenseClient__new_0()
+        if (0 != jexc):
+            break
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO(l_licenseClient, l_abeClientInformation))
+        if (0 != jexc):
+            break
+        if jt(jb((0 != AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)))):
+            jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_concat(jr_str('Default Key: '), jm_getKey_1__hS(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this), jgetf_KEY(AbeClientInformationData__s_getInstance_0()))), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)))
+            if (0 != jexc):
+                break
+        return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)
+    if ((0 != jexc) and (jr_catch(jcid_IOException))):
+        var l_e int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str('Licensing IO Error'), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+        jthrow(LicensingException__new_1(jr_str('License Server Connection Error')))
+        if (0 != jexc):
+            return 0
+    else ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e_d1 int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str('Licensing Failure'), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)), l_e_d1)
+        if (0 != jexc):
+            return 0
+        jthrow(LicensingException__new_1(jr_concat(jr_str('Unknown License Failure: '), jr_classNameOf(this))))
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func AbeLicenseInterfaceFactory__m_isTimeToGetKey_0(this int) int:
+    var l_calendar int = Calendar__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_currentTime int = jm_getTimeInMillis_0(l_calendar)
+    if (0 != jexc):
+        return 0
+    if jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((0 == AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)))) or jt(jb(jr_ieq(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this), AbeNoLicense__s_getInstance_0())))))) or jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))))) or jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))))) or jt(jb((jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))))))):
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, 0)
+        AbeLicenseInterfaceFactory__uset_time(this, l_currentTime)
+        return 1
+    else:
+        return 0
+    return 0
+func AbeLicenseInterfaceFactory__m_setCheck_1__pZ(this int, p_check int) int:
+    var l_check int = p_check
+    AbeLicenseInterfaceFactory__uset_check(this, l_check)
+    return 0
+func AbeLicenseInterfaceFactory__m_isCheck_0(this int) int:
+    return AbeLicenseInterfaceFactory__uget_check(this)
+

@@ -1,0 +1,45 @@
+-- jpackage org.allbinary.game.input
+-- jclass TestInputExample extends Object implements TestInputInterface
+-- jfield TestInputExample testValue
+var .TestInputExample__sinit int = 0
+func TestInputExample__clinit() int:
+    if (0 != TestInputExample__sinit):
+        return 0
+    TestInputExample__sinit = 1
+    Object__clinit()
+    return 0
+func TestInputExample__initFields(this int) int:
+    return 0
+func TestInputExample__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return TestInputExample__initFields(this)
+func TestInputExample__new_0() int:
+    TestInputExample__clinit()
+    var this int = jnew(jcid_TestInputExample, jsize_TestInputExample)
+    TestInputExample__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func TestInputExample__m_up_0(this int) int:
+    return 0
+func TestInputExample__m_down_0(this int) int:
+    return 0
+func TestInputExample__m_left_0(this int) int:
+    TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) + 1)))
+    return 0
+func TestInputExample__m_right_0(this int) int:
+    TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) - 1)))
+    return 0
+func TestInputExample__m_strafeLeft_0(this int) int:
+    return 0
+func TestInputExample__m_strafeRight_0(this int) int:
+    return 0
+func TestInputExample__m_paint_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    return 0
+func TestInputExample__m_paintThreed_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    return 0
+

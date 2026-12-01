@@ -1,0 +1,33 @@
+-- jpackage org.allbinary.device
+-- jclass NullGL10 extends Object implements GL10
+var .NullGL10__sinit int = 0
+var .NullGL10__sv_NULL_GL10 int = 0
+func NullGL10__sget_NULL_GL10() int:
+    NullGL10__clinit()
+    return NullGL10__sv_NULL_GL10
+func NullGL10__sset_NULL_GL10(v int) int:
+    NullGL10__clinit()
+    NullGL10__sv_NULL_GL10 = v
+    return v
+func NullGL10__clinit() int:
+    if (0 != NullGL10__sinit):
+        return 0
+    NullGL10__sinit = 1
+    Object__clinit()
+    NullGL10__sv_NULL_GL10 = NullGL10__new_0()
+    return 0
+func NullGL10__initFields(this int) int:
+    return 0
+func NullGL10__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return NullGL10__initFields(this)
+func NullGL10__new_0() int:
+    NullGL10__clinit()
+    var this int = jnew(jcid_NullGL10, jsize_NullGL10)
+    NullGL10__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

@@ -1,0 +1,45 @@
+-- jpackage org.allbinary.layer.event
+-- jclass ScrollMapEventHandler extends BasicEventHandler
+var .ScrollMapEventHandler__sinit int = 0
+var .ScrollMapEventHandler__sv_SINGLETON int = 0
+func ScrollMapEventHandler__sget_SINGLETON() int:
+    ScrollMapEventHandler__clinit()
+    return ScrollMapEventHandler__sv_SINGLETON
+func ScrollMapEventHandler__sset_SINGLETON(v int) int:
+    ScrollMapEventHandler__clinit()
+    ScrollMapEventHandler__sv_SINGLETON = v
+    return v
+func ScrollMapEventHandler__clinit() int:
+    if (0 != ScrollMapEventHandler__sinit):
+        return 0
+    ScrollMapEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    ScrollMapEventHandler__sv_SINGLETON = ScrollMapEventHandler__new_0()
+    return 0
+func ScrollMapEventHandler__initFields(this int) int:
+    return 0
+func ScrollMapEventHandler__init_0(this int) int:
+    BasicEventHandler__init_0(this)
+    if (0 != jexc):
+        return 0
+    ScrollMapEventHandler__initFields(this)
+    return 0
+func ScrollMapEventHandler__new_0() int:
+    ScrollMapEventHandler__clinit()
+    var this int = jnew(jcid_ScrollMapEventHandler, jsize_ScrollMapEventHandler)
+    ScrollMapEventHandler__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ScrollMapEventHandler__s_getInstance_0() int:
+    ScrollMapEventHandler__clinit()
+    return ScrollMapEventHandler__sget_SINGLETON()
+func ScrollMapEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+    var l_eventObject int = p_eventObject
+    var l_eventListenerInterface int = p_eventListenerInterface
+    var l_scrollMapEventListenerInterface int = (l_eventListenerInterface)
+    jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject)
+    if (0 != jexc):
+        return 0
+    return 0
+

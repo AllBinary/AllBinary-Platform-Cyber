@@ -1,0 +1,25 @@
+-- jpackage org.allbinary.ai
+-- jclass ArtificialIntelligenceLayerManager extends LayerManager
+var .ArtificialIntelligenceLayerManager__sinit int = 0
+func ArtificialIntelligenceLayerManager__clinit() int:
+    if (0 != ArtificialIntelligenceLayerManager__sinit):
+        return 0
+    ArtificialIntelligenceLayerManager__sinit = 1
+    LayerManager__clinit()
+    return 0
+func ArtificialIntelligenceLayerManager__initFields(this int) int:
+    return 0
+func ArtificialIntelligenceLayerManager__init_0(this int) int:
+    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ArtificialIntelligenceLayerManager__initFields(this)
+    return 0
+func ArtificialIntelligenceLayerManager__new_0() int:
+    ArtificialIntelligenceLayerManager__clinit()
+    var this int = jnew(jcid_ArtificialIntelligenceLayerManager, jsize_ArtificialIntelligenceLayerManager)
+    ArtificialIntelligenceLayerManager__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

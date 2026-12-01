@@ -1,0 +1,161 @@
+-- jpackage org.allbinary.game.layer.waypoint
+-- jclass NoCacheWaypoint extends WaypointBase implements BuildingEventListenerInterface
+-- jfield NoCacheWaypoint ownerLayer
+var .NoCacheWaypoint__sinit int = 0
+func NoCacheWaypoint__clinit() int:
+    if (0 != NoCacheWaypoint__sinit):
+        return 0
+    NoCacheWaypoint__sinit = 1
+    WaypointBase__clinit()
+    return 0
+func NoCacheWaypoint__initFields(this int) int:
+    return 0
+func NoCacheWaypoint__init_2(this int, p_ownerLayer int, p_sound int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_sound int = p_sound
+    WaypointBase__init_1(this, l_sound)
+    if (0 != jexc):
+        return 0
+    NoCacheWaypoint__initFields(this)
+    NoCacheWaypoint__uset_ownerLayer(this, l_ownerLayer)
+    return 0
+func NoCacheWaypoint__new_2(p_ownerLayer int, p_sound int) int:
+    NoCacheWaypoint__clinit()
+    var this int = jnew(jcid_NoCacheWaypoint, jsize_NoCacheWaypoint)
+    NoCacheWaypoint__init_2(this, p_ownerLayer, p_sound)
+    if (0 != jexc):
+        return 0
+    return this
+func NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLayerManager int) int:
+    var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    if (0 != jexc):
+        return 0
+    return 0
+func NoCacheWaypoint__m_releaseCachedPaths_0(this int) int:
+    return 0
+func NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this int, p_geographicMapCellPosition int) int:
+    var l_geographicMapCellPosition int = p_geographicMapCellPosition
+    return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+func NoCacheWaypoint__m_getPathsListRunnable_1__pO(this int, p_geographicMapCellPosition int) int:
+    var l_geographicMapCellPosition int = p_geographicMapCellPosition
+    return jm_createPaths_1__hO(this, l_geographicMapCellPosition)
+func NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this int, p_startGeographicMapCellPosition int) int:
+    var l_startGeographicMapCellPosition int = p_startGeographicMapCellPosition
+    var l_endList int = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this))
+    if (0 != jexc):
+        return 0
+    var l_endGeographicMapCellPosition int = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+    if (0 != jexc):
+        return 0
+    if jt(jb(jr_ieq(l_startGeographicMapCellPosition, l_endGeographicMapCellPosition))):
+        if true:
+            var l_index int = ji((jm_size_0(l_endList) - 1))
+            var jfirst_N79718 bool = true
+            while true:
+                if (not jfirst_N79718):
+                    l_index = ji((l_index - 1))
+                jfirst_N79718 = false
+                if (not jt(jb((l_index >= 0)))):
+                    break
+                l_endGeographicMapCellPosition = jm_get_1__hI(l_endList, l_index)
+                if (0 != jexc):
+                    break
+                if jt(jb((not jr_ieq(l_startGeographicMapCellPosition, l_endGeographicMapCellPosition)))):
+                    break
+        if (0 != jexc):
+            return 0
+    return l_endGeographicMapCellPosition
+func NoCacheWaypoint__m_createPaths_1__pO(this int, p_startGeographicMapCellPosition int) int:
+    var l_startGeographicMapCellPosition int = p_startGeographicMapCellPosition
+    var l_endGeographicMapCellPosition int = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+    if (0 != jexc):
+        return 0
+    if jt(jb((0 == l_endGeographicMapCellPosition))):
+        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+    if jt(jb(jr_ieq(l_startGeographicMapCellPosition, l_endGeographicMapCellPosition))):
+        if jt(jm_shouldHandleStartSameAsEnd_0(NoCacheWaypoint__uget_ownerLayer(this))):
+            return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+        else:
+            jthrow(Exception__new_1(jr_concat(jr_str('Start should not be End: '), jr_strOf(l_endGeographicMapCellPosition))))
+            if (0 != jexc):
+                return 0
+    var l_geographicMapCompositeInterface int = NoCacheWaypoint__uget_allBinaryGameLayerManagerP(this)
+    var l_geographicMapInterface int = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+    if (0 != jexc):
+        return 0
+    var l_raceTrackGeographicMap int = l_geographicMapInterface
+    var l_raceTrackGeographicMapCellTypeFactory int = jm_getGeographicMapCellTypeFactory_0(l_raceTrackGeographicMap)
+    if (0 != jexc):
+        return 0
+    var l_customMapGenerator int = jm_getCustomMapGenerator_0(l_raceTrackGeographicMap)
+    if (0 != jexc):
+        return 0
+    jm_copyMapIntoCustomMap_0(l_customMapGenerator)
+    if (0 != jexc):
+        return 0
+    var l_customMapArray int = jm_getCustomMapArray_0(l_customMapGenerator)
+    if (0 != jexc):
+        return 0
+    jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_startGeographicMapCellPosition)), jm_getColumn_0(l_startGeographicMapCellPosition), jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory))
+    if (0 != jexc):
+        return 0
+    jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
+    if (0 != jexc):
+        return 0
+    var l_pathFindingInfo int = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+    if (0 != jexc):
+        return 0
+    var l_list int = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
+    if (0 != jexc):
+        return 0
+    if jt(jb((jm_size_0(l_list) < 1))):
+        jthrow(Exception__new_1(jr_str('Path may have been cleared by clearing caching')))
+        if (0 != jexc):
+            return 0
+    return l_list
+func NoCacheWaypoint__m_onEvent_1__pO(this int, p_eventObject int) int:
+    var l_eventObject int = p_eventObject
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func NoCacheWaypoint__m_onBuildingEvent_1__pO(this int, p_event int) int:
+    var l_event int = p_event
+    return 0
+func NoCacheWaypoint__m_reset_0(this int) int:
+    jm_clear_0(jm_getConnectedWaypointList_0(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func NoCacheWaypoint__m_visit_1__pO(this int, p_unitLayer int) int:
+    var l_unitLayer int = p_unitLayer
+    if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_unitLayer), 0), jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0))))):
+        return 0
+    var l_size int = jm_size_0(jm_getConnectedWaypointList_0(this))
+    if (0 != jexc):
+        return 0
+    if jt(jb((l_size > 0))):
+        var l_unitWaypointBehavior int = jm_getWaypointBehavior_0(l_unitLayer)
+        if (0 != jexc):
+            return 0
+        while jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))):
+            var l_rtsLayer int = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0)
+            if (0 != jexc):
+                break
+            if jt(jm_isDestroyed_0(l_rtsLayer)):
+                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                if (0 != jexc):
+                    break
+            else:
+                jm_handleCost_1__hO(l_unitLayer, NoCacheWaypoint__uget_ownerLayer(this))
+                if (0 != jexc):
+                    break
+                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                if (0 != jexc):
+                    break
+                break
+        if (0 != jexc):
+            return 0
+    return 0
+

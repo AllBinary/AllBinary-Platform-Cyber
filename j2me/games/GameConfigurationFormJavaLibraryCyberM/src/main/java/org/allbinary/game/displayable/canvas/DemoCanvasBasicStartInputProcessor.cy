@@ -1,0 +1,56 @@
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass DemoCanvasBasicStartInputProcessor extends BasicMenuInputProcessor
+var .DemoCanvasBasicStartInputProcessor__sinit int = 0
+func DemoCanvasBasicStartInputProcessor__clinit() int:
+    if (0 != DemoCanvasBasicStartInputProcessor__sinit):
+        return 0
+    DemoCanvasBasicStartInputProcessor__sinit = 1
+    BasicMenuInputProcessor__clinit()
+    return 0
+func DemoCanvasBasicStartInputProcessor__initFields(this int) int:
+    return 0
+func DemoCanvasBasicStartInputProcessor__init_2(this int, p_gameKeyEventList int, p_gameCanvas int) int:
+    var l_gameKeyEventList int = p_gameKeyEventList
+    var l_gameCanvas int = p_gameCanvas
+    BasicMenuInputProcessor__init_3(this, l_gameKeyEventList, ((-1)), l_gameCanvas)
+    if (0 != jexc):
+        return 0
+    DemoCanvasBasicStartInputProcessor__initFields(this)
+    return 0
+func DemoCanvasBasicStartInputProcessor__new_2(p_gameKeyEventList int, p_gameCanvas int) int:
+    DemoCanvasBasicStartInputProcessor__clinit()
+    var this int = jnew(jcid_DemoCanvasBasicStartInputProcessor, jsize_DemoCanvasBasicStartInputProcessor)
+    DemoCanvasBasicStartInputProcessor__init_2(this, p_gameKeyEventList, p_gameCanvas)
+    if (0 != jexc):
+        return 0
+    return this
+func DemoCanvasBasicStartInputProcessor__m_processInputList_0(this int) int:
+    var l_list int = jm_getGameKeyEventList_0(this)
+    if (0 != jexc):
+        return 0
+    var l_size int = jm_size_0(l_list)
+    if (0 != jexc):
+        return 0
+    var l_gameKeyEvent int = 0
+    if true:
+        var l_index int = 0
+        var jfirst_N76742 bool = true
+        while true:
+            if (not jfirst_N76742):
+                l_index = ji((l_index + 1))
+            jfirst_N76742 = false
+            if (not jt(jb((l_index < l_size)))):
+                break
+            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (0 != jexc):
+                break
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Start GameKey: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+            if (0 != jexc):
+                break
+    if (0 != jexc):
+        return 0
+    jm_commandAction_2__hUU(jm_getCustomCommandListener_0(jm_getCanvas_0(this)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS())
+    if (0 != jexc):
+        return 0
+    return l_size
+

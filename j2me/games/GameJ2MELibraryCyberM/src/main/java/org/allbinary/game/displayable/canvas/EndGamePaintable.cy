@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass EndGamePaintable extends Paintable
+-- jfield EndGamePaintable gameCanvas
+var .EndGamePaintable__sinit int = 0
+func EndGamePaintable__clinit() int:
+    if (0 != EndGamePaintable__sinit):
+        return 0
+    EndGamePaintable__sinit = 1
+    Paintable__clinit()
+    return 0
+func EndGamePaintable__initFields(this int) int:
+    return 0
+func EndGamePaintable__init_1(this int, p_gameCanvas int) int:
+    var l_gameCanvas int = p_gameCanvas
+    Paintable__init_0(this)
+    if (0 != jexc):
+        return 0
+    EndGamePaintable__initFields(this)
+    EndGamePaintable__uset_gameCanvas(this, l_gameCanvas)
+    return 0
+func EndGamePaintable__new_1(p_gameCanvas int) int:
+    EndGamePaintable__clinit()
+    var this int = jnew(jcid_EndGamePaintable, jsize_EndGamePaintable)
+    EndGamePaintable__init_1(this, p_gameCanvas)
+    if (0 != jexc):
+        return 0
+    return this
+func EndGamePaintable__m_paint_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics)
+    if (0 != jexc):
+        return 0
+    return 0
+

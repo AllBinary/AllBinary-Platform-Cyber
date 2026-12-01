@@ -1,0 +1,62 @@
+-- jpackage org.allbinary.media.graphics.geography.map.racetrack
+-- jclass RaceTrackGeographicMapCellTypes extends Object
+-- jfield RaceTrackGeographicMapCellTypes BOTTOM_LEFT_TURN_ROAD_CELL_TYPE BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE TOP_LEFT_TURN_ROAD_CELL_TYPE TOP_RIGHT_TURN_ROAD_CELL_TYPE HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE VERTICAL_STRAIGHT_ROAD_CELL_TYPE START_LINE_ROAD_CELL_TYPE DEFAULT_FINISH_LINE_ROAD_CELL_TYPE
+var .RaceTrackGeographicMapCellTypes__sinit int = 0
+var .RaceTrackGeographicMapCellTypes__sv_instance int = 0
+func RaceTrackGeographicMapCellTypes__sget_instance() int:
+    RaceTrackGeographicMapCellTypes__clinit()
+    return RaceTrackGeographicMapCellTypes__sv_instance
+func RaceTrackGeographicMapCellTypes__sset_instance(v int) int:
+    RaceTrackGeographicMapCellTypes__clinit()
+    RaceTrackGeographicMapCellTypes__sv_instance = v
+    return v
+func RaceTrackGeographicMapCellTypes__clinit() int:
+    if (0 != RaceTrackGeographicMapCellTypes__sinit):
+        return 0
+    RaceTrackGeographicMapCellTypes__sinit = 1
+    Object__clinit()
+    RaceTrackGeographicMapCellTypes__sv_instance = RaceTrackGeographicMapCellTypes__new_0()
+    return 0
+func RaceTrackGeographicMapCellTypes__initFields(this int) int:
+    return 0
+func RaceTrackGeographicMapCellTypes__s_getInstance_0() int:
+    RaceTrackGeographicMapCellTypes__clinit()
+    return RaceTrackGeographicMapCellTypes__sget_instance()
+func RaceTrackGeographicMapCellTypes__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__initFields(this)
+    RaceTrackGeographicMapCellTypes__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Bottom Left Turn'), 1, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Bottom Right Turn'), 2, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Top Left Turn'), 3, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Top Right Turne'), 4, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Horizontal Straight'), 5, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Vertical Straight'), 6, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_START_LINE_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Start Line'), 7, 1, 0))
+    if (0 != jexc):
+        return 0
+    RaceTrackGeographicMapCellTypes__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str('Finish Line'), 8, 1, 0))
+    if (0 != jexc):
+        return 0
+    return 0
+func RaceTrackGeographicMapCellTypes__new_0() int:
+    RaceTrackGeographicMapCellTypes__clinit()
+    var this int = jnew(jcid_RaceTrackGeographicMapCellTypes, jsize_RaceTrackGeographicMapCellTypes)
+    RaceTrackGeographicMapCellTypes__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

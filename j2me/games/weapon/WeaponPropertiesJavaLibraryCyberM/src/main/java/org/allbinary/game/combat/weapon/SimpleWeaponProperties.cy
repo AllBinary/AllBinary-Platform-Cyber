@@ -1,0 +1,55 @@
+-- jpackage org.allbinary.game.combat.weapon
+-- jclass SimpleWeaponProperties extends Object
+-- jfield SimpleWeaponProperties damage dissipation range
+var .SimpleWeaponProperties__sinit int = 0
+func SimpleWeaponProperties__clinit() int:
+    if (0 != SimpleWeaponProperties__sinit):
+        return 0
+    SimpleWeaponProperties__sinit = 1
+    Object__clinit()
+    return 0
+func SimpleWeaponProperties__initFields(this int) int:
+    return 0
+func SimpleWeaponProperties__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return SimpleWeaponProperties__initFields(this)
+func SimpleWeaponProperties__new_0() int:
+    SimpleWeaponProperties__clinit()
+    var this int = jnew(jcid_SimpleWeaponProperties, jsize_SimpleWeaponProperties)
+    SimpleWeaponProperties__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func SimpleWeaponProperties__m_set_1__pO(this int, p_simpleWeaponProperties int) int:
+    var l_simpleWeaponProperties int = p_simpleWeaponProperties
+    jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))
+    if (0 != jexc):
+        return 0
+    jm_setDissipation_1__hI(this, jm_getDissipation_0(l_simpleWeaponProperties))
+    if (0 != jexc):
+        return 0
+    jm_setRange_1__hI(this, jm_getRange_0(l_simpleWeaponProperties))
+    if (0 != jexc):
+        return 0
+    return 0
+func SimpleWeaponProperties__m_setDamage_1__pI(this int, p_damage int) int:
+    var l_damage int = p_damage
+    SimpleWeaponProperties__uset_damage(this, l_damage)
+    return 0
+func SimpleWeaponProperties__m_getDamage_0(this int) int:
+    return SimpleWeaponProperties__uget_damage(this)
+func SimpleWeaponProperties__m_setDissipation_1__pI(this int, p_dissipation int) int:
+    var l_dissipation int = p_dissipation
+    SimpleWeaponProperties__uset_dissipation(this, l_dissipation)
+    return 0
+func SimpleWeaponProperties__m_getDissipation_0(this int) int:
+    return SimpleWeaponProperties__uget_dissipation(this)
+func SimpleWeaponProperties__m_getRange_0(this int) int:
+    return SimpleWeaponProperties__uget_range(this)
+func SimpleWeaponProperties__m_setRange_1__pI(this int, p_range int) int:
+    var l_range int = p_range
+    SimpleWeaponProperties__uset_range(this, l_range)
+    return 0
+

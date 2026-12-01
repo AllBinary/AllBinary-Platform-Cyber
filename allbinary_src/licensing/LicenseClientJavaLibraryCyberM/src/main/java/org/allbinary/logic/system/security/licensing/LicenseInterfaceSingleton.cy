@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jclass LicenseInterfaceSingleton extends Object
+var .LicenseInterfaceSingleton__sinit int = 0
+var .LicenseInterfaceSingleton__sv_licenseInterface int = 0
+func LicenseInterfaceSingleton__sget_licenseInterface() int:
+    LicenseInterfaceSingleton__clinit()
+    return LicenseInterfaceSingleton__sv_licenseInterface
+func LicenseInterfaceSingleton__sset_licenseInterface(v int) int:
+    LicenseInterfaceSingleton__clinit()
+    LicenseInterfaceSingleton__sv_licenseInterface = v
+    return v
+func LicenseInterfaceSingleton__clinit() int:
+    if (0 != LicenseInterfaceSingleton__sinit):
+        return 0
+    LicenseInterfaceSingleton__sinit = 1
+    Object__clinit()
+    LicenseInterfaceSingleton__sv_licenseInterface = AbeNoLicense__s_getInstance_0()
+    return 0
+func LicenseInterfaceSingleton__initFields(this int) int:
+    return 0
+func LicenseInterfaceSingleton__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return LicenseInterfaceSingleton__initFields(this)
+func LicenseInterfaceSingleton__new_0() int:
+    LicenseInterfaceSingleton__clinit()
+    var this int = jnew(jcid_LicenseInterfaceSingleton, jsize_LicenseInterfaceSingleton)
+    LicenseInterfaceSingleton__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func LicenseInterfaceSingleton__s_getInstance_0() int:
+    LicenseInterfaceSingleton__clinit()
+    return LicenseInterfaceSingleton__sget_licenseInterface()
+func LicenseInterfaceSingleton__s_init_1__pO(p_licenseInterface int) int:
+    LicenseInterfaceSingleton__clinit()
+    var l_licenseInterface int = p_licenseInterface
+    if jt(jb((0 != l_licenseInterface))):
+        LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface)
+    return 0
+

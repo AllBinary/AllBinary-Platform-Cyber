@@ -1,0 +1,48 @@
+-- jpackage views.admin.payment.gateway
+-- jclass PaymentGatewayViewAbstract extends TransformInfoHttpComposite
+-- jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
+var .PaymentGatewayViewAbstract__sinit int = 0
+func PaymentGatewayViewAbstract__clinit() int:
+    if (0 != PaymentGatewayViewAbstract__sinit):
+        return 0
+    PaymentGatewayViewAbstract__sinit = 1
+    TransformInfoHttpComposite__clinit()
+    return 0
+func PaymentGatewayViewAbstract__initFields(this int) int:
+    return 0
+func PaymentGatewayViewAbstract__init_1(this int, p_transformInfoInterface int) int:
+    var l_transformInfoInterface int = p_transformInfoInterface
+    TransformInfoHttpComposite__init_1(this, l_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    PaymentGatewayViewAbstract__initFields(this)
+    jm_getFormData_1__hO(this, jm_getRequest_0(jm_getPageContext_0(this)))
+    if (0 != jexc):
+        return 0
+    return 0
+func PaymentGatewayViewAbstract__new_1(p_transformInfoInterface int) int:
+    PaymentGatewayViewAbstract__clinit()
+    var this int = jnew(jcid_PaymentGatewayViewAbstract, jsize_PaymentGatewayViewAbstract)
+    PaymentGatewayViewAbstract__init_1(this, p_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    return this
+func PaymentGatewayViewAbstract__m_getFormData_1__pO(this int, p_request int) int:
+    var l_request int = p_request
+    var l_storeName int = jm_getStoreName_0(jm_getWeblisketSession_0(this))
+    if (0 != jexc):
+        return 0
+    var l_gatewayName int = jm_getParameter_1__hS(l_request, jm_toString_0(PaymentGatewayData__sget_NAME()))
+    if (0 != jexc):
+        return 0
+    jm_setPaymentGatewayPrimaryKey_1__hO(this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName))
+    if (0 != jexc):
+        return 0
+    return 0
+func PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0(this int) int:
+    return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this)
+func PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(this int, p_paymentGatewayPrimaryKey int) int:
+    var l_paymentGatewayPrimaryKey int = p_paymentGatewayPrimaryKey
+    PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this, l_paymentGatewayPrimaryKey)
+    return 0
+

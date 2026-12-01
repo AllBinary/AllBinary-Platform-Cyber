@@ -1,0 +1,11 @@
+-- jpackage org.allbinary.logic.control.workflow
+-- jinterface WorkFlowInterface
+-- jabstract WorkFlowInterface getName_0
+-- jabstract WorkFlowInterface process_0
+var .WorkFlowInterface__sinit int = 0
+func WorkFlowInterface__clinit() int:
+    if (0 != WorkFlowInterface__sinit):
+        return 0
+    WorkFlowInterface__sinit = 1
+    return 0
+

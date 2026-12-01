@@ -1,0 +1,47 @@
+-- jpackage admin.taghelpers
+-- jclass InventoryRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var .InventoryRequestHelperFactory__sinit int = 0
+var .InventoryRequestHelperFactory__sv_CLASSNAME int = 0
+func InventoryRequestHelperFactory__sget_CLASSNAME() int:
+    InventoryRequestHelperFactory__clinit()
+    return InventoryRequestHelperFactory__sv_CLASSNAME
+func InventoryRequestHelperFactory__sset_CLASSNAME(v int) int:
+    InventoryRequestHelperFactory__clinit()
+    InventoryRequestHelperFactory__sv_CLASSNAME = v
+    return v
+var .InventoryRequestHelperFactory__sv_FACTORYNAME int = 0
+func InventoryRequestHelperFactory__sget_FACTORYNAME() int:
+    InventoryRequestHelperFactory__clinit()
+    return InventoryRequestHelperFactory__sv_FACTORYNAME
+func InventoryRequestHelperFactory__sset_FACTORYNAME(v int) int:
+    InventoryRequestHelperFactory__clinit()
+    InventoryRequestHelperFactory__sv_FACTORYNAME = v
+    return v
+func InventoryRequestHelperFactory__clinit() int:
+    if (0 != InventoryRequestHelperFactory__sinit):
+        return 0
+    InventoryRequestHelperFactory__sinit = 1
+    Object__clinit()
+    InventoryRequestHelperFactory__sv_CLASSNAME = jr_str('admin.taghelpers.InventoryRequestHelper')
+    InventoryRequestHelperFactory__sv_FACTORYNAME = jr_str('InventoryRequestHelperFactory')
+    return 0
+func InventoryRequestHelperFactory__initFields(this int) int:
+    return 0
+func InventoryRequestHelperFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    InventoryRequestHelperFactory__initFields(this)
+    return 0
+func InventoryRequestHelperFactory__new_0() int:
+    InventoryRequestHelperFactory__clinit()
+    var this int = jnew(jcid_InventoryRequestHelperFactory, jsize_InventoryRequestHelperFactory)
+    InventoryRequestHelperFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func InventoryRequestHelperFactory__m_getInstance_2__pOO(this int, p_hashMap int, p_pageContext int) int:
+    var l_hashMap int = p_hashMap
+    var l_pageContext int = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(InventoryRequestHelperFactory__uget_FACTORYNAME(this), InventoryRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+

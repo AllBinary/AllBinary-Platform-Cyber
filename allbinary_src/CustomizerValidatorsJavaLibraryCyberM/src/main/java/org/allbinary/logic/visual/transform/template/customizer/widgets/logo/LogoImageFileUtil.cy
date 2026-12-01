@@ -1,0 +1,53 @@
+-- jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.logo
+-- jclass LogoImageFileUtil extends Object
+-- jfield LogoImageFileUtil directory fileName imageFileAbPath
+var .LogoImageFileUtil__sinit int = 0
+func LogoImageFileUtil__clinit() int:
+    if (0 != LogoImageFileUtil__sinit):
+        return 0
+    LogoImageFileUtil__sinit = 1
+    Object__clinit()
+    return 0
+func LogoImageFileUtil__initFields(this int) int:
+    LogoImageFileUtil__uset_directory(this, Directory__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func LogoImageFileUtil__init_2(this int, p_imageAbPath int, p_imageFile int) int:
+    var l_imageAbPath int = p_imageAbPath
+    var l_imageFile int = p_imageFile
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    LogoImageFileUtil__initFields(this)
+    LogoImageFileUtil__uset_fileName(this, l_imageFile)
+    LogoImageFileUtil__uset_imageFileAbPath(this, l_imageAbPath)
+    return 0
+func LogoImageFileUtil__new_2(p_imageAbPath int, p_imageFile int) int:
+    LogoImageFileUtil__clinit()
+    var this int = jnew(jcid_LogoImageFileUtil, jsize_LogoImageFileUtil)
+    LogoImageFileUtil__init_2(this, p_imageAbPath, p_imageFile)
+    if (0 != jexc):
+        return 0
+    return this
+func LogoImageFileUtil__m_saveFiles_1__pO(this int, p_fileItem int) int:
+    var l_fileItem int = p_fileItem
+    if jt(jb((0 == LogoImageFileUtil__uget_fileName(this)))):
+        jthrow(Exception__new_1(jr_str('Image File Name Was Null')))
+        if (0 != jexc):
+            return 0
+    if jt(jnot(jm_create_1__hO(LogoImageFileUtil__uget_directory(this), LogoImageFileUtil__uget_imageFileAbPath(this)))):
+        jthrow(Exception__new_1(jr_str('Unable to save file to non creatable directory')))
+        if (0 != jexc):
+            return 0
+    var l_originalImageFile int = AbFile__s_createAbFile_1__hS(jr_concat(jm_toString_0(LogoImageFileUtil__uget_imageFileAbPath(this)), LogoImageFileUtil__uget_fileName(this)))
+    if (0 != jexc):
+        return 0
+    jm_createNewFile_0(l_originalImageFile)
+    if (0 != jexc):
+        return 0
+    jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile)
+    if (0 != jexc):
+        return 0
+    return 0
+

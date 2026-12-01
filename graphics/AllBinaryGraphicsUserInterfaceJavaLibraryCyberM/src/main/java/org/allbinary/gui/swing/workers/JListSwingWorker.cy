@@ -1,0 +1,53 @@
+-- jpackage org.allbinary.gui.swing.workers
+-- jclass JListSwingWorker extends SwingWorker
+-- jfield JListSwingWorker jList listModel
+var .JListSwingWorker__sinit int = 0
+func JListSwingWorker__clinit() int:
+    if (0 != JListSwingWorker__sinit):
+        return 0
+    JListSwingWorker__sinit = 1
+    SwingWorker__clinit()
+    return 0
+func JListSwingWorker__initFields(this int) int:
+    return 0
+func JListSwingWorker__init_2(this int, p_jList int, p_listModel int) int:
+    var l_jList int = p_jList
+    var l_listModel int = p_listModel
+    SwingWorker__init_0(this)
+    if (0 != jexc):
+        return 0
+    JListSwingWorker__initFields(this)
+    jm_setJList_1__hO(this, l_jList)
+    if (0 != jexc):
+        return 0
+    jm_setListModel_1__hO(this, l_listModel)
+    if (0 != jexc):
+        return 0
+    return 0
+func JListSwingWorker__new_2(p_jList int, p_listModel int) int:
+    JListSwingWorker__clinit()
+    var this int = jnew(jcid_JListSwingWorker, jsize_JListSwingWorker)
+    JListSwingWorker__init_2(this, p_jList, p_listModel)
+    if (0 != jexc):
+        return 0
+    return this
+func JListSwingWorker__m_doInBackground_0(this int) int:
+    return 0
+func JListSwingWorker__m_done_0(this int) int:
+    jm_setModel_1__hO(jm_getJList_0(this), jm_getListModel_0(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func JListSwingWorker__m_getJList_0(this int) int:
+    return JListSwingWorker__uget_jList(this)
+func JListSwingWorker__m_setJList_1__pO(this int, p_jList int) int:
+    var l_jList int = p_jList
+    JListSwingWorker__uset_jList(this, l_jList)
+    return 0
+func JListSwingWorker__m_getListModel_0(this int) int:
+    return JListSwingWorker__uget_listModel(this)
+func JListSwingWorker__m_setListModel_1__pO(this int, p_listModel int) int:
+    var l_listModel int = p_listModel
+    JListSwingWorker__uset_listModel(this, l_listModel)
+    return 0
+

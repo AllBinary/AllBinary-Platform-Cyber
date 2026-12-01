@@ -1,0 +1,51 @@
+-- jpackage org.allbinary.input.gyro
+-- jclass OrientationToGameKeyEvent extends Object
+-- jfield OrientationToGameKeyEvent allBinaryGyroSensor MIN
+var .OrientationToGameKeyEvent__sinit int = 0
+func OrientationToGameKeyEvent__clinit() int:
+    if (0 != OrientationToGameKeyEvent__sinit):
+        return 0
+    OrientationToGameKeyEvent__sinit = 1
+    Object__clinit()
+    return 0
+func OrientationToGameKeyEvent__initFields(this int) int:
+    OrientationToGameKeyEvent__uset_MIN(this, 15)
+    if (0 != jexc):
+        return 0
+    return 0
+func OrientationToGameKeyEvent__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    OrientationToGameKeyEvent__initFields(this)
+    if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))):
+        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0())
+        if (0 != jexc):
+            return 0
+    else:
+        jthrow(Exception__new_1(jr_str('Not Such Feature')))
+        if (0 != jexc):
+            return 0
+    return 0
+func OrientationToGameKeyEvent__new_0() int:
+    OrientationToGameKeyEvent__clinit()
+    var this int = jnew(jcid_OrientationToGameKeyEvent, jsize_OrientationToGameKeyEvent)
+    OrientationToGameKeyEvent__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this int, p_allBinaryGyroSensor int) int:
+    var l_allBinaryGyroSensor int = p_allBinaryGyroSensor
+    OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
+    return 0
+func OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0(this int) int:
+    return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this)
+func OrientationToGameKeyEvent__m_process_0(this int) int:
+    return 0
+func OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this int, p_orientation int, p_yaw int, p_pitch int, p_roll int) int:
+    var l_orientation int = p_orientation
+    var l_yaw int = p_yaw
+    var l_pitch int = p_pitch
+    var l_roll int = p_roll
+    return 0
+

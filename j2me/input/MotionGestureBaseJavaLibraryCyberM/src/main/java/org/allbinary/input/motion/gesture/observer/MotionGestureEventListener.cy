@@ -1,0 +1,19 @@
+-- jpackage org.allbinary.input.motion.gesture.observer
+-- jinterface MotionGestureEventListener extends BaseMotionGestureEventListener
+-- jabstract MotionGestureEventListener onPressedMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onUpMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onDownMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onLeftMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onRightMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onDiagonalDownRightMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onDiagonalDownLeftMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onDiagonalUpRightMotionGestureEvent_1
+-- jabstract MotionGestureEventListener onDiagonalUpLeftMotionGestureEvent_1
+-- jabstract MotionGestureEventListener released_1
+var .MotionGestureEventListener__sinit int = 0
+func MotionGestureEventListener__clinit() int:
+    if (0 != MotionGestureEventListener__sinit):
+        return 0
+    MotionGestureEventListener__sinit = 1
+    return 0
+

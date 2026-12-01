@@ -1,0 +1,47 @@
+-- jpackage admin.taghelpers
+-- jclass BasicGroupItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var .BasicGroupItemsRequestHelperFactory__sinit int = 0
+var .BasicGroupItemsRequestHelperFactory__sv_CLASSNAME int = 0
+func BasicGroupItemsRequestHelperFactory__sget_CLASSNAME() int:
+    BasicGroupItemsRequestHelperFactory__clinit()
+    return BasicGroupItemsRequestHelperFactory__sv_CLASSNAME
+func BasicGroupItemsRequestHelperFactory__sset_CLASSNAME(v int) int:
+    BasicGroupItemsRequestHelperFactory__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = v
+    return v
+var .BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME int = 0
+func BasicGroupItemsRequestHelperFactory__sget_FACTORYNAME() int:
+    BasicGroupItemsRequestHelperFactory__clinit()
+    return BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME
+func BasicGroupItemsRequestHelperFactory__sset_FACTORYNAME(v int) int:
+    BasicGroupItemsRequestHelperFactory__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = v
+    return v
+func BasicGroupItemsRequestHelperFactory__clinit() int:
+    if (0 != BasicGroupItemsRequestHelperFactory__sinit):
+        return 0
+    BasicGroupItemsRequestHelperFactory__sinit = 1
+    Object__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = jr_str('admin.taghelpers.BasicGroupItemsRequestHelper')
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = jr_str('BasicGroupItemsRequestHelperFactory')
+    return 0
+func BasicGroupItemsRequestHelperFactory__initFields(this int) int:
+    return 0
+func BasicGroupItemsRequestHelperFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    BasicGroupItemsRequestHelperFactory__initFields(this)
+    return 0
+func BasicGroupItemsRequestHelperFactory__new_0() int:
+    BasicGroupItemsRequestHelperFactory__clinit()
+    var this int = jnew(jcid_BasicGroupItemsRequestHelperFactory, jsize_BasicGroupItemsRequestHelperFactory)
+    BasicGroupItemsRequestHelperFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func BasicGroupItemsRequestHelperFactory__m_getInstance_2__pOO(this int, p_hashMap int, p_pageContext int) int:
+    var l_hashMap int = p_hashMap
+    var l_pageContext int = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+

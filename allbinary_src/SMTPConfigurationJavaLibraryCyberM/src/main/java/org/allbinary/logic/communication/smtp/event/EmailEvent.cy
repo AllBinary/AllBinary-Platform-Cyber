@@ -1,0 +1,63 @@
+-- jpackage org.allbinary.logic.communication.smtp.event
+-- jclass EmailEvent extends EventObject
+-- jfield EmailEvent emailInfo userEmailEventNameData attempts
+var .EmailEvent__sinit int = 0
+func EmailEvent__clinit() int:
+    if (0 != EmailEvent__sinit):
+        return 0
+    EmailEvent__sinit = 1
+    EventObject__clinit()
+    return 0
+func EmailEvent__initFields(this int) int:
+    return 0
+func EmailEvent__init_4(this int, p_emailEventHandler int, p_userEmailEventNameData int, p_emailInfo int, p_attempts int) int:
+    var l_emailEventHandler int = p_emailEventHandler
+    var l_userEmailEventNameData int = p_userEmailEventNameData
+    var l_emailInfo int = p_emailInfo
+    var l_attempts int = p_attempts
+    EventObject__init_1(this, l_emailEventHandler)
+    if (0 != jexc):
+        return 0
+    EmailEvent__initFields(this)
+    EmailEvent__uset_userEmailEventNameData(this, l_userEmailEventNameData)
+    EmailEvent__uset_emailInfo(this, l_emailInfo)
+    return 0
+func EmailEvent__new_4(p_emailEventHandler int, p_userEmailEventNameData int, p_emailInfo int, p_attempts int) int:
+    EmailEvent__clinit()
+    var this int = jnew(jcid_EmailEvent, jsize_EmailEvent)
+    EmailEvent__init_4(this, p_emailEventHandler, p_userEmailEventNameData, p_emailInfo, p_attempts)
+    if (0 != jexc):
+        return 0
+    return this
+func EmailEvent__m_getEmailInfo_0(this int) int:
+    return EmailEvent__uget_emailInfo(this)
+func EmailEvent__m_getAttempts_0(this int) int:
+    return EmailEvent__uget_attempts(this)
+func EmailEvent__m_setAttempts_1__pI(this int, p_attempts int) int:
+    var l_attempts int = p_attempts
+    EmailEvent__uset_attempts(this, l_attempts)
+    return 0
+func EmailEvent__m_toString_0(this int) int:
+    var l_stringBuffer int = StringMaker__new_0()
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jr_str(('EmailEvent Log: ' + runestr(10))))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jr_str('Event Name: '))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this)))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this)))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jr_str((runestr(10) + 'Number of Attempts: ')))
+    if (0 != jexc):
+        return 0
+    jm_appendint_1__hI(l_stringBuffer, jm_getAttempts_0(this))
+    if (0 != jexc):
+        return 0
+    return jm_toString_0(l_stringBuffer)
+

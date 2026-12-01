@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.view
+-- jclass StaticViewPosition extends ViewPosition
+var .StaticViewPosition__sinit int = 0
+func StaticViewPosition__clinit() int:
+    if (0 != StaticViewPosition__sinit):
+        return 0
+    StaticViewPosition__sinit = 1
+    ViewPosition__clinit()
+    return 0
+func StaticViewPosition__initFields(this int) int:
+    return 0
+func StaticViewPosition__init_3(this int, p_x int, p_y int, p_z int) int:
+    var l_x int = p_x
+    var l_y int = p_y
+    var l_z int = p_z
+    ViewPosition__init_3(this, l_x, l_y, l_z)
+    if (0 != jexc):
+        return 0
+    StaticViewPosition__initFields(this)
+    return 0
+func StaticViewPosition__new_3(p_x int, p_y int, p_z int) int:
+    StaticViewPosition__clinit()
+    var this int = jnew(jcid_StaticViewPosition, jsize_StaticViewPosition)
+    StaticViewPosition__init_3(this, p_x, p_y, p_z)
+    if (0 != jexc):
+        return 0
+    return this
+func StaticViewPosition__m_getX_0(this int) int:
+    return jm_getRawX_0(this)
+func StaticViewPosition__m_getY_0(this int) int:
+    return jm_getRawY_0(this)
+func StaticViewPosition__m_getZ_0(this int) int:
+    return jm_getRawZ_0(this)
+

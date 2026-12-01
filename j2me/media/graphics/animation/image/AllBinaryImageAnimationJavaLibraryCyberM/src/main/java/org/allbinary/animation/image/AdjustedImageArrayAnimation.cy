@@ -1,0 +1,63 @@
+-- jpackage org.allbinary.animation.image
+-- jclass AdjustedImageArrayAnimation extends ImageArrayAnimation
+-- jfield AdjustedImageArrayAnimation dx dy
+var .AdjustedImageArrayAnimation__sinit int = 0
+func AdjustedImageArrayAnimation__clinit() int:
+    if (0 != AdjustedImageArrayAnimation__sinit):
+        return 0
+    AdjustedImageArrayAnimation__sinit = 1
+    ImageArrayAnimation__clinit()
+    return 0
+func AdjustedImageArrayAnimation__initFields(this int) int:
+    return 0
+func AdjustedImageArrayAnimation__init_4(this int, p_imageArray int, p_dx int, p_dy int, p_animationBehavior int) int:
+    var l_imageArray int = p_imageArray
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    var l_animationBehavior int = p_animationBehavior
+    ImageArrayAnimation__init_2(this, l_imageArray, l_animationBehavior)
+    if (0 != jexc):
+        return 0
+    AdjustedImageArrayAnimation__initFields(this)
+    jm_init_2__hII(this, l_dx, l_dy)
+    if (0 != jexc):
+        return 0
+    return 0
+func AdjustedImageArrayAnimation__new_4(p_imageArray int, p_dx int, p_dy int, p_animationBehavior int) int:
+    AdjustedImageArrayAnimation__clinit()
+    var this int = jnew(jcid_AdjustedImageArrayAnimation, jsize_AdjustedImageArrayAnimation)
+    AdjustedImageArrayAnimation__init_4(this, p_imageArray, p_dx, p_dy, p_animationBehavior)
+    if (0 != jexc):
+        return 0
+    return this
+func AdjustedImageArrayAnimation__m_init_2__pII(this int, p_dx int, p_dy int) int:
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    jm_setDx_1__hI(this, l_dx)
+    if (0 != jexc):
+        return 0
+    jm_setDy_1__hI(this, l_dy)
+    if (0 != jexc):
+        return 0
+    return 0
+func AdjustedImageArrayAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+    var l_graphics int = p_graphics
+    var l_x int = p_x
+    var l_y int = p_y
+    ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayAnimation__uget_dy(this))))
+    if (0 != jexc):
+        return 0
+    return 0
+func AdjustedImageArrayAnimation__m_setDx_1__pI(this int, p_dx int) int:
+    var l_dx int = p_dx
+    AdjustedImageArrayAnimation__uset_dx(this, l_dx)
+    return 0
+func AdjustedImageArrayAnimation__m_getDx_0(this int) int:
+    return AdjustedImageArrayAnimation__uget_dx(this)
+func AdjustedImageArrayAnimation__m_setDy_1__pI(this int, p_dy int) int:
+    var l_dy int = p_dy
+    AdjustedImageArrayAnimation__uset_dy(this, l_dy)
+    return 0
+func AdjustedImageArrayAnimation__m_getDy_0(this int) int:
+    return AdjustedImageArrayAnimation__uget_dy(this)
+

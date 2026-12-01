@@ -1,0 +1,33 @@
+-- jpackage org.allbinary.logic.system.hardware.components.linux
+-- jclass Usb extends Object implements HardwareComponentInterface UsbInterface
+-- jfield Usb data
+var .Usb__sinit int = 0
+func Usb__clinit() int:
+    if (0 != Usb__sinit):
+        return 0
+    Usb__sinit = 1
+    Object__clinit()
+    return 0
+func Usb__initFields(this int) int:
+    return 0
+func Usb__init_1(this int, p_data int) int:
+    var l_data int = p_data
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    Usb__initFields(this)
+    Usb__uset_data(this, l_data)
+    return 0
+func Usb__new_1(p_data int) int:
+    Usb__clinit()
+    var this int = jnew(jcid_Usb, jsize_Usb)
+    Usb__init_1(this, p_data)
+    if (0 != jexc):
+        return 0
+    return this
+func Usb__m_compareTo_1__pO(this int, p_componentInterface int) int:
+    var l_componentInterface int = p_componentInterface
+    return 1
+func Usb__m_toString_0(this int) int:
+    return Usb__uget_data(this)
+

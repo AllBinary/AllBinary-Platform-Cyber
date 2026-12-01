@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+-- jclass PathFinderGraphHackVisitorFactory extends PathFinderGraphVisitorFactoryBase
+-- jfield PathFinderGraphHackVisitorFactory edgeMinimum minPathWeight maxPathWeight
+var .PathFinderGraphHackVisitorFactory__sinit int = 0
+func PathFinderGraphHackVisitorFactory__clinit() int:
+    if (0 != PathFinderGraphHackVisitorFactory__sinit):
+        return 0
+    PathFinderGraphHackVisitorFactory__sinit = 1
+    PathFinderGraphVisitorFactoryBase__clinit()
+    return 0
+func PathFinderGraphHackVisitorFactory__initFields(this int) int:
+    return 0
+func PathFinderGraphHackVisitorFactory__init_3(this int, p_edgeMinimum int, p_minPathWeight int, p_maxPathWeight int) int:
+    var l_edgeMinimum int = p_edgeMinimum
+    var l_minPathWeight int = p_minPathWeight
+    var l_maxPathWeight int = p_maxPathWeight
+    PathFinderGraphVisitorFactoryBase__init_0(this)
+    if (0 != jexc):
+        return 0
+    PathFinderGraphHackVisitorFactory__initFields(this)
+    PathFinderGraphHackVisitorFactory__uset_edgeMinimum(this, l_edgeMinimum)
+    PathFinderGraphHackVisitorFactory__uset_minPathWeight(this, l_minPathWeight)
+    PathFinderGraphHackVisitorFactory__uset_maxPathWeight(this, l_maxPathWeight)
+    return 0
+func PathFinderGraphHackVisitorFactory__new_3(p_edgeMinimum int, p_minPathWeight int, p_maxPathWeight int) int:
+    PathFinderGraphHackVisitorFactory__clinit()
+    var this int = jnew(jcid_PathFinderGraphHackVisitorFactory, jsize_PathFinderGraphHackVisitorFactory)
+    PathFinderGraphHackVisitorFactory__init_3(this, p_edgeMinimum, p_minPathWeight, p_maxPathWeight)
+    if (0 != jexc):
+        return 0
+    return this
+func PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(this int, p_geographicMapInterface int) int:
+    var l_geographicMapInterface int = p_geographicMapInterface
+    return PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this))
+

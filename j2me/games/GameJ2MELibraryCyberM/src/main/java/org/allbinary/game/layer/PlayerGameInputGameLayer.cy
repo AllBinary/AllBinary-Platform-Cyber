@@ -1,0 +1,46 @@
+-- jpackage org.allbinary.game.layer
+-- jclass PlayerGameInputGameLayer extends AllBinaryGameLayer implements PlayerGameInputCompositeInterface
+-- jfield PlayerGameInputGameLayer playerGameInput
+var .PlayerGameInputGameLayer__sinit int = 0
+func PlayerGameInputGameLayer__clinit() int:
+    if (0 != PlayerGameInputGameLayer__sinit):
+        return 0
+    PlayerGameInputGameLayer__sinit = 1
+    AllBinaryGameLayer__clinit()
+    return 0
+func PlayerGameInputGameLayer__initFields(this int) int:
+    return 0
+func PlayerGameInputGameLayer__init_1(this int, p_playerInputId int) int:
+    var l_playerInputId int = p_playerInputId
+    AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), StaticViewPosition__new_3(0, 0, 0))
+    if (0 != jexc):
+        return 0
+    PlayerGameInputGameLayer__initFields(this)
+    PlayerGameInputGameLayer__uset_playerGameInput(this, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this), BasicArrayListD__new_0(), l_playerInputId))
+    if (0 != jexc):
+        return 0
+    var l_canvasStrings int = CanvasStrings__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this), jr_str('Danger Danger Danger: Should Not Be Called Except For Testing Input'), this, jgetf_PAINT(l_canvasStrings))
+    if (0 != jexc):
+        return 0
+    return 0
+func PlayerGameInputGameLayer__new_1(p_playerInputId int) int:
+    PlayerGameInputGameLayer__clinit()
+    var this int = jnew(jcid_PlayerGameInputGameLayer, jsize_PlayerGameInputGameLayer)
+    PlayerGameInputGameLayer__init_1(this, p_playerInputId)
+    if (0 != jexc):
+        return 0
+    return this
+func PlayerGameInputGameLayer__m_getPlayerGameInput_0(this int) int:
+    return PlayerGameInputGameLayer__uget_playerGameInput(this)
+func PlayerGameInputGameLayer__m_initInputProcessors_0(this int) int:
+    return 0
+func PlayerGameInputGameLayer__m_processInput_1__pO(this int, p_myManager int) int:
+    var l_myManager int = p_myManager
+    return 0
+func PlayerGameInputGameLayer__m_paint_1__pO(this int, p_graphics int) int:
+    var l_graphics int = p_graphics
+    return 0
+

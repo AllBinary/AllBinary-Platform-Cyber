@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.business.init.db
+-- jclass DbInitInfo extends DbConnectionInfo
+var .DbInitInfo__sinit int = 0
+func DbInitInfo__clinit() int:
+    if (0 != DbInitInfo__sinit):
+        return 0
+    DbInitInfo__sinit = 1
+    DbConnectionInfo__clinit()
+    return 0
+func DbInitInfo__initFields(this int) int:
+    return 0
+func DbInitInfo__init_2(this int, p_initFileName int, p_read int) int:
+    var l_initFileName int = p_initFileName
+    var l_read int = p_read
+    DbConnectionInfo__init_0(this)
+    if (0 != jexc):
+        return 0
+    DbInitInfo__initFields(this)
+    return 0
+func DbInitInfo__new_2(p_initFileName int, p_read int) int:
+    DbInitInfo__clinit()
+    var this int = jnew(jcid_DbInitInfo, jsize_DbInitInfo)
+    DbInitInfo__init_2(this, p_initFileName, p_read)
+    if (0 != jexc):
+        return 0
+    return this
+func DbInitInfo__m_getUrl_0(this int) int:
+    var l_url int = DbConnectionInfo__m_getUrl_0(this)
+    if (0 != jexc):
+        return 0
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_str('Url: '), l_url), this, jr_str('getUrl'))
+    if (0 != jexc):
+        return 0
+    return l_url
+func DbInitInfo__m_write_0(this int) int:
+    return 0
+func DbInitInfo__m_load_0(this int) int:
+    return 0
+func DbInitInfo__m_setHasRead_1__pZ(this int, p_value int) int:
+    var l_value int = p_value
+    return 0
+

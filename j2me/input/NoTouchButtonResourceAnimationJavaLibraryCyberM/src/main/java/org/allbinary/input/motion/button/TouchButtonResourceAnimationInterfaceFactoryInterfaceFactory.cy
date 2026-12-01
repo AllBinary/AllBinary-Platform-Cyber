@@ -1,0 +1,60 @@
+-- jpackage org.allbinary.input.motion.button
+-- jclass TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory extends BaseResourceAnimationInterfaceFactoryInterfaceFactory
+var .TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit int = 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit() int:
+    if (0 != TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit):
+        return 0
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 1
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit()
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this int) int:
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__s_createFactory_0() int:
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit()
+    return TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(jr_str('TouchButton Animations'))
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this int, p_name int) int:
+    var l_name int = p_name
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, l_name, jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this)
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_name int) int:
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit()
+    var this int = jnew(jcid_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory, jsize_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory)
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this, p_name)
+    if (0 != jexc):
+        return 0
+    return this
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this int, p_level int) int:
+    var l_level int = p_level
+    jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level)
+    if (0 != jexc):
+        return 0
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this int, p_imageCache int, p_level int) int:
+    var l_imageCache int = p_imageCache
+    var l_level int = p_level
+    if jt(jm_isInitialized_0(this)):
+        return 0
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__hI(this, l_level)
+    if (0 != jexc):
+        return 0
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this int, p_level int) int:
+    var l_level int = p_level
+    var l_resourceLoadingLevelFactory int = ResourceLoadingLevelFactory__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    if jt(jb(jr_ieq(l_level, jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))):
+        return 1
+    else:
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level)
+    return 0
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this int) int:
+    if jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))):
+        return 1
+    else:
+        return 0
+    return 0
+

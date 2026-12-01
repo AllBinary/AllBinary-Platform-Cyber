@@ -1,0 +1,78 @@
+-- jpackage org.allbinary.media.graphics.geography.pathfinding
+-- jclass PathCacheFactory extends Object
+-- jfield PathCacheFactory basicArrayListUtil hashtable
+var .PathCacheFactory__sinit int = 0
+var .PathCacheFactory__sv_pathFactory int = 0
+func PathCacheFactory__sget_pathFactory() int:
+    PathCacheFactory__clinit()
+    return PathCacheFactory__sv_pathFactory
+func PathCacheFactory__sset_pathFactory(v int) int:
+    PathCacheFactory__clinit()
+    PathCacheFactory__sv_pathFactory = v
+    return v
+func PathCacheFactory__clinit() int:
+    if (0 != PathCacheFactory__sinit):
+        return 0
+    PathCacheFactory__sinit = 1
+    Object__clinit()
+    PathCacheFactory__sv_pathFactory = PathCacheFactory__new_0()
+    return 0
+func PathCacheFactory__initFields(this int) int:
+    PathCacheFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    PathCacheFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func PathCacheFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    PathCacheFactory__initFields(this)
+    return 0
+func PathCacheFactory__new_0() int:
+    PathCacheFactory__clinit()
+    var this int = jnew(jcid_PathCacheFactory, jsize_PathCacheFactory)
+    PathCacheFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PathCacheFactory__s_getInstance_0() int:
+    PathCacheFactory__clinit()
+    return PathCacheFactory__sget_pathFactory()
+func PathCacheFactory__m_getSize_0(this int) int:
+    return jm_size_0(PathCacheFactory__uget_hashtable(this))
+func PathCacheFactory__m_add_2__pOO(this int, p_pathId int, p_list int) int:
+    var l_pathId int = p_pathId
+    var l_list int = p_list
+    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
+    if (0 != jexc):
+        return 0
+    return 0
+func PathCacheFactory__m_remove_1__pO(this int, p_pathId int) int:
+    var l_pathId int = p_pathId
+    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId)
+    if (0 != jexc):
+        return 0
+    return 0
+func PathCacheFactory__m_removeAll_0(this int) int:
+    jm_clear_0(PathCacheFactory__uget_hashtable(this))
+    if (0 != jexc):
+        return 0
+    if jt(jb((jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0))):
+        jthrow(Exception__new_1(jr_str('Did not clear')))
+        if (0 != jexc):
+            return 0
+    return 0
+func PathCacheFactory__m_getOrCreate_1__pO(this int, p_pathIdInteger int) int:
+    var l_pathIdInteger int = p_pathIdInteger
+    var l_listCanBeNull int = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
+    if (0 != jexc):
+        return 0
+    if jt(jb((0 == l_listCanBeNull))):
+        l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this))
+        if (0 != jexc):
+            return 0
+    return l_listCanBeNull
+

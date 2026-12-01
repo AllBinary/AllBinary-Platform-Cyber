@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.data.tables.advertisement
+-- jinterface AdvertisementsEntityInterface extends BasicDataTableInterface
+-- jabstract AdvertisementsEntityInterface delete_1
+-- jabstract AdvertisementsEntityInterface insert_1
+-- jabstract AdvertisementsEntityInterface update_1
+var .AdvertisementsEntityInterface__sinit int = 0
+func AdvertisementsEntityInterface__clinit() int:
+    if (0 != AdvertisementsEntityInterface__sinit):
+        return 0
+    AdvertisementsEntityInterface__sinit = 1
+    return 0
+

@@ -1,0 +1,66 @@
+-- jpackage org.allbinary.input.automation.module.generic
+-- jclass CaptureWorkerUtil extends Object
+-- jfield CaptureWorkerUtil logUtil
+var .CaptureWorkerUtil__sinit int = 0
+func CaptureWorkerUtil__clinit() int:
+    if (0 != CaptureWorkerUtil__sinit):
+        return 0
+    CaptureWorkerUtil__sinit = 1
+    Object__clinit()
+    return 0
+func CaptureWorkerUtil__initFields(this int) int:
+    CaptureWorkerUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func CaptureWorkerUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    CaptureWorkerUtil__initFields(this)
+    return 0
+func CaptureWorkerUtil__new_0() int:
+    CaptureWorkerUtil__clinit()
+    var this int = jnew(jcid_CaptureWorkerUtil, jsize_CaptureWorkerUtil)
+    CaptureWorkerUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func CaptureWorkerUtil__s_processProfileActionConditions_2__pOO(p_vector int, p_frame int) int:
+    CaptureWorkerUtil__clinit()
+    var l_vector int = p_vector
+    var l_frame int = p_frame
+    var l_logUtil int = LogUtil__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_commonStrings int = CommonStrings__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_str('CaptureWorkerUtil'), jr_str('processProfileActionConditions'))
+    if (0 != jexc):
+        return 0
+    var l_size int = jm_size_0(l_vector)
+    if (0 != jexc):
+        return 0
+    if true:
+        var l_index int = 0
+        var jfirst_N68287 bool = true
+        while true:
+            if (not jfirst_N68287):
+                l_index = ji((l_index + 1))
+            jfirst_N68287 = false
+            if (not jt(jb((l_index < l_size)))):
+                break
+            var l_profileActionConditionInterface int = jm_get_1__hI(l_vector, l_index)
+            if (0 != jexc):
+                break
+            if jt(jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame)):
+                jm_process_1__hO(l_profileActionConditionInterface, l_frame)
+                if (0 != jexc):
+                    break
+            else:
+                pass
+    if (0 != jexc):
+        return 0
+    return 0
+

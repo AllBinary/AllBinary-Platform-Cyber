@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.animation.transition
+-- jclass RunAtEndAnimationListener extends Object implements AnimationListenerInterface
+-- jfield RunAtEndAnimationListener runnable
+var .RunAtEndAnimationListener__sinit int = 0
+func RunAtEndAnimationListener__clinit() int:
+    if (0 != RunAtEndAnimationListener__sinit):
+        return 0
+    RunAtEndAnimationListener__sinit = 1
+    Object__clinit()
+    return 0
+func RunAtEndAnimationListener__initFields(this int) int:
+    return 0
+func RunAtEndAnimationListener__init_1(this int, p_runnable int) int:
+    var l_runnable int = p_runnable
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    RunAtEndAnimationListener__initFields(this)
+    RunAtEndAnimationListener__uset_runnable(this, l_runnable)
+    return 0
+func RunAtEndAnimationListener__new_1(p_runnable int) int:
+    RunAtEndAnimationListener__clinit()
+    var this int = jnew(jcid_RunAtEndAnimationListener, jsize_RunAtEndAnimationListener)
+    RunAtEndAnimationListener__init_1(this, p_runnable)
+    if (0 != jexc):
+        return 0
+    return this
+func RunAtEndAnimationListener__m_onPlatformAnimationStart_0(this int) int:
+    return 0
+func RunAtEndAnimationListener__m_onPlatformAnimationEnd_0(this int) int:
+    return 0
+func RunAtEndAnimationListener__m_onPlatformAnimationRepeat_0(this int) int:
+    return 0
+

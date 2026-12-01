@@ -1,0 +1,275 @@
+-- jpackage org.allbinary.media.audio
+-- jclass PCClipWavPlayer extends BasicPlayer implements LineListener
+-- jfield PCClipWavPlayer logUtil audioInputStream clip
+var .PCClipWavPlayer__sinit int = 0
+func PCClipWavPlayer__clinit() int:
+    if (0 != PCClipWavPlayer__sinit):
+        return 0
+    PCClipWavPlayer__sinit = 1
+    BasicPlayer__clinit()
+    return 0
+func PCClipWavPlayer__initFields(this int) int:
+    PCClipWavPlayer__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__init_1(this int, p_inputStream int) int:
+    var l_inputStream int = p_inputStream
+    BasicPlayer__init_0(this)
+    if (0 != jexc):
+        return 0
+    PCClipWavPlayer__initFields(this)
+    var l_audioInputStream int = AudioInputStream__new_3(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), NullAudioFormat__sget_NULL_AUDIO_FORMAT(), 0)
+    if (0 != jexc):
+        return 0
+    var l_clip int = NullClip__new_0()
+    if (0 != jexc):
+        return 0
+    while true:
+        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+        if (0 != jexc):
+            break
+        l_clip = jm_create_1__hO(this, l_audioInputStream)
+        if (0 != jexc):
+            break
+        if jt(jb((0 == l_clip))):
+            jm_put_4__hSOSO(PCClipWavPlayer__uget_logUtil(this), jr_str('Clip was null'), this, jgetf_CONSTRUCTOR(PCClipWavPlayer__uget_commonStrings(this)), Exception__new_0())
+            if (0 != jexc):
+                break
+            jthrow(RuntimeException__new_0())
+            if (0 != jexc):
+                break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(PCClipWavPlayer__uget_logUtil(this), jgetf_EXCEPTION(PCClipWavPlayer__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PCClipWavPlayer__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    PCClipWavPlayer__uset_audioInputStream(this, l_audioInputStream)
+    PCClipWavPlayer__uset_clip(this, l_clip)
+    return 0
+func PCClipWavPlayer__new_1(p_inputStream int) int:
+    PCClipWavPlayer__clinit()
+    var this int = jnew(jcid_PCClipWavPlayer, jsize_PCClipWavPlayer)
+    PCClipWavPlayer__init_1(this, p_inputStream)
+    if (0 != jexc):
+        return 0
+    return this
+func PCClipWavPlayer__m_close_0(this int) int:
+    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_close2_0(this int) int:
+    jm_drain_0(PCClipWavPlayer__uget_clip(this))
+    if (0 != jexc):
+        return 0
+    jm_flush_0(PCClipWavPlayer__uget_clip(this))
+    if (0 != jexc):
+        return 0
+    jm_close_0(PCClipWavPlayer__uget_clip(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_getContentType_0(this int) int:
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+func PCClipWavPlayer__m_start_0(this int) int:
+    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_start2_0(this int) int:
+    jm_setFramePosition_1__hI(PCClipWavPlayer__uget_clip(this), 0)
+    if (0 != jexc):
+        return 0
+    jm_loop_1__hI(PCClipWavPlayer__uget_clip(this), jm_getLoopCount_0(this))
+    if (0 != jexc):
+        return 0
+    jm_start_0(PCClipWavPlayer__uget_clip(this))
+    if (0 != jexc):
+        return 0
+    BasicPlayer__m_start_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_create_1__pO(this int, p_audioInputStream int) int:
+    var l_audioInputStream int = p_audioInputStream
+    var l_clip int = AudioSystem__s_getClip_0()
+    if (0 != jexc):
+        return 0
+    jm_addLineListener_1__hO(l_clip, this)
+    if (0 != jexc):
+        return 0
+    jm_open_1__hO(l_clip, l_audioInputStream)
+    if (0 != jexc):
+        return 0
+    return l_clip
+func PCClipWavPlayer__m_stop_0(this int) int:
+    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_stop2_0(this int) int:
+    jm_stop_0(PCClipWavPlayer__uget_clip(this))
+    if (0 != jexc):
+        return 0
+    BasicPlayer__m_stop_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_getControl_1__pS(this int, p_controlType int) int:
+    var l_controlType int = p_controlType
+    return NullControl__new_0()
+func PCClipWavPlayer__m_getControls_0(this int) int:
+    return jr_newArray(0)
+func PCClipWavPlayer__m_setVolume_2__pII(this int, p_leftVolume int, p_rightVolume int) int:
+    var l_leftVolume int = p_leftVolume
+    var l_rightVolume int = p_rightVolume
+    jm_setVolumeF_1__hD(this, jd2f(jd((jf((jd2f(jl2d(l_leftVolume)))) / jf(jd((100.0)))))))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_getVolume_0(this int) int:
+    var l_masterGainFloatControl int = jm_getControl_1__hU(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()))
+    if (0 != jexc):
+        return 0
+    return jd2f(Math__s_pow_2(jd((10.0)), jl2d(jd2f(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(jd((20.0)))))))))
+func PCClipWavPlayer__m_setVolumeF_1__pD(this int, p_volume int) int:
+    var l_volume int = p_volume
+    if jt(jb((jt(jb((jf(l_volume) < jf(jd((0.0)))))) or jt(jb((jf(l_volume) > jf(jd((1.0))))))))):
+        jthrow(IllegalArgumentException__new_1(jr_concat(jr_str('Volume: '), jr_strOfFloat(l_volume))))
+        if (0 != jexc):
+            return 0
+    var l_masterGainFloatControl int = jm_getControl_1__hU(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()))
+    if (0 != jexc):
+        return 0
+    jm_setValue_1__hD(l_masterGainFloatControl, jd2f(jd((jf(jd((20.0))) * jf(jd2f(Math__s_log10_1(l_volume)))))))
+    if (0 != jexc):
+        return 0
+    return 0
+func PCClipWavPlayer__m_getDuration_0(this int) int:
+    return jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this)), 1000)
+func PCClipWavPlayer__m_update_1__pO(this int, p_event int) int:
+    var l_event int = p_event
+    if jt(jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type()))):
+        var l_size int = jm_size_0(PCClipWavPlayer__uget_listenersList(this))
+        if (0 != jexc):
+            return 0
+        if true:
+            var l_index int = 0
+            var jfirst_N85687 bool = true
+            while true:
+                if (not jfirst_N85687):
+                    l_index = ji((l_index + 1))
+                jfirst_N85687 = false
+                if (not jt(jb((l_index < l_size)))):
+                    break
+                var l_listener int = jm_get_1__hI(PCClipWavPlayer__uget_listenersList(this), l_size)
+                if (0 != jexc):
+                    break
+                jm_playerUpdate_3__hOSN(l_listener, this, PlayerListener__sget_END_OF_MEDIA(), 0)
+                if (0 != jexc):
+                    break
+        if (0 != jexc):
+            return 0
+    return 0
+-- jclass PCClipWavPlayer_1 extends ARunnable
+-- jfield PCClipWavPlayer_1 jouter
+-- jouter PCClipWavPlayer_1 PCClipWavPlayer
+func PCClipWavPlayer_1__clinit() int:
+    return 0
+func PCClipWavPlayer_1__initFields(this int) int:
+    return 0
+func PCClipWavPlayer_1__new_1(p_jouter int) int:
+    var this int = jnew(jcid_PCClipWavPlayer_1, jsize_PCClipWavPlayer_1)
+    PCClipWavPlayer_1__uset_jouter(this, p_jouter)
+    ARunnable__init_0(this)
+    if (0 != jexc):
+        return 0
+    PCClipWavPlayer_1__initFields(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PCClipWavPlayer_1__m_run_0(this int) int:
+    while true:
+        PCClipWavPlayer_1__u_close2_0(this)
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PCClipWavPlayer_1__uget_commonStrings(this)), this, jgetf_PROCESS(PCClipWavPlayer_1__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+-- jclass PCClipWavPlayer_2 extends ARunnable
+-- jfield PCClipWavPlayer_2 jouter
+-- jouter PCClipWavPlayer_2 PCClipWavPlayer
+func PCClipWavPlayer_2__clinit() int:
+    return 0
+func PCClipWavPlayer_2__initFields(this int) int:
+    return 0
+func PCClipWavPlayer_2__new_1(p_jouter int) int:
+    var this int = jnew(jcid_PCClipWavPlayer_2, jsize_PCClipWavPlayer_2)
+    PCClipWavPlayer_2__uset_jouter(this, p_jouter)
+    ARunnable__init_0(this)
+    if (0 != jexc):
+        return 0
+    PCClipWavPlayer_2__initFields(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PCClipWavPlayer_2__m_run_0(this int) int:
+    while true:
+        PCClipWavPlayer_2__u_start2_0(this)
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PCClipWavPlayer_2__uget_commonStrings(this)), this, jgetf_PROCESS(PCClipWavPlayer_2__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+-- jclass PCClipWavPlayer_3 extends ARunnable
+-- jfield PCClipWavPlayer_3 jouter
+-- jouter PCClipWavPlayer_3 PCClipWavPlayer
+func PCClipWavPlayer_3__clinit() int:
+    return 0
+func PCClipWavPlayer_3__initFields(this int) int:
+    return 0
+func PCClipWavPlayer_3__new_1(p_jouter int) int:
+    var this int = jnew(jcid_PCClipWavPlayer_3, jsize_PCClipWavPlayer_3)
+    PCClipWavPlayer_3__uset_jouter(this, p_jouter)
+    ARunnable__init_0(this)
+    if (0 != jexc):
+        return 0
+    PCClipWavPlayer_3__initFields(this)
+    if (0 != jexc):
+        return 0
+    return this
+func PCClipWavPlayer_3__m_run_0(this int) int:
+    while true:
+        PCClipWavPlayer_3__u_stop2_0(this)
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PCClipWavPlayer_3__uget_commonStrings(this)), this, jgetf_PROCESS(PCClipWavPlayer_3__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+

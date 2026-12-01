@@ -1,0 +1,70 @@
+-- jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+-- jclass MouseActionScriptInputData extends Object
+var .MouseActionScriptInputData__sinit int = 0
+var .MouseActionScriptInputData__sv_NAME int = 0
+func MouseActionScriptInputData__sget_NAME() int:
+    MouseActionScriptInputData__clinit()
+    return MouseActionScriptInputData__sv_NAME
+func MouseActionScriptInputData__sset_NAME(v int) int:
+    MouseActionScriptInputData__clinit()
+    MouseActionScriptInputData__sv_NAME = v
+    return v
+var .MouseActionScriptInputData__sv_BUTTONS int = 0
+func MouseActionScriptInputData__sget_BUTTONS() int:
+    MouseActionScriptInputData__clinit()
+    return MouseActionScriptInputData__sv_BUTTONS
+func MouseActionScriptInputData__sset_BUTTONS(v int) int:
+    MouseActionScriptInputData__clinit()
+    MouseActionScriptInputData__sv_BUTTONS = v
+    return v
+var .MouseActionScriptInputData__sv_MOVE int = 0
+func MouseActionScriptInputData__sget_MOVE() int:
+    MouseActionScriptInputData__clinit()
+    return MouseActionScriptInputData__sv_MOVE
+func MouseActionScriptInputData__sset_MOVE(v int) int:
+    MouseActionScriptInputData__clinit()
+    MouseActionScriptInputData__sv_MOVE = v
+    return v
+var .MouseActionScriptInputData__sv_MOVE_X int = 0
+func MouseActionScriptInputData__sget_MOVE_X() int:
+    MouseActionScriptInputData__clinit()
+    return MouseActionScriptInputData__sv_MOVE_X
+func MouseActionScriptInputData__sset_MOVE_X(v int) int:
+    MouseActionScriptInputData__clinit()
+    MouseActionScriptInputData__sv_MOVE_X = v
+    return v
+var .MouseActionScriptInputData__sv_MOVE_Y int = 0
+func MouseActionScriptInputData__sget_MOVE_Y() int:
+    MouseActionScriptInputData__clinit()
+    return MouseActionScriptInputData__sv_MOVE_Y
+func MouseActionScriptInputData__sset_MOVE_Y(v int) int:
+    MouseActionScriptInputData__clinit()
+    MouseActionScriptInputData__sv_MOVE_Y = v
+    return v
+func MouseActionScriptInputData__clinit() int:
+    if (0 != MouseActionScriptInputData__sinit):
+        return 0
+    MouseActionScriptInputData__sinit = 1
+    Object__clinit()
+    MouseActionScriptInputData__sv_NAME = jr_str('MOUSE_ACTION_INPUT_NAME')
+    MouseActionScriptInputData__sv_BUTTONS = jr_str('MOUSE_ACTION_INPUT_BUTTONS')
+    MouseActionScriptInputData__sv_MOVE = jr_str('MOUSE_ACTION_INPUT_MOVE')
+    MouseActionScriptInputData__sv_MOVE_X = jr_str('MOUSE_ACTION_INPUT_MOVE_X')
+    MouseActionScriptInputData__sv_MOVE_Y = jr_str('MOUSE_ACTION_INPUT_MOVE_Y')
+    return 0
+func MouseActionScriptInputData__initFields(this int) int:
+    return 0
+func MouseActionScriptInputData__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    MouseActionScriptInputData__initFields(this)
+    return 0
+func MouseActionScriptInputData__new_0() int:
+    MouseActionScriptInputData__clinit()
+    var this int = jnew(jcid_MouseActionScriptInputData, jsize_MouseActionScriptInputData)
+    MouseActionScriptInputData__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

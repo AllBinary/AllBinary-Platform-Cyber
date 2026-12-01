@@ -1,0 +1,54 @@
+-- jpackage org.allbinary.osgi
+-- jclass OSGIActivatorUtil extends Object
+var .OSGIActivatorUtil__sinit int = 0
+func OSGIActivatorUtil__clinit() int:
+    if (0 != OSGIActivatorUtil__sinit):
+        return 0
+    OSGIActivatorUtil__sinit = 1
+    Object__clinit()
+    return 0
+func OSGIActivatorUtil__initFields(this int) int:
+    return 0
+func OSGIActivatorUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    OSGIActivatorUtil__initFields(this)
+    return 0
+func OSGIActivatorUtil__new_0() int:
+    OSGIActivatorUtil__clinit()
+    var this int = jnew(jcid_OSGIActivatorUtil, jsize_OSGIActivatorUtil)
+    OSGIActivatorUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func OSGIActivatorUtil__s_registerAsService_3__pOOS(p_bundleContext int, p_anyType int, p_serviceName int) int:
+    OSGIActivatorUtil__clinit()
+    var l_bundleContext int = p_bundleContext
+    var l_anyType int = p_anyType
+    var l_serviceName int = p_serviceName
+    OSGIActivatorUtil__s_registerAsService_4__hOOSU(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func OSGIActivatorUtil__s_registerAsService_4__pOOSO(p_bundleContext int, p_anyType int, p_serviceName int, p_properties int) int:
+    OSGIActivatorUtil__clinit()
+    var l_bundleContext int = p_bundleContext
+    var l_anyType int = p_anyType
+    var l_serviceName int = p_serviceName
+    var l_properties int = p_properties
+    var l_serviceRegistration int = jm_registerService_3__hSOO(l_bundleContext, l_serviceName, l_anyType, l_properties)
+    if (0 != jexc):
+        return 0
+    var l_serviceReference int = jm_getReference_0(l_serviceRegistration)
+    if (0 != jexc):
+        return 0
+    l_serviceReference = jm_getServiceReference_1__hS(l_bundleContext, l_serviceName)
+    if (0 != jexc):
+        return 0
+    if jt(jb(jr_ieq(l_serviceReference, jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0())))):
+        jthrow(Exception__new_1(jr_str('No Such Service Reference')))
+        if (0 != jexc):
+            return 0
+    return 0
+

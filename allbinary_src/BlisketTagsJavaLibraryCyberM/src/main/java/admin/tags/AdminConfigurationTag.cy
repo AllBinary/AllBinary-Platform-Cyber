@@ -1,0 +1,31 @@
+-- jpackage admin.tags
+-- jclass AdminConfigurationTag extends TableTag
+var .AdminConfigurationTag__sinit int = 0
+func AdminConfigurationTag__clinit() int:
+    if (0 != AdminConfigurationTag__sinit):
+        return 0
+    AdminConfigurationTag__sinit = 1
+    TableTag__clinit()
+    return 0
+func AdminConfigurationTag__initFields(this int) int:
+    return 0
+func AdminConfigurationTag__init_0(this int) int:
+    TableTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    AdminConfigurationTag__initFields(this)
+    jm_setTagHelperFactory_1__hO(this, AdminConfigurationHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    jm_setTagRequestHelperFactory_1__hO(this, AdminConfigurationRequestHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func AdminConfigurationTag__new_0() int:
+    AdminConfigurationTag__clinit()
+    var this int = jnew(jcid_AdminConfigurationTag, jsize_AdminConfigurationTag)
+    AdminConfigurationTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

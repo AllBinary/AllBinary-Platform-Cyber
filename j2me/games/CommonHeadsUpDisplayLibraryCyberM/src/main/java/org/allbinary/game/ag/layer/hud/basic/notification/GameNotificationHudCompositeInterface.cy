@@ -1,0 +1,10 @@
+-- jpackage org.allbinary.game.ag.layer.hud.basic.notification
+-- jinterface GameNotificationHudCompositeInterface
+-- jabstract GameNotificationHudCompositeInterface getGameNotificationHud_0
+var .GameNotificationHudCompositeInterface__sinit int = 0
+func GameNotificationHudCompositeInterface__clinit() int:
+    if (0 != GameNotificationHudCompositeInterface__sinit):
+        return 0
+    GameNotificationHudCompositeInterface__sinit = 1
+    return 0
+

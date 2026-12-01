@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jclass StoreAppClientInformation extends AbeClientInformation implements LongArrayIdentifierInterface
+-- jfield StoreAppClientInformation longArrayIdentifier
+var .StoreAppClientInformation__sinit int = 0
+func StoreAppClientInformation__clinit() int:
+    if (0 != StoreAppClientInformation__sinit):
+        return 0
+    StoreAppClientInformation__sinit = 1
+    AbeClientInformation__clinit()
+    return 0
+func StoreAppClientInformation__initFields(this int) int:
+    return 0
+func StoreAppClientInformation__init_5(this int, p_name int, p_version int, p_specialName int, p_shortName int, p_longArrayIdentifier int) int:
+    var l_name int = p_name
+    var l_version int = p_version
+    var l_specialName int = p_specialName
+    var l_shortName int = p_shortName
+    var l_longArrayIdentifier int = p_longArrayIdentifier
+    AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName)
+    if (0 != jexc):
+        return 0
+    StoreAppClientInformation__initFields(this)
+    StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier)
+    return 0
+func StoreAppClientInformation__new_5(p_name int, p_version int, p_specialName int, p_shortName int, p_longArrayIdentifier int) int:
+    StoreAppClientInformation__clinit()
+    var this int = jnew(jcid_StoreAppClientInformation, jsize_StoreAppClientInformation)
+    StoreAppClientInformation__init_5(this, p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier)
+    if (0 != jexc):
+        return 0
+    return this
+func StoreAppClientInformation__m_getLongArrayIdentifier_0(this int) int:
+    return StoreAppClientInformation__uget_longArrayIdentifier(this)
+

@@ -1,0 +1,46 @@
+-- jpackage org.allbinary.android.input
+-- jclass VirtualKeyboard extends Object
+var .VirtualKeyboard__sinit int = 0
+var .VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD int = 0
+func VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD() int:
+    VirtualKeyboard__clinit()
+    return VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD
+func VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD(v int) int:
+    VirtualKeyboard__clinit()
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = v
+    return v
+func VirtualKeyboard__clinit() int:
+    if (0 != VirtualKeyboard__sinit):
+        return 0
+    VirtualKeyboard__sinit = 1
+    Object__clinit()
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = VirtualKeyboard__new_0()
+    return 0
+func VirtualKeyboard__initFields(this int) int:
+    return 0
+func VirtualKeyboard__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return VirtualKeyboard__initFields(this)
+func VirtualKeyboard__new_0() int:
+    VirtualKeyboard__clinit()
+    var this int = jnew(jcid_VirtualKeyboard, jsize_VirtualKeyboard)
+    VirtualKeyboard__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func VirtualKeyboard__m_onEvent_1__pO(this int, p_eventObject int) int:
+    var l_eventObject int = p_eventObject
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO(this int, p_virtualKeyboardEvent int) int:
+    var l_virtualKeyboardEvent int = p_virtualKeyboardEvent
+    return 0
+func VirtualKeyboard__m_forceHide_0(this int) int:
+    return 0
+func VirtualKeyboard__m_hide_0(this int) int:
+    return 0
+

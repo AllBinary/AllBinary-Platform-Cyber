@@ -1,0 +1,59 @@
+-- jpackage org.allbinary.logic.system.security.licensing
+-- jclass ThirdPartyInApplicationPurchase extends Object implements ThirdPartyInApplicationPurchaseInterface
+var .ThirdPartyInApplicationPurchase__sinit int = 0
+func ThirdPartyInApplicationPurchase__clinit() int:
+    if (0 != ThirdPartyInApplicationPurchase__sinit):
+        return 0
+    ThirdPartyInApplicationPurchase__sinit = 1
+    Object__clinit()
+    return 0
+func ThirdPartyInApplicationPurchase__initFields(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ThirdPartyInApplicationPurchase__initFields(this)
+func ThirdPartyInApplicationPurchase__new_0() int:
+    ThirdPartyInApplicationPurchase__clinit()
+    var this int = jnew(jcid_ThirdPartyInApplicationPurchase, jsize_ThirdPartyInApplicationPurchase)
+    ThirdPartyInApplicationPurchase__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this int, p_lockableFeature int) int:
+    var l_lockableFeature int = p_lockableFeature
+    return 0
+func ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this int, p_anyType int, p_stateObject int) int:
+    var l_anyType int = p_anyType
+    var l_stateObject int = p_stateObject
+    return 0
+func ThirdPartyInApplicationPurchase__m_onDestroy_0(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__m_onStart_0(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this int, p_requestCode int, p_resultCode int, p_dataObject int) int:
+    var l_requestCode int = p_requestCode
+    var l_resultCode int = p_resultCode
+    var l_dataObject int = p_dataObject
+    return 0
+func ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this int, p_anyType int) int:
+    var l_anyType int = p_anyType
+    return 0
+func ThirdPartyInApplicationPurchase__m_onStop_0(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this int, p_lockableFeature int) int:
+    var l_lockableFeature int = p_lockableFeature
+    return 0
+func ThirdPartyInApplicationPurchase__m_requestReceipts_0(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__m_add_1__pO(this int, p_lockableFeature int) int:
+    var l_lockableFeature int = p_lockableFeature
+    return 0
+func ThirdPartyInApplicationPurchase__m_getUserName_0(this int) int:
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+func ThirdPartyInApplicationPurchase__m_isEnabled_0(this int) int:
+    return 0
+func ThirdPartyInApplicationPurchase__m_requestProducts_0(this int) int:
+    return 0
+

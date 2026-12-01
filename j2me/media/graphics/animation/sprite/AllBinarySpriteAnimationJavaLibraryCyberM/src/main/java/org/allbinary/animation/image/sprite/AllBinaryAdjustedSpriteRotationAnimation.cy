@@ -1,0 +1,44 @@
+-- jpackage org.allbinary.animation.image.sprite
+-- jclass AllBinaryAdjustedSpriteRotationAnimation extends AllBinarySpriteRotationAnimation
+-- jfield AllBinaryAdjustedSpriteRotationAnimation dx dy
+var .AllBinaryAdjustedSpriteRotationAnimation__sinit int = 0
+func AllBinaryAdjustedSpriteRotationAnimation__clinit() int:
+    if (0 != AllBinaryAdjustedSpriteRotationAnimation__sinit):
+        return 0
+    AllBinaryAdjustedSpriteRotationAnimation__sinit = 1
+    AllBinarySpriteRotationAnimation__clinit()
+    return 0
+func AllBinaryAdjustedSpriteRotationAnimation__initFields(this int) int:
+    return 0
+func AllBinaryAdjustedSpriteRotationAnimation__init_5(this int, p_sprite int, p_image int, p_dx int, p_dy int, p_animationBehavior int) int:
+    var l_sprite int = p_sprite
+    var l_image int = p_image
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    var l_animationBehavior int = p_animationBehavior
+    AllBinarySpriteRotationAnimation__init_3(this, l_sprite, l_image, l_animationBehavior)
+    if (0 != jexc):
+        return 0
+    AllBinaryAdjustedSpriteRotationAnimation__initFields(this)
+    AllBinaryAdjustedSpriteRotationAnimation__uset_dx(this, l_dx)
+    AllBinaryAdjustedSpriteRotationAnimation__uset_dy(this, l_dy)
+    return 0
+func AllBinaryAdjustedSpriteRotationAnimation__new_5(p_sprite int, p_image int, p_dx int, p_dy int, p_animationBehavior int) int:
+    AllBinaryAdjustedSpriteRotationAnimation__clinit()
+    var this int = jnew(jcid_AllBinaryAdjustedSpriteRotationAnimation, jsize_AllBinaryAdjustedSpriteRotationAnimation)
+    AllBinaryAdjustedSpriteRotationAnimation__init_5(this, p_sprite, p_image, p_dx, p_dy, p_animationBehavior)
+    if (0 != jexc):
+        return 0
+    return this
+func AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this int, p_g int, p_x int, p_y int) int:
+    var l_g int = p_g
+    var l_x int = p_x
+    var l_y int = p_y
+    jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this))))
+    if (0 != jexc):
+        return 0
+    jm_paint_1__hO(this, l_g)
+    if (0 != jexc):
+        return 0
+    return 0
+

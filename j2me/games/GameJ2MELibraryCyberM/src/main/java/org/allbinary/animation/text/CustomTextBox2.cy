@@ -1,0 +1,36 @@
+-- jpackage org.allbinary.animation.text
+-- jclass CustomTextBox2 extends CustomTextBox
+var .CustomTextBox2__sinit int = 0
+func CustomTextBox2__clinit() int:
+    if (0 != CustomTextBox2__sinit):
+        return 0
+    CustomTextBox2__sinit = 1
+    CustomTextBox__clinit()
+    return 0
+func CustomTextBox2__initFields(this int) int:
+    return 0
+func CustomTextBox2__init_8(this int, p_cmdListener int, p_label int, p_text int, p_maxSize int, p_constraints int, p_font int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
+    var l_cmdListener int = p_cmdListener
+    var l_label int = p_label
+    var l_text int = p_text
+    var l_maxSize int = p_maxSize
+    var l_constraints int = p_constraints
+    var l_font int = p_font
+    var l_backgroundBasicColor int = p_backgroundBasicColor
+    var l_foregroundBasicColor int = p_foregroundBasicColor
+    CustomTextBox__init_8(this, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor)
+    if (0 != jexc):
+        return 0
+    CustomTextBox2__initFields(this)
+    jm_setFocus_1__hZ(jm_getTextFieldItem_0(this), 1)
+    if (0 != jexc):
+        return 0
+    return 0
+func CustomTextBox2__new_8(p_cmdListener int, p_label int, p_text int, p_maxSize int, p_constraints int, p_font int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
+    CustomTextBox2__clinit()
+    var this int = jnew(jcid_CustomTextBox2, jsize_CustomTextBox2)
+    CustomTextBox2__init_8(this, p_cmdListener, p_label, p_text, p_maxSize, p_constraints, p_font, p_backgroundBasicColor, p_foregroundBasicColor)
+    if (0 != jexc):
+        return 0
+    return this
+

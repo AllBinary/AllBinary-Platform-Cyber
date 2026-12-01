@@ -1,0 +1,41 @@
+-- jpackage org.allbinary.business.context.modules.storefront.statistics
+-- jclass StoreFrontStatisticsData extends Object
+-- jfield StoreFrontStatisticsData NAME
+var .StoreFrontStatisticsData__sinit int = 0
+var .StoreFrontStatisticsData__sv_instance int = 0
+func StoreFrontStatisticsData__sget_instance() int:
+    StoreFrontStatisticsData__clinit()
+    return StoreFrontStatisticsData__sv_instance
+func StoreFrontStatisticsData__sset_instance(v int) int:
+    StoreFrontStatisticsData__clinit()
+    StoreFrontStatisticsData__sv_instance = v
+    return v
+func StoreFrontStatisticsData__clinit() int:
+    if (0 != StoreFrontStatisticsData__sinit):
+        return 0
+    StoreFrontStatisticsData__sinit = 1
+    Object__clinit()
+    StoreFrontStatisticsData__sv_instance = StoreFrontStatisticsData__new_0()
+    return 0
+func StoreFrontStatisticsData__initFields(this int) int:
+    StoreFrontStatisticsData__uset_NAME(this, jr_str('STOREFRONT_STATISTICS_NAME'))
+    if (0 != jexc):
+        return 0
+    return 0
+func StoreFrontStatisticsData__s_getInstance_0() int:
+    StoreFrontStatisticsData__clinit()
+    return StoreFrontStatisticsData__sget_instance()
+func StoreFrontStatisticsData__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    StoreFrontStatisticsData__initFields(this)
+    return 0
+func StoreFrontStatisticsData__new_0() int:
+    StoreFrontStatisticsData__clinit()
+    var this int = jnew(jcid_StoreFrontStatisticsData, jsize_StoreFrontStatisticsData)
+    StoreFrontStatisticsData__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

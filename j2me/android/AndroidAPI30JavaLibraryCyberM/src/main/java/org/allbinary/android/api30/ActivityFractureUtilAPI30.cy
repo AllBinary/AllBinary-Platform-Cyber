@@ -1,0 +1,51 @@
+-- jpackage org.allbinary.android.api30
+-- jclass ActivityFractureUtilAPI30 extends ActivityFractureUtilAPI5
+var .ActivityFractureUtilAPI30__sinit int = 0
+var .ActivityFractureUtilAPI30__sv_instance30 int = 0
+func ActivityFractureUtilAPI30__sget_instance30() int:
+    ActivityFractureUtilAPI30__clinit()
+    return ActivityFractureUtilAPI30__sv_instance30
+func ActivityFractureUtilAPI30__sset_instance30(v int) int:
+    ActivityFractureUtilAPI30__clinit()
+    ActivityFractureUtilAPI30__sv_instance30 = v
+    return v
+func ActivityFractureUtilAPI30__clinit() int:
+    if (0 != ActivityFractureUtilAPI30__sinit):
+        return 0
+    ActivityFractureUtilAPI30__sinit = 1
+    ActivityFractureUtilAPI5__clinit()
+    ActivityFractureUtilAPI30__sv_instance30 = ActivityFractureUtilAPI30__new_0()
+    return 0
+func ActivityFractureUtilAPI30__initFields(this int) int:
+    return 0
+func ActivityFractureUtilAPI30__init_0(this int) int:
+    ActivityFractureUtilAPI5__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ActivityFractureUtilAPI30__initFields(this)
+func ActivityFractureUtilAPI30__new_0() int:
+    ActivityFractureUtilAPI30__clinit()
+    var this int = jnew(jcid_ActivityFractureUtilAPI30, jsize_ActivityFractureUtilAPI30)
+    ActivityFractureUtilAPI30__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ActivityFractureUtilAPI30__s_getInstance_0() int:
+    ActivityFractureUtilAPI30__clinit()
+    return ActivityFractureUtilAPI30__sget_instance30()
+func ActivityFractureUtilAPI30__m_setFullScreen_1__pO(this int, p_activity int) int:
+    var l_activity int = p_activity
+    var l_window int = jm_getWindow_0(l_activity)
+    if (0 != jexc):
+        return 0
+    var l_windowInsetsController int = WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0(l_window))
+    if (0 != jexc):
+        return 0
+    jm_hide_1__hU(l_windowInsetsController, jm_systemBars_0(WindowInsetsCompat__sget_Type()))
+    if (0 != jexc):
+        return 0
+    jm_setSystemBarsBehavior_1__hU(l_windowInsetsController, WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE())
+    if (0 != jexc):
+        return 0
+    return 0
+

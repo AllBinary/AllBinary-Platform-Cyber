@@ -1,0 +1,13 @@
+-- jpackage org.allbinary.logic.control.contraints
+-- jinterface MinMaxIntConstraintInterface
+-- jabstract MinMaxIntConstraintInterface getMax_0
+-- jabstract MinMaxIntConstraintInterface getMin_0
+-- jabstract MinMaxIntConstraintInterface setMax_1
+-- jabstract MinMaxIntConstraintInterface setMin_1
+var .MinMaxIntConstraintInterface__sinit int = 0
+func MinMaxIntConstraintInterface__clinit() int:
+    if (0 != MinMaxIntConstraintInterface__sinit):
+        return 0
+    MinMaxIntConstraintInterface__sinit = 1
+    return 0
+

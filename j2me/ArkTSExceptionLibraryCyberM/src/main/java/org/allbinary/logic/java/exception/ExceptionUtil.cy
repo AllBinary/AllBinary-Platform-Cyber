@@ -1,0 +1,55 @@
+-- jpackage org.allbinary.logic.java.exception
+-- jclass ExceptionUtil extends Object
+-- jfield ExceptionUtil PRETEND_EXCEPTION NONE
+var .ExceptionUtil__sinit int = 0
+var .ExceptionUtil__sv_instance int = 0
+func ExceptionUtil__sget_instance() int:
+    ExceptionUtil__clinit()
+    return ExceptionUtil__sv_instance
+func ExceptionUtil__sset_instance(v int) int:
+    ExceptionUtil__clinit()
+    ExceptionUtil__sv_instance = v
+    return v
+func ExceptionUtil__clinit() int:
+    if (0 != ExceptionUtil__sinit):
+        return 0
+    ExceptionUtil__sinit = 1
+    Object__clinit()
+    ExceptionUtil__sv_instance = ExceptionUtil__new_0()
+    return 0
+func ExceptionUtil__initFields(this int) int:
+    ExceptionUtil__uset_PRETEND_EXCEPTION(this, Exception__new_1(jr_str('Not Really An Exception')))
+    if (0 != jexc):
+        return 0
+    ExceptionUtil__uset_NONE(this, jr_str('No Stack Trace'))
+    if (0 != jexc):
+        return 0
+    return 0
+func ExceptionUtil__s_getInstance_0() int:
+    ExceptionUtil__clinit()
+    return ExceptionUtil__sget_instance()
+func ExceptionUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ExceptionUtil__initFields(this)
+    return 0
+func ExceptionUtil__new_0() int:
+    ExceptionUtil__clinit()
+    var this int = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil)
+    ExceptionUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ExceptionUtil__m_getStackTrace_1__pO(this int, p_e int) int:
+    var l_e int = p_e
+    if jt(1):
+        pass
+    if jt(1):
+        pass
+    if jt(1):
+        pass
+    if jt(1):
+        pass
+    return ExceptionUtil__uget_NONE(this)
+

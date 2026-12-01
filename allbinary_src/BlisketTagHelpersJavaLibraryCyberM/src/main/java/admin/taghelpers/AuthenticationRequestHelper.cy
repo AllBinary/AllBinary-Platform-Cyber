@@ -1,0 +1,284 @@
+-- jpackage admin.taghelpers
+-- jclass AuthenticationRequestHelper extends TagHelper
+-- jfield AuthenticationRequestHelper logUtil abeClientInformation weblisketSession request
+var .AuthenticationRequestHelper__sinit int = 0
+func AuthenticationRequestHelper__clinit() int:
+    if (0 != AuthenticationRequestHelper__sinit):
+        return 0
+    AuthenticationRequestHelper__sinit = 1
+    TagHelper__clinit()
+    return 0
+func AuthenticationRequestHelper__initFields(this int) int:
+    AuthenticationRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    AuthenticationRequestHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func AuthenticationRequestHelper__init_2(this int, p_hashMap int, p_pageContext int) int:
+    var l_hashMap int = p_hashMap
+    var l_pageContext int = p_pageContext
+    TagHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    AuthenticationRequestHelper__initFields(this)
+    AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext))
+    if (0 != jexc):
+        return 0
+    AuthenticationRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext))
+    if (0 != jexc):
+        return 0
+    return 0
+func AuthenticationRequestHelper__new_2(p_hashMap int, p_pageContext int) int:
+    AuthenticationRequestHelper__clinit()
+    var this int = jnew(jcid_AuthenticationRequestHelper, jsize_AuthenticationRequestHelper)
+    AuthenticationRequestHelper__init_2(this, p_hashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func AuthenticationRequestHelper__init_b_2(this int, p_hashMap int, p_httpServletRequest int) int:
+    var l_hashMap int = p_hashMap
+    var l_httpServletRequest int = p_httpServletRequest
+    TagHelper__init_0(this)
+    if (0 != jexc):
+        return 0
+    AuthenticationRequestHelper__initFields(this)
+    AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest))
+    if (0 != jexc):
+        return 0
+    AuthenticationRequestHelper__uset_request(this, l_httpServletRequest)
+    return 0
+func AuthenticationRequestHelper__new_b_2(p_hashMap int, p_httpServletRequest int) int:
+    AuthenticationRequestHelper__clinit()
+    var this int = jnew(jcid_AuthenticationRequestHelper, jsize_AuthenticationRequestHelper)
+    AuthenticationRequestHelper__init_b_2(this, p_hashMap, p_httpServletRequest)
+    if (0 != jexc):
+        return 0
+    return this
+func AuthenticationRequestHelper__m_generateNewPassword_0(this int) int:
+    if jt(jb((jt(jb((0 != AuthenticationRequestHelper__uget_weblisketSession(this)))) and jt(jb((0 != jm_getId_0(AuthenticationRequestHelper__uget_weblisketSession(this)))))))):
+        var l_startIndex int = jm_length_0(jm_getId_0(AuthenticationRequestHelper__uget_weblisketSession(this)))
+        if (0 != jexc):
+            return 0
+        if jt(jb((l_startIndex >= 8))):
+            return jm_substring_1__hI(jm_getId_0(AuthenticationRequestHelper__uget_weblisketSession(this)), ji((l_startIndex - 8)))
+        else:
+            jthrow(Exception__new_1(jr_str('Error Generating New Password')))
+            if (0 != jexc):
+                return 0
+    else:
+        jthrow(Exception__new_1(jr_str('No Session Available For Generating New Password')))
+        if (0 != jexc):
+            return 0
+    return 0
+func AuthenticationRequestHelper__m_newPassword_0(this int) int:
+    while true:
+        var l_userName int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEUSERNAME())
+        if (0 != jexc):
+            break
+        var l_email int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), UserData__sget_MAINEMAIL())
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str('Generating New Password For: '), l_userName), this, jr_str('newPassword()'))
+            if (0 != jexc):
+                break
+        var l_userEntityInterface int = UserEntityFactory__s_getInstance_0()
+        if (0 != jexc):
+            break
+        var l_userInterface int = jm_getUser_1__hS(l_userEntityInterface, l_userName)
+        if (0 != jexc):
+            break
+        if jt(jb((0 != jm_compareTo_1__hS(jm_getMainEmail_0(l_userInterface), l_email)))):
+            if jt(jb((jt(jb((0 != jm_getSecondaryEmail_0(l_userInterface)))) and jt(jb((0 != jm_compareTo_1__hS(jm_getSecondaryEmail_0(l_userInterface), l_email))))))):
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+                    jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str('Requested Email Is Not In User Profile'), this, jr_str('newPassword()'))
+                    if (0 != jexc):
+                        break
+                return 0
+        var l_newPassword int = jm_generateNewPassword_0(this)
+        if (0 != jexc):
+            break
+        jm_setPassword_1__hS(l_userInterface, l_newPassword)
+        if (0 != jexc):
+            break
+        var l_newPasswordHashMap int = jm_toPasswordHashMap_0(l_userInterface)
+        if (0 != jexc):
+            break
+        jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+        if (0 != jexc):
+            break
+        jm_process_0(NewPasswordEmail__new_3(AuthenticationRequestHelper__uget_abeClientInformation(this), l_userInterface, l_newPassword))
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str('Generated New Password For: '), l_userName), this, jr_str('newPassword()'))
+            if (0 != jexc):
+                break
+        return 1
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationRequestHelper__uget_commonStrings(this)), this, jr_str('newPassword()'), l_e)
+            if (0 != jexc):
+                return 0
+        return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func AuthenticationRequestHelper__m_changePassword_0(this int) int:
+    while true:
+        var l_userName int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEUSERNAME())
+        if (0 != jexc):
+            break
+        var l_passwordString int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEPASSWORD())
+        if (0 != jexc):
+            break
+        var l_newPassword int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLENEWPASSWORD())
+        if (0 != jexc):
+            break
+        var l_newReenteredPassword int = jm_getParameter_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEREENTERNEWPASSWORD())
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str('Changing Password For User: '), l_userName), this, jr_str('changePassword()'))
+            if (0 != jexc):
+                break
+        var l_password int = Password__new_1(l_newPassword)
+        if (0 != jexc):
+            break
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_password)))):
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+                jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str('New Password Is Not Valid'), this, jr_str('changePassword()'))
+                if (0 != jexc):
+                    break
+            return 0
+        if jt(jb((0 != jm_compareTo_1__hS(l_newPassword, l_newReenteredPassword)))):
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+                jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str('New Password Fields Do Not Match'), this, jr_str('changePassword()'))
+                if (0 != jexc):
+                    break
+            return 0
+        var l_sessionPassword int = jm_getPassword_0(AuthenticationRequestHelper__uget_weblisketSession(this))
+        if (0 != jexc):
+            break
+        var l_userEntityInterface int = UserEntityFactory__s_getInstance_0()
+        if (0 != jexc):
+            break
+        var l_userInterface int = jm_getUser_1__hS(l_userEntityInterface, l_userName)
+        if (0 != jexc):
+            break
+        var l_login int = jm_login_2__hSS(l_userEntityInterface, l_userName, l_passwordString)
+        if (0 != jexc):
+            break
+        if jt(jb((0 == jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS())))):
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+                jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str('Authentication Successful'), this, jr_str('changePassword()'))
+                if (0 != jexc):
+                    break
+            var l_newPasswordHashMap int = jm_toHashMap_1__hN(l_password, 0)
+            if (0 != jexc):
+                break
+            jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+            if (0 != jexc):
+                break
+            jm_process_0(NewPasswordEmail__new_3(AuthenticationRequestHelper__uget_abeClientInformation(this), l_userInterface, l_newPassword))
+            if (0 != jexc):
+                break
+            return 1
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str('Authentication Failed'), this, jr_str('changePassword()'))
+            if (0 != jexc):
+                break
+        return 0
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jr_str('Authentication Failed'), this, jr_str('changePassword()'), l_e)
+            if (0 != jexc):
+                return 0
+        return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this int, p_userName int, p_password int, p_roles int) int:
+    var l_userName int = p_userName
+    var l_password int = p_password
+    var l_roles int = p_roles
+    while true:
+        var l_userEntityInterface int = UserEntityFactory__s_getInstance_0()
+        if (0 != jexc):
+            break
+        var l_userInterface int = jm_getUser_1__hS(l_userEntityInterface, l_userName)
+        if (0 != jexc):
+            break
+        if jt(jb((0 == jm_getRole_0(l_userInterface)))):
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+                jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str('Role is null: '), jr_strOf(jm_getRole_0(l_userInterface))), jr_str(' Valid Roles: ')), jm_toString_0(l_roles)), this, jr_str('isRoleValid()'))
+                if (0 != jexc):
+                    break
+            return 0
+        var l_basicUserRoleArray int = jm_toArray_0(l_roles)
+        if (0 != jexc):
+            break
+        var l_size int = jr_alen(l_basicUserRoleArray)
+        if true:
+            var l_index int = 0
+            var jfirst_N76388 bool = true
+            while true:
+                if (not jfirst_N76388):
+                    l_index = ji((l_index + 1))
+                jfirst_N76388 = false
+                if (not jt(jb((l_index < l_size)))):
+                    break
+                var l_nextRole int = jr_aget(l_basicUserRoleArray, l_index)
+                if (0 != jexc):
+                    break
+                if jt(jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole)):
+                    jm_validateSession_1__hO(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this))
+                    if (0 != jexc):
+                        break
+                    jm_removeAttribute_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEUSERNAME())
+                    if (0 != jexc):
+                        break
+                    jm_removeAttribute_1__hS(AuthenticationRequestHelper__uget_request(this), WeblisketSessionData__sget_REMOVABLEPASSWORD())
+                    if (0 != jexc):
+                        break
+                    return 1
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))):
+            var l_stringBuffer int = StringMaker__new_0()
+            if (0 != jexc):
+                break
+            jm_append_1__hS(l_stringBuffer, jr_str('Role is not valid: '))
+            if (0 != jexc):
+                break
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRole_0(l_userInterface)))
+            if (0 != jexc):
+                break
+            jm_append_1__hS(l_stringBuffer, jr_str(' Valid Roles: '))
+            if (0 != jexc):
+                break
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_roles))
+            if (0 != jexc):
+                break
+            jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('isRoleValid()'))
+            if (0 != jexc):
+                break
+        return 0
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationRequestHelper__uget_commonStrings(this)), this, jr_str('isRoleValid()'), l_e)
+            if (0 != jexc):
+                return 0
+        return 0
+    if (0 != jexc):
+        return 0
+    return 0
+

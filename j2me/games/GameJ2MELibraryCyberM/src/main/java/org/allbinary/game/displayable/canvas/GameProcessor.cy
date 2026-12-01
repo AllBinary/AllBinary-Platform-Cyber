@@ -1,0 +1,33 @@
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass GameProcessor extends Processor
+-- jfield GameProcessor gameCanvas
+var .GameProcessor__sinit int = 0
+func GameProcessor__clinit() int:
+    if (0 != GameProcessor__sinit):
+        return 0
+    GameProcessor__sinit = 1
+    Processor__clinit()
+    return 0
+func GameProcessor__initFields(this int) int:
+    return 0
+func GameProcessor__init_1(this int, p_gameCanvas int) int:
+    var l_gameCanvas int = p_gameCanvas
+    Processor__init_0(this)
+    if (0 != jexc):
+        return 0
+    GameProcessor__initFields(this)
+    GameProcessor__uset_gameCanvas(this, l_gameCanvas)
+    return 0
+func GameProcessor__new_1(p_gameCanvas int) int:
+    GameProcessor__clinit()
+    var this int = jnew(jcid_GameProcessor, jsize_GameProcessor)
+    GameProcessor__init_1(this, p_gameCanvas)
+    if (0 != jexc):
+        return 0
+    return this
+func GameProcessor__m_process_0(this int) int:
+    jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this))
+    if (0 != jexc):
+        return 0
+    return 0
+

@@ -1,0 +1,105 @@
+-- jpackage org.allbinary.business.category.properties.root
+-- jclass RootCategoryPropertiesAbstract extends Object implements RootCategoryPropertiesInterface
+-- jfield RootCategoryPropertiesAbstract category fileName
+var .RootCategoryPropertiesAbstract__sinit int = 0
+func RootCategoryPropertiesAbstract__clinit() int:
+    if (0 != RootCategoryPropertiesAbstract__sinit):
+        return 0
+    RootCategoryPropertiesAbstract__sinit = 1
+    Object__clinit()
+    return 0
+func RootCategoryPropertiesAbstract__initFields(this int) int:
+    RootCategoryPropertiesAbstract__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    RootCategoryPropertiesAbstract__uset_fileName(this, jr_concat(jr_concat(RootCategoryPropertiesAbstract__uget_category(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    RootCategoryPropertiesAbstract__initFields(this)
+    return 0
+func RootCategoryPropertiesAbstract__new_0() int:
+    RootCategoryPropertiesAbstract__clinit()
+    var this int = jnew(jcid_RootCategoryPropertiesAbstract, jsize_RootCategoryPropertiesAbstract)
+    RootCategoryPropertiesAbstract__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func RootCategoryPropertiesAbstract__m_getKey_0(this int) int:
+    return jm_getValue_0(this)
+func RootCategoryPropertiesAbstract__m_getValue_0(this int) int:
+    return RootCategoryPropertiesAbstract__uget_category(this)
+func RootCategoryPropertiesAbstract__m_setValue_1__pS(this int, p_value int) int:
+    var l_value int = p_value
+    jthrow(Exception__new_1(jr_str('No Value Allowed')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(this int, p_value int) int:
+    var l_value int = p_value
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_setRootFilePath_1__pS(this int, p_value int) int:
+    var l_value int = p_value
+    jthrow(Exception__new_1(jr_str('No Value Allowed')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_getRootFilePath_0(this int) int:
+    jthrow(Exception__new_1(jr_str('No Value Allowed')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_isRealRoot_0(this int) int:
+    jthrow(Exception__new_1(jr_str('No A Real Root')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_isRoot_0(this int) int:
+    jthrow(Exception__new_1(jr_str('Root but not implemented')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(this int, p_categoryHierarchyInterface int) int:
+    var l_categoryHierarchyInterface int = p_categoryHierarchyInterface
+    jthrow(Exception__new_1(jr_str('Not Root')))
+    if (0 != jexc):
+        return 0
+    return 0
+func RootCategoryPropertiesAbstract__m_getPath_1__pO(this int, p_categoryHierarchyInterface int) int:
+    var l_categoryHierarchyInterface int = p_categoryHierarchyInterface
+    return AbPath__s_createAbPath_0()
+func RootCategoryPropertiesAbstract__m_getFileName_0(this int) int:
+    return RootCategoryPropertiesAbstract__uget_fileName(this)
+func RootCategoryPropertiesAbstract__m_isValid_0(this int) int:
+    return 1
+func RootCategoryPropertiesAbstract__m_toHashMap_0(this int) int:
+    var l_categoryHashMap int = jm_createHashMap_0(StdUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    jm_put_2__hSS(l_categoryHashMap, jgetf_NAME(CategoryData__s_getInstance_0()), RootCategoryPropertiesAbstract__uget_category(this))
+    if (0 != jexc):
+        return 0
+    return l_categoryHashMap
+func RootCategoryPropertiesAbstract__m_toVector_0(this int) int:
+    var l_categoryVector int = BasicArrayListD__new_0()
+    if (0 != jexc):
+        return 0
+    jm_add_1__hS(l_categoryVector, RootCategoryPropertiesAbstract__uget_category(this))
+    if (0 != jexc):
+        return 0
+    return l_categoryVector
+func RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(this int) int:
+    return 0
+func RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    return 0
+func RootCategoryPropertiesAbstract__m_validationInfo_0(this int) int:
+    return 0
+

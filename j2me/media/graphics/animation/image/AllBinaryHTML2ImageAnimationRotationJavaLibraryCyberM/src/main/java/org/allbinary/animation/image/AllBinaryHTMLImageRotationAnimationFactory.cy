@@ -1,0 +1,74 @@
+-- jpackage org.allbinary.animation.image
+-- jclass AllBinaryHTMLImageRotationAnimationFactory extends BaseImageAnimationFactory
+-- jfield AllBinaryHTMLImageRotationAnimationFactory angleIncrement
+var .AllBinaryHTMLImageRotationAnimationFactory__sinit int = 0
+func AllBinaryHTMLImageRotationAnimationFactory__clinit() int:
+    if (0 != AllBinaryHTMLImageRotationAnimationFactory__sinit):
+        return 0
+    AllBinaryHTMLImageRotationAnimationFactory__sinit = 1
+    BaseImageAnimationFactory__clinit()
+    return 0
+func AllBinaryHTMLImageRotationAnimationFactory__initFields(this int) int:
+    return 0
+func AllBinaryHTMLImageRotationAnimationFactory__s_createFactoryADXY_7__pOIIIIIO(p_image int, p_width int, p_height int, p_dx int, p_dy int, p_angleIncrement int, p_animationBehaviorFactory int) int:
+    AllBinaryHTMLImageRotationAnimationFactory__clinit()
+    var l_image int = p_image
+    var l_width int = p_width
+    var l_height int = p_height
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    var l_angleIncrement int = p_angleIncrement
+    var l_animationBehaviorFactory int = p_animationBehaviorFactory
+    var l_htmlImageRotationAnimationFactory int = AllBinaryHTMLImageRotationAnimationFactory__new_5(l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory)
+    if (0 != jexc):
+        return 0
+    jm_init_2__hII(l_htmlImageRotationAnimationFactory, l_dx, l_dy)
+    if (0 != jexc):
+        return 0
+    return l_htmlImageRotationAnimationFactory
+func AllBinaryHTMLImageRotationAnimationFactory__init_5(this int, p_image int, p_width int, p_height int, p_angleIncrement int, p_animationBehaviorFactory int) int:
+    var l_image int = p_image
+    var l_width int = p_width
+    var l_height int = p_height
+    var l_angleIncrement int = p_angleIncrement
+    var l_animationBehaviorFactory int = p_animationBehaviorFactory
+    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
+    if (0 != jexc):
+        return 0
+    AllBinaryHTMLImageRotationAnimationFactory__initFields(this)
+    AllBinaryHTMLImageRotationAnimationFactory__uset_angleIncrement(this, l_angleIncrement)
+    return 0
+func AllBinaryHTMLImageRotationAnimationFactory__new_5(p_image int, p_width int, p_height int, p_angleIncrement int, p_animationBehaviorFactory int) int:
+    AllBinaryHTMLImageRotationAnimationFactory__clinit()
+    var this int = jnew(jcid_AllBinaryHTMLImageRotationAnimationFactory, jsize_AllBinaryHTMLImageRotationAnimationFactory)
+    AllBinaryHTMLImageRotationAnimationFactory__init_5(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory)
+    if (0 != jexc):
+        return 0
+    return this
+func AllBinaryHTMLImageRotationAnimationFactory__m_init_2__pII(this int, p_dx int, p_dy int) int:
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    jsetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx)
+    jsetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy)
+    jsetf_originalDx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx)
+    jsetf_originalDy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy)
+    return 0
+func AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI(this int, p_instanceId int) int:
+    var l_instanceId int = p_instanceId
+    var l_scaledImage int = jm_createImage_5__hUIIII(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this)))
+    if (0 != jexc):
+        return 0
+    var l_copyOfScaledImage int = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage)
+    if (0 != jexc):
+        return 0
+    if jt(jb((jt(jb((0 != jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this))))) or jt(jb((0 != jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)))))))):
+        jm_processAdjust_1__hO(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this)
+        if (0 != jexc):
+            return 0
+        return AllBinaryAdjustedHTMLImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(jm_getAngleIncrement_0(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this)))
+    else:
+        return AllBinaryHTMLImageRotationAnimation__new_5(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this)))
+    return 0
+func AllBinaryHTMLImageRotationAnimationFactory__m_getAngleIncrement_0(this int) int:
+    return AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement(this)
+

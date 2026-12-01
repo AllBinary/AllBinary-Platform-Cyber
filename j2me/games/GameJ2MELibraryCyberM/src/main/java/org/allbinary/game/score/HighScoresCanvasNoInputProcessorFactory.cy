@@ -1,0 +1,27 @@
+-- jpackage org.allbinary.game.score
+-- jclass HighScoresCanvasNoInputProcessorFactory extends Object implements HighScoresCanvasInputProcessorFactoryInterface
+var .HighScoresCanvasNoInputProcessorFactory__sinit int = 0
+func HighScoresCanvasNoInputProcessorFactory__clinit() int:
+    if (0 != HighScoresCanvasNoInputProcessorFactory__sinit):
+        return 0
+    HighScoresCanvasNoInputProcessorFactory__sinit = 1
+    Object__clinit()
+    return 0
+func HighScoresCanvasNoInputProcessorFactory__initFields(this int) int:
+    return 0
+func HighScoresCanvasNoInputProcessorFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return HighScoresCanvasNoInputProcessorFactory__initFields(this)
+func HighScoresCanvasNoInputProcessorFactory__new_0() int:
+    HighScoresCanvasNoInputProcessorFactory__clinit()
+    var this int = jnew(jcid_HighScoresCanvasNoInputProcessorFactory, jsize_HighScoresCanvasNoInputProcessorFactory)
+    HighScoresCanvasNoInputProcessorFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO(this int, p_highScoresCanvas int) int:
+    var l_highScoresCanvas int = p_highScoresCanvas
+    return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)
+

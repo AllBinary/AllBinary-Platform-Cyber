@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMCyber</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMCyber</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryCyberM</module>
+        <module>../TempBaseJavaLibraryCyberM</module>
+        
+        <module>../../allbinary_src/LogCyberM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcCyberM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryCyberM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryCyberM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryCyberM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryCyberM</module>
+
+        <module>../ExceptionHTMLJavaLibraryCyberM</module>
+        <module>../J2MEExceptionLibraryCyberM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryCyberM</module>
+        <module>../J2MEUtilJavaLibraryCyberM</module>
+        <module>../J2MEColorJavaLibraryCyberM</module>
+        <module>../EventJ2MELibraryCyberM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryCyberM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryCyberM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryCyberM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryCyberM</module>-->
+        <module>../logging/LoggingNoneCyberM</module>
+        <module>../logging/LoggingJ2MEAllCyberM</module>
+        <module>../logging/LoggingJ2MEExceptionCyberM</module>
+        <!--<module>../logging/LoggingAndroidAllCyberM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionCyberM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryCyberM</module>
+        
+        <module>../lib/BaseMathLibraryCyberM</module>
+        <module>../lib/BasicMathLibraryCyberM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryCyberM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryCyberM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryCyberM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryCyberM</module>
+        <module>../time/TimeJavaLibraryCyberM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryCyberM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryCyberM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryCyberM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryCyberM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryCyberM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOCyberM</module>
+
+        <module>../lib/TrigBaseLibraryCyberM</module>
+
+    </modules>
+
+</project>
+

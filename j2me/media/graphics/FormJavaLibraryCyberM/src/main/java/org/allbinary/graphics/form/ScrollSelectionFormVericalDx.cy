@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.graphics.form
+-- jclass ScrollSelectionFormVericalDx extends ItemIndexDx
+-- jfield ScrollSelectionFormVericalDx scrollSelectionForm
+var .ScrollSelectionFormVericalDx__sinit int = 0
+func ScrollSelectionFormVericalDx__clinit() int:
+    if (0 != ScrollSelectionFormVericalDx__sinit):
+        return 0
+    ScrollSelectionFormVericalDx__sinit = 1
+    ItemIndexDx__clinit()
+    return 0
+func ScrollSelectionFormVericalDx__initFields(this int) int:
+    return 0
+func ScrollSelectionFormVericalDx__init_1(this int, p_scrollSelectionForm int) int:
+    var l_scrollSelectionForm int = p_scrollSelectionForm
+    ItemIndexDx__init_0(this)
+    if (0 != jexc):
+        return 0
+    ScrollSelectionFormVericalDx__initFields(this)
+    ScrollSelectionFormVericalDx__uset_scrollSelectionForm(this, l_scrollSelectionForm)
+    return 0
+func ScrollSelectionFormVericalDx__new_1(p_scrollSelectionForm int) int:
+    ScrollSelectionFormVericalDx__clinit()
+    var this int = jnew(jcid_ScrollSelectionFormVericalDx, jsize_ScrollSelectionFormVericalDx)
+    ScrollSelectionFormVericalDx__init_1(this, p_scrollSelectionForm)
+    if (0 != jexc):
+        return 0
+    return this
+func ScrollSelectionFormVericalDx__m_getDx_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+    var l_index int = p_index
+    var l_item int = p_item
+    var l_dx int = p_dx
+    var l_dy int = p_dy
+    return jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
+

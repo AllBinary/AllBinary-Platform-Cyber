@@ -1,0 +1,146 @@
+-- jpackage org.allbinary.logic.io
+-- jclass BufferedWriterUtil extends Object
+-- jfield BufferedWriterUtil logUtil commonStrings commonLabels REMOVING_OLD
+var .BufferedWriterUtil__sinit int = 0
+var .BufferedWriterUtil__sv_instance int = 0
+func BufferedWriterUtil__sget_instance() int:
+    BufferedWriterUtil__clinit()
+    return BufferedWriterUtil__sv_instance
+func BufferedWriterUtil__sset_instance(v int) int:
+    BufferedWriterUtil__clinit()
+    BufferedWriterUtil__sv_instance = v
+    return v
+func BufferedWriterUtil__clinit() int:
+    if (0 != BufferedWriterUtil__sinit):
+        return 0
+    BufferedWriterUtil__sinit = 1
+    Object__clinit()
+    BufferedWriterUtil__sv_instance = BufferedWriterUtil__new_0()
+    return 0
+func BufferedWriterUtil__initFields(this int) int:
+    BufferedWriterUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    BufferedWriterUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    BufferedWriterUtil__uset_commonLabels(this, CommonLabels__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    BufferedWriterUtil__uset_REMOVING_OLD(this, jr_str('Remove old for overwriting: '))
+    if (0 != jexc):
+        return 0
+    return 0
+func BufferedWriterUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return BufferedWriterUtil__initFields(this)
+func BufferedWriterUtil__new_0() int:
+    BufferedWriterUtil__clinit()
+    var this int = jnew(jcid_BufferedWriterUtil, jsize_BufferedWriterUtil)
+    BufferedWriterUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func BufferedWriterUtil__s_getInstance_0() int:
+    BufferedWriterUtil__clinit()
+    return BufferedWriterUtil__sget_instance()
+func BufferedWriterUtil__m_overwrite_2__pSS(this int, p_path int, p_data int) int:
+    var l_path int = p_path
+    var l_data int = p_data
+    var l_abFile int = AbFile__s_createAbFile_1__hS(l_path)
+    if (0 != jexc):
+        return 0
+    if jt(jm_exists_0(l_abFile)):
+        jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+        jm_delete_0(l_abFile)
+        if (0 != jexc):
+            return 0
+    else:
+        var l_name int = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), l_path)
+        if (0 != jexc):
+            return 0
+        var l_abFileDirectory int = AbFile__s_createAbFile_1__hS(l_name)
+        if (0 != jexc):
+            return 0
+        if jt(jm_exists_0(l_abFileDirectory)):
+            pass
+        else:
+            var l_stringBuilder int = StringMaker__new_0()
+            if (0 != jexc):
+                return 0
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+            if (0 != jexc):
+                return 0
+            var l_result int = jm_mkdirs_0(l_abFileDirectory)
+            if (0 != jexc):
+                return 0
+            jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder))
+            if (0 != jexc):
+                return 0
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+            if (0 != jexc):
+                return 0
+    jm_write_2__hOS(this, l_abFile, l_data)
+    if (0 != jexc):
+        return 0
+    return 0
+func BufferedWriterUtil__m_overwrite_2__pOS(this int, p_abFile int, p_data int) int:
+    var l_abFile int = p_abFile
+    var l_data int = p_data
+    if jt(jm_exists_0(l_abFile)):
+        jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+        jm_delete_0(l_abFile)
+        if (0 != jexc):
+            return 0
+    else:
+        var l_name int = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile))
+        if (0 != jexc):
+            return 0
+        var l_abFileDirectory int = AbFile__s_createAbFile_1__hS(l_name)
+        if (0 != jexc):
+            return 0
+        if jt(jm_exists_0(l_abFileDirectory)):
+            pass
+        else:
+            var l_stringBuilder int = StringMaker__new_0()
+            if (0 != jexc):
+                return 0
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+            if (0 != jexc):
+                return 0
+            var l_result int = jm_mkdirs_0(l_abFileDirectory)
+            if (0 != jexc):
+                return 0
+            jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder))
+            if (0 != jexc):
+                return 0
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
+            if (0 != jexc):
+                return 0
+    jm_write_2__hOS(this, l_abFile, l_data)
+    if (0 != jexc):
+        return 0
+    return 0
+func BufferedWriterUtil__m_write_2__pOS(this int, p_abFile int, p_data int) int:
+    var l_abFile int = p_abFile
+    var l_data int = p_data
+    var l_fileOut int = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)))
+    if (0 != jexc):
+        return 0
+    jm_write_3__hSII(l_fileOut, l_data, 0, jm_length_0(l_data))
+    if (0 != jexc):
+        return 0
+    jm_newLine_0(l_fileOut)
+    if (0 != jexc):
+        return 0
+    jm_flush_0(l_fileOut)
+    if (0 != jexc):
+        return 0
+    return 0
+

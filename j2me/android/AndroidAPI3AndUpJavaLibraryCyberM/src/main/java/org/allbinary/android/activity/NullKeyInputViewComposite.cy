@@ -1,0 +1,49 @@
+-- jpackage org.allbinary.android.activity
+-- jclass NullKeyInputViewComposite extends Object implements KeyInputViewCompositeInterface
+var .NullKeyInputViewComposite__sinit int = 0
+var .NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE int = 0
+func NullKeyInputViewComposite__sget_NULL_KEY_INPUT_VIEW_COMPOSITE() int:
+    NullKeyInputViewComposite__clinit()
+    return NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE
+func NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE(v int) int:
+    NullKeyInputViewComposite__clinit()
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = v
+    return v
+func NullKeyInputViewComposite__clinit() int:
+    if (0 != NullKeyInputViewComposite__sinit):
+        return 0
+    NullKeyInputViewComposite__sinit = 1
+    Object__clinit()
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = NullKeyInputViewComposite__new_0()
+    return 0
+func NullKeyInputViewComposite__initFields(this int) int:
+    return 0
+func NullKeyInputViewComposite__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return NullKeyInputViewComposite__initFields(this)
+func NullKeyInputViewComposite__new_0() int:
+    NullKeyInputViewComposite__clinit()
+    var this int = jnew(jcid_NullKeyInputViewComposite, jsize_NullKeyInputViewComposite)
+    NullKeyInputViewComposite__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func NullKeyInputViewComposite__m_setKeyInputView_1__pO(this int, p_keyInputView int) int:
+    var l_keyInputView int = p_keyInputView
+    return 0
+func NullKeyInputViewComposite__m_getRootView_0(this int) int:
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func NullKeyInputViewComposite__m_getView_0(this int) int:
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func NullKeyInputViewComposite__m_runOnUiThread_1__pO(this int, p_action int) int:
+    var l_action int = p_action
+    return 0
+

@@ -1,0 +1,36 @@
+-- jpackage org.allbinary.graphics.form.item
+-- jclass CommandTextItem extends ABTextItem
+-- jfield CommandTextItem command
+var .CommandTextItem__sinit int = 0
+func CommandTextItem__clinit() int:
+    if (0 != CommandTextItem__sinit):
+        return 0
+    CommandTextItem__sinit = 1
+    ABTextItem__clinit()
+    return 0
+func CommandTextItem__initFields(this int) int:
+    return 0
+func CommandTextItem__init_5(this int, p_command int, p_layout int, p_altText int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
+    var l_command int = p_command
+    var l_layout int = p_layout
+    var l_altText int = p_altText
+    var l_backgroundBasicColor int = p_backgroundBasicColor
+    var l_foregroundBasicColor int = p_foregroundBasicColor
+    ABTextItem__init_5(this, jm_getLabel_0(l_command), l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
+    if (0 != jexc):
+        return 0
+    CommandTextItem__initFields(this)
+    CommandTextItem__uset_command(this, l_command)
+    return 0
+func CommandTextItem__new_5(p_command int, p_layout int, p_altText int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
+    CommandTextItem__clinit()
+    var this int = jnew(jcid_CommandTextItem, jsize_CommandTextItem)
+    CommandTextItem__init_5(this, p_command, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor)
+    if (0 != jexc):
+        return 0
+    return this
+func CommandTextItem__m_isFocusable_0(this int) int:
+    return 1
+func CommandTextItem__m_getCommand_0(this int) int:
+    return CommandTextItem__uget_command(this)
+

@@ -1,0 +1,50 @@
+-- jpackage org.allbinary.logic.visual.transform.info.objectConfig
+-- jclass TransformInfoObjectConfigData extends Object
+-- jfield TransformInfoObjectConfigData NAME VARKEY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var .TransformInfoObjectConfigData__sinit int = 0
+var .TransformInfoObjectConfigData__sv_instance int = 0
+func TransformInfoObjectConfigData__sget_instance() int:
+    TransformInfoObjectConfigData__clinit()
+    return TransformInfoObjectConfigData__sv_instance
+func TransformInfoObjectConfigData__sset_instance(v int) int:
+    TransformInfoObjectConfigData__clinit()
+    TransformInfoObjectConfigData__sv_instance = v
+    return v
+func TransformInfoObjectConfigData__clinit() int:
+    if (0 != TransformInfoObjectConfigData__sinit):
+        return 0
+    TransformInfoObjectConfigData__sinit = 1
+    Object__clinit()
+    TransformInfoObjectConfigData__sv_instance = TransformInfoObjectConfigData__new_0()
+    return 0
+func TransformInfoObjectConfigData__initFields(this int) int:
+    TransformInfoObjectConfigData__uset_NAME(this, jr_str('OBJECTCONFIG_NAME'))
+    if (0 != jexc):
+        return 0
+    TransformInfoObjectConfigData__uset_VARKEY(this, jr_str('$'))
+    if (0 != jexc):
+        return 0
+    TransformInfoObjectConfigData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    TransformInfoObjectConfigData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    return 0
+func TransformInfoObjectConfigData__s_getInstance_0() int:
+    TransformInfoObjectConfigData__clinit()
+    return TransformInfoObjectConfigData__sget_instance()
+func TransformInfoObjectConfigData__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    TransformInfoObjectConfigData__initFields(this)
+    return 0
+func TransformInfoObjectConfigData__new_0() int:
+    TransformInfoObjectConfigData__clinit()
+    var this int = jnew(jcid_TransformInfoObjectConfigData, jsize_TransformInfoObjectConfigData)
+    TransformInfoObjectConfigData__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

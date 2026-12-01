@@ -1,0 +1,64 @@
+-- jpackage org.allbinary.graphics.j2me.workarea.tools.event
+-- jclass MyGraphicItemEventSource extends Object
+-- jfield MyGraphicItemEventSource command treeNode angle
+var .MyGraphicItemEventSource__sinit int = 0
+func MyGraphicItemEventSource__clinit() int:
+    if (0 != MyGraphicItemEventSource__sinit):
+        return 0
+    MyGraphicItemEventSource__sinit = 1
+    Object__clinit()
+    return 0
+func MyGraphicItemEventSource__initFields(this int) int:
+    MyGraphicItemEventSource__uset_angle(this, jd((0.0)))
+    if (0 != jexc):
+        return 0
+    return 0
+func MyGraphicItemEventSource__init_2(this int, p_command int, p_treeNode int) int:
+    var l_command int = p_command
+    var l_treeNode int = p_treeNode
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    MyGraphicItemEventSource__initFields(this)
+    MyGraphicItemEventSource__uset_command(this, l_command)
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode)
+    return 0
+func MyGraphicItemEventSource__new_2(p_command int, p_treeNode int) int:
+    MyGraphicItemEventSource__clinit()
+    var this int = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource)
+    MyGraphicItemEventSource__init_2(this, p_command, p_treeNode)
+    if (0 != jexc):
+        return 0
+    return this
+func MyGraphicItemEventSource__init_3(this int, p_command int, p_angle int, p_treeNode int) int:
+    var l_command int = p_command
+    var l_angle int = p_angle
+    var l_treeNode int = p_treeNode
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    MyGraphicItemEventSource__initFields(this)
+    MyGraphicItemEventSource__uset_command(this, l_command)
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode)
+    jm_setAngle_1__hD(this, l_angle)
+    if (0 != jexc):
+        return 0
+    return 0
+func MyGraphicItemEventSource__new_3(p_command int, p_angle int, p_treeNode int) int:
+    MyGraphicItemEventSource__clinit()
+    var this int = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource)
+    MyGraphicItemEventSource__init_3(this, p_command, p_angle, p_treeNode)
+    if (0 != jexc):
+        return 0
+    return this
+func MyGraphicItemEventSource__m_getCommand_0(this int) int:
+    return MyGraphicItemEventSource__uget_command(this)
+func MyGraphicItemEventSource__m_getTreeNode_0(this int) int:
+    return MyGraphicItemEventSource__uget_treeNode(this)
+func MyGraphicItemEventSource__m_getAngle_0(this int) int:
+    return MyGraphicItemEventSource__uget_angle(this)
+func MyGraphicItemEventSource__m_setAngle_1__pD(this int, p_angle int) int:
+    var l_angle int = p_angle
+    MyGraphicItemEventSource__uset_angle(this, l_angle)
+    return 0
+

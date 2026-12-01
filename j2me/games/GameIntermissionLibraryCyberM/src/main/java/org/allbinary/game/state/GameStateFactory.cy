@@ -1,0 +1,60 @@
+-- jpackage org.allbinary.game.state
+-- jclass GameStateFactory extends Object
+-- jfield GameStateFactory index NO_GAME_STATE PLAYING_GAME_STATE SHOW_END_RESULT_GAME_STATE SHOW_HIGH_SCORE_GAME_STATE
+var .GameStateFactory__sinit int = 0
+var .GameStateFactory__sv_instance int = 0
+func GameStateFactory__sget_instance() int:
+    GameStateFactory__clinit()
+    return GameStateFactory__sv_instance
+func GameStateFactory__sset_instance(v int) int:
+    GameStateFactory__clinit()
+    GameStateFactory__sv_instance = v
+    return v
+func GameStateFactory__clinit() int:
+    if (0 != GameStateFactory__sinit):
+        return 0
+    GameStateFactory__sinit = 1
+    Object__clinit()
+    GameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+func GameStateFactory__initFields(this int) int:
+    GameStateFactory__uset_index(this, 0)
+    if (0 != jexc):
+        return 0
+    GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str('NO_GAME_STATE')))
+    if (0 != jexc):
+        return 0
+    GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str('PLAYING_GAME_STATE')))
+    if (0 != jexc):
+        return 0
+    GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str('SHOW_END_RESULT_GAME_STATE')))
+    if (0 != jexc):
+        return 0
+    GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str('SHOW_HIGH_SCORE_GAME_STATE')))
+    if (0 != jexc):
+        return 0
+    return 0
+func GameStateFactory__s_getInstance_0() int:
+    GameStateFactory__clinit()
+    if jt(jb(jr_ieq(GameStateFactory__sget_instance(), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))):
+        GameStateFactory__sset_instance(GameStateFactory__new_0())
+        if (0 != jexc):
+            return 0
+    return GameStateFactory__sget_instance()
+func GameStateFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    GameStateFactory__initFields(this)
+    return 0
+func GameStateFactory__new_0() int:
+    GameStateFactory__clinit()
+    var this int = jnew(jcid_GameStateFactory, jsize_GameStateFactory)
+    GameStateFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func GameStateFactory__m_createGameState_1__pS(this int, p_name int) int:
+    var l_name int = p_name
+    return GameState__new_2(l_name, ji((GameStateFactory__uset_index(this, ji((GameStateFactory__uget_index(this) + 1))) - 1)))
+

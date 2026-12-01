@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.media.graphics.geography.map
+-- jclass SimpleGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
+var .SimpleGeographicMapCellPositionFactory__sinit int = 0
+var .SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION int = 0
+func SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() int:
+    SimpleGeographicMapCellPositionFactory__clinit()
+    return SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION
+func SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION(v int) int:
+    SimpleGeographicMapCellPositionFactory__clinit()
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = v
+    return v
+func SimpleGeographicMapCellPositionFactory__clinit() int:
+    if (0 != SimpleGeographicMapCellPositionFactory__sinit):
+        return 0
+    SimpleGeographicMapCellPositionFactory__sinit = 1
+    Object__clinit()
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)))
+    return 0
+func SimpleGeographicMapCellPositionFactory__initFields(this int) int:
+    return 0
+func SimpleGeographicMapCellPositionFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return SimpleGeographicMapCellPositionFactory__initFields(this)
+func SimpleGeographicMapCellPositionFactory__new_0() int:
+    SimpleGeographicMapCellPositionFactory__clinit()
+    var this int = jnew(jcid_SimpleGeographicMapCellPositionFactory, jsize_SimpleGeographicMapCellPositionFactory)
+    SimpleGeographicMapCellPositionFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this int, p_geographicMapInterface int, p_i_column int, p_i_row int, p_columns int, p_rows int, p_width int, p_height int) int:
+    var l_geographicMapInterface int = p_geographicMapInterface
+    var l_i_column int = p_i_column
+    var l_i_row int = p_i_row
+    var l_columns int = p_columns
+    var l_rows int = p_rows
+    var l_width int = p_width
+    var l_height int = p_height
+    return GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height)
+

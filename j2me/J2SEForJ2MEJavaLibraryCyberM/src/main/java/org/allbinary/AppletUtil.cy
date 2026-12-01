@@ -1,0 +1,42 @@
+-- jpackage org.allbinary
+-- jclass AppletUtil extends Object
+var .AppletUtil__sinit int = 0
+var .AppletUtil__sv_applet int = 0
+func AppletUtil__sget_applet() int:
+    AppletUtil__clinit()
+    return AppletUtil__sv_applet
+func AppletUtil__sset_applet(v int) int:
+    AppletUtil__clinit()
+    AppletUtil__sv_applet = v
+    return v
+func AppletUtil__clinit() int:
+    if (0 != AppletUtil__sinit):
+        return 0
+    AppletUtil__sinit = 1
+    Object__clinit()
+    AppletUtil__sv_applet = 0
+    return 0
+func AppletUtil__initFields(this int) int:
+    return 0
+func AppletUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    AppletUtil__initFields(this)
+    return 0
+func AppletUtil__new_0() int:
+    AppletUtil__clinit()
+    var this int = jnew(jcid_AppletUtil, jsize_AppletUtil)
+    AppletUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AppletUtil__s_setApplet_0() int:
+    AppletUtil__clinit()
+    AppletUtil__sset_applet(1)
+    return 0
+func AppletUtil__s_isAppletLoader_1__pO(p_anyType int) int:
+    AppletUtil__clinit()
+    var l_anyType int = p_anyType
+    return AppletUtil__sget_applet()
+

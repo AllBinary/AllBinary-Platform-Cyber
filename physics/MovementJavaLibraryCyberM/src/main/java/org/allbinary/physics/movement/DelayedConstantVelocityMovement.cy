@@ -1,0 +1,43 @@
+-- jpackage org.allbinary.physics.movement
+-- jclass DelayedConstantVelocityMovement extends BasicConstantVelocityMovement
+-- jfield DelayedConstantVelocityMovement timeDelayHelper
+var .DelayedConstantVelocityMovement__sinit int = 0
+func DelayedConstantVelocityMovement__clinit() int:
+    if (0 != DelayedConstantVelocityMovement__sinit):
+        return 0
+    DelayedConstantVelocityMovement__sinit = 1
+    BasicConstantVelocityMovement__clinit()
+    return 0
+func DelayedConstantVelocityMovement__initFields(this int) int:
+    DelayedConstantVelocityMovement__uset_timeDelayHelper(this, TimeDelayHelper__new_1(60))
+    if (0 != jexc):
+        return 0
+    return 0
+func DelayedConstantVelocityMovement__init_2(this int, p_basicDecimal int, p_velocityProperties int) int:
+    var l_basicDecimal int = p_basicDecimal
+    var l_velocityProperties int = p_velocityProperties
+    BasicConstantVelocityMovement__init_2(this, l_basicDecimal, l_velocityProperties)
+    if (0 != jexc):
+        return 0
+    DelayedConstantVelocityMovement__initFields(this)
+    return 0
+func DelayedConstantVelocityMovement__new_2(p_basicDecimal int, p_velocityProperties int) int:
+    DelayedConstantVelocityMovement__clinit()
+    var this int = jnew(jcid_DelayedConstantVelocityMovement, jsize_DelayedConstantVelocityMovement)
+    DelayedConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties)
+    if (0 != jexc):
+        return 0
+    return this
+func DelayedConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
+    var l_speedBasicDecimal int = p_speedBasicDecimal
+    var l_angle int = p_angle
+    var l_otherAngle int = p_otherAngle
+    return 0
+func DelayedConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+    var l_layer int = p_layer
+    if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))):
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        if (0 != jexc):
+            return 0
+    return 0
+

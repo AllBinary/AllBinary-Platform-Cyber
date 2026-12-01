@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.game.layer.pickup
+-- jinterface PickedUpLayerInterfaceFactoryInterface
+-- jabstract PickedUpLayerInterfaceFactoryInterface getPickedUpLayerType_0
+-- jabstract PickedUpLayerInterfaceFactoryInterface getIconLayer_0
+-- jabstract PickedUpLayerInterfaceFactoryInterface getAnimationInterface_0
+var .PickedUpLayerInterfaceFactoryInterface__sinit int = 0
+func PickedUpLayerInterfaceFactoryInterface__clinit() int:
+    if (0 != PickedUpLayerInterfaceFactoryInterface__sinit):
+        return 0
+    PickedUpLayerInterfaceFactoryInterface__sinit = 1
+    return 0
+

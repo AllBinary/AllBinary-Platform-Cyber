@@ -1,0 +1,66 @@
+-- jpackage org.allbinary.game.displayable
+-- jclass RepaintBehavior extends Object
+-- jfield RepaintBehavior logUtil NAME
+var .RepaintBehavior__sinit int = 0
+var .RepaintBehavior__sv_instance int = 0
+func RepaintBehavior__sget_instance() int:
+    RepaintBehavior__clinit()
+    return RepaintBehavior__sv_instance
+func RepaintBehavior__sset_instance(v int) int:
+    RepaintBehavior__clinit()
+    RepaintBehavior__sv_instance = v
+    return v
+func RepaintBehavior__clinit() int:
+    if (0 != RepaintBehavior__sinit):
+        return 0
+    RepaintBehavior__sinit = 1
+    Object__clinit()
+    RepaintBehavior__sv_instance = RepaintBehavior__new_0()
+    return 0
+func RepaintBehavior__initFields(this int) int:
+    RepaintBehavior__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    RepaintBehavior__uset_NAME(this, jr_str('RepaintBehavior'))
+    if (0 != jexc):
+        return 0
+    return 0
+func RepaintBehavior__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return RepaintBehavior__initFields(this)
+func RepaintBehavior__new_0() int:
+    RepaintBehavior__clinit()
+    var this int = jnew(jcid_RepaintBehavior, jsize_RepaintBehavior)
+    RepaintBehavior__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func RepaintBehavior__s_getInstance_0() int:
+    RepaintBehavior__clinit()
+    return RepaintBehavior__sget_instance()
+func RepaintBehavior__m_repaint_1__pO(this int, p_canvas int) int:
+    var l_canvas int = p_canvas
+    return 0
+func RepaintBehavior__m_onChangeRepaint_1__pO(this int, p_canvas int) int:
+    var l_canvas int = p_canvas
+    var l_features int = Features__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_openGLFeatureFactory int = OpenGLFeatureFactory__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    if jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))):
+        jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+        if (0 != jexc):
+            return 0
+    else:
+        var l_thread int = Thread__new_2(RepaintRunnable__new_1(l_canvas), RepaintBehavior__uget_NAME(this))
+        if (0 != jexc):
+            return 0
+        jm_start_0(l_thread)
+        if (0 != jexc):
+            return 0
+    return 0
+

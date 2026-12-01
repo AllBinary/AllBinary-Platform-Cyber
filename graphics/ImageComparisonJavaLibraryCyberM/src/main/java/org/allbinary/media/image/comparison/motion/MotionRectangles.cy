@@ -1,0 +1,52 @@
+-- jpackage org.allbinary.media.image.comparison.motion
+-- jclass MotionRectangles extends Object
+-- jfield MotionRectangles name rectangleVector imageComparisonResult MAX_PIXEL_DISTANCE_THRESHOLD
+var .MotionRectangles__sinit int = 0
+func MotionRectangles__clinit() int:
+    if (0 != MotionRectangles__sinit):
+        return 0
+    MotionRectangles__sinit = 1
+    Object__clinit()
+    return 0
+func MotionRectangles__initFields(this int) int:
+    MotionRectangles__uset_MAX_PIXEL_DISTANCE_THRESHOLD(this, 2)
+    if (0 != jexc):
+        return 0
+    return 0
+func MotionRectangles__init_2(this int, p_name int, p_imageComparisonResult int) int:
+    var l_name int = p_name
+    var l_imageComparisonResult int = p_imageComparisonResult
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    MotionRectangles__initFields(this)
+    MotionRectangles__uset_name(this, l_name)
+    jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult)
+    if (0 != jexc):
+        return 0
+    jm_setVector_1__hO(this, BasicArrayListD__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func MotionRectangles__new_2(p_name int, p_imageComparisonResult int) int:
+    MotionRectangles__clinit()
+    var this int = jnew(jcid_MotionRectangles, jsize_MotionRectangles)
+    MotionRectangles__init_2(this, p_name, p_imageComparisonResult)
+    if (0 != jexc):
+        return 0
+    return this
+func MotionRectangles__m_getVector_0(this int) int:
+    return MotionRectangles__uget_rectangleVector(this)
+func MotionRectangles__m_setVector_1__pO(this int, p_rectangleVector int) int:
+    var l_rectangleVector int = p_rectangleVector
+    MotionRectangles__uset_rectangleVector(this, l_rectangleVector)
+    return 0
+func MotionRectangles__m_getName_0(this int) int:
+    return MotionRectangles__uget_name(this)
+func MotionRectangles__m_getImageComparisonResult_0(this int) int:
+    return MotionRectangles__uget_imageComparisonResult(this)
+func MotionRectangles__m_setImageComparisonResult_1__pO(this int, p_imageComparisonResult int) int:
+    var l_imageComparisonResult int = p_imageComparisonResult
+    MotionRectangles__uset_imageComparisonResult(this, l_imageComparisonResult)
+    return 0
+

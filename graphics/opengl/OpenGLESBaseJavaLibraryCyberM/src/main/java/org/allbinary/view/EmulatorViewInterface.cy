@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.view
+-- jinterface EmulatorViewInterface
+-- jabstract EmulatorViewInterface setMidlet_1
+-- jabstract EmulatorViewInterface onEmulatorInitComplete_1
+-- jabstract EmulatorViewInterface onSetDisplayable_1
+var .EmulatorViewInterface__sinit int = 0
+func EmulatorViewInterface__clinit() int:
+    if (0 != EmulatorViewInterface__sinit):
+        return 0
+    EmulatorViewInterface__sinit = 1
+    return 0
+

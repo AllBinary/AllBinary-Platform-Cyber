@@ -1,0 +1,46 @@
+-- jpackage org.allbinary.business.user.commerce.money.payment.types
+-- jclass TenderTypeFactory extends Object
+-- jfield TenderTypeFactory CREDITCARD CHECK ACH
+var .TenderTypeFactory__sinit int = 0
+var .TenderTypeFactory__sv_instance int = 0
+func TenderTypeFactory__sget_instance() int:
+    TenderTypeFactory__clinit()
+    return TenderTypeFactory__sv_instance
+func TenderTypeFactory__sset_instance(v int) int:
+    TenderTypeFactory__clinit()
+    TenderTypeFactory__sv_instance = v
+    return v
+func TenderTypeFactory__clinit() int:
+    if (0 != TenderTypeFactory__sinit):
+        return 0
+    TenderTypeFactory__sinit = 1
+    Object__clinit()
+    TenderTypeFactory__sv_instance = TenderTypeFactory__new_0()
+    return 0
+func TenderTypeFactory__initFields(this int) int:
+    TenderTypeFactory__uset_CREDITCARD(this, TenderType__new_1(jr_str('Credit Card')))
+    if (0 != jexc):
+        return 0
+    TenderTypeFactory__uset_CHECK(this, TenderType__new_1(jr_str('Check')))
+    if (0 != jexc):
+        return 0
+    TenderTypeFactory__uset_ACH(this, TenderType__new_1(jr_str('Ach')))
+    if (0 != jexc):
+        return 0
+    return 0
+func TenderTypeFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return TenderTypeFactory__initFields(this)
+func TenderTypeFactory__new_0() int:
+    TenderTypeFactory__clinit()
+    var this int = jnew(jcid_TenderTypeFactory, jsize_TenderTypeFactory)
+    TenderTypeFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func TenderTypeFactory__s_getInstance_0() int:
+    TenderTypeFactory__clinit()
+    return TenderTypeFactory__sget_instance()
+

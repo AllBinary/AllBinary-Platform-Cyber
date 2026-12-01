@@ -1,0 +1,104 @@
+-- jpackage org.allbinary.android.input.api3
+-- jclass VirtualKeyboardAPI3 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
+-- jfield VirtualKeyboardAPI3 virtualKeyboard activity showVirtualKeyboardRunnable hideVirtualKeyboardRunnable
+var .VirtualKeyboardAPI3__sinit int = 0
+var .VirtualKeyboardAPI3__sv_MAX_API int = 0
+func VirtualKeyboardAPI3__sget_MAX_API() int:
+    VirtualKeyboardAPI3__clinit()
+    return VirtualKeyboardAPI3__sv_MAX_API
+func VirtualKeyboardAPI3__sset_MAX_API(v int) int:
+    VirtualKeyboardAPI3__clinit()
+    VirtualKeyboardAPI3__sv_MAX_API = v
+    return v
+var .VirtualKeyboardAPI3__sv_MIN_API int = 0
+func VirtualKeyboardAPI3__sget_MIN_API() int:
+    VirtualKeyboardAPI3__clinit()
+    return VirtualKeyboardAPI3__sv_MIN_API
+func VirtualKeyboardAPI3__sset_MIN_API(v int) int:
+    VirtualKeyboardAPI3__clinit()
+    VirtualKeyboardAPI3__sv_MIN_API = v
+    return v
+func VirtualKeyboardAPI3__clinit() int:
+    if (0 != VirtualKeyboardAPI3__sinit):
+        return 0
+    VirtualKeyboardAPI3__sinit = 1
+    VirtualKeyboard__clinit()
+    VirtualKeyboardAPI3__sv_MAX_API = Integer__sget_MAX_VALUE()
+    VirtualKeyboardAPI3__sv_MIN_API = 3
+    return 0
+func VirtualKeyboardAPI3__initFields(this int) int:
+    return 0
+func VirtualKeyboardAPI3__init_1(this int, p_activity int) int:
+    var l_activity int = p_activity
+    VirtualKeyboard__init_0(this)
+    if (0 != jexc):
+        return 0
+    VirtualKeyboardAPI3__initFields(this)
+    VirtualKeyboardAPI3__uset_activity(this, l_activity)
+    VirtualKeyboardAPI3__uset_showVirtualKeyboardRunnable(this, ShowVirtualKeyboardRunnable__new_1(VirtualKeyboardAPI3__uget_activity(this)))
+    if (0 != jexc):
+        return 0
+    VirtualKeyboardAPI3__uset_hideVirtualKeyboardRunnable(this, HideVirtualKeyboardRunnable__new_1(VirtualKeyboardAPI3__uget_activity(this)))
+    if (0 != jexc):
+        return 0
+    var l_virtualKeyboardEventHandler int = VirtualKeyboardEventHandler__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    jm_removeAllListeners_0(l_virtualKeyboardEventHandler)
+    if (0 != jexc):
+        return 0
+    jm_addListenerInterface_1__hO(l_virtualKeyboardEventHandler, this)
+    if (0 != jexc):
+        return 0
+    return 0
+func VirtualKeyboardAPI3__new_1(p_activity int) int:
+    VirtualKeyboardAPI3__clinit()
+    var this int = jnew(jcid_VirtualKeyboardAPI3, jsize_VirtualKeyboardAPI3)
+    VirtualKeyboardAPI3__init_1(this, p_activity)
+    if (0 != jexc):
+        return 0
+    return this
+func VirtualKeyboardAPI3__m_onEvent_1__pO(this int, p_eventObject int) int:
+    var l_eventObject int = p_eventObject
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(this int, p_virtualKeyboardEvent int) int:
+    var l_virtualKeyboardEvent int = p_virtualKeyboardEvent
+    var l_isShow int = jm_getSource_0(l_virtualKeyboardEvent)
+    if (0 != jexc):
+        return 0
+    if jt(jm_booleanValue_0(l_isShow)):
+        jm_showVirtualKeyboard_0(this)
+        if (0 != jexc):
+            return 0
+    else:
+        jm_hideVirtualKeyboard_0(this)
+        if (0 != jexc):
+            return 0
+    return 0
+func VirtualKeyboardAPI3__m_forceHide_0(this int) int:
+    jm_hideVirtualKeyboard_0(this)
+    if (0 != jexc):
+        return 0
+    return 0
+func VirtualKeyboardAPI3__m_hide_0(this int) int:
+    if jt(VirtualKeyboardAPI3__uget_virtualKeyboard(this)):
+        jm_forceHide_0(this)
+        if (0 != jexc):
+            return 0
+    return 0
+func VirtualKeyboardAPI3__m_showVirtualKeyboard_0(this int) int:
+    jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_showVirtualKeyboardRunnable(this))
+    if (0 != jexc):
+        return 0
+    VirtualKeyboardAPI3__uset_virtualKeyboard(this, 1)
+    return 0
+func VirtualKeyboardAPI3__m_hideVirtualKeyboard_0(this int) int:
+    jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_hideVirtualKeyboardRunnable(this))
+    if (0 != jexc):
+        return 0
+    VirtualKeyboardAPI3__uset_virtualKeyboard(this, 0)
+    return 0
+

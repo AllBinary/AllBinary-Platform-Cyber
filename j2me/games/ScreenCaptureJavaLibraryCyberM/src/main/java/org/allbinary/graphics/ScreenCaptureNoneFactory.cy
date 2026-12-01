@@ -1,0 +1,36 @@
+-- jpackage org.allbinary.graphics
+-- jclass ScreenCaptureNoneFactory extends Object
+var .ScreenCaptureNoneFactory__sinit int = 0
+var .ScreenCaptureNoneFactory__sv_instance int = 0
+func ScreenCaptureNoneFactory__sget_instance() int:
+    ScreenCaptureNoneFactory__clinit()
+    return ScreenCaptureNoneFactory__sv_instance
+func ScreenCaptureNoneFactory__sset_instance(v int) int:
+    ScreenCaptureNoneFactory__clinit()
+    ScreenCaptureNoneFactory__sv_instance = v
+    return v
+func ScreenCaptureNoneFactory__clinit() int:
+    if (0 != ScreenCaptureNoneFactory__sinit):
+        return 0
+    ScreenCaptureNoneFactory__sinit = 1
+    Object__clinit()
+    ScreenCaptureNoneFactory__sv_instance = ScreenCapture__new_0()
+    return 0
+func ScreenCaptureNoneFactory__initFields(this int) int:
+    return 0
+func ScreenCaptureNoneFactory__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ScreenCaptureNoneFactory__initFields(this)
+func ScreenCaptureNoneFactory__new_0() int:
+    ScreenCaptureNoneFactory__clinit()
+    var this int = jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory)
+    ScreenCaptureNoneFactory__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ScreenCaptureNoneFactory__s_getInstance_0() int:
+    ScreenCaptureNoneFactory__clinit()
+    return ScreenCaptureNoneFactory__sget_instance()
+

@@ -1,0 +1,12 @@
+-- jpackage org.allbinary.data.tables.user.commerce.inventory.item.options
+-- jinterface XmlOptionItemsEntityInterface extends BasicDataTableInterface
+-- jabstract XmlOptionItemsEntityInterface delete_1
+-- jabstract XmlOptionItemsEntityInterface insert_1
+-- jabstract XmlOptionItemsEntityInterface update_1
+var .XmlOptionItemsEntityInterface__sinit int = 0
+func XmlOptionItemsEntityInterface__clinit() int:
+    if (0 != XmlOptionItemsEntityInterface__sinit):
+        return 0
+    XmlOptionItemsEntityInterface__sinit = 1
+    return 0
+

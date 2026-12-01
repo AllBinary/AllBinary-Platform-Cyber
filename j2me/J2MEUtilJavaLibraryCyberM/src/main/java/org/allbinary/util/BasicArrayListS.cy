@@ -1,0 +1,33 @@
+-- jpackage org.allbinary.util
+-- jclass BasicArrayListS extends BasicArrayList
+var .BasicArrayListS__sinit int = 0
+func BasicArrayListS__clinit() int:
+    if (0 != BasicArrayListS__sinit):
+        return 0
+    BasicArrayListS__sinit = 1
+    BasicArrayList__clinit()
+    return 0
+func BasicArrayListS__initFields(this int) int:
+    return 0
+func BasicArrayListS__init_1(this int, p_size int) int:
+    var l_size int = p_size
+    BasicArrayList__init_1(this, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    BasicArrayListS__initFields(this)
+    if jt(jb((l_size < 0))):
+        jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('Init Size Exception: ')), l_size))))
+        if (0 != jexc):
+            return 0
+    BasicArrayListS__uset_objectArray(this, jr_newArray(l_size))
+    if (0 != jexc):
+        return 0
+    return 0
+func BasicArrayListS__new_1(p_size int) int:
+    BasicArrayListS__clinit()
+    var this int = jnew(jcid_BasicArrayListS, jsize_BasicArrayListS)
+    BasicArrayListS__init_1(this, p_size)
+    if (0 != jexc):
+        return 0
+    return this
+

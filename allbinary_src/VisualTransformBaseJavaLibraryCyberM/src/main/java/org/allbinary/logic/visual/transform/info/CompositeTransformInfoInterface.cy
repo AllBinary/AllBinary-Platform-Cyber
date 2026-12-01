@@ -1,0 +1,10 @@
+-- jpackage org.allbinary.logic.visual.transform.info
+-- jinterface CompositeTransformInfoInterface
+-- jabstract CompositeTransformInfoInterface getTransformInfoInterface_0
+var .CompositeTransformInfoInterface__sinit int = 0
+func CompositeTransformInfoInterface__clinit() int:
+    if (0 != CompositeTransformInfoInterface__sinit):
+        return 0
+    CompositeTransformInfoInterface__sinit = 1
+    return 0
+

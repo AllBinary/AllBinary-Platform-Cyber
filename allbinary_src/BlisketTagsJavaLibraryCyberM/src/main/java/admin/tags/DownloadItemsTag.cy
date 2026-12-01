@@ -1,0 +1,57 @@
+-- jpackage admin.tags
+-- jclass DownloadItemsTag extends TableTag
+var .DownloadItemsTag__sinit int = 0
+func DownloadItemsTag__clinit() int:
+    if (0 != DownloadItemsTag__sinit):
+        return 0
+    DownloadItemsTag__sinit = 1
+    TableTag__clinit()
+    return 0
+func DownloadItemsTag__initFields(this int) int:
+    return 0
+func DownloadItemsTag__init_0(this int) int:
+    TableTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    DownloadItemsTag__initFields(this)
+    jm_setTagHelperFactory_1__hO(this, DownloadItemsHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    jm_setTagRequestHelperFactory_1__hO(this, DownloadItemsRequestHelperFactory__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func DownloadItemsTag__new_0() int:
+    DownloadItemsTag__clinit()
+    var this int = jnew(jcid_DownloadItemsTag, jsize_DownloadItemsTag)
+    DownloadItemsTag__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func DownloadItemsTag__m_doStartTag_0(this int) int:
+    while true:
+        if jt(jm_isEnabled_0(this)):
+            if jt(jb((0 != jm_getCommand_0(this)))):
+                if jt(jb((jt(jb((jt(jb((jt(jb((0 != jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP())))) and jt(jb((0 != jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()))))))) and jt(jb((0 != jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))))))))) and jt(jb((0 != jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))))))))):
+                    var l_parentTag int = jm_getParent_0(this)
+                    if (0 != jexc):
+                        break
+                    jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag)
+                    if (0 != jexc):
+                        break
+                    jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag)
+                    if (0 != jexc):
+                        break
+                return TableTag__m_doStartTag_0(this)
+        return DownloadItemsTag__uget_SKIP_BODY(this)
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(DownloadItemsTag__uget_pageContext(this), l_e)
+        if (0 != jexc):
+            return 0
+        return DownloadItemsTag__uget_SKIP_BODY(this)
+    if (0 != jexc):
+        return 0
+    return 0
+

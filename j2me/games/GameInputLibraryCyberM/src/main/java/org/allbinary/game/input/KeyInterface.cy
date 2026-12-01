@@ -1,0 +1,13 @@
+-- jpackage org.allbinary.game.input
+-- jinterface KeyInterface
+-- jabstract KeyInterface keyPressed_1
+-- jabstract KeyInterface keyReleased_1
+-- jabstract KeyInterface keyPressedByDevice_2
+-- jabstract KeyInterface keyReleasedByDevice_2
+var .KeyInterface__sinit int = 0
+func KeyInterface__clinit() int:
+    if (0 != KeyInterface__sinit):
+        return 0
+    KeyInterface__sinit = 1
+    return 0
+

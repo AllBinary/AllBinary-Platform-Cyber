@@ -1,0 +1,39 @@
+-- jpackage org.allbinary.business.init.db
+-- jclass UserDbInitInfo extends DbInitInfo
+var .UserDbInitInfo__sinit int = 0
+func UserDbInitInfo__clinit() int:
+    if (0 != UserDbInitInfo__sinit):
+        return 0
+    UserDbInitInfo__sinit = 1
+    DbInitInfo__clinit()
+    return 0
+func UserDbInitInfo__initFields(this int) int:
+    return 0
+func UserDbInitInfo__init_0(this int) int:
+    DbInitInfo__init_2(this, 0, 0)
+    if (0 != jexc):
+        return 0
+    UserDbInitInfo__initFields(this)
+    return 0
+func UserDbInitInfo__new_0() int:
+    UserDbInitInfo__clinit()
+    var this int = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo)
+    UserDbInitInfo__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func UserDbInitInfo__init_1(this int, p_read int) int:
+    var l_read int = p_read
+    DbInitInfo__init_2(this, 0, 0)
+    if (0 != jexc):
+        return 0
+    UserDbInitInfo__initFields(this)
+    return 0
+func UserDbInitInfo__new_1(p_read int) int:
+    UserDbInitInfo__clinit()
+    var this int = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo)
+    UserDbInitInfo__init_1(this, p_read)
+    if (0 != jexc):
+        return 0
+    return this
+

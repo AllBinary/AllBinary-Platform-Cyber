@@ -1,0 +1,35 @@
+-- jpackage views.generic.inventory
+-- jclass AutoSearchValidationInventoryView extends InventorySearch
+var .AutoSearchValidationInventoryView__sinit int = 0
+func AutoSearchValidationInventoryView__clinit() int:
+    if (0 != AutoSearchValidationInventoryView__sinit):
+        return 0
+    AutoSearchValidationInventoryView__sinit = 1
+    InventorySearch__clinit()
+    return 0
+func AutoSearchValidationInventoryView__initFields(this int) int:
+    return 0
+func AutoSearchValidationInventoryView__init_1(this int, p_searchRequest int) int:
+    var l_searchRequest int = p_searchRequest
+    InventorySearch__init_1(this, l_searchRequest)
+    if (0 != jexc):
+        return 0
+    AutoSearchValidationInventoryView__initFields(this)
+    return 0
+func AutoSearchValidationInventoryView__new_1(p_searchRequest int) int:
+    AutoSearchValidationInventoryView__clinit()
+    var this int = jnew(jcid_AutoSearchValidationInventoryView, jsize_AutoSearchValidationInventoryView)
+    AutoSearchValidationInventoryView__init_1(this, p_searchRequest)
+    if (0 != jexc):
+        return 0
+    return this
+func AutoSearchValidationInventoryView__m_isValid_0(this int) int:
+    return 1
+func AutoSearchValidationInventoryView__m_toValidationInfoDoc_0(this int) int:
+    return 0
+func AutoSearchValidationInventoryView__m_toValidationInfoNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    return 0
+func AutoSearchValidationInventoryView__m_validationInfo_0(this int) int:
+    return 0
+

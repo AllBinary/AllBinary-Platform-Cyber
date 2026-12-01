@@ -1,0 +1,29 @@
+-- jpackage org.allbinary.math
+-- jclass NamedAngle extends Angle
+-- jfield NamedAngle name
+var .NamedAngle__sinit int = 0
+func NamedAngle__clinit() int:
+    if (0 != NamedAngle__sinit):
+        return 0
+    NamedAngle__sinit = 1
+    Angle__clinit()
+    return 0
+func NamedAngle__initFields(this int) int:
+    return 0
+func NamedAngle__init_2(this int, p_angle int, p_name int) int:
+    var l_angle int = p_angle
+    var l_name int = p_name
+    Angle__init_1(this, l_angle)
+    if (0 != jexc):
+        return 0
+    NamedAngle__initFields(this)
+    NamedAngle__uset_name(this, l_name)
+    return 0
+func NamedAngle__new_2(p_angle int, p_name int) int:
+    NamedAngle__clinit()
+    var this int = jnew(jcid_NamedAngle, jsize_NamedAngle)
+    NamedAngle__init_2(this, p_angle, p_name)
+    if (0 != jexc):
+        return 0
+    return this
+

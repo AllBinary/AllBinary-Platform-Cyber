@@ -1,0 +1,163 @@
+-- jpackage org.allbinary.game.input.mapping
+-- jclass InputMapping extends Object
+-- jfield InputMapping logUtil commonStrings hashtable mappedList
+var .InputMapping__sinit int = 0
+func InputMapping__clinit() int:
+    if (0 != InputMapping__sinit):
+        return 0
+    InputMapping__sinit = 1
+    Object__clinit()
+    return 0
+func InputMapping__initFields(this int) int:
+    InputMapping__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    InputMapping__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    InputMapping__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    InputMapping__uset_mappedList(this, BasicArrayListD__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func InputMapping__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    InputMapping__initFields(this)
+    return 0
+func InputMapping__new_0() int:
+    InputMapping__clinit()
+    var this int = jnew(jcid_InputMapping, jsize_InputMapping)
+    InputMapping__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func InputMapping__m_getTotalMapped_0(this int) int:
+    return jm_size_0(InputMapping__uget_hashtable(this))
+func InputMapping__m_isDefaultNew_0(this int) int:
+    return 0
+func InputMapping__m_getDefault_0(this int) int:
+    return InputToGameKeyMapping__s_getNullInstance_0()
+func InputMapping__m_removeAll_0(this int) int:
+    jm_clear_0(InputMapping__uget_hashtable(this))
+    if (0 != jexc):
+        return 0
+    jm_clear_0(InputMapping__uget_mappedList(this))
+    if (0 != jexc):
+        return 0
+    return 0
+func InputMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInput int) int:
+    var l_input int = p_input
+    var l_mappedToInput int = p_mappedToInput
+    var l_stringBuffer int = StringMaker__new_0()
+    if (0 != jexc):
+        return 0
+    var l_stringUtil int = StringUtil__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jr_str(' == '))
+    if (0 != jexc):
+        return 0
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('InputMapping::remove'))
+    if (0 != jexc):
+        return 0
+    var l_list int = jm_getMappedInput_1__hO(this, l_input)
+    if (0 != jexc):
+        return 0
+    if jt(jm_contains_1__hO(l_list, l_mappedToInput)):
+        jm_remove_1__hO(l_list, l_mappedToInput)
+        if (0 != jexc):
+            return 0
+        jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+        if (0 != jexc):
+            return 0
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str('Removed: '))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str(' == '))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        if (0 != jexc):
+            return 0
+        jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('InputMapping::remove'))
+        if (0 != jexc):
+            return 0
+    else:
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str('Not Deleted: '))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jr_str(' == '))
+        if (0 != jexc):
+            return 0
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        if (0 != jexc):
+            return 0
+        jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('InputMapping::remove'))
+        if (0 != jexc):
+            return 0
+    return 0
+func InputMapping__m_addMapping_1__pO(this int, p_inputToGameKeyMapping int) int:
+    var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))))
+    if (0 != jexc):
+        return 0
+    return 0
+func InputMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput int) int:
+    var l_input int = p_input
+    var l_mappedToInput int = p_mappedToInput
+    var l_list int = jm_getMappedInput_1__hO(this, l_input)
+    if (0 != jexc):
+        return 0
+    if jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))):
+        jm_add_1__hO(l_list, l_mappedToInput)
+        if (0 != jexc):
+            return 0
+        jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+        if (0 != jexc):
+            return 0
+    return 0
+func InputMapping__m_isMapped_1__pO(this int, p_input int) int:
+    var l_input int = p_input
+    return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input)
+func InputMapping__m_getMappedInput_1__pO(this int, p_id int) int:
+    var l_id int = p_id
+    var l_mappingInputCanBeNullList int = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id)
+    if (0 != jexc):
+        return 0
+    if jt(jb((0 == l_mappingInputCanBeNullList))):
+        var l_list int = BasicArrayListD__new_0()
+        if (0 != jexc):
+            return 0
+        jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list)
+        if (0 != jexc):
+            return 0
+        return l_list
+    return l_mappingInputCanBeNullList
+func InputMapping__m_getHashtable_0(this int) int:
+    return InputMapping__uget_hashtable(this)
+

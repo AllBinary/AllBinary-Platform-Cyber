@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.game.layer.waypoint
+-- jclass CollidableWaypointBehavior extends CollidableRTSBehavior
+var .CollidableWaypointBehavior__sinit int = 0
+func CollidableWaypointBehavior__clinit() int:
+    if (0 != CollidableWaypointBehavior__sinit):
+        return 0
+    CollidableWaypointBehavior__sinit = 1
+    CollidableRTSBehavior__clinit()
+    return 0
+func CollidableWaypointBehavior__initFields(this int) int:
+    return 0
+func CollidableWaypointBehavior__init_1(this int, p_collidable int) int:
+    var l_collidable int = p_collidable
+    CollidableRTSBehavior__init_1(this, l_collidable)
+    if (0 != jexc):
+        return 0
+    CollidableWaypointBehavior__initFields(this)
+    return 0
+func CollidableWaypointBehavior__new_1(p_collidable int) int:
+    CollidableWaypointBehavior__clinit()
+    var this int = jnew(jcid_CollidableWaypointBehavior, jsize_CollidableWaypointBehavior)
+    CollidableWaypointBehavior__init_1(this, p_collidable)
+    if (0 != jexc):
+        return 0
+    return this
+func CollidableWaypointBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collisionLayer int = p_collisionLayer
+    return 0
+func CollidableWaypointBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collisionLayer int = p_collisionLayer
+    return 0
+func CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterface int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collidableInterface int = p_collidableInterface
+    return 0
+func CollidableWaypointBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterface int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collidableInterface int = p_collidableInterface
+    return 0
+

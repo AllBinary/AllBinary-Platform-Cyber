@@ -1,0 +1,127 @@
+-- jpackage org.allbinary.media.image
+-- jclass ImageScaleUtil extends Object
+-- jfield ImageScaleUtil logUtil commonStrings imageCopyUtil gameFeatureFactory features NO_COPY
+var .ImageScaleUtil__sinit int = 0
+var .ImageScaleUtil__sv_instance int = 0
+func ImageScaleUtil__sget_instance() int:
+    ImageScaleUtil__clinit()
+    return ImageScaleUtil__sv_instance
+func ImageScaleUtil__sset_instance(v int) int:
+    ImageScaleUtil__clinit()
+    ImageScaleUtil__sv_instance = v
+    return v
+func ImageScaleUtil__clinit() int:
+    if (0 != ImageScaleUtil__sinit):
+        return 0
+    ImageScaleUtil__sinit = 1
+    Object__clinit()
+    ImageScaleUtil__sv_instance = ImageScaleUtil__new_0()
+    return 0
+func ImageScaleUtil__initFields(this int) int:
+    ImageScaleUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__uset_imageCopyUtil(this, ImageCopyUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__uset_gameFeatureFactory(this, GameFeatureFactory__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__uset_features(this, Features__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__uset_NO_COPY(this, jr_str('SWT should not copy images after initial loading as the alpha is not honored'))
+    if (0 != jexc):
+        return 0
+    return 0
+func ImageScaleUtil__s_getInstance_0() int:
+    ImageScaleUtil__clinit()
+    return ImageScaleUtil__sget_instance()
+func ImageScaleUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    ImageScaleUtil__initFields(this)
+    return 0
+func ImageScaleUtil__new_0() int:
+    ImageScaleUtil__clinit()
+    var this int = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil)
+    ImageScaleUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ImageScaleUtil__m_createImage2_7__pOODDDDZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int) int:
+    var l_imageCache int = p_imageCache
+    var l_originalImage int = p_originalImage
+    var l_scaleNominatorX int = p_scaleNominatorX
+    var l_scaleDenominatorX int = p_scaleDenominatorX
+    var l_scaleNominatorY int = p_scaleNominatorY
+    var l_scaleDenominatorY int = p_scaleDenominatorY
+    var l_cached int = p_cached
+    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int, p_mutable int) int:
+    var l_imageCache int = p_imageCache
+    var l_originalImage int = p_originalImage
+    var l_scaleNominatorX int = p_scaleNominatorX
+    var l_scaleDenominatorX int = p_scaleDenominatorX
+    var l_scaleNominatorY int = p_scaleNominatorY
+    var l_scaleDenominatorY int = p_scaleDenominatorY
+    var l_cached int = p_cached
+    var l_mutable int = p_mutable
+    if jt(jnot(jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))):
+        jm_putF_3__hSOS(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+        return l_originalImage
+    var l_width int = jm_getWidth_0(l_originalImage)
+    if (0 != jexc):
+        return 0
+    var l_height int = jm_getHeight_0(l_originalImage)
+    if (0 != jexc):
+        return 0
+    var l_scaleX int = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))))
+    var l_scaleY int = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))))
+    var l_scaledImage int = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+    if (0 != jexc):
+        return 0
+    return l_scaledImage
+func ImageScaleUtil__m_scale2_8__pOAAIDDDD(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int) int:
+    var l_originalImage int = p_originalImage
+    var l_originalImageArray int = p_originalImageArray
+    var l_ximageToShowArray int = p_ximageToShowArray
+    var l_unused int = p_unused
+    var l_scaleX int = p_scaleX
+    var l_scaleY int = p_scaleY
+    var l_maxScaleX int = p_maxScaleX
+    var l_maxScaleY int = p_maxScaleY
+    jm_scale_9__hOAAIDDDDZ(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1)
+    if (0 != jexc):
+        return 0
+    return 0
+func ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int, p_mutable int) int:
+    var l_originalImage int = p_originalImage
+    var l_originalImageArray int = p_originalImageArray
+    var l_ximageToShowArray int = p_ximageToShowArray
+    var l_unused int = p_unused
+    var l_scaleX int = p_scaleX
+    var l_scaleY int = p_scaleY
+    var l_maxScaleX int = p_maxScaleX
+    var l_maxScaleY int = p_maxScaleY
+    var l_mutable int = p_mutable
+    var l_width int = jm_getWidth_0(l_originalImage)
+    if (0 != jexc):
+        return 0
+    var l_height int = jm_getHeight_0(l_originalImage)
+    if (0 != jexc):
+        return 0
+    var l_scaledImage int = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+    if (0 != jexc):
+        return 0
+    jr_aset(l_originalImageArray, 0, l_scaledImage)
+    if (0 != jexc):
+        return 0
+    return 0
+

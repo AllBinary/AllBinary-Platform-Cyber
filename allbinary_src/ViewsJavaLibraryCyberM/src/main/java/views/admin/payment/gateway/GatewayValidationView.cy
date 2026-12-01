@@ -1,0 +1,47 @@
+-- jpackage views.admin.payment.gateway
+-- jclass GatewayValidationView extends HttpStoreComponentView implements ValidationComponentInterface
+var .GatewayValidationView__sinit int = 0
+func GatewayValidationView__clinit() int:
+    if (0 != GatewayValidationView__sinit):
+        return 0
+    GatewayValidationView__sinit = 1
+    HttpStoreComponentView__clinit()
+    return 0
+func GatewayValidationView__initFields(this int) int:
+    return 0
+func GatewayValidationView__init_1(this int, p_transformInfoInterface int) int:
+    var l_transformInfoInterface int = p_transformInfoInterface
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    GatewayValidationView__initFields(this)
+    return 0
+func GatewayValidationView__new_1(p_transformInfoInterface int) int:
+    GatewayValidationView__clinit()
+    var this int = jnew(jcid_GatewayValidationView, jsize_GatewayValidationView)
+    GatewayValidationView__init_1(this, p_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    return this
+func GatewayValidationView__m_isValid_0(this int) int:
+    return 1
+func GatewayValidationView__m_toValidationInfoDoc_0(this int) int:
+    return 0
+func GatewayValidationView__m_toValidationInfoNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    return 0
+func GatewayValidationView__m_validationInfo_0(this int) int:
+    jthrow(Exception__new_1(jr_str('validationInfo')))
+    if (0 != jexc):
+        return 0
+    return 0
+func GatewayValidationView__m_toXmlDoc_0(this int) int:
+    return 0
+func GatewayValidationView__m_toXmlNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    return 0
+func GatewayValidationView__m_view_0(this int) int:
+    return jm_view_0(GatewayView__new_1(jm_getTransformInfoInterface_0(this)))
+func GatewayValidationView__m_getTransformInfoInterface_0(this int) int:
+    return HttpStoreComponentView__m_getTransformInfoInterface_0(this)
+

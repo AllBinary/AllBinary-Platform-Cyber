@@ -1,0 +1,37 @@
+-- jpackage org.allbinary.media.audio
+-- jclass GameYouLoseSound extends CompositeSound
+var .GameYouLoseSound__sinit int = 0
+var .GameYouLoseSound__sv_soundInterface int = 0
+func GameYouLoseSound__sget_soundInterface() int:
+    GameYouLoseSound__clinit()
+    return GameYouLoseSound__sv_soundInterface
+func GameYouLoseSound__sset_soundInterface(v int) int:
+    GameYouLoseSound__clinit()
+    GameYouLoseSound__sv_soundInterface = v
+    return v
+func GameYouLoseSound__clinit() int:
+    if (0 != GameYouLoseSound__sinit):
+        return 0
+    GameYouLoseSound__sinit = 1
+    CompositeSound__clinit()
+    GameYouLoseSound__sv_soundInterface = GameYouLoseSound__new_0()
+    return 0
+func GameYouLoseSound__initFields(this int) int:
+    return 0
+func GameYouLoseSound__init_0(this int) int:
+    CompositeSound__init_1(this, jr_str('resource:/wav/youlose.wav'))
+    if (0 != jexc):
+        return 0
+    GameYouLoseSound__initFields(this)
+    return 0
+func GameYouLoseSound__new_0() int:
+    GameYouLoseSound__clinit()
+    var this int = jnew(jcid_GameYouLoseSound, jsize_GameYouLoseSound)
+    GameYouLoseSound__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func GameYouLoseSound__s_getInstance_0() int:
+    GameYouLoseSound__clinit()
+    return GameYouLoseSound__sget_soundInterface()
+

@@ -1,0 +1,14 @@
+-- jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+-- jinterface MouseActionScriptInputInterface extends ProfileActionScriptInputInterface
+-- jabstract MouseActionScriptInputInterface setPoint_1
+-- jabstract MouseActionScriptInputInterface getPoint_0
+-- jabstract MouseActionScriptInputInterface getButtonClicks_0
+-- jabstract MouseActionScriptInputInterface setButtonClicks_1
+-- jabstract MouseActionScriptInputInterface log_0
+var .MouseActionScriptInputInterface__sinit int = 0
+func MouseActionScriptInputInterface__clinit() int:
+    if (0 != MouseActionScriptInputInterface__sinit):
+        return 0
+    MouseActionScriptInputInterface__sinit = 1
+    return 0
+

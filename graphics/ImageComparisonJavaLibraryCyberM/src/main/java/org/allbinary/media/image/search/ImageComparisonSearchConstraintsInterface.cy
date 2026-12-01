@@ -1,0 +1,10 @@
+-- jpackage org.allbinary.media.image.search
+-- jinterface ImageComparisonSearchConstraintsInterface
+-- jabstract ImageComparisonSearchConstraintsInterface getStatisticalMatchConstraintsVector_0
+var .ImageComparisonSearchConstraintsInterface__sinit int = 0
+func ImageComparisonSearchConstraintsInterface__clinit() int:
+    if (0 != ImageComparisonSearchConstraintsInterface__sinit):
+        return 0
+    ImageComparisonSearchConstraintsInterface__sinit = 1
+    return 0
+

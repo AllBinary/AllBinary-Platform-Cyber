@@ -1,0 +1,34 @@
+-- jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.echo.response
+-- jclass EchoResponseTypeOneData extends Object
+var .EchoResponseTypeOneData__sinit int = 0
+var .EchoResponseTypeOneData__sv_NAME int = 0
+func EchoResponseTypeOneData__sget_NAME() int:
+    EchoResponseTypeOneData__clinit()
+    return EchoResponseTypeOneData__sv_NAME
+func EchoResponseTypeOneData__sset_NAME(v int) int:
+    EchoResponseTypeOneData__clinit()
+    EchoResponseTypeOneData__sv_NAME = v
+    return v
+func EchoResponseTypeOneData__clinit() int:
+    if (0 != EchoResponseTypeOneData__sinit):
+        return 0
+    EchoResponseTypeOneData__sinit = 1
+    Object__clinit()
+    EchoResponseTypeOneData__sv_NAME = jr_str('ECHOTYPE1')
+    return 0
+func EchoResponseTypeOneData__initFields(this int) int:
+    return 0
+func EchoResponseTypeOneData__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    EchoResponseTypeOneData__initFields(this)
+    return 0
+func EchoResponseTypeOneData__new_0() int:
+    EchoResponseTypeOneData__clinit()
+    var this int = jnew(jcid_EchoResponseTypeOneData, jsize_EchoResponseTypeOneData)
+    EchoResponseTypeOneData__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

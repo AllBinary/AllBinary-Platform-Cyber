@@ -1,0 +1,56 @@
+-- jpackage org.allbinary.android.input.api1
+-- jclass VirtualKeyboardAPI1 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
+var .VirtualKeyboardAPI1__sinit int = 0
+var .VirtualKeyboardAPI1__sv_MIN_API int = 0
+func VirtualKeyboardAPI1__sget_MIN_API() int:
+    VirtualKeyboardAPI1__clinit()
+    return VirtualKeyboardAPI1__sv_MIN_API
+func VirtualKeyboardAPI1__sset_MIN_API(v int) int:
+    VirtualKeyboardAPI1__clinit()
+    VirtualKeyboardAPI1__sv_MIN_API = v
+    return v
+var .VirtualKeyboardAPI1__sv_MAX_API int = 0
+func VirtualKeyboardAPI1__sget_MAX_API() int:
+    VirtualKeyboardAPI1__clinit()
+    return VirtualKeyboardAPI1__sv_MAX_API
+func VirtualKeyboardAPI1__sset_MAX_API(v int) int:
+    VirtualKeyboardAPI1__clinit()
+    VirtualKeyboardAPI1__sv_MAX_API = v
+    return v
+func VirtualKeyboardAPI1__clinit() int:
+    if (0 != VirtualKeyboardAPI1__sinit):
+        return 0
+    VirtualKeyboardAPI1__sinit = 1
+    VirtualKeyboard__clinit()
+    VirtualKeyboardAPI1__sv_MIN_API = 1
+    VirtualKeyboardAPI1__sv_MAX_API = 2
+    return 0
+func VirtualKeyboardAPI1__initFields(this int) int:
+    return 0
+func VirtualKeyboardAPI1__init_1(this int, p_activity int) int:
+    var l_activity int = p_activity
+    VirtualKeyboard__init_0(this)
+    if (0 != jexc):
+        return 0
+    VirtualKeyboardAPI1__initFields(this)
+    return 0
+func VirtualKeyboardAPI1__new_1(p_activity int) int:
+    VirtualKeyboardAPI1__clinit()
+    var this int = jnew(jcid_VirtualKeyboardAPI1, jsize_VirtualKeyboardAPI1)
+    VirtualKeyboardAPI1__init_1(this, p_activity)
+    if (0 != jexc):
+        return 0
+    return this
+func VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this int, p_virtualKeyboardEvent int) int:
+    var l_virtualKeyboardEvent int = p_virtualKeyboardEvent
+    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this, l_virtualKeyboardEvent)
+    if (0 != jexc):
+        return 0
+    return 0
+func VirtualKeyboardAPI1__m_onEvent_1__pO(this int, p_eventObject int) int:
+    var l_eventObject int = p_eventObject
+    VirtualKeyboard__m_onEvent_1__hO(this, l_eventObject)
+    if (0 != jexc):
+        return 0
+    return 0
+

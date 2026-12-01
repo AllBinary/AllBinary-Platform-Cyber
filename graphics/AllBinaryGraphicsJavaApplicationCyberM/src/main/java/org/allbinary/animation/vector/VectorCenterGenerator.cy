@@ -1,0 +1,224 @@
+-- jpackage org.allbinary.animation.vector
+-- jclass VectorCenterGenerator extends Object
+-- jfield VectorCenterGenerator logUtil commonStrings minX minY maxX maxY dx dy width height
+var .VectorCenterGenerator__sinit int = 0
+func VectorCenterGenerator__clinit() int:
+    if (0 != VectorCenterGenerator__sinit):
+        return 0
+    VectorCenterGenerator__sinit = 1
+    Object__clinit()
+    return 0
+func VectorCenterGenerator__initFields(this int) int:
+    VectorCenterGenerator__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_minX(this, Integer__sget_MAX_VALUE())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_minY(this, Integer__sget_MAX_VALUE())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_maxX(this, Integer__sget_MIN_VALUE())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_maxY(this, Integer__sget_MIN_VALUE())
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_dx(this, 0)
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_dy(this, 0)
+    if (0 != jexc):
+        return 0
+    return 0
+func VectorCenterGenerator__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__initFields(this)
+    return 0
+func VectorCenterGenerator__new_0() int:
+    VectorCenterGenerator__clinit()
+    var this int = jnew(jcid_VectorCenterGenerator, jsize_VectorCenterGenerator)
+    VectorCenterGenerator__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func VectorCenterGenerator__m_calculate_1__pO(this int, p_hashMap int) int:
+    var l_hashMap int = p_hashMap
+    var l_graphicItemArray int = jm_toArray_0(jm_keySet_0(l_hashMap))
+    if (0 != jexc):
+        return 0
+    var l_size int = jr_alen(l_graphicItemArray)
+    if true:
+        var l_index int = 0
+        var jfirst_N69946 bool = true
+        while true:
+            if (not jfirst_N69946):
+                l_index = ji((l_index + 1))
+            jfirst_N69946 = false
+            if (not jt(jb((l_index < l_size)))):
+                break
+            var l_item int = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index))
+            if (0 != jexc):
+                break
+            if jt(jb(jr_ieq(jm_getName_0(l_item), LinesGraphicItem__s_getStaticName_0()))):
+                jm_getInstance_1__hU(this, jm_getPoints_0(jm_getPointsInterface_0(l_item)))
+                if (0 != jexc):
+                    break
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str('minX: '), jr_strOfLong(VectorCenterGenerator__uget_minX(this))), jr_str(' minY: ')), jr_strOfLong(VectorCenterGenerator__uget_minY(this))), jr_str(' maxX: ')), jr_strOfLong(VectorCenterGenerator__uget_maxX(this))), jr_str(' maxY: ')), jr_strOfLong(VectorCenterGenerator__uget_maxY(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)))
+    if (0 != jexc):
+        return 0
+    jm_setWidth_1__hI(this, ji((VectorCenterGenerator__uget_maxX(this) - VectorCenterGenerator__uget_minX(this))))
+    if (0 != jexc):
+        return 0
+    jm_setHeight_1__hI(this, ji((VectorCenterGenerator__uget_maxY(this) - VectorCenterGenerator__uget_minY(this))))
+    if (0 != jexc):
+        return 0
+    var l_max int = jm_getWidth_0(this)
+    if (0 != jexc):
+        return 0
+    if jt(jb((VectorCenterGenerator__u_getHeight_0(this) > l_max))):
+        l_max = jm_getHeight_0(this)
+        if (0 != jexc):
+            return 0
+    var l_middle int = jidiv(l_max, 2)
+    var l_commonLabels int = CommonLabels__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    var l_s int = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_WIDTH_LABEL(l_commonLabels)), VectorCenterGenerator__u_getWidth_0(this)), jgetf_HEIGHT_LABEL(l_commonLabels)), VectorCenterGenerator__u_getHeight_0(this)), jr_str(' max: ')), l_max), jr_str(' middle: ')), l_middle))
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), l_s, this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)))
+    if (0 != jexc):
+        return 0
+    var l_currentMiddleX int = ji((VectorCenterGenerator__uget_minX(this) + jidiv(jm_getWidth_0(this), 2)))
+    if (0 != jexc):
+        return 0
+    var l_currentMiddleY int = ji((VectorCenterGenerator__uget_minY(this) + jidiv(jm_getHeight_0(this), 2)))
+    if (0 != jexc):
+        return 0
+    VectorCenterGenerator__uset_dx(this, ji((l_middle - l_currentMiddleX)))
+    VectorCenterGenerator__uset_dy(this, ji((l_middle - l_currentMiddleY)))
+    return 0
+func VectorCenterGenerator__m_transform_1__pO(this int, p_hashMap int) int:
+    var l_hashMap int = p_hashMap
+    jm_calculate_1__hO(this, l_hashMap)
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(' dx: ')), VectorCenterGenerator__uget_dx(this)), jr_str(' dy: ')), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)))
+    if (0 != jexc):
+        return 0
+    var l_graphicItemArray int = jm_toArray_0(jm_keySet_0(l_hashMap))
+    if (0 != jexc):
+        return 0
+    var l_size int = jr_alen(l_graphicItemArray)
+    if true:
+        var l_index int = 0
+        var jfirst_N71412 bool = true
+        while true:
+            if (not jfirst_N71412):
+                l_index = ji((l_index + 1))
+            jfirst_N71412 = false
+            if (not jt(jb((l_index < l_size)))):
+                break
+            var l_item int = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index))
+            if (0 != jexc):
+                break
+            var l_list int = VectorCenterGenerator__s_translate_3__hUII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this))
+            if (0 != jexc):
+                break
+            var l_newPoints int = Points__new_0()
+            if (0 != jexc):
+                break
+            jm_addPoints_1__hO(l_newPoints, l_list)
+            if (0 != jexc):
+                break
+            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            if (0 != jexc):
+                break
+    if (0 != jexc):
+        return 0
+    return 0
+func VectorCenterGenerator__m_getInstance_1__pO(this int, p_pointVector int) int:
+    var l_pointVector int = p_pointVector
+    while true:
+        var l_size int = jm_size_0(l_pointVector)
+        if (0 != jexc):
+            break
+        if true:
+            var l_index int = 0
+            var jfirst_N71861 bool = true
+            while true:
+                if (not jfirst_N71861):
+                    l_index = ji((l_index + 1))
+                jfirst_N71861 = false
+                if (not jt(jb((l_index < l_size)))):
+                    break
+                var l_point int = jm_get_1__hI(l_pointVector, l_index)
+                if (0 != jexc):
+                    break
+                if jt(jb((jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this)))):
+                    VectorCenterGenerator__uset_minX(this, jm_getX_0(l_point))
+                    if (0 != jexc):
+                        break
+                if jt(jb((jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this)))):
+                    VectorCenterGenerator__uset_maxX(this, jm_getX_0(l_point))
+                    if (0 != jexc):
+                        break
+                if jt(jb((jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this)))):
+                    VectorCenterGenerator__uset_minY(this, jm_getY_0(l_point))
+                    if (0 != jexc):
+                        break
+                if jt(jb((jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this)))):
+                    VectorCenterGenerator__uset_maxY(this, jm_getY_0(l_point))
+                    if (0 != jexc):
+                        break
+        if (0 != jexc):
+            break
+        break
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        jm_put_4__hSOSU(VectorCenterGenerator__uget_logUtil(this), jgetf_EXCEPTION(VectorCenterGenerator__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)), l_e)
+        if (0 != jexc):
+            return 0
+        jthrow(l_e)
+        if (0 != jexc):
+            return 0
+    if (0 != jexc):
+        return 0
+    return 0
+func VectorCenterGenerator__s_translate_3__pOII(p_list int, p_x int, p_y int) int:
+    VectorCenterGenerator__clinit()
+    var l_list int = p_list
+    var l_x int = p_x
+    var l_y int = p_y
+    var l_graphicsPipe int = BasicGraphicsPipeline__new_1(l_list)
+    if (0 != jexc):
+        return 0
+    jm_createMatrix_0(l_graphicsPipe)
+    if (0 != jexc):
+        return 0
+    jm_translate_2__hII(l_graphicsPipe, l_x, l_y)
+    if (0 != jexc):
+        return 0
+    return jm_getMatrix_0(l_graphicsPipe)
+func VectorCenterGenerator__m_getWidth_0(this int) int:
+    return VectorCenterGenerator__uget_width(this)
+func VectorCenterGenerator__m_setWidth_1__pI(this int, p_width int) int:
+    var l_width int = p_width
+    VectorCenterGenerator__uset_width(this, l_width)
+    return 0
+func VectorCenterGenerator__m_getHeight_0(this int) int:
+    return VectorCenterGenerator__uget_height(this)
+func VectorCenterGenerator__m_setHeight_1__pI(this int, p_height int) int:
+    var l_height int = p_height
+    VectorCenterGenerator__uset_height(this, l_height)
+    return 0
+

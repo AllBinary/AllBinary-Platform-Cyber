@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.game.collision
+-- jclass CollidableNeverCollideBehavior extends CollidableBaseBehavior
+var .CollidableNeverCollideBehavior__sinit int = 0
+func CollidableNeverCollideBehavior__clinit() int:
+    if (0 != CollidableNeverCollideBehavior__sinit):
+        return 0
+    CollidableNeverCollideBehavior__sinit = 1
+    CollidableBaseBehavior__clinit()
+    return 0
+func CollidableNeverCollideBehavior__initFields(this int) int:
+    return 0
+func CollidableNeverCollideBehavior__init_1(this int, p_isCollidable int) int:
+    var l_isCollidable int = p_isCollidable
+    CollidableBaseBehavior__init_1(this, l_isCollidable)
+    if (0 != jexc):
+        return 0
+    CollidableNeverCollideBehavior__initFields(this)
+    return 0
+func CollidableNeverCollideBehavior__new_1(p_isCollidable int) int:
+    CollidableNeverCollideBehavior__clinit()
+    var this int = jnew(jcid_CollidableNeverCollideBehavior, jsize_CollidableNeverCollideBehavior)
+    CollidableNeverCollideBehavior__init_1(this, p_isCollidable)
+    if (0 != jexc):
+        return 0
+    return this
+func CollidableNeverCollideBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_allbinaryCollidableLayer int = p_allbinaryCollidableLayer
+    return 0
+func CollidableNeverCollideBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_allbinaryCollidableLayer int = p_allbinaryCollidableLayer
+    return 0
+func CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
+    return 0
+func CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+    var l_ownerLayer int = p_ownerLayer
+    var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
+    return 0
+

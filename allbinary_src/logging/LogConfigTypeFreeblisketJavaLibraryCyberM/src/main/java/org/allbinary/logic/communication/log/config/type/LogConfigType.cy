@@ -1,0 +1,57 @@
+-- jpackage org.allbinary.logic.communication.log.config.type
+-- jclass LogConfigType extends Object
+-- jfield LogConfigType logUtil name description
+var .LogConfigType__sinit int = 0
+var .LogConfigType__sv_availableLogConfigTypes int = 0
+func LogConfigType__sget_availableLogConfigTypes() int:
+    LogConfigType__clinit()
+    return LogConfigType__sv_availableLogConfigTypes
+func LogConfigType__sset_availableLogConfigTypes(v int) int:
+    LogConfigType__clinit()
+    LogConfigType__sv_availableLogConfigTypes = v
+    return v
+func LogConfigType__clinit() int:
+    if (0 != LogConfigType__sinit):
+        return 0
+    LogConfigType__sinit = 1
+    Object__clinit()
+    LogConfigType__sv_availableLogConfigTypes = BasicArrayListD__new_0()
+    return 0
+func LogConfigType__initFields(this int) int:
+    LogConfigType__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func LogConfigType__init_2(this int, p_name int, p_description int) int:
+    var l_name int = p_name
+    var l_description int = p_description
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    LogConfigType__initFields(this)
+    LogConfigType__uset_name(this, l_name)
+    LogConfigType__uset_description(this, l_description)
+    jm_add_1__hO(LogConfigType__sget_availableLogConfigTypes(), this)
+    if (0 != jexc):
+        return 0
+    return 0
+func LogConfigType__new_2(p_name int, p_description int) int:
+    LogConfigType__clinit()
+    var this int = jnew(jcid_LogConfigType, jsize_LogConfigType)
+    LogConfigType__init_2(this, p_name, p_description)
+    if (0 != jexc):
+        return 0
+    return this
+func LogConfigType__m_getName_0(this int) int:
+    return LogConfigType__uget_name(this)
+func LogConfigType__m_getDescription_0(this int) int:
+    return LogConfigType__uget_description(this)
+func LogConfigType__m_setName_1__pS(this int, p_value int) int:
+    var l_value int = p_value
+    LogConfigType__uset_name(this, l_value)
+    return 0
+func LogConfigType__m_setDescription_1__pS(this int, p_value int) int:
+    var l_value int = p_value
+    LogConfigType__uset_description(this, l_value)
+    return 0
+

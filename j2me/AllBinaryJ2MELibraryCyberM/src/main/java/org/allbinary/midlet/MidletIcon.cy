@@ -1,0 +1,33 @@
+-- jpackage org.allbinary.midlet
+-- jclass MidletIcon extends Object
+var .MidletIcon__sinit int = 0
+var .MidletIcon__sv_RESOURCE int = 0
+func MidletIcon__sget_RESOURCE() int:
+    MidletIcon__clinit()
+    return MidletIcon__sv_RESOURCE
+func MidletIcon__sset_RESOURCE(v int) int:
+    MidletIcon__clinit()
+    MidletIcon__sv_RESOURCE = v
+    return v
+func MidletIcon__clinit() int:
+    if (0 != MidletIcon__sinit):
+        return 0
+    MidletIcon__sinit = 1
+    Object__clinit()
+    MidletIcon__sv_RESOURCE = jr_str('icon')
+    return 0
+func MidletIcon__initFields(this int) int:
+    return 0
+func MidletIcon__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return MidletIcon__initFields(this)
+func MidletIcon__new_0() int:
+    MidletIcon__clinit()
+    var this int = jnew(jcid_MidletIcon, jsize_MidletIcon)
+    MidletIcon__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+

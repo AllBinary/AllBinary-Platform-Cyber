@@ -1,0 +1,93 @@
+-- jpackage org.allbinary.logic.communication.smtp.configuration.user
+-- jclass UserEmailConfigurationView extends Object implements DomNodeInterface
+-- jfield UserEmailConfigurationView logUtil commonStrings userEmailConfigurationInterface
+var .UserEmailConfigurationView__sinit int = 0
+func UserEmailConfigurationView__clinit() int:
+    if (0 != UserEmailConfigurationView__sinit):
+        return 0
+    UserEmailConfigurationView__sinit = 1
+    Object__clinit()
+    return 0
+func UserEmailConfigurationView__initFields(this int) int:
+    UserEmailConfigurationView__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    UserEmailConfigurationView__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func UserEmailConfigurationView__init_1(this int, p_node int) int:
+    var l_node int = p_node
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    UserEmailConfigurationView__initFields(this)
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))):
+        jm_putF_3__hSOS(UserEmailConfigurationView__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)))
+        if (0 != jexc):
+            return 0
+    UserEmailConfigurationView__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_0())
+    if (0 != jexc):
+        return 0
+    var l_childNodeList int = jm_getChildNodes_0(l_node)
+    if (0 != jexc):
+        return 0
+    var l_userEmailEventsConfigurationNode int = DomSearchHelper__s_getNodeNoThrow_2__hSO(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList)
+    if (0 != jexc):
+        return 0
+    var l_userEmailEventsConfigurationView int = UserEmailEventsConfigurationView__new_1(l_userEmailEventsConfigurationNode)
+    if (0 != jexc):
+        return 0
+    jm_setUserEmailEventsConfigurationInterface_1__hU(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this), jm_getUserEmailEventsConfigurationInterface_0(l_userEmailEventsConfigurationView))
+    if (0 != jexc):
+        return 0
+    return 0
+func UserEmailConfigurationView__new_1(p_node int) int:
+    UserEmailConfigurationView__clinit()
+    var this int = jnew(jcid_UserEmailConfigurationView, jsize_UserEmailConfigurationView)
+    UserEmailConfigurationView__init_1(this, p_node)
+    if (0 != jexc):
+        return 0
+    return this
+func UserEmailConfigurationView__init_b_1(this int, p_userEmailConfigurationInterface int) int:
+    var l_userEmailConfigurationInterface int = p_userEmailConfigurationInterface
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    UserEmailConfigurationView__initFields(this)
+    UserEmailConfigurationView__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
+    return 0
+func UserEmailConfigurationView__new_b_1(p_userEmailConfigurationInterface int) int:
+    UserEmailConfigurationView__clinit()
+    var this int = jnew(jcid_UserEmailConfigurationView, jsize_UserEmailConfigurationView)
+    UserEmailConfigurationView__init_b_1(this, p_userEmailConfigurationInterface)
+    if (0 != jexc):
+        return 0
+    return this
+func UserEmailConfigurationView__m_getEmailConfigurationInterface_0(this int) int:
+    return UserEmailConfigurationView__uget_userEmailConfigurationInterface(this)
+func UserEmailConfigurationView__m_toXmlNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    var l_emailConfigurationMapping int = UserEmailConfigurationMapping__new_1(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this))
+    if (0 != jexc):
+        return 0
+    var l_hashMap int = jm_toHashMap_0(l_emailConfigurationMapping)
+    if (0 != jexc):
+        return 0
+    var l_node int = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap)
+    if (0 != jexc):
+        return 0
+    var l_userEmailConfigurationInterface int = jm_getEmailConfigurationInterface_0(this)
+    if (0 != jexc):
+        return 0
+    var l_userEmailEventsConfigurationInterface int = jm_getUserEmailEventsConfigurationInterface_0(l_userEmailConfigurationInterface)
+    if (0 != jexc):
+        return 0
+    var l_userEmailEventsConfigurationView int = UserEmailEventsConfigurationView__new_1(l_userEmailEventsConfigurationInterface)
+    if (0 != jexc):
+        return 0
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document))
+    if (0 != jexc):
+        return 0
+    return l_node
+

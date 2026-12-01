@@ -1,0 +1,17 @@
+-- jpackage org.allbinary.game.health
+-- jinterface HealthInterface
+-- jabstract HealthInterface isAlive_0
+-- jabstract HealthInterface damage_1
+-- jabstract HealthInterface heal_1
+-- jabstract HealthInterface healMax_0
+-- jabstract HealthInterface getMaxHealth_0
+-- jabstract HealthInterface setMaxHealth_1
+-- jabstract HealthInterface getHealth_0
+-- jabstract HealthInterface addListener_1
+var .HealthInterface__sinit int = 0
+func HealthInterface__clinit() int:
+    if (0 != HealthInterface__sinit):
+        return 0
+    HealthInterface__sinit = 1
+    return 0
+

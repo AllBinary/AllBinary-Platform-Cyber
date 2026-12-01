@@ -1,0 +1,37 @@
+-- jpackage views.generic.address.billing
+-- jclass SelectValidationView extends BillingAddressView implements ValidationComponentInterface
+var .SelectValidationView__sinit int = 0
+func SelectValidationView__clinit() int:
+    if (0 != SelectValidationView__sinit):
+        return 0
+    SelectValidationView__sinit = 1
+    BillingAddressView__clinit()
+    return 0
+func SelectValidationView__initFields(this int) int:
+    return 0
+func SelectValidationView__init_1(this int, p_transformInfoInterface int) int:
+    var l_transformInfoInterface int = p_transformInfoInterface
+    BillingAddressView__init_1(this, l_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    SelectValidationView__initFields(this)
+    return 0
+func SelectValidationView__new_1(p_transformInfoInterface int) int:
+    SelectValidationView__clinit()
+    var this int = jnew(jcid_SelectValidationView, jsize_SelectValidationView)
+    SelectValidationView__init_1(this, p_transformInfoInterface)
+    if (0 != jexc):
+        return 0
+    return this
+func SelectValidationView__m_isValid_0(this int) int:
+    return 1
+func SelectValidationView__m_validationInfo_0(this int) int:
+    return MESSAGES__sget_CONTACTADMIN()
+func SelectValidationView__m_toValidationInfoDoc_0(this int) int:
+    return 0
+func SelectValidationView__m_toValidationInfoNode_1__pO(this int, p_document int) int:
+    var l_document int = p_document
+    return 0
+func SelectValidationView__m_getTransformInfoInterface_0(this int) int:
+    return BillingAddressView__m_getTransformInfoInterface_0(this)
+

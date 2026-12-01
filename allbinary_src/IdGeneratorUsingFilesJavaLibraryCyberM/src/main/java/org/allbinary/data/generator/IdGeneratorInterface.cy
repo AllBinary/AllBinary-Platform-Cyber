@@ -1,0 +1,10 @@
+-- jpackage org.allbinary.data.generator
+-- jinterface IdGeneratorInterface
+-- jabstract IdGeneratorInterface getNext_0
+var .IdGeneratorInterface__sinit int = 0
+func IdGeneratorInterface__clinit() int:
+    if (0 != IdGeneratorInterface__sinit):
+        return 0
+    IdGeneratorInterface__sinit = 1
+    return 0
+

@@ -1,0 +1,89 @@
+-- jpackage org.allbinary.thread
+-- jclass ThreadFactoryUtil extends Object
+-- jfield ThreadFactoryUtil logUtil
+var .ThreadFactoryUtil__sinit int = 0
+var .ThreadFactoryUtil__sv_instance int = 0
+func ThreadFactoryUtil__sget_instance() int:
+    ThreadFactoryUtil__clinit()
+    return ThreadFactoryUtil__sv_instance
+func ThreadFactoryUtil__sset_instance(v int) int:
+    ThreadFactoryUtil__clinit()
+    ThreadFactoryUtil__sv_instance = v
+    return v
+func ThreadFactoryUtil__clinit() int:
+    if (0 != ThreadFactoryUtil__sinit):
+        return 0
+    ThreadFactoryUtil__sinit = 1
+    Object__clinit()
+    ThreadFactoryUtil__sv_instance = ThreadFactoryUtil__new_0()
+    return 0
+func ThreadFactoryUtil__initFields(this int) int:
+    ThreadFactoryUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func ThreadFactoryUtil__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return ThreadFactoryUtil__initFields(this)
+func ThreadFactoryUtil__new_0() int:
+    ThreadFactoryUtil__clinit()
+    var this int = jnew(jcid_ThreadFactoryUtil, jsize_ThreadFactoryUtil)
+    ThreadFactoryUtil__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func ThreadFactoryUtil__s_getInstance_0() int:
+    ThreadFactoryUtil__clinit()
+    return ThreadFactoryUtil__sget_instance()
+func ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this int, p_runnable int) int:
+    var l_runnable int = p_runnable
+    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+func ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this int, p_runnable int) int:
+    var l_runnable int = p_runnable
+    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+func ThreadFactoryUtil__m_getInstanceType_2__pOI(this int, p_runnable int, p_type int) int:
+    var l_runnable int = p_runnable
+    var l_type int = p_type
+    var l_commonStrings int = CommonStrings__s_getInstance_0()
+    if (0 != jexc):
+        return 0
+    if jt(J2MEUtil__s_isHTML_0()):
+        if jt(jb((jt(jb(jr_ieq(l_type, DemoCanvas__sget_TYPE()))) or jt(jb(jr_ieq(l_type, AllBinaryGameCanvas__sget_TYPE())))))):
+            var l_demoGameSingleThreadStartRunnable int = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable)
+            if (0 != jexc):
+                return 0
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+            if (0 != jexc):
+                return 0
+            var l_primaryThreadPool int = PrimaryThreadPool__s_getInstance_0()
+            if (0 != jexc):
+                return 0
+            jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+            if (0 != jexc):
+                return 0
+        else:
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Using Pseudo Thread for Runnable under PlayN/HTML5: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+            if (0 != jexc):
+                return 0
+            var l_primaryThreadPool_d1 int = PrimaryThreadPool__s_getInstance_0()
+            if (0 != jexc):
+                return 0
+            jm_runTask_1__hO(l_primaryThreadPool_d1, l_runnable)
+            if (0 != jexc):
+                return 0
+    var l_thread int = Thread__new_2(l_runnable, jm_toString_0(l_runnable))
+    if (0 != jexc):
+        return 0
+    jm_putF_3__hSOS(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings))
+    if (0 != jexc):
+        return 0
+    return l_thread
+func ThreadFactoryUtil__m_start_1__pO(this int, p_thread int) int:
+    var l_thread int = p_thread
+    jm_start_0(l_thread)
+    if (0 != jexc):
+        return 0
+    return 0
+

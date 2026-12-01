@@ -1,0 +1,52 @@
+-- jpackage org.allbinary.game.input.mapping
+-- jclass GameInputMapping extends Object
+-- jfield GameInputMapping name gameKey
+var .GameInputMapping__sinit int = 0
+func GameInputMapping__clinit() int:
+    if (0 != GameInputMapping__sinit):
+        return 0
+    GameInputMapping__sinit = 1
+    Object__clinit()
+    return 0
+func GameInputMapping__initFields(this int) int:
+    GameInputMapping__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (0 != jexc):
+        return 0
+    GameInputMapping__uset_gameKey(this, GameKey__sget_NULL_GAME_KEY())
+    if (0 != jexc):
+        return 0
+    return 0
+func GameInputMapping__init_2(this int, p_name int, p_gameKey int) int:
+    var l_name int = p_name
+    var l_gameKey int = p_gameKey
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    GameInputMapping__initFields(this)
+    jm_setName_1__hS(this, l_name)
+    if (0 != jexc):
+        return 0
+    jm_setGameKey_1__hO(this, l_gameKey)
+    if (0 != jexc):
+        return 0
+    return 0
+func GameInputMapping__new_2(p_name int, p_gameKey int) int:
+    GameInputMapping__clinit()
+    var this int = jnew(jcid_GameInputMapping, jsize_GameInputMapping)
+    GameInputMapping__init_2(this, p_name, p_gameKey)
+    if (0 != jexc):
+        return 0
+    return this
+func GameInputMapping__m_setGameKey_1__pO(this int, p_gameKey int) int:
+    var l_gameKey int = p_gameKey
+    GameInputMapping__uset_gameKey(this, l_gameKey)
+    return 0
+func GameInputMapping__m_getGameKey_0(this int) int:
+    return GameInputMapping__uget_gameKey(this)
+func GameInputMapping__m_setName_1__pS(this int, p_name int) int:
+    var l_name int = p_name
+    GameInputMapping__uset_name(this, l_name)
+    return 0
+func GameInputMapping__m_getName_0(this int) int:
+    return GameInputMapping__uget_name(this)
+

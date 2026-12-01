@@ -1,0 +1,52 @@
+-- jpackage org.allbinary
+-- jclass AndroidResources extends Object
+-- jfield AndroidResources drawable id layout raw string
+var .AndroidResources__sinit int = 0
+var .AndroidResources__sv_instance int = 0
+func AndroidResources__sget_instance() int:
+    AndroidResources__clinit()
+    return AndroidResources__sv_instance
+func AndroidResources__sset_instance(v int) int:
+    AndroidResources__clinit()
+    AndroidResources__sv_instance = v
+    return v
+func AndroidResources__clinit() int:
+    if (0 != AndroidResources__sinit):
+        return 0
+    AndroidResources__sinit = 1
+    Object__clinit()
+    AndroidResources__sv_instance = AndroidResources__new_0()
+    return 0
+func AndroidResources__initFields(this int) int:
+    AndroidResources__uset_drawable(this, drawable__new_0())
+    if (0 != jexc):
+        return 0
+    AndroidResources__uset_id(this, id__new_0())
+    if (0 != jexc):
+        return 0
+    AndroidResources__uset_layout(this, layout__new_0())
+    if (0 != jexc):
+        return 0
+    AndroidResources__uset_raw(this, raw__new_0())
+    if (0 != jexc):
+        return 0
+    AndroidResources__uset_string(this, string__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func AndroidResources__init_0(this int) int:
+    Object__init_0(this)
+    if (0 != jexc):
+        return 0
+    return AndroidResources__initFields(this)
+func AndroidResources__new_0() int:
+    AndroidResources__clinit()
+    var this int = jnew(jcid_AndroidResources, jsize_AndroidResources)
+    AndroidResources__init_0(this)
+    if (0 != jexc):
+        return 0
+    return this
+func AndroidResources__s_getInstance_0() int:
+    AndroidResources__clinit()
+    return AndroidResources__sget_instance()
+

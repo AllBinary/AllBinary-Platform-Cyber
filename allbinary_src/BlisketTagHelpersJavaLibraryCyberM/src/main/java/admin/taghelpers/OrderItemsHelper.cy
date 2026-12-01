@@ -1,0 +1,124 @@
+-- jpackage admin.taghelpers
+-- jclass OrderItemsHelper extends BasicTable
+-- jfield OrderItemsHelper logUtil portion
+var .OrderItemsHelper__sinit int = 0
+func OrderItemsHelper__clinit() int:
+    if (0 != OrderItemsHelper__sinit):
+        return 0
+    OrderItemsHelper__sinit = 1
+    BasicTable__clinit()
+    return 0
+func OrderItemsHelper__initFields(this int) int:
+    OrderItemsHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderItemsHelper__init_2(this int, p_hashMap int, p_pageContext int) int:
+    var l_hashMap int = p_hashMap
+    var l_pageContext int = p_pageContext
+    BasicTable__init_0(this)
+    if (0 != jexc):
+        return 0
+    OrderItemsHelper__initFields(this)
+    OrderItemsHelper__uset_portion(this, Portion__new_1(l_hashMap))
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderItemsHelper__new_2(p_hashMap int, p_pageContext int) int:
+    OrderItemsHelper__clinit()
+    var this int = jnew(jcid_OrderItemsHelper, jsize_OrderItemsHelper)
+    OrderItemsHelper__init_2(this, p_hashMap, p_pageContext)
+    if (0 != jexc):
+        return 0
+    return this
+func OrderItemsHelper__m_drop_0(this int) int:
+    while true:
+        var l_success int = jm_dropTable_0(OrderItemsEntityFactory__s_getInstance_0())
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(OrderItemsHelper__uget_commonStrings(this)))
+            if (0 != jexc):
+                break
+        return l_success
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        var l_error int = jr_str('Failed to drop order history table')
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(OrderItemsHelper__uget_commonStrings(this)), l_e)
+            if (0 != jexc):
+                return 0
+        return l_error
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderItemsHelper__m_create_0(this int) int:
+    while true:
+        var l_success int = jm_createTable_0(OrderItemsEntityFactory__s_getInstance_0())
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str('create()'))
+            if (0 != jexc):
+                break
+        return l_success
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        var l_error int = jr_str('Failed to create new order history table')
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str('create()'), l_e)
+            if (0 != jexc):
+                return 0
+        return l_error
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderItemsHelper__m_restore_0(this int) int:
+    while true:
+        var l_success int = jr_str('Restore Successful')
+        var l_result int = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0(), OrderItemsHelper__uget_portion(this))
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str('restore()'))
+            if (0 != jexc):
+                break
+        return l_result
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        var l_error int = jr_str('Failed to restore backup')
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str('restore()'), l_e)
+            if (0 != jexc):
+                return 0
+        return l_error
+    if (0 != jexc):
+        return 0
+    return 0
+func OrderItemsHelper__m_backup_0(this int) int:
+    while true:
+        var l_success int = jr_str('Restore Successful')
+        var l_result int = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0())
+        if (0 != jexc):
+            break
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str('backup()'))
+            if (0 != jexc):
+                break
+        return l_result
+    if ((0 != jexc) and (jr_catch(jcid_Exception))):
+        var l_e int = jexc
+        jexc = 0
+        var l_error int = jr_str('Failed to make backup')
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))):
+            jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str('backup()'), l_e)
+            if (0 != jexc):
+                return 0
+        return l_error
+    if (0 != jexc):
+        return 0
+    return 0
+
