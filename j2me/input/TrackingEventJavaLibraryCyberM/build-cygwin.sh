@@ -7,7 +7,10 @@
 # static initializer of every class; classes of dependencies Maven does not add and members no class has are reported
 # and fail the project). cyber.exe compiles the whole program before it runs anything (a parse error, an undeclared name,
 # a wrong argument count or type fails the project), then the program runs: it sets up the runtime and runs every static
-# initializer (an uncaught exception or a panic fails the project).
+# initializer. An exception a static initializer leaves is reported ("Cyber static initializer X__clinit left exception")
+# and reset, not fatal (Tier 3, as GNU Awk, Lobster, Daslang and Umka: microemu Alert, List, DateField, Launcher and
+# PushRegistry throw without a device, in Java too); a compile error, a panic, a VM crash, a nonzero exit or a missing
+# "Cyber static initializers run" line fails the project.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The flags are the run's timeout in seconds. CYBER_EXE in the environment overrides the compiler (cyber.exe can move).
