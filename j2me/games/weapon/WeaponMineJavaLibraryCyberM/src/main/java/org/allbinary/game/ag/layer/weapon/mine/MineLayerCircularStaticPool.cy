@@ -36,7 +36,7 @@ func MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInterface in
     MineCountedPickedUpLayerInterfaceFactory__s_init_0()
     if (0 != jexc):
         return 0
-    jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20)
+    jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20)
     if (0 != jexc):
         return 0
     return 0

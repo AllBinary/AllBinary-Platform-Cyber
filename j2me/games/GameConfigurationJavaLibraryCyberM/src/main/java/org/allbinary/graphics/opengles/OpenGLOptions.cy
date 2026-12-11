@@ -32,7 +32,7 @@ func OpenGLOptions__m_init_0(this int) int:
         jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory))
         if (0 != jexc):
             return 0
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str('OpenGL (Complete Restart)'), l_openGLMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str('OpenGL (Complete Restart)'), l_openGLMultipleList)
         if (0 != jexc):
             return 0
         var l_openGLVersionSelectorMultipleList int = BasicArrayListD__new_0()
@@ -44,7 +44,7 @@ func OpenGLOptions__m_init_0(this int) int:
         jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
         if (0 != jexc):
             return 0
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str('OpenGL Version Selector'), l_openGLVersionSelectorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str('OpenGL Version Selector'), l_openGLVersionSelectorMultipleList)
         if (0 != jexc):
             return 0
         var l_openGLImageColorMultipleList int = BasicArrayListD__new_0()
@@ -56,7 +56,7 @@ func OpenGLOptions__m_init_0(this int) int:
         jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))
         if (0 != jexc):
             return 0
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str('OpenGL Image Color RGBA'), l_openGLImageColorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str('OpenGL Image Color RGBA'), l_openGLImageColorMultipleList)
         if (0 != jexc):
             return 0
     return 0

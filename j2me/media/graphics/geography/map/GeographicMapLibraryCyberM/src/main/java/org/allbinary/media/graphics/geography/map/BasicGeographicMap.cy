@@ -55,13 +55,13 @@ func BasicGeographicMap__m_getCellPosition_2__pIO(this int, p_direction int, p_o
     var jcont_N69613 bool = false
     while true:
         var jswitch_N69613 int = l_direction
-        if (0 == jswitch_N69613):
+        if ((0 == jswitch_N69613)):
             return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)), jm_getRow_0(l_oldGeographicMapCellPosition))
-        else (1 == jswitch_N69613):
+        else ((1 == jswitch_N69613)):
             return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)), jm_getRow_0(l_oldGeographicMapCellPosition))
-        else (2 == jswitch_N69613):
+        else ((2 == jswitch_N69613)):
             return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1)))
-        else (3 == jswitch_N69613):
+        else ((3 == jswitch_N69613)):
             return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1)))
         else:
             jthrow(Exception__new_1(jr_str('Only Four Directions')))
@@ -77,22 +77,22 @@ func BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(this int, p_direction i
     var jcont_N70084 bool = false
     while true:
         var jswitch_N70084 int = l_direction
-        if (0 == jswitch_N70084):
+        if ((0 == jswitch_N70084)):
             if jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)) >= 0))):
                 return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)), jm_getRow_0(l_oldGeographicMapCellPosition))
             else:
                 return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
-        else (1 == jswitch_N70084):
+        else ((1 == jswitch_N70084)):
             if jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)) < jm_getColumns_0(jm_getAllBinaryTiledLayer_0(this))))):
                 return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)), jm_getRow_0(l_oldGeographicMapCellPosition))
             else:
                 return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
-        else (2 == jswitch_N70084):
+        else ((2 == jswitch_N70084)):
             if jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1)) >= 0))):
                 return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1)))
             else:
                 return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
-        else (3 == jswitch_N70084):
+        else ((3 == jswitch_N70084)):
             if jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(this))))):
                 return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1)))
             else:
@@ -115,7 +115,7 @@ func BasicGeographicMap__m_isOfFourDirections_2__pOO(this int, p_oldGeographicMa
             jfirst_N70866 = false
             if (not jt(jb((l_index < 4)))):
                 break
-            if jt(jb(jr_ieq(l_newGeographicMapCellPosition, jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)))):
+            if jt(jb(jr_ieq(l_newGeographicMapCellPosition, jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))):
                 return 1
     if (0 != jexc):
         return 0
@@ -275,7 +275,7 @@ func BasicGeographicMap__m_getCellTypeAtXY_2__pII(this int, p_x int, p_y int) in
     var l_cellPosition int = jm_getCellPositionAtXY_2__hII(this, l_x, l_y)
     if (0 != jexc):
         return 0
-    return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+    return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 func BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(this int) int:
     return BasicGeographicMap__uget_geographicMapCellPositionFactory(this)
 func BasicGeographicMap__m_getGeographicMapCellPositionFactoryInterface_0(this int) int:
@@ -298,7 +298,7 @@ func BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this int, p_cellT
     return SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId)
 func BasicGeographicMap__m_getCellTypeAt_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 func BasicGeographicMap__m_getForegroundBasicColor_0(this int) int:
     return SimpleGeographicMap__m_getForegroundBasicColor_0(this)
 func BasicGeographicMap__m_getBackgroundBasicColor_0(this int) int:

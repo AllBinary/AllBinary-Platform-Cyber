@@ -48,7 +48,7 @@ func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this int, p_width
     jm_translate_2__hII(l_graphics, l_tranlateX, l_tranlateY)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     if (0 != jexc):
         return 0
     jm_translate_2__hII(l_graphics, ji((0 - l_tranlateX)), ji((0 - l_tranlateY)))
@@ -65,7 +65,7 @@ func AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this int, p_width int, p
     var l_graphics int = jm_getGraphics_0(l_image)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     if (0 != jexc):
         return 0
     return l_image

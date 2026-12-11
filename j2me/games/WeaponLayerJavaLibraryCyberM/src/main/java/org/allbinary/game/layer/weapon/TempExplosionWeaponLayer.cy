@@ -45,7 +45,7 @@ func TempExplosionWeaponLayer__m_processTick_1__pO(this int, p_allBinaryLayerMan
         TempExplosionWeaponLayer__uset_totalDamage(this, ji((jm_getInitDamage_0(this) + 1)))
         if (0 != jexc):
             return 0
-    SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager)
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if (0 != jexc):
         return 0
     return 0

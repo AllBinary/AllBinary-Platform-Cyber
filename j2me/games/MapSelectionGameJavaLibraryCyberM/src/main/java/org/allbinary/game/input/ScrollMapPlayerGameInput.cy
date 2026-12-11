@@ -88,10 +88,10 @@ func ScrollMapPlayerGameInput__m_scrollMiddleX_0(this int) int:
         if (0 != jexc):
             return 0
     else:
-        var l_diffX_d1 int = (jishr((ji((jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo)))), 1))
+        var l_diffX int = (jishr((ji((jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo)))), 1))
         if (0 != jexc):
             return 0
-        jm_move_2__hII(this, l_diffX_d1, 0)
+        jm_move_2__hII(this, l_diffX, 0)
         if (0 != jexc):
             return 0
     return 0
@@ -121,10 +121,10 @@ func ScrollMapPlayerGameInput__m_scrollY_1__pI(this int, p_anchor int) int:
         jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str('Center'), this, jr_str('scrollY'))
         if (0 != jexc):
             return 0
-        var l_diffY_d1 int = jidiv((ji((jm_getHeight_0(l_terrainTiledLayer) - jm_getLastHeight_0(l_displayInfo)))), 2)
+        var l_diffY int = jidiv((ji((jm_getHeight_0(l_terrainTiledLayer) - jm_getLastHeight_0(l_displayInfo)))), 2)
         if (0 != jexc):
             return 0
-        jm_move_2__hII(this, 0, l_diffY_d1)
+        jm_move_2__hII(this, 0, l_diffY)
         if (0 != jexc):
             return 0
     else:
@@ -137,7 +137,7 @@ func ScrollMapPlayerGameInput__m_up_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jm_keepOnMapMinY_1__hI(this, l_y)):
-        jm_move_2__hII(this, 0, ((-10)))
+        jm_move_2__hII(this, 0, (-10))
         if (0 != jexc):
             return 0
     return 0
@@ -164,7 +164,7 @@ func ScrollMapPlayerGameInput__m_left_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jm_keepOnMapMaxX_1__hI(this, l_x)):
-        jm_move_2__hII(this, ((-10)), 0)
+        jm_move_2__hII(this, (-10), 0)
         if (0 != jexc):
             return 0
     return 0

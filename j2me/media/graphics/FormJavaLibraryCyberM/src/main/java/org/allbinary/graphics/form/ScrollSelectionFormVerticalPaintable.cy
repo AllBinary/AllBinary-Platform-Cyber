@@ -31,5 +31,5 @@ func ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this int, p_graphic
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
-    return jm_paintItemVertical_5__hOIOII(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
+    return jm_paintItemVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
 

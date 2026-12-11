@@ -37,7 +37,7 @@ func AboutCommandProcessor__m_process_3__pOOO(this int, p_midletCommandListener 
     var l_midletCommandListener int = p_midletCommandListener
     var l_command int = p_command
     var l_canvas int = p_canvas
-    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas)
+    jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas)
     if (0 != jexc):
         return 0
     return 0

@@ -42,7 +42,7 @@ func GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this int, p_g
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
         return 0
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
     if (0 != jexc):
         return 0
     GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
@@ -58,7 +58,7 @@ func GamePerformanceInitUpdatePaintable__m_update_0(this int) int:
     return 0
 func GamePerformanceInitUpdatePaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this))

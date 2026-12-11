@@ -27,7 +27,7 @@ func OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI(thi
     var l_layerInterface int = p_layerInterface
     var l_index int = p_index
     var l_gameInputInterface int = l_layerInterface
-    jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager)
+    jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager)
     if (0 != jexc):
         return 0
     return 0

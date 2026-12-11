@@ -92,10 +92,10 @@ func OpenGLUtil__m_onSurfaceCreated_2__pOO(this int, p_gl int, p_loadTextures in
     var l_gl int = p_gl
     var l_loadTextures int = p_loadTextures
     while true:
-        jm_load_1__hO(l_loadTextures, l_gl)
+        jm_load_1__hO__xGL10(l_loadTextures, l_gl)
         if (0 != jexc):
             break
-        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl)
+        jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl)
         if (0 != jexc):
             break
         break
@@ -122,27 +122,27 @@ func OpenGLUtil__m_onSurfaceChanged_2__pOO(this int, p_gl int, p_graphics int) i
     var l_progressCanvas int = ProgressCanvasFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    jm_update_1__hO(l_progressCanvas, l_graphics)
+    jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics)
     if (0 != jexc):
         return 0
-    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
+    jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
     if (0 != jexc):
         return 0
     jm_processRunnables_0(this)
     if (0 != jexc):
         return 0
-    jm_set_1__hO(this, l_gl)
+    jm_set_1__hO__xGL10(this, l_gl)
     if (0 != jexc):
         return 0
     return 0
 func OpenGLUtil__m_addImage_1__pO(this int, p_image int) int:
     var l_image int = p_image
-    var l_encapsulateImage int = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image)
+    var l_encapsulateImage int = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image)
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(l_encapsulateImage, l_image)))):
         if true:
-            jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage)
+            jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage)
             if (0 != jexc):
                 return 0
         return l_encapsulateImage
@@ -156,8 +156,8 @@ func OpenGLUtil__m_clear_0(this int) int:
 func OpenGLUtil__m_addRunnable_1__pO(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     if true:
-        if jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable))):
-            jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable)
+        if jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable))):
+            jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable)
             if (0 != jexc):
                 return 0
             jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this)))
@@ -209,7 +209,7 @@ func OpenGLUtil__m_set_1__pO(this int, p_gl int) int:
             l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2)
             if (0 != jexc):
                 break
-            jm_set_1__hO(l_image, l_gl)
+            jm_set_1__hO__xGL10(l_image, l_gl)
             if (0 != jexc):
                 break
     if (0 != jexc):

@@ -44,17 +44,17 @@ func FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this int, p_path int
     var l_FILEABPATH int = AbPath__new_2(l_path, l_fileName)
     if (0 != jexc):
         return 0
-    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if (0 != jexc):
         return 0
-    return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+    return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 func FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this int, p_path int, p_fileName int) int:
     var l_path int = p_path
     var l_fileName int = p_fileName
     var l_FILEABPATH int = AbPath__new_2(l_path, l_fileName)
     if (0 != jexc):
         return 0
-    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if (0 != jexc):
         return 0
     if jt(jm_exists_0(l_file)):
@@ -64,14 +64,14 @@ func FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this int, p_path in
         jm_createNewFile_0(l_file)
         if (0 != jexc):
             return 0
-    return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 func FileStreamFactory__m_delete_2__pSS(this int, p_path int, p_fileName int) int:
     var l_path int = p_path
     var l_fileName int = p_fileName
     var l_FILEABPATH int = AbPath__new_2(l_path, l_fileName)
     if (0 != jexc):
         return 0
-    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    var l_file int = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     if (0 != jexc):
         return 0
     jm_delete_0(l_file)

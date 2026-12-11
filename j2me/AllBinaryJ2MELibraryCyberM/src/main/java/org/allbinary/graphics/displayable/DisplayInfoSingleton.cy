@@ -306,7 +306,7 @@ func DisplayInfoSingleton__m_add_1__pS(this int, p_reason int) int:
     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
     if (0 != jexc):
         return 0
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
     if (0 != jexc):
         return 0
     jm_add_1__hS(DisplayInfoSingleton__uget_list(this), l_reason)
@@ -484,7 +484,7 @@ func DisplayInfoSingleton__m_toString_0(this int) int:
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
         return 0
-    return jm_toStringAppend_1__hO(this, l_stringBuffer)
+    return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
 func DisplayInfoSingleton__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))

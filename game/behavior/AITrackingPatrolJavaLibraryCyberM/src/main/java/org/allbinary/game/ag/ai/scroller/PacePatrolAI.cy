@@ -145,7 +145,7 @@ func PacePatrolAI__m_onMovement_1__pO(this int, p_trackingEvent int) int:
     jm_clear_0(PacePatrolAI__uget_trackingList(this))
     if (0 != jexc):
         return 0
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
     if (0 != jexc):
         return 0
     return 0

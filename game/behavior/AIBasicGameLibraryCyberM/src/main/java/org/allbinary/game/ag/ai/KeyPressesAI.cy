@@ -24,7 +24,7 @@ func KeyPressesAI__init_3(this int, p_hashtable int, p_ownerLayerInterface int, 
     KeyPressesAI__uset_keys(this, jr_newArray(jm_size_0(l_hashtable)))
     if (0 != jexc):
         return 0
-    var l_objectArray int = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    var l_objectArray int = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     if (0 != jexc):
         return 0
     var l_size int = jr_alen(l_objectArray)
@@ -37,7 +37,7 @@ func KeyPressesAI__init_3(this int, p_hashtable int, p_ownerLayerInterface int, 
             jfirst_N71134 = false
             if (not jt(jb((l_index < l_size)))):
                 break
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
             if (0 != jexc):
                 break
     if (0 != jexc):

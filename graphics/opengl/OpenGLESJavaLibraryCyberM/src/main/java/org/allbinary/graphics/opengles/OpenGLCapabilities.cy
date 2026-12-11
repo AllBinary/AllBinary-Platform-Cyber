@@ -130,7 +130,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
         OpenGLCapabilities__uset_glVersionString(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VERSION()))
         if (0 != jexc):
             break
-        var l_GL_SHADING_LANGUAGE_VERSION int = 35724
+        var l_GL_SHADING_LANGUAGE_VERSION int = 0x8b8c
         OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
         if (0 != jexc):
             break
@@ -221,7 +221,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
             break
         if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))):
             if jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this)):
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                 if (0 != jexc):
                     break
             else:
@@ -237,7 +237,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
                 if (0 != jexc):
                     break
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 if (0 != jexc):
                     break
         else:
@@ -250,7 +250,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
             PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
             if (0 != jexc):
                 break
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
             if (0 != jexc):
                 break
         var l_maxTextureSizeArray int = jr_newArray(1)
@@ -265,12 +265,12 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
         OpenGLCapabilities__uset_initialized(this, 1)
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d1), this, l_METHOD_NAME, l_e_d1)
+        jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
         if (0 != jexc):
             return 0
     if (0 != jexc):
@@ -404,7 +404,7 @@ func OpenGLCapabilities__m_toString_0(this int) int:
         var l_tokenizer int = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
         if (0 != jexc):
             break
-        var l_list int = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+        var l_list int = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
         if (0 != jexc):
             break
         var l_size int = jm_size_0(l_list)

@@ -66,7 +66,7 @@ func ChoiceGroupImageUtil__m_init_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func ChoiceGroupImageUtil__m_update_1__pO(this int, p_gl int) int:
+func ChoiceGroupImageUtil__m_update_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_features int = Features__s_getInstance_0()
     if (0 != jexc):
@@ -100,7 +100,7 @@ func ChoiceGroupImageUtil__m_update_1__pO(this int, p_gl int) int:
     if (0 != jexc):
         return 0
     return 0
-func ChoiceGroupImageUtil__m_update_1__pO(this int, p_graphics int) int:
+func ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_features int = Features__s_getInstance_0()
     if (0 != jexc):

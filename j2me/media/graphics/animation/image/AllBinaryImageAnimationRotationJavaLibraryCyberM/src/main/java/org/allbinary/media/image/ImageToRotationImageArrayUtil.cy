@@ -57,7 +57,7 @@ func ImageToRotationImageArrayUtil__m_generate_3__pOII(this int, p_image int, p_
             jfirst_N70815 = false
             if (not jt(jb((l_index < l_totalFrames)))):
                 break
-            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
             if (0 != jexc):
                 break
     if (0 != jexc):

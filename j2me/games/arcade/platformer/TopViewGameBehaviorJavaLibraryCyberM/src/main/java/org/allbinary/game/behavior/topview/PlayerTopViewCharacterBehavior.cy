@@ -32,7 +32,7 @@ func PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this int, p_layer
     var l_y int = p_y
     var l_geographicMapInterfaceArray int = p_geographicMapInterfaceArray
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
+    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
     if (0 != jexc):
         return 0
     return 0

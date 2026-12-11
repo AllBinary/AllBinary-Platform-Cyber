@@ -36,7 +36,7 @@ func FontDebugFactory__s_getInstance_0() int:
 func FontDebugFactory__m_setFont_2__pOO(this int, p_font int, p_graphics int) int:
     var l_font int = p_font
     var l_graphics int = p_graphics
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     if (0 != jexc):
         return 0
     return 0

@@ -36,7 +36,7 @@ func TerrainEventListener__m_onTerrainEvent_1__pO(this int, p_terrainEvent int) 
     jm_clear_0(TerrainEventListener__uget_list(this))
     if (0 != jexc):
         return 0
-    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent)
     if (0 != jexc):
         return 0
     return 0

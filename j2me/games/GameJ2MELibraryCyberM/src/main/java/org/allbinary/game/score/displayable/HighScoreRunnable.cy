@@ -53,7 +53,7 @@ func HighScoreRunnable__m_run_0(this int) int:
         jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str('HighScoresCanvas - Request repaint to be sure: ')), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
         if (0 != jexc):
             break
-        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
+        jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
         if (0 != jexc):
             break
         if jt(jnot(l_isHTML)):

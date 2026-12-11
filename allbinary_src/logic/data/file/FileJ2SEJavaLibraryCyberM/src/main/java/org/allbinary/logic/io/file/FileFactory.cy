@@ -39,7 +39,7 @@ func FileFactory__m_getInstance_1__pS(this int, p_filePath int) int:
 func FileFactory__m_getInstance_2__pOS(this int, p_file int, p_childFilePath int) int:
     var l_file int = p_file
     var l_childFilePath int = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
 func FileFactory__m_isFile_1__pS(this int, p_path int) int:
     var l_path int = p_path
     var l_file int = AbFile__s_createAbFile_1__hS(l_path)

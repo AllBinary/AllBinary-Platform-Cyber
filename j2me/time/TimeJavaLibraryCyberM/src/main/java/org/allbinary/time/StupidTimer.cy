@@ -48,11 +48,11 @@ func StupidTimer__m_visit_2__pOO(this int, p_visitorInterface int, p_timeDelayHe
     var l_timeDelayHelper int = p_timeDelayHelper
     var l_tookTooLong int = 0
     var l_WAITING_FOR int = jr_str('Waiting for: ')
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
     var l_index int = 0
-    while jt(jm_visitBool_1__hO(this, l_visitorInterface)):
+    while jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface)):
         if jt(jb((0 == jirem(l_index, 10)))):
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)))
             if (0 != jexc):
@@ -68,7 +68,7 @@ func StupidTimer__m_visit_2__pOO(this int, p_visitorInterface int, p_timeDelayHe
     if (0 != jexc):
         return 0
     if jt(l_tookTooLong):
-        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Took Too Long: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))))
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Took Too Long: ')), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface)))))
         if (0 != jexc):
             return 0
     else:

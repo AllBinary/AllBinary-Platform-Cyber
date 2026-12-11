@@ -51,7 +51,7 @@ func OpenGLESImage__init_3(this int, p_image int, p_bitmapFactory int, p_texture
     if (0 != jexc):
         return 0
     OpenGLESImage__initFields(this)
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
     if (0 != jexc):
         return 0
     OpenGLESImage__uset_textureFactory(this, l_textureFactory)

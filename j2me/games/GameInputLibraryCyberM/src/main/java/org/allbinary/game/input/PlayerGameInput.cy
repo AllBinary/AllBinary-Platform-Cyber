@@ -32,25 +32,25 @@ func PlayerGameInput__new_3(p_gameKeyEventList int, p_removalGameKeyEventList in
     return this
 func PlayerGameInput__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    jm_add_1__hO(this, l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
 func PlayerGameInput__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    jm_add_1__hO(this, l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
 func PlayerGameInput__m_onDownKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    jm_add_1__hO(this, l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
@@ -62,7 +62,7 @@ func PlayerGameInput__m_onDownKey_1__pO(this int, p_gameKeyEvent int) int:
     return 0
 func PlayerGameInput__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0

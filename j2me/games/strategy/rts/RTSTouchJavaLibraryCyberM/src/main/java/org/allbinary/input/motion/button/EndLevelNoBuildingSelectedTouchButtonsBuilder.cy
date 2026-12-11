@@ -39,7 +39,7 @@ func EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0(this int) int:
         jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()))
         if (0 != jexc):
             break
-        jm_addList_1__hO(this, l_list)
+        jm_addList_1__hO__xBasicArrayList(this, l_list)
         if (0 != jexc):
             break
         return l_list

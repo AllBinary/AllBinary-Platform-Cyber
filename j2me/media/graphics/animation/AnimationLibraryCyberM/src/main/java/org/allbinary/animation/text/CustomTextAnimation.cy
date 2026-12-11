@@ -43,7 +43,7 @@ func CustomTextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_existingFont int = jm_getFont_0(l_graphics)
@@ -52,10 +52,10 @@ func CustomTextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p
     jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics)
     if (0 != jexc):
         return 0
-    TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+    TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
-    jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -74,7 +74,7 @@ func CustomTextAnimation__m_setScale_2__pDD(this int, p_scaleX int, p_scaleY int
 func CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this int, p_text int, p_textChangeListener int) int:
     var l_text int = p_text
     var l_textChangeListener int = p_textChangeListener
-    TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener)
+    TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)
     if (0 != jexc):
         return 0
     return 0

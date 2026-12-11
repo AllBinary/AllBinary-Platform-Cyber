@@ -31,7 +31,7 @@ func SingleAnalogControllerVisitor__m_process_2__pOO(this int, p_allbinaryLayerM
     var l_analogLocationInput int = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))
     if (0 != jexc):
         return 0
-    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+    jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
     if (0 != jexc):
         return 0
     return 0

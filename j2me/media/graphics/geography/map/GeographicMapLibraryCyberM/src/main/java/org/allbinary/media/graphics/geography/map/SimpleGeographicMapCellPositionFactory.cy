@@ -14,7 +14,7 @@ func SimpleGeographicMapCellPositionFactory__clinit() int:
         return 0
     SimpleGeographicMapCellPositionFactory__sinit = 1
     Object__clinit()
-    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)))
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1))
     return 0
 func SimpleGeographicMapCellPositionFactory__initFields(this int) int:
     return 0

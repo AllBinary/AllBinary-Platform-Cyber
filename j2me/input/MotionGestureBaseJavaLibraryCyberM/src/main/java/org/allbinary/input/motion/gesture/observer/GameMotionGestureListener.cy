@@ -48,49 +48,49 @@ func GameMotionGestureListener__m_onEvent_1__pO(this int, p_eventObject int) int
     return 0
 func GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
@@ -141,15 +141,15 @@ func GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this int, p_ev int)
         if (0 != jexc):
             break
         if jt(jb(jr_ieq(l_motionGestureInput, jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))):
-            jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_motionGestureInput, jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))):
-            jm_released_1__hO(this, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this, l_ev)
             if (0 != jexc):
                 break
         else:
-            jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
+            jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
             if (0 != jexc):
                 break
             jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_motionGestureCollection(this))

@@ -35,7 +35,7 @@ func CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_title int,
         var l_scrollSelectionForm int = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
         if (0 != jexc):
             return 0
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
         if (0 != jexc):
             return 0
         return l_scrollSelectionForm

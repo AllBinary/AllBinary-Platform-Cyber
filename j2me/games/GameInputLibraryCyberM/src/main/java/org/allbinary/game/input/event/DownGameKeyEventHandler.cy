@@ -77,7 +77,7 @@ func DownGameKeyEventHandler__m_removeAllListeners_0(this int) int:
     return 0
 func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     if true:
@@ -89,7 +89,7 @@ func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_e
             jfirst_N67640 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -97,7 +97,7 @@ func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_e
     return 0
 func DownGameKeyEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     if true:
@@ -109,7 +109,7 @@ func DownGameKeyEventHandler__m_removeListener_1__pO(this int, p_eventListenerIn
             jfirst_N67872 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):

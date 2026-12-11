@@ -43,7 +43,7 @@ func DisposalUtil__m_disposeImage_1__pO(this int, p_image int) int:
         return 0
     if jt(jm_isMutable_0(l_image)):
         var l_mutableImage int = l_image
-        jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage))
+        jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage))
         if (0 != jexc):
             return 0
     else:

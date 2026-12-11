@@ -48,97 +48,97 @@ func AdvancedPlayerOwnedRTSLayers__new_0() int:
     return this
 func AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this int, p_gameLayer int) int:
     var l_gameLayer int = p_gameLayer
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer)
     if (0 != jexc):
         return 0
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer)
     if (0 != jexc):
         return 0
     return 0
 func AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this int, p_gameLayer int) int:
     var l_gameLayer int = p_gameLayer
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer)
     if (0 != jexc):
         return 0
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer)
     if (0 != jexc):
         return 0
     return 0
@@ -160,27 +160,27 @@ func AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(this int) int:
     return ji((ji((ji((ji((jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_baseList(this)) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_houseList(this)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_labList(this)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this))))
 func AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface)
     if (0 != jexc):
         return 0
-    if jt(jm_remove_1__hO(jm_getBaseList_0(this), l_layerInterface)):
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
+    if jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(this), l_layerInterface)):
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
         if (0 != jexc):
             return 0
-    else jt(jm_remove_1__hO(jm_getFactoryList_0(this), l_layerInterface)):
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
+    else jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(this), l_layerInterface)):
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
         if (0 != jexc):
             return 0
-    else jt(jm_remove_1__hO(jm_getGarrisonList_0(this), l_layerInterface)):
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
+    else jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(this), l_layerInterface)):
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
         if (0 != jexc):
             return 0
-    else jt(jm_remove_1__hO(jm_getLabList_0(this), l_layerInterface)):
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
+    else jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(this), l_layerInterface)):
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
         if (0 != jexc):
             return 0
-    else jt(jm_remove_1__hO(jm_getHouseList_0(this), l_layerInterface)):
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
+    else jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(this), l_layerInterface)):
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface)
         if (0 != jexc):
             return 0
     return 0

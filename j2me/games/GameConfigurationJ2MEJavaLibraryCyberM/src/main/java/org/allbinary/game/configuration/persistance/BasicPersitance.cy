@@ -45,7 +45,7 @@ func BasicPersitance__new_1(p_recordId int) int:
     return this
 func BasicPersitance__m_deleteRecoreStore_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation))
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
     if (0 != jexc):
         return 0
     return 0
@@ -66,7 +66,7 @@ func BasicPersitance__m_deleteAll_1__pO(this int, p_abeClientInformation int) in
             var l_integer int = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index)
             if (0 != jexc):
                 break
-            jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -83,7 +83,7 @@ func BasicPersitance__m_delete_2__pOI(this int, p_abeClientInformation int, p_de
         jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
         if (0 != jexc):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (0 != jexc):
             break
         jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
@@ -113,7 +113,7 @@ func BasicPersitance__m_delete_2__pOI(this int, p_abeClientInformation int, p_de
     return 0
 func BasicPersitance__m_getRecordId_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
 func BasicPersitance__m_getList_0(this int) int:
     return BasicPersitance__uget_valueList(this)
 func BasicPersitance__m_getIds_0(this int) int:

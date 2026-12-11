@@ -16,7 +16,7 @@ func HealLayerCircularStaticPool__init_2(this int, p_allbinaryLayerFactoryInterf
     if (0 != jexc):
         return 0
     HealLayerCircularStaticPool__initFields(this)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
     if (0 != jexc):
         return 0
     return 0
@@ -36,7 +36,7 @@ func HealLayerCircularStaticPool__m_visit_1__pO(this int, p_sourceLayerInterface
     var l_healthInterface int = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface)
     if (0 != jexc):
         return 0
-    jm_visit_1__hO(l_healLayer, l_healthInterface)
+    jm_visit_1__hO__xHealthInterface(l_healLayer, l_healthInterface)
     if (0 != jexc):
         return 0
     return 0

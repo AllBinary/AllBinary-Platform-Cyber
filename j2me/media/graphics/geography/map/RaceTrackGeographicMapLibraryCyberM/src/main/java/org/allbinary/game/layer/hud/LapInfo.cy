@@ -15,7 +15,7 @@ func LapInfo__clinit() int:
         return 0
     LapInfo__sinit = 1
     Object__clinit()
-    LapInfo__sv_NULL_LAP_INFO = LapInfo__new_1(((-1)))
+    LapInfo__sv_NULL_LAP_INFO = LapInfo__new_1((-1))
     return 0
 func LapInfo__initFields(this int) int:
     return 0

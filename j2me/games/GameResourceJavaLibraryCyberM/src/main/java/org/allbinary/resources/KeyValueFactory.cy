@@ -39,7 +39,7 @@ func KeyValueFactory__s_getInstance_0() int:
     return KeyValueFactory__sget_instance()
 func KeyValueFactory__m_get_1__pS(this int, p_key int) int:
     var l_key int = p_key
-    if jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))):
+    if jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))):
         return l_key
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key)
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)
 

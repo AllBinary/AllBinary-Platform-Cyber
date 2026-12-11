@@ -61,7 +61,7 @@ func RaceTracksPathPrinter__m_printPaths_1__pO(this int, p_list int) int:
             jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(' Path ')), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))))
             if (0 != jexc):
                 break
-            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+            jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
             if (0 != jexc):
                 break
     if (0 != jexc):

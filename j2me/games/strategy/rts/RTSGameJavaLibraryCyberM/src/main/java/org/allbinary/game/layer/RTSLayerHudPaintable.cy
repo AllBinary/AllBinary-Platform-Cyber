@@ -43,7 +43,7 @@ func RTSLayerHudPaintable__new_0() int:
     return this
 func RTSLayerHudPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_font int = jm_getFont_0(l_graphics)
@@ -72,7 +72,7 @@ func RTSLayerHudPaintable__m_updateSelectionInfo_0(this int) int:
     return 0
 func RTSLayerHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_size int = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))

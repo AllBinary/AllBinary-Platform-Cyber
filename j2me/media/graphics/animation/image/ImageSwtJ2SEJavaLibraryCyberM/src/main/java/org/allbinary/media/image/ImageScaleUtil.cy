@@ -61,7 +61,7 @@ func ImageScaleUtil__m_createImage2_7__pOODDDDZ(this int, p_imageCache int, p_or
     var l_scaleNominatorY int = p_scaleNominatorY
     var l_scaleDenominatorY int = p_scaleDenominatorY
     var l_cached int = p_cached
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
 func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int, p_mutable int) int:
     var l_imageCache int = p_imageCache
     var l_originalImage int = p_originalImage
@@ -84,7 +84,7 @@ func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_o
         return 0
     var l_scaleX int = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))))
     var l_scaleY int = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))))
-    var l_scaledImage int = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+    var l_scaledImage int = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
     if (0 != jexc):
         return 0
     return l_scaledImage
@@ -117,7 +117,7 @@ func ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this int, p_originalImage int, p_orig
     var l_height int = jm_getHeight_0(l_originalImage)
     if (0 != jexc):
         return 0
-    var l_scaledImage int = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+    var l_scaledImage int = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
     if (0 != jexc):
         return 0
     jr_aset(l_originalImageArray, 0, l_scaledImage)

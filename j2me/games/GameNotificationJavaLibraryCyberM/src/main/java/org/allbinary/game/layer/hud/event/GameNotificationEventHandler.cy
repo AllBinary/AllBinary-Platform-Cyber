@@ -46,7 +46,7 @@ func GameNotificationEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(l_eventListenerInterface, NullEventListener__sget_NULL_EVENT_LISTENER())))):
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
@@ -59,7 +59,7 @@ func GameNotificationEventHandler__m_process_2__pOO(this int, p_eventObject int,
     if jt(jnot(GameNotificationEventHandler__uget_enabled(this))):
         return 0
     var l_gameNotificationListenerInterface int = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

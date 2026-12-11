@@ -62,7 +62,7 @@ func AssignWaypointsUtil__m_set_2__pOO(this int, p_unitLayer int, p_ownerAdvance
                 var l_ownedWaypointLayer int = jm_get_1__hI(l_list, l_index)
                 if (0 != jexc):
                     break
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
                 if (0 != jexc):
                     break
                 jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this))
@@ -74,7 +74,7 @@ func AssignWaypointsUtil__m_set_2__pOO(this int, p_unitLayer int, p_ownerAdvance
         if (0 != jexc):
             break
         if jt(jb((not jr_ieq(l_waypointLayer, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER())))):
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
             if (0 != jexc):
                 break
             jm_onWaypointEvent_1__hO(l_unitWaypointBehavior, AssignWaypointsUtil__uget_WAYPOINT_EVENT(this))

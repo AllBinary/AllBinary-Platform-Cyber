@@ -56,19 +56,19 @@ func LayerInterfaceFactory__m_getNexInstance_4__pOIII(this int, p_hashtable int,
     var l_commonStrings int = CommonStrings__s_getInstance_0()
     if (0 != jexc):
         return 0
-    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings))
     if (0 != jexc):
         return 0
-    var l_typeInteger int = jm_get_1__hO(l_hashtable, Layer__sget_ID())
+    var l_typeInteger int = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID())
     if (0 != jexc):
         return 0
     var l_layerInterfaceFactoryInterface int = jr_aget(jgetf_objectArray(LayerInterfaceFactory__uget_list(this)), ji((jm_intValue_0(l_typeInteger) - 1)))
     if (0 != jexc):
         return 0
-    return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
+    return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
 func LayerInterfaceFactory__m_add_1__pO(this int, p_layerInterfaceFactoryInterface int) int:
     var l_layerInterfaceFactoryInterface int = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if (0 != jexc):
         return 0
     return 0

@@ -173,11 +173,11 @@ func AllBinaryTiledLayer__m_getCellHeight_0(this int) int:
 func AllBinaryTiledLayer__m_getCell_2__pII(this int, p_col int, p_row int) int:
     var l_col int = p_col
     var l_row int = p_row
-    return ((-1))
+    return (-1)
 func AllBinaryTiledLayer__m_getColumns_0(this int) int:
-    return ((-1))
+    return (-1)
 func AllBinaryTiledLayer__m_getRows_0(this int) int:
-    return ((-1))
+    return (-1)
 func AllBinaryTiledLayer__m_setCell_3__pIII(this int, p_col int, p_row int, p_tileIndex int) int:
     var l_col int = p_col
     var l_row int = p_row

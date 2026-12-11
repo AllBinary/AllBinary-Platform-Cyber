@@ -60,7 +60,7 @@ func OpenGLESGL11ExtImage__m_set_1__pO(this int, p_gl int) int:
     if (0 != jexc):
         return 0
     var l_gl11 int = l_gl
-    if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11)):
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)):
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if (0 != jexc):
             return 0

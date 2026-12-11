@@ -109,7 +109,7 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
             if (0 != jexc):
                 break
             if jt(jm_isFeature_0(l_featureInterface)):
-                jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
+                jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
                 if (0 != jexc):
                     break
                 l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource)
@@ -185,7 +185,7 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
                 if (0 != jexc):
                     break
                 if jt(jm_isFeature_0(l_featureInterface)):
-                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
                     if (0 != jexc):
                         break
                     jm_append_1__hS(l_stringBuffer, l_HAS_KEY)

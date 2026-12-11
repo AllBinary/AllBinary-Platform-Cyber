@@ -58,7 +58,7 @@ func ImageJ2MEScaleUtil__m_scale_3__pOII(this int, p_image int, p_width int, p_h
     var l_image int = p_image
     var l_width int = p_width
     var l_height int = p_height
-    var l_scaledImage int = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
+    var l_scaledImage int = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1)
     if (0 != jexc):
         return 0
     return l_scaledImage

@@ -18,7 +18,7 @@ func RaceTrackGeographicMapCellTypeFactory__clinit() int:
     RaceTrackGeographicMapCellTypeFactory__sv_instanceC = RaceTrackGeographicMapCellTypeFactory__new_0()
     return 0
 func RaceTrackGeographicMapCellTypeFactory__initFields(this int) int:
-    RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, GeographicMapCellType__new_2(0, ((-1))))
+    RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, GeographicMapCellType__new_2(0, (-1)))
     if (0 != jexc):
         return 0
     RaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))

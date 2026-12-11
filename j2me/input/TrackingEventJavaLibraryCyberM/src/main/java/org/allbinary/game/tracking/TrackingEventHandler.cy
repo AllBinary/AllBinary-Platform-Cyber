@@ -38,7 +38,7 @@ func TrackingEventHandler__m_process_2__pOO(this int, p_eventObject int, p_event
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_trackingEventListenerInterface int = l_eventListenerInterface
-    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
+    jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

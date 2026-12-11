@@ -31,7 +31,7 @@ func GeographicMapCellPositionEvent__new_2(p_anyType int, p_geographicMapCellPos
     return this
 func GeographicMapCellPositionEvent__m_init_1__pO(this int, p_anyType int) int:
     var l_anyType int = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if (0 != jexc):
         return 0
     return 0

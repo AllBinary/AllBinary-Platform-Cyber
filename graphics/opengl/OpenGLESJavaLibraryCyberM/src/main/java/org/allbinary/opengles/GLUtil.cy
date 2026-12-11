@@ -62,7 +62,7 @@ func GLUtil__m_makeFloatBuffer3_3__pDDD(this int, p_p_a int, p_p_b int, p_p_c in
     jm_put_1__hD(l_buffer, l_p_c)
     if (0 != jexc):
         return 0
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if (0 != jexc):
         return 0
     return l_buffer
@@ -92,7 +92,7 @@ func GLUtil__m_makeFloatBuffer4_4__pDDDD(this int, p_p_a int, p_p_b int, p_p_c i
     jm_put_1__hD(l_buffer, l_p_d)
     if (0 != jexc):
         return 0
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if (0 != jexc):
         return 0
     return l_buffer
@@ -110,16 +110,16 @@ func GLUtil__m_makeFloatBuffer_1__pO(this int, p_byteBuffer int) int:
     var l_unsigned int = 0
     var l_v int = 0
     while jt(jm_hasRemaining_0(l_byteBuffer)):
-        l_unsigned = (((ji(jm_get_0(l_byteBuffer))) & 255))
+        l_unsigned = ((ji(jm_get_0(l_byteBuffer))) & 0xFF)
         if (0 != jexc):
             break
-        l_v = jd2f(jd((jf((jd2f(jl2d(l_unsigned)))) / jf(jd((255.0))))))
+        l_v = jd2f(jd((jf((jd2f(jl2d(l_unsigned)))) / jf(jd(255.0)))))
         jm_put_1__hD(l_buffer, l_v)
         if (0 != jexc):
             break
     if (0 != jexc):
         return 0
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if (0 != jexc):
         return 0
     return l_buffer

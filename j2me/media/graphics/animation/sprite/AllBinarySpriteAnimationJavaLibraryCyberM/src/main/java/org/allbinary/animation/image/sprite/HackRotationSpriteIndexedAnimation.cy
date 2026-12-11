@@ -39,7 +39,7 @@ func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_g int
     jm_setFrame_1__hI(this, l_frame)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(this, l_g, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0
@@ -50,13 +50,13 @@ func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_
     jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if (0 != jexc):
         return 0
     return 0
 func HackRotationSpriteIndexedAnimation__m_paint_1__pO(this int, p_g int) int:
     var l_g int = p_g
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
     if (0 != jexc):
         return 0
     return 0

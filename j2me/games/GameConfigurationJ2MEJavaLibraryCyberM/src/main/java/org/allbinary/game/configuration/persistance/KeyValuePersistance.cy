@@ -29,7 +29,7 @@ func KeyValuePersistance__new_1(p_recordId int) int:
     return this
 func KeyValuePersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1)
+    jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1)
     if (0 != jexc):
         return 0
     return 0
@@ -38,7 +38,7 @@ func KeyValuePersistance__m_loadAllSize_2__pOI(this int, p_abeClientInformation 
     var l_size int = p_size
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
     while true:
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (0 != jexc):
             break
         var l_recordEnum int = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
@@ -66,7 +66,7 @@ func KeyValuePersistance__m_loadAllSize_2__pOI(this int, p_abeClientInformation 
             jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(KeyValuePersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
             if (0 != jexc):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
             if (0 != jexc):
                 break
             if jt(jb((0 != l_recordAsBytes))):
@@ -102,7 +102,7 @@ func KeyValuePersistance__m_loadAllSize_2__pOI(this int, p_abeClientInformation 
                             break
                 if (0 != jexc):
                     break
-                jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable)
+                jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable)
                 if (0 != jexc):
                     break
                 jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
@@ -137,10 +137,10 @@ func KeyValuePersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_
     var l_hashtable int = p_hashtable
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
     while true:
-        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
+        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
         if (0 != jexc):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (0 != jexc):
             break
         var l_byteArrayOutputStream int = ByteArrayOutputStream__new_0()
@@ -153,7 +153,7 @@ func KeyValuePersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_
         var l_commonSeps int = CommonSeps__s_getInstance_0()
         if (0 != jexc):
             break
-        var l_objectArray int = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+        var l_objectArray int = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
         if (0 != jexc):
             break
         var l_anyType int = 0
@@ -167,7 +167,7 @@ func KeyValuePersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_
                 jfirst_N73961 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
-                jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index))
+                jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index))
                 if (0 != jexc):
                     break
                 jm_writeUTF_1__hS(l_outputStream, jgetf_EQUALS(l_commonSeps))
@@ -176,7 +176,7 @@ func KeyValuePersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_
                 l_anyType = jr_aget(l_objectArray, l_index)
                 if (0 != jexc):
                     break
-                l_value = jm_get_1__hO(l_hashtable, l_anyType)
+                l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
                 if (0 != jexc):
                     break
                 jm_writeUTF_1__hS(l_outputStream, l_value)

@@ -81,7 +81,7 @@ func NullClip__m_getLongFramePosition_0(this int) int:
 func NullClip__m_getMicrosecondPosition_0(this int) int:
     return 0
 func NullClip__m_getLevel_0(this int) int:
-    return jd((0.0))
+    return jd(0.0)
 func NullClip__m_getLineInfo_0(this int) int:
     return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
 func NullClip__m_open_0(this int) int:

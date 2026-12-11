@@ -55,7 +55,7 @@ func CaptionAnimationHelper__m_tick_0(this int) int:
 func CaptionAnimationHelper__m_update_2__pSO(this int, p_message int, p_basicColor int) int:
     var l_message int = p_message
     var l_basicColor int = p_basicColor
-    jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor)
     if (0 != jexc):
         return 0
     jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this), l_message)
@@ -70,7 +70,7 @@ func CaptionAnimationHelper__m_paintXY_3__pOII(this int, p_graphics int, p_x int
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0

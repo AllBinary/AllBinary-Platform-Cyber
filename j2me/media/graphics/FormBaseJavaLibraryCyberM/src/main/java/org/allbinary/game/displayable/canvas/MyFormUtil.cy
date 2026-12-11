@@ -60,7 +60,7 @@ func MyFormUtil__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_TOTAL_CHAR_WIDTH int = (if (jt(jb((jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) and jt(l_isOpenGL))))) 2 else 3)
     if (0 != jexc):
         return 0
-    var l_width int = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+    var l_width int = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
     if (0 != jexc):
         return 0
     var l_pointFactory int = PointFactory__s_getInstance_0()

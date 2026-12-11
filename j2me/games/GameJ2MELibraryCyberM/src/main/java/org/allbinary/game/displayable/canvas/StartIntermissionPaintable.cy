@@ -54,7 +54,7 @@ func StartIntermissionPaintable__init_4(this int, p_gameCanvas int, p_stringArra
     StartIntermissionPaintable__uset_lastWidth(this, jr_newArray(jr_alen(StartIntermissionPaintable__uget_stringArray(this))))
     if (0 != jexc):
         return 0
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     StartIntermissionPaintable__uset_color(this, jm_intValue_0(l_basicColor))
@@ -86,7 +86,7 @@ func StartIntermissionPaintable__m_updateMeasurement_1__pO(this int, p_graphics 
     return 0
 func StartIntermissionPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_existingFont int = jm_getFont_0(l_graphics)
@@ -124,7 +124,7 @@ func StartIntermissionPaintable__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     StartIntermissionPaintable__uset_hasChanged(this, 0)
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
     if (0 != jexc):
         return 0
     return 0

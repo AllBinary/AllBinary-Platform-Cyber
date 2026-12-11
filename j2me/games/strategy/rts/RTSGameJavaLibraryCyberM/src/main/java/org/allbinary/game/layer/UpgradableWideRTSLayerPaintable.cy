@@ -29,7 +29,7 @@ func UpgradableWideRTSLayerPaintable__new_1(p_upgradableRTSLayerHudPaintable int
     return this
 func UpgradableWideRTSLayerPaintable__m_update_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer)
+    RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer)
     if (0 != jexc):
         return 0
     jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))))

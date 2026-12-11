@@ -52,7 +52,7 @@ func CamelCaseUtil__m_getAsCamelCase_2__pSO(this int, p_string int, p_stringBuil
     var l_tokenizer int = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(this)))
     if (0 != jexc):
         return 0
-    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+    jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
     if (0 != jexc):
         return 0
     var l_size int = jm_size_0(l_list)

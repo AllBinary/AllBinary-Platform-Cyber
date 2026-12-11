@@ -43,7 +43,7 @@ func EndGameProcessor__m_process_0(this int) int:
                     jm_selectHighScores_0(l_highScoresBase)
                     if (0 != jexc):
                         return 0
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
                     if (0 != jexc):
                         return 0
                     jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))

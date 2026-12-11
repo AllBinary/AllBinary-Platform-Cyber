@@ -52,7 +52,7 @@ func AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this int, p_image i
         else:
             var l_scaledWidth int = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))))
             var l_scaledHeight int = jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))))
-            l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
             if (0 != jexc):
                 return 0
     else:

@@ -38,7 +38,7 @@ func ScrollMapEventHandler__m_process_2__pOO(this int, p_eventObject int, p_even
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_scrollMapEventListenerInterface int = (l_eventListenerInterface)
-    jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject)
+    jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

@@ -30,16 +30,16 @@ func VectorRotationAnimation__new_3(p_currentPoints int, p_basicColor int, p_ani
     return this
 func VectorRotationAnimation__m_setFrameByDirection_1__pO(this int, p_direction int) int:
     var l_direction int = p_direction
-    var l_angle int = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction)
+    var l_angle int = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction)
     if (0 != jexc):
         return 0
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if (0 != jexc):
         return 0
     return 0
 func VectorRotationAnimation__m_setFrameToAngle_1__pO(this int, p_angle int) int:
     var l_angle int = p_angle
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if (0 != jexc):
         return 0
     return 0

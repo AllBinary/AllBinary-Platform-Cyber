@@ -84,14 +84,14 @@ func SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this int, p_inputStream
         l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
         if (0 != jexc):
             break
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         if (0 != jexc):
             break
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
         if (0 != jexc):
             return 0
         jm_put_4__hSOSU(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e)

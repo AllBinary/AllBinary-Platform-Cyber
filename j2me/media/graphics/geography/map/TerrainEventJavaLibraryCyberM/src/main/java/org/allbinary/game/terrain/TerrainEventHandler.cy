@@ -31,14 +31,14 @@ func TerrainEventHandler__s_init_0() int:
 func TerrainEventHandler__s_getInstance_1__pO(p_anyType int) int:
     TerrainEventHandler__clinit()
     var l_anyType int = p_anyType
-    var l_eventHandlerCanBeNull int = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType)
+    var l_eventHandlerCanBeNull int = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType)
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_eventHandlerCanBeNull))):
         l_eventHandlerCanBeNull = TerrainEventHandler__new_0()
         if (0 != jexc):
             return 0
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
+        jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull)
         if (0 != jexc):
             return 0
     return l_eventHandlerCanBeNull
@@ -57,8 +57,8 @@ func TerrainEventHandler__new_0() int:
     return this
 func TerrainEventHandler__m_addListener_1__pO(this int, p_terrainEventListener int) int:
     var l_terrainEventListener int = p_terrainEventListener
-    if jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))):
-        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener)
+    if jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))):
+        jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
         if (0 != jexc):
             return 0
     return 0
@@ -72,10 +72,10 @@ func TerrainEventHandler__m_removeAllListeners_0(this int) int:
     return 0
 func TerrainEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -92,7 +92,7 @@ func TerrainEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
                 var l_terrainEventListener int = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index)
                 if (0 != jexc):
                     break
-                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject)
+                jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -106,7 +106,7 @@ func TerrainEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
                 break
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if (0 != jexc):
         return 0
     return 0
@@ -114,7 +114,7 @@ func TerrainEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventL
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_terrainEventListenerInterface int = l_eventListenerInterface
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject)
+    jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

@@ -50,7 +50,7 @@ func BasicHighScoresFactory__m_fetchHighScores_2__pOO(this int, p_gameInfo int, 
     jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str('Getting Local HighScores'), this, BasicHighScoresFactory__uget_FETCH(this))
     if (0 != jexc):
         return 0
-    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
     if (0 != jexc):
         return 0
     return 0

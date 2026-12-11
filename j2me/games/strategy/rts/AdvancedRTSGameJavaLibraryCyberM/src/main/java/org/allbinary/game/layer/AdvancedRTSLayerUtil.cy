@@ -35,7 +35,7 @@ func AdvancedRTSLayerUtil__s_getInstance_0() int:
     return AdvancedRTSLayerUtil__sget_instance()
 func AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this int, p_baseRaceTrackGeographicMap int) int:
     var l_baseRaceTrackGeographicMap int = p_baseRaceTrackGeographicMap
-    var l_hashtable int = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+    var l_hashtable int = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
     if (0 != jexc):
         return 0
     jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50))

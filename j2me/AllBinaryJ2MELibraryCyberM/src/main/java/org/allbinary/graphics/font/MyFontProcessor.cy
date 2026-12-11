@@ -38,7 +38,7 @@ func MyFontProcessor__s_defaultStringWidth_2__pOI(p_font int, p_size int) int:
     MyFontProcessor__clinit()
     var l_font int = p_font
     var l_size int = p_size
-    return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size))
+    return ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size))
 func MyFontProcessor__s_getInstance_0() int:
     MyFontProcessor__clinit()
     return MyFontProcessor__sget_instance()

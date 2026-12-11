@@ -66,7 +66,7 @@ func UpDownVectorAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) in
         UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)))
     else:
         UpDownVectorAI__uset_index(this, 0)
-        jm_processAI_1__hO(this, l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if (0 != jexc):
             return 0
     return 0

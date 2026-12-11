@@ -52,7 +52,7 @@ func BasicGameDemoPaintable__m_setState_1__pI(this int, p_state int) int:
     return 0
 func BasicGameDemoPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

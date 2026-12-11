@@ -56,10 +56,10 @@ func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this int, p_motionGes
     var l_mirroredCurrentPoint int = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)))
     if (0 != jexc):
         return 0
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
     if (0 != jexc):
         return 0
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
     if (0 != jexc):
         return 0
     return l_event

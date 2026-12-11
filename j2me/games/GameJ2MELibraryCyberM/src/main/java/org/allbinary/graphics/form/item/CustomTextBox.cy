@@ -91,7 +91,7 @@ func CustomTextBox__m_keyPressedByDevice_2__pII(this int, p_keyCode int, p_devic
         var l_input int = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode)
         if (0 != jexc):
             break
-        if jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)):
+        if jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)):
             jm_submit_0(this)
             if (0 != jexc):
                 break
@@ -128,10 +128,10 @@ func CustomTextBox__m_paint_1__pO(this int, p_graphics int) int:
         jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0)
         if (0 != jexc):
             return 0
-    jm_paintXY_3__hOII(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
     if (0 != jexc):
         return 0
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -139,7 +139,7 @@ func CustomTextBox__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0

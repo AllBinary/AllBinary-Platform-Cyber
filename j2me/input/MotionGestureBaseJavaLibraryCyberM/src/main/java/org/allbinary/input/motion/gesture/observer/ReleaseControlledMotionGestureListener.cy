@@ -51,49 +51,49 @@ func ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this int, p_eventOb
     return 0
 func ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
 func ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
@@ -103,7 +103,7 @@ func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO
     ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
@@ -140,11 +140,11 @@ func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this i
     if (0 != jexc):
         return 0
     if jt(jb(jr_ieq(l_motionGestureInput, jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))):
-        jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+        jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (0 != jexc):
             return 0
     else jt(jb(jr_ieq(l_motionGestureInput, jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))):
-        jm_released_1__hO(this, l_ev)
+        jm_released_1__hO__xMotionGestureEvent(this, l_ev)
         if (0 != jexc):
             return 0
     else:

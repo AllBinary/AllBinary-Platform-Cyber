@@ -14,7 +14,7 @@ func NullAudioFormat__clinit() int:
         return 0
     NullAudioFormat__sinit = 1
     Object__clinit()
-    NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd((0.0)), 0, 0, 0, jd((0.0)), 0)
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(0.0), 0, 0, 0, jd(0.0), 0)
     return 0
 func NullAudioFormat__initFields(this int) int:
     return 0

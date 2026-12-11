@@ -30,7 +30,7 @@ func GameDifficultyOptions__init_5(this int, p_commandListener int, p_title int,
     jm_update_0(this)
     if (0 != jexc):
         return 0
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if (0 != jexc):
         return 0
     var l_gameDifficultyFactory int = GameDifficultyFactory__s_getInstance_0()
@@ -79,7 +79,7 @@ func GameDifficultyOptions__m_initCommands_1__pO(this int, p_cmdListener int) in
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -98,7 +98,7 @@ func GameDifficultyOptions__m_add_3__pOSI(this int, p_list int, p_name int, p_op
     var l_list int = p_list
     var l_name int = p_name
     var l_option int = p_option
-    var l_choiceGroup int = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    var l_choiceGroup int = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     if (0 != jexc):
         return 0
     if jt(jb((jm_size_0(l_list) > 0))):

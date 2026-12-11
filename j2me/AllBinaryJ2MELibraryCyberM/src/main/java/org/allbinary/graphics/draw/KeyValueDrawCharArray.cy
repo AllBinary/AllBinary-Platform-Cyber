@@ -46,7 +46,7 @@ func KeyValueDrawCharArray__m_updateMeasurement_1__pO(this int, p_graphics int) 
 func KeyValueDrawCharArray__m_paint_2__pOI(this int, p_graphics int, p_y int) int:
     var l_graphics int = p_graphics
     var l_y int = p_y
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_drawString_4__hSIII(l_graphics, KeyValueDrawCharArray__uget_LABEL(this), KeyValueDrawCharArray__uget_labelX(this), l_y, 0)

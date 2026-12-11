@@ -92,7 +92,7 @@ func CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this int, p
     return 0
 func CollidableDestroyableDamageableLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -226,7 +226,7 @@ func CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this int, p_st
     var l_positionStrings int = PositionStrings__s_getInstance_0()
     if (0 != jexc):
         return 0
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
@@ -304,7 +304,7 @@ func CollidableDestroyableDamageableLayer__m_toString_0(this int) int:
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
         return 0
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)

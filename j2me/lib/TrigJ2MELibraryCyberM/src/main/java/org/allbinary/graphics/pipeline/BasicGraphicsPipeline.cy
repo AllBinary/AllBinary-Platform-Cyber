@@ -64,7 +64,7 @@ func BasicGraphicsPipeline__m_translate_2__pII(this int, p_x int, p_y int) int:
                 if (0 != jexc):
                     break
             else:
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if (0 != jexc):
                     break
     if (0 != jexc):
@@ -126,11 +126,11 @@ func BasicGraphicsPipeline__m_rotate_1__pI(this int, p_angle int) int:
                 l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000))
                 if (0 != jexc):
                     break
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 if (0 != jexc):
                     break
             else:
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if (0 != jexc):
                     break
     if (0 != jexc):
@@ -177,11 +177,11 @@ func BasicGraphicsPipeline__m_mirror_1__pI(this int, p_width int) int:
                 l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint))
                 if (0 != jexc):
                     break
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 if (0 != jexc):
                     break
             else:
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if (0 != jexc):
                     break
     if (0 != jexc):

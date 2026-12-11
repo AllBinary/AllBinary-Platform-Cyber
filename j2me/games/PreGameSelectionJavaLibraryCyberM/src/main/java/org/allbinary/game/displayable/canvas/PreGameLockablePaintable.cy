@@ -35,7 +35,7 @@ func PreGameLockablePaintable__m_paint_4__pOIII(this int, p_graphics int, p_curr
     var l_x int = p_x
     var l_y int = p_y
     if jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) and jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))))))):
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)))
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)))
         if (0 != jexc):
             return 0
     return 0

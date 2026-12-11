@@ -49,7 +49,7 @@ func CombatGameCanvas__m_initApp_1__pO(this int, p_abeClientInformation int) int
     jm_CombatGameCanvas_init_0(this)
     if (0 != jexc):
         return 0
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
         return 0
     return 0

@@ -37,10 +37,10 @@ func GameOptionsForm__init_4(this int, p_commandListener int, p_title int, p_bac
     jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
     if (0 != jexc):
         return 0
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if (0 != jexc):
         return 0
-    jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this))
+    jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this))
     if (0 != jexc):
         return 0
     jm_addTextFieldsIfSimulated_0(this)
@@ -59,7 +59,7 @@ func GameOptionsForm__m_closeClientInformation_1__pO(this int, p_abeClientInform
     CommandForm__m_close_0(this)
     if (0 != jexc):
         return 0
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
         return 0
     return 0
@@ -88,21 +88,21 @@ func GameOptionsForm__m_addTextFields_0(this int) int:
     var l_size int = jm_size_0(l_hashtable)
     if (0 != jexc):
         return 0
-    var l_objectArray int = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    var l_objectArray int = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     if (0 != jexc):
         return 0
     var l_gameConfigurationTextInput int = 0
     var l_textField int = 0
     if true:
         var l_index int = 0
-        var jfirst_N82421 bool = true
+        var jfirst_N82791 bool = true
         while true:
-            if (not jfirst_N82421):
+            if (not jfirst_N82791):
                 l_index = ji((l_index + 1))
-            jfirst_N82421 = false
+            jfirst_N82791 = false
             if (not jt(jb((l_index < l_size)))):
                 break
-            l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index))
+            l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
             if (0 != jexc):
                 break
             l_textField = TextField__new_4(jm_getLabel_0(l_gameConfigurationTextInput), jm_getText_0(l_gameConfigurationTextInput), 30, TextField__sget_ANY())
@@ -133,11 +133,11 @@ func GameOptionsForm__m_addConfiguration_0(this int) int:
     var l_gauge int = 0
     if true:
         var l_index int = 0
-        var jfirst_N83059 bool = true
+        var jfirst_N83429 bool = true
         while true:
-            if (not jfirst_N83059):
+            if (not jfirst_N83429):
                 l_index = ji((l_index + 1))
-            jfirst_N83059 = false
+            jfirst_N83429 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -152,10 +152,10 @@ func GameOptionsForm__m_addConfiguration_0(this int) int:
             l_gauge = GameConfigurationGauge__new_1(l_gameConfiguration)
             if (0 != jexc):
                 break
-            jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE)
+            jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE)
             if (0 != jexc):
                 break
-            jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this))
+            jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this))
             if (0 != jexc):
                 break
             jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_gauge)
@@ -178,7 +178,7 @@ func GameOptionsForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_addCommand_1__hU(this, jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -190,22 +190,22 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
     var l_item int = 0
     if true:
         var l_index int = 0
-        var jfirst_N83800 bool = true
+        var jfirst_N84170 bool = true
         while true:
-            if (not jfirst_N83800):
+            if (not jfirst_N84170):
                 l_index = ji((l_index + 1))
-            jfirst_N83800 = false
+            jfirst_N84170 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_item = jm_get_1__hI(this, l_index)
             if (0 != jexc):
                 break
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))):
-                jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+                jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
                 if (0 != jexc):
                     break
             else jt(jb(jisa(jclass(l_item), jcid_TextField))):
-                GameConfigurationTextInput__s_update_1__hO(l_item)
+                GameConfigurationTextInput__s_update_1__hO__xTextField(l_item)
                 if (0 != jexc):
                     break
     if (0 != jexc):
@@ -228,13 +228,13 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
     jm_clear_0(l_keyValuePersistance)
     if (0 != jexc):
         return 0
-    jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+    jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
     if (0 != jexc):
         return 0
     var l_list int = jm_getIds_0(l_keyValuePersistance)
     if (0 != jexc):
         return 0
-    jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
+    jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
     if (0 != jexc):
         return 0
     var l_size2 int = jm_size_0(l_list)
@@ -243,17 +243,17 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
     var l_integer int = 0
     if true:
         var l_index int = 0
-        var jfirst_N84577 bool = true
+        var jfirst_N84947 bool = true
         while true:
-            if (not jfirst_N84577):
+            if (not jfirst_N84947):
                 l_index = ji((l_index + 1))
-            jfirst_N84577 = false
+            jfirst_N84947 = false
             if (not jt(jb((l_index < l_size2)))):
                 break
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
             if (0 != jexc):
                 break
     if (0 != jexc):

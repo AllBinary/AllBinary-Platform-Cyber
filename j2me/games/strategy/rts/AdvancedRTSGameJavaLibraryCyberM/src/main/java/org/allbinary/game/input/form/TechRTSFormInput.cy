@@ -35,7 +35,7 @@ func TechRTSFormInput__new_1(p_groupInterface int) int:
     return this
 func TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLayerManager int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if (0 != jexc):
         return 0
     var l_geographicMapCompositeInterface int = l_allBinaryGameLayerManager
@@ -52,7 +52,7 @@ func TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this int, p_associatedRts
     var l_layerManager int = p_layerManager
     var l_item int = p_item
     var l_itemIndex int = p_itemIndex
-    RTSFormInput__m_process_1__hO(this, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     if (0 != jexc):
         return 0
     var l_commonStrings int = CommonStrings__s_getInstance_0()

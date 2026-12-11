@@ -54,7 +54,7 @@ func WaypointPathRunnableBase__m_setPriority_0(this int) int:
     var l_pathFindingLayer int = WaypointPathRunnableBase__uget_pathFindingLayer(this)
     var l_targetLayer int = WaypointPathRunnableBase__uget_targetPathFindingLayer(this)
     if jt(jb((0 != l_targetLayer))):
-        var l_distance int = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
+        var l_distance int = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
         if (0 != jexc):
             return 0
         var l_distanceCategory int = jidiv(l_distance, 70)

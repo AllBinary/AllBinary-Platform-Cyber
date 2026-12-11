@@ -60,7 +60,7 @@ func FlockingAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
             if (0 != jexc):
                 break
             if jt(jb((not jr_ieq(jm_getType_0(l_allBinaryLayer), WeaponLayer__s_getStaticType_0())))):
-                var l_distance int = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+                var l_distance int = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
                 if (0 != jexc):
                     break
                 if jt(jb((l_distance > l_maxDistance))):

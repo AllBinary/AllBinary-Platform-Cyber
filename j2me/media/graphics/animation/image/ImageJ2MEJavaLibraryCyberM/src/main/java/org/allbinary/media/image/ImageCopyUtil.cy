@@ -58,7 +58,7 @@ func ImageCopyUtil__new_0() int:
     return this
 func ImageCopyUtil__m_createImageForRotation_1__pO(this int, p_originalImage int) int:
     var l_originalImage int = p_originalImage
-    return jm_createImage_1__hO(this, l_originalImage)
+    return jm_createImage_1__hO__xImage(this, l_originalImage)
 func ImageCopyUtil__m_createImage_1__pO(this int, p_originalImage int) int:
     var l_originalImage int = p_originalImage
     if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))):
@@ -70,7 +70,7 @@ func ImageCopyUtil__m_createImage_1__pO(this int, p_originalImage int) int:
     if (0 != jexc):
         return 0
     if jt(jm_isMutable_0(l_image)):
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
         if (0 != jexc):
             return 0
         return l_image
@@ -112,7 +112,7 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_
         var l_graphics int = jm_getGraphics_0(l_image)
         if (0 != jexc):
             return 0
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
         if (0 != jexc):
             return 0
         return l_image

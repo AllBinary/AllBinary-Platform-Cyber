@@ -42,7 +42,7 @@ func GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() int:
     return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON()
 func GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this int, p_gameKeyCompleteMotionGestureInputEvent int) int:
     var l_gameKeyCompleteMotionGestureInputEvent int = p_gameKeyCompleteMotionGestureInputEvent
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
     if (0 != jexc):
         return 0
     return 0

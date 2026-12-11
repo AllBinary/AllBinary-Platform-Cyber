@@ -35,5 +35,5 @@ func ChangedGameFeatureListener__s_getInstance_0() int:
     return ChangedGameFeatureListener__sget_gameFeatureListener()
 func ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this int, p_gameConfiguration int) int:
     var l_gameConfiguration int = p_gameConfiguration
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
 

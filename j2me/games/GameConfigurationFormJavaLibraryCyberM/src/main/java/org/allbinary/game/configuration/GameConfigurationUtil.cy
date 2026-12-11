@@ -55,7 +55,7 @@ func GameConfigurationUtil__s_getInstance_0() int:
 func GameConfigurationUtil__m_change_2__pOO(this int, p_gameOptionsForm int, p_gauge int) int:
     var l_gameOptionsForm int = p_gameOptionsForm
     var l_gauge int = p_gauge
-    jm_update_1__hO(this, l_gauge)
+    jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
     if (0 != jexc):
         return 0
     var l_gameConfigurationSingleton int = GameConfigurationSingleton__s_getInstance_0()
@@ -64,7 +64,7 @@ func GameConfigurationUtil__m_change_2__pOO(this int, p_gameOptionsForm int, p_g
     var l_gameConfiguration int = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge))
     if (0 != jexc):
         return 0
-    jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
     if (0 != jexc):
         return 0
     return 0
@@ -106,7 +106,7 @@ func GameConfigurationUtil__m_update_1__pO(this int, p_gauge int) int:
     jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
-    jm_setValue_1__hO(l_gameConfiguration, l_value)
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
     if (0 != jexc):
         return 0
     return 0
@@ -173,11 +173,11 @@ func GameConfigurationUtil__m_updateChallange_2__pOO(this int, p_gameOptionsForm
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N79827 bool = true
+            var jfirst_N80197 bool = true
             while true:
-                if (not jfirst_N79827):
+                if (not jfirst_N80197):
                     l_index = ji((l_index + 1))
-                jfirst_N79827 = false
+                jfirst_N80197 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_item int = jm_get_1__hI(l_gameOptionsForm, l_index)

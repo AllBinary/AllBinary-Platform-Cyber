@@ -26,12 +26,12 @@ func SwtOpenGLESImageBridge__s_addImage_2__pOO(p_util int, p_image int) int:
     SwtOpenGLESImageBridge__clinit()
     var l_util int = p_util
     var l_image int = p_image
-    return jm_addImage_1__hO(l_util, l_image)
+    return jm_addImage_1__hO__xImage(l_util, l_image)
 func SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(p_util int, p_image int) int:
     SwtOpenGLESImageBridge__clinit()
     var l_util int = p_util
     var l_image int = p_image
-    return jm_isCustomScaling_1__hO(l_util, l_image)
+    return jm_isCustomScaling_1__hO__xImage(l_util, l_image)
 func SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO(p_image int) int:
     SwtOpenGLESImageBridge__clinit()
     var l_image int = p_image

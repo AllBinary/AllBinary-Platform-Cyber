@@ -58,11 +58,11 @@ func CollidableBaseBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_allb
 func CollidableBaseBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer)
 func CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
 func CollidableBaseBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface

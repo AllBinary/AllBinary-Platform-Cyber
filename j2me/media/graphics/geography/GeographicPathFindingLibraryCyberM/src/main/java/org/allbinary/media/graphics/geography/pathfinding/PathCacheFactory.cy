@@ -46,13 +46,13 @@ func PathCacheFactory__m_getSize_0(this int) int:
 func PathCacheFactory__m_add_2__pOO(this int, p_pathId int, p_list int) int:
     var l_pathId int = p_pathId
     var l_list int = p_list
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
     if (0 != jexc):
         return 0
     return 0
 func PathCacheFactory__m_remove_1__pO(this int, p_pathId int) int:
     var l_pathId int = p_pathId
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId)
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId)
     if (0 != jexc):
         return 0
     return 0
@@ -67,7 +67,7 @@ func PathCacheFactory__m_removeAll_0(this int) int:
     return 0
 func PathCacheFactory__m_getOrCreate_1__pO(this int, p_pathIdInteger int) int:
     var l_pathIdInteger int = p_pathIdInteger
-    var l_listCanBeNull int = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
+    var l_listCanBeNull int = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_listCanBeNull))):

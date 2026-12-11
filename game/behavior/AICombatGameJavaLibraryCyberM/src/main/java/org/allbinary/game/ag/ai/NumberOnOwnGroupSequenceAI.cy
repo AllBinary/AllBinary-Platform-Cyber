@@ -37,14 +37,14 @@ func NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerMan
     if (0 != jexc):
         return 0
     if jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))):
-        var l_size int = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        var l_size int = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
         if (0 != jexc):
             return 0
         if jt(jb((jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size))):
             jm_next_0(this)
             if (0 != jexc):
                 return 0
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if (0 != jexc):
         return 0
     return 0

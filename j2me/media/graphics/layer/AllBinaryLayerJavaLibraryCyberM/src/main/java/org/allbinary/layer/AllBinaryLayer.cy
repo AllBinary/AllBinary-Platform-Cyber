@@ -107,7 +107,7 @@ func AllBinaryLayer__m_isVisible_0(this int) int:
     return Layer__m_isVisible_0(this)
 func AllBinaryLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    Layer__m_paint_1__hO(this, l_graphics)
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -234,7 +234,7 @@ func AllBinaryLayer__m_toString_0(this int) int:
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
         return 0
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)

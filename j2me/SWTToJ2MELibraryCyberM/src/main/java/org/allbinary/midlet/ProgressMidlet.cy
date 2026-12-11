@@ -47,7 +47,7 @@ func ProgressMidlet__m_exitProgress_1__pZ(this int, p_isProgress int) int:
         var l_runnable int = ExitRunnable__new_3(this, l_processor, l_isProgress)
         if (0 != jexc):
             break
-        jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+        jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
         if (0 != jexc):
             break
         break

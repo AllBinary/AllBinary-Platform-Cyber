@@ -52,7 +52,7 @@ func ThreadObjectUtil__m_waitObject_1__pO(this int, p_anyType int) int:
 func ThreadObjectUtil__m_waitObjectFor_2__pOL(this int, p_anyType int, p_delay int) int:
     var l_anyType int = p_anyType
     var l_delay int = p_delay
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay)
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
     if (0 != jexc):
         return 0
     return 0

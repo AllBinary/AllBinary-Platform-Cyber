@@ -25,14 +25,14 @@ func BasicRandomAIFactory__m_getInstance_3__pOOO(this int, p_hashtable int, p_ow
     var l_hashtable int = p_hashtable
     var l_ownerLayerInterface int = p_ownerLayerInterface
     var l_gameInput int = p_gameInput
-    var l_visitor int = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+    var l_visitor int = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_visitor))):
         jthrow(Exception__new_1(jr_str('No Visitor Provided')))
         if (0 != jexc):
             return 0
-    var l_inputProbability int = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+    var l_inputProbability int = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
     if (0 != jexc):
         return 0
     return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor)

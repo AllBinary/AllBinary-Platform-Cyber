@@ -11,7 +11,7 @@ func AbFileLocalInputStream__initFields(this int) int:
     return 0
 func AbFileLocalInputStream__init_1(this int, p_file int) int:
     var l_file int = p_file
-    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     if (0 != jexc):
         return 0
     AbFileLocalInputStream__initFields(this)

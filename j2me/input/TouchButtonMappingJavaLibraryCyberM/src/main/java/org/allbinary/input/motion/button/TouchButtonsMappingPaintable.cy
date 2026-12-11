@@ -125,7 +125,7 @@ func TouchButtonsMappingPaintable__m_paint_1__pO(this int, p_graphics int) int:
                     jfirst_N70890 = false
                     if (not jt(jb((l_rowIndex >= 0)))):
                         break
-                    jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+                    jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
                     if (0 != jexc):
                         break
             if (0 != jexc):

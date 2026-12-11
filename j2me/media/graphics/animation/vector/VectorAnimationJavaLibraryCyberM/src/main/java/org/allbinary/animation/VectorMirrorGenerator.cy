@@ -85,7 +85,7 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
                             break
                 if (0 != jexc):
                     break
-                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+                jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
                 if (0 != jexc):
                     break
         if (0 != jexc):
@@ -99,12 +99,12 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
                 jfirst_N69097 = false
                 if (not jt(jb((l_index < jr_alen(l_points))))):
                     break
-                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
+                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
                 if (0 != jexc):
                     break
         if (0 != jexc):
             break
-        var l_newPoints int = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
+        var l_newPoints int = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
         if (0 != jexc):
             break
         return l_newPoints

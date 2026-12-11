@@ -83,7 +83,7 @@ func AllBinaryMediaManager__s_createPlayer_1__pS(p_resource int) int:
             var l_inputStream int = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource)
             if (0 != jexc):
                 return 0
-            return jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())))
+            return jm_createPlayerFromInputStream_2__hOS__xInputStream_String(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())))
     else:
         return NoPlayer__sget_NO_PLAYER()
     return 0

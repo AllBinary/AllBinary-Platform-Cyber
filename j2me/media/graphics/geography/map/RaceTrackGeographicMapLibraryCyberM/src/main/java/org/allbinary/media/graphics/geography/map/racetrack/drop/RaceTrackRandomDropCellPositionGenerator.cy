@@ -53,7 +53,7 @@ func RaceTrackRandomDropCellPositionGenerator__new_0() int:
 func RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this int, p_allBinaryGameLayerManager int, p_geographicMapInterface int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
     var l_geographicMapInterface int = p_geographicMapInterface
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
     if (0 != jexc):
         return 0
     var l_tiledLayer int = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
@@ -96,10 +96,10 @@ func RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this int, p_allBina
     var l_tiledLayer int = jm_getAllBinaryTiledLayer_0(RaceTrackRandomDropCellPositionGenerator__uget_raceTrackGeographicMap(this))
     if (0 != jexc):
         return 0
-    var l_pickupLayer int = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
+    var l_pickupLayer int = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
     if (0 != jexc):
         return 0
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
     if (0 != jexc):
         return 0
     jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer))

@@ -35,7 +35,7 @@ func PostGameCommandFactory__s_getInstance_0() int:
     return PostGameCommandFactory__sget_instance()
 func PostGameCommandFactory__m_addCommands_1__pO(this int, p_canvas int) int:
     var l_canvas int = p_canvas
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+    jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
     if (0 != jexc):
         return 0
     return 0

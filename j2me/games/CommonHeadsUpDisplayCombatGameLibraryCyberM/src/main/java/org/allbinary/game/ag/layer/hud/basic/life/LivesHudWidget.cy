@@ -41,7 +41,7 @@ func LivesHudWidget__new_4(p_animationInterface int, p_lifeInterface int, p_loca
     return this
 func LivesHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_maxLives int = jm_getMaxlives_0(jm_getLifeInterface_0(this))
@@ -64,7 +64,7 @@ func LivesHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     return 0
 func LivesHudWidget__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
-    BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent)
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
     if (0 != jexc):
         return 0
     LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this))
@@ -78,7 +78,7 @@ func LivesHudWidget__m_setX_1__pI(this int, p_x int) int:
     return 0
 func LivesHudWidget__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     if true:
@@ -88,7 +88,7 @@ func LivesHudWidget__m_paint_1__pO(this int, p_graphics int) int:
             jfirst_N70275 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+            jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if (0 != jexc):
                 break
     if (0 != jexc):

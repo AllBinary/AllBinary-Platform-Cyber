@@ -78,13 +78,13 @@ func ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this int, p_originalSwtImage i
     var l_newSwtImage int = p_newSwtImage
     var l_gc int = p_gc
     var l_totalAngle int = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
 func ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this int, p_bufferedImage int, p_newSwtImage int, p_gc int, p_totalAngle int) int:
     var l_bufferedImage int = p_bufferedImage
     var l_newSwtImage int = p_newSwtImage
     var l_gc int = p_gc
     var l_totalAngle int = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
 func ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this int, p_bufferedImage int, p_numberOfFrames int, p_totalAngle int) int:
     var l_bufferedImage int = p_bufferedImage
     var l_numberOfFrames int = p_numberOfFrames
@@ -96,15 +96,15 @@ func ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this int, p_bufferedImage 
     var l_size int = jr_alen(l_bufferedImageArray)
     if true:
         var l_index int = 0
-        var jfirst_N76485 bool = true
+        var jfirst_N76621 bool = true
         while true:
-            if (not jfirst_N76485):
+            if (not jfirst_N76621):
                 l_index = ji((l_index + 1))
-            jfirst_N76485 = false
+            jfirst_N76621 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index))
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle))
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -143,11 +143,11 @@ func ImageSwtRotationUtil__m_createSpriteImage_1__pA(this int, p_bufferedImageAr
     var l_nextBufferedImage int = 0
     if true:
         var l_index int = 0
-        var jfirst_N77475 bool = true
+        var jfirst_N77611 bool = true
         while true:
-            if (not jfirst_N77475):
+            if (not jfirst_N77611):
                 l_index = ji((l_index + 1))
-            jfirst_N77475 = false
+            jfirst_N77611 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             if jt(jb((jt(jb((0 != jidiv(l_index, 9)))) and jt(jb((0 == jirem(l_index, 9))))))):

@@ -46,8 +46,8 @@ func DownKeyEventHandlerBase__new_0() int:
     return this
 func DownKeyEventHandlerBase__m_addListener_1__pO(this int, p_playerGameInput int) int:
     var l_playerGameInput int = p_playerGameInput
-    if jt(jnot(jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput))):
-        jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+    if jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput))):
+        jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput)
         if (0 != jexc):
             return 0
     return 0
@@ -61,19 +61,19 @@ func DownKeyEventHandlerBase__m_removeAllListeners_0(this int) int:
     return 0
 func DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
 func DownKeyEventHandlerBase__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -90,7 +90,7 @@ func DownKeyEventHandlerBase__m_fireEventI_1__pO(this int, p_eventObject int) in
                 var l_playerGameInput int = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
                 if (0 != jexc):
                     break
-                jm_onDownKey_1__hO(l_playerGameInput, l_eventObject)
+                jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -111,7 +111,7 @@ func DownKeyEventHandlerBase__m_fireEventI_1__pO(this int, p_eventObject int) in
             l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
             if (0 != jexc):
                 break
-            jm_processI_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_processI_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if (0 != jexc):
                 break
             break
@@ -143,7 +143,7 @@ func DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(this int, p_event
                 var l_playerGameInput int = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index)
                 if (0 != jexc):
                     break
-                jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+                jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -164,7 +164,7 @@ func DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(this int, p_event
             l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
             if (0 != jexc):
                 break
-            jm_processEvent_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if (0 != jexc):
                 break
             break
@@ -184,7 +184,7 @@ func DownKeyEventHandlerBase__m_processI_2__pOO(this int, p_eventObject int, p_e
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_downKeyEventListenerInterface int = l_eventListenerInterface
-    jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0
@@ -192,7 +192,7 @@ func DownKeyEventHandlerBase__m_processEvent_2__pOO(this int, p_eventObject int,
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_downKeyEventListenerInterface int = l_eventListenerInterface
-    jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

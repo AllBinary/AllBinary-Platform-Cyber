@@ -48,7 +48,7 @@ func LayerPlacer__m_processList_1__pO(this int, p_list int) int:
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_process_1__hO(this, l_layerPlacementInterface)
+            jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -56,7 +56,7 @@ func LayerPlacer__m_processList_1__pO(this int, p_list int) int:
     return 0
 func LayerPlacer__m_process_1__pO(this int, p_layerPlacementInterface int) int:
     var l_layerPlacementInterface int = p_layerPlacementInterface
-    var l_relativePoint int = jm_getPoint_1__hO(this, l_layerPlacementInterface)
+    var l_relativePoint int = jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
     if (0 != jexc):
         return 0
     var l_layerInterfaceFactory int = LayerInterfaceFactory__s_getInstance_0()
@@ -74,11 +74,11 @@ func LayerPlacer__m_process_1__pO(this int, p_layerPlacementInterface int) int:
     var l_y int = 0
     var l_z int = 0
     var l_layerInterface int = 0
-    while jt(jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)):
-        l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)):
+        l_point = jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)
         if (0 != jexc):
             break
-        l_layerHashtable = jm_get_1__hO(l_hashtable, l_point)
+        l_layerHashtable = jm_get_1__hO__xGPoint(l_hashtable, l_point)
         if (0 != jexc):
             break
         l_x = ji((jm_getX_0(l_point) + jm_getX_0(l_relativePoint)))
@@ -90,10 +90,10 @@ func LayerPlacer__m_process_1__pO(this int, p_layerPlacementInterface int) int:
         l_z = ji((jm_getZ_0(l_point) + jm_getZ_0(l_relativePoint)))
         if (0 != jexc):
             break
-        l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
+        l_layerInterface = jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z)
         if (0 != jexc):
             break
-        jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
+        jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
         if (0 != jexc):
             break
     if (0 != jexc):

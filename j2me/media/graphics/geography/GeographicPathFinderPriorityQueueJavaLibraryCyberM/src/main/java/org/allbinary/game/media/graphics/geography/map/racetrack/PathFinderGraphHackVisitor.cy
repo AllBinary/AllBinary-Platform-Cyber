@@ -30,13 +30,13 @@ func PathFinderGraphHackVisitor__m_visit_3__pOOO(this int, p_graph int, p_startP
     var l_graph int = p_graph
     var l_startPathFindingNodeList int = p_startPathFindingNodeList
     var l_endPathFindingNodeList int = p_endPathFindingNodeList
-    jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList)
+    jm_fixStart_2__hOO__xAny_BasicArrayList(this, l_graph, l_startPathFindingNodeList)
     if (0 != jexc):
         return 0
-    jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList)
+    jm_fixEnd_2__hOO__xAny_BasicArrayList(this, l_graph, l_endPathFindingNodeList)
     if (0 != jexc):
         return 0
-    jm_fixOverPassEdges_1__hO(this, l_graph)
+    jm_fixOverPassEdges_1__hO__xAny(this, l_graph)
     if (0 != jexc):
         return 0
     return 0

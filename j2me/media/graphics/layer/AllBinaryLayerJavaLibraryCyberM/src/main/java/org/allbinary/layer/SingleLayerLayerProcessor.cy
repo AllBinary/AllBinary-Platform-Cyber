@@ -27,7 +27,7 @@ func SingleLayerLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManage
     var l_layerManager int = jm_getLayerManager_0(this)
     if (0 != jexc):
         return 0
-    jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
+    jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0)
     if (0 != jexc):
         return 0
     return 0

@@ -37,12 +37,12 @@ func FixedPoint__new_0() int:
 func FixedPoint__s_getInstance_0() int:
     FixedPoint__clinit()
     return FixedPoint__sget_instance()
-func FixedPoint__m_toFixed_1__pD(this int, p_val int) int:
+func FixedPoint__m_toFixed_1__pD__xdouble(this int, p_val int) int:
     var l_val int = p_val
-    return jr_d2i((jd((jf(l_val) * jf(jd((65536.0)))))))
-func FixedPoint__m_toFixed_1__pD(this int, p_val int) int:
+    return jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))))
+func FixedPoint__m_toFixed_1__pD__xfloat(this int, p_val int) int:
     var l_val int = p_val
-    return jr_d2i((jd2f(jd((jf(l_val) * jf(jd((65536.0))))))))
+    return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))))
 func FixedPoint__m_mul_2__pII(this int, p_a int, p_b int) int:
     var l_a int = p_a
     var l_b int = p_b

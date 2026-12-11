@@ -38,7 +38,7 @@ func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this int, p_graphics int,
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     if true:
@@ -48,7 +48,7 @@ func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this int, p_graphics int,
             jfirst_N75991 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
             if (0 != jexc):
                 break
     if (0 != jexc):

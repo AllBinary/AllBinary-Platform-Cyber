@@ -1,17 +1,17 @@
 -- jpackage org.allbinary.media.audio
--- jclass NullJ2SEControl extends Control
+-- jclass NullJ2SEControl extends SoundControl
 var .NullJ2SEControl__sinit int = 0
 func NullJ2SEControl__clinit() int:
     if (0 != NullJ2SEControl__sinit):
         return 0
     NullJ2SEControl__sinit = 1
-    Control__clinit()
+    SoundControl__clinit()
     return 0
 func NullJ2SEControl__initFields(this int) int:
     return 0
 func NullJ2SEControl__init_1(this int, p_type int) int:
     var l_type int = p_type
-    Control__init_1(this, l_type)
+    SoundControl__init_1(this, l_type)
     if (0 != jexc):
         return 0
     NullJ2SEControl__initFields(this)

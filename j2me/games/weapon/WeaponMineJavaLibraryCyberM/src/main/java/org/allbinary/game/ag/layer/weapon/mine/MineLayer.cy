@@ -43,7 +43,7 @@ func MineLayer__m_initXYZ_3__pIII(this int, p_x int, p_y int, p_z int) int:
     jm_setPosition_3__hIII(this, ji((l_x + 5)), ji((l_y + 5)), l_z)
     if (0 != jexc):
         return 0
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this)
+    jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this)
     if (0 != jexc):
         return 0
     jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())

@@ -31,7 +31,7 @@ func GameAdState__m_onVirtualKeyboardEvent_1__pO(this int, p_virtualKeyboardEven
     return 0
 func GameAdState__m_onEvent_1__pO(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

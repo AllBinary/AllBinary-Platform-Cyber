@@ -104,7 +104,7 @@ func ClientInformation__m_toHashtable_0(this int) int:
     jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem))
     if (0 != jexc):
         return 0
-    var l_hardwareInterface int = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    var l_hardwareInterface int = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
     if (0 != jexc):
         return 0
     var l_hardwareString int = jm_toString_0(l_hardwareInterface)

@@ -92,7 +92,7 @@ func AllBinaryGameLayer__m_onChangeEvent_1__pO(this int, p_layerManagerEvent int
     return 0
 func AllBinaryGameLayer__m_paintFirst_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

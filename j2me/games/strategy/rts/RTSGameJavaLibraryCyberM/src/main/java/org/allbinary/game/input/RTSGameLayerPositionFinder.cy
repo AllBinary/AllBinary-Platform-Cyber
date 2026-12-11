@@ -36,5 +36,5 @@ func RTSGameLayerPositionFinder__new_0() int:
     return this
 func RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
 

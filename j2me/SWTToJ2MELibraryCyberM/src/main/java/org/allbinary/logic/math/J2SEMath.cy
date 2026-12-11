@@ -38,8 +38,8 @@ func J2SEMath__m_round_1__pD(this int, p_value int) int:
     return Math__s_roundFloat_1(l_value)
 func J2SEMath__m_abs_1__pD(this int, p_value int) int:
     var l_value int = p_value
-    return (if (jt((jb((jf(l_value) < jf(jd((0.0)))))))) jd(((0.0) - jf(l_value))) else l_value)
+    return (if (jt((jb((jf(l_value) < jf(jd(0.0))))))) jd((0.0 - jf(l_value))) else l_value)
 func J2SEMath__m_absdouble_1__pD(this int, p_value int) int:
     var l_value int = p_value
-    return (if (jt((jb((jf(l_value) < jf(jd((0.0)))))))) jd(((0.0) - jf(l_value))) else l_value)
+    return (if (jt((jb((jf(l_value) < jf(jd(0.0))))))) jd((0.0 - jf(l_value))) else l_value)
 

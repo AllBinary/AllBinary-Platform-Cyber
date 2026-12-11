@@ -48,7 +48,7 @@ func SystemHardwareFactory__m_getInstance_1__pO(this int, p_operatingSystemInter
     var l_operatingSystemInterface int = p_operatingSystemInterface
     while true:
         if jt(jb(jr_ieq(SystemHardwareFactory__uget_hardwareInterface(this), NoHardware__s_getInstance_0()))):
-            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
             if (0 != jexc):
                 break
         jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str('Found Hardware'), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)))

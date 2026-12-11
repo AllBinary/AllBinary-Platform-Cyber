@@ -87,7 +87,7 @@ func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this int, p_width int
             l_index = ji((l_index + l_angleIncrement))
         if (0 != jexc):
             break
-        var l_newPoints int = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+        var l_newPoints int = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
         if (0 != jexc):
             break
         return l_newPoints
@@ -118,7 +118,7 @@ func VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this int, p_width int, p
     jm_translate_2__hII(l_graphicsPipe, ji((0 - (jishr(l_width, 1)))), ji((0 - (jishr(l_height, 1)))))
     if (0 != jexc):
         return 0
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+    jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle)
     if (0 != jexc):
         return 0
     jm_translate_2__hII(l_graphicsPipe, (jishr(l_width, 1)), (jishr(l_height, 1)))

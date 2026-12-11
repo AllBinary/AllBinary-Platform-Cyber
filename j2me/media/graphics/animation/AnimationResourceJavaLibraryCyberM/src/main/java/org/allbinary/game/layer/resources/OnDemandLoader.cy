@@ -39,14 +39,14 @@ func OnDemandLoader__m_init_3__pOIS(this int, p_imageCache int, p_level int, p_l
     if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))):
         if jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))):
             return 0
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString)
         if (0 != jexc):
             return 0
     else jt(jb((not jr_ieq(l_level, jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))):
         var l_layerPlacementInterfaceBasicArrayListFactoryInterface int = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level)
         if (0 != jexc):
             return 0
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
         if (0 != jexc):
             return 0
     return 0

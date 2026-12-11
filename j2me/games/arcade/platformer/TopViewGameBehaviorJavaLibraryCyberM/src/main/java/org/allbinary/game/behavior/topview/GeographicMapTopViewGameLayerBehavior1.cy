@@ -53,7 +53,7 @@ func GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(this int, p_velo
         if (0 != jexc):
             return 0
         if jt(jnot(l_hasSolidBlock)):
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)))
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)))
             if (0 != jexc):
                 return 0
             jm_limitXYToForwardAndReverseMaxVelocity_0(l_velocityProperties)
@@ -193,8 +193,8 @@ func GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(this int, p_geograp
                 if (0 != jexc):
                     return 0
         else:
-            var l_topViewCharacterInterface_d1 int = (l_layer)
-            jm_leftp_0(l_topViewCharacterInterface_d1)
+            var l_topViewCharacterInterface int = (l_layer)
+            jm_leftp_0(l_topViewCharacterInterface)
             if (0 != jexc):
                 return 0
     return 0
@@ -227,8 +227,8 @@ func GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO(this int, p_geogra
                 if (0 != jexc):
                     return 0
         else:
-            var l_topViewCharacterInterface_d1 int = (l_layer)
-            jm_rightp_0(l_topViewCharacterInterface_d1)
+            var l_topViewCharacterInterface int = (l_layer)
+            jm_rightp_0(l_topViewCharacterInterface)
             if (0 != jexc):
                 return 0
     return 0

@@ -30,7 +30,7 @@ func GameNotificationEvent__init_5(this int, p_anyType int, p_string int, p_seco
     if (0 != jexc):
         return 0
     GameNotificationEvent__uset_seconds(this, l_seconds)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     GameNotificationEvent__uset_removeable(this, l_permanent)

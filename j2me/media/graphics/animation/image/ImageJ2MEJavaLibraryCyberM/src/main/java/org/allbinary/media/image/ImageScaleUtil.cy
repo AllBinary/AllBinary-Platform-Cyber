@@ -42,7 +42,7 @@ func ImageScaleUtil__m_createImage2_7__pOODDDDZ(this int, p_imageCache int, p_or
     var l_scaleNominatorY int = p_scaleNominatorY
     var l_scaleDenominatorY int = p_scaleDenominatorY
     var l_cached int = p_cached
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
 func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int, p_mutable int) int:
     var l_imageCache int = p_imageCache
     var l_originalImage int = p_originalImage

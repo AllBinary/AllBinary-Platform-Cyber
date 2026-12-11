@@ -42,7 +42,7 @@ func PathGenerator__m_getInstanceNoCache_3__pOOI(this int, p_geographicMapInterf
     var l_geographicMapInterface int = p_geographicMapInterface
     var l_pathFindingInfo int = p_pathFindingInfo
     var l_totalPaths int = p_totalPaths
-    var l_geographicMapCellPositionBasicArrayList int = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+    var l_geographicMapCellPositionBasicArrayList int = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
     if (0 != jexc):
         return 0
     return l_geographicMapCellPositionBasicArrayList
@@ -68,7 +68,7 @@ func PathGenerator__m_create_3__pOOI(this int, p_geographicMapInterface int, p_p
     var l_geographicPathFinderInterface int = jm_getPathFinder_0(l_pathFindingInfo)
     if (0 != jexc):
         return 0
-    var l_geographicMapCellPositionBasicArrayList int = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+    var l_geographicMapCellPositionBasicArrayList int = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
     if (0 != jexc):
         return 0
     return l_geographicMapCellPositionBasicArrayList
@@ -86,7 +86,7 @@ func PathGenerator__m_createN_4__pOOIO(this int, p_geographicMapInterface int, p
     var l_geographicPathFinderInterface int = jm_getPathFinder_0(l_pathFindingInfo)
     if (0 != jexc):
         return 0
-    var l_geographicMapCellPositionBasicArrayList int = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+    var l_geographicMapCellPositionBasicArrayList int = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
     if (0 != jexc):
         return 0
     return l_geographicMapCellPositionBasicArrayList

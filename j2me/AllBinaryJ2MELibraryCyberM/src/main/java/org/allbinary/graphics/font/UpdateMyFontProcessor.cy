@@ -27,7 +27,7 @@ func UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray int) int:
     return this
 func UpdateMyFontProcessor__m_process_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
+    jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

@@ -37,7 +37,7 @@ func AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this int, p_g i
     jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this))))
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if (0 != jexc):
         return 0
     return 0

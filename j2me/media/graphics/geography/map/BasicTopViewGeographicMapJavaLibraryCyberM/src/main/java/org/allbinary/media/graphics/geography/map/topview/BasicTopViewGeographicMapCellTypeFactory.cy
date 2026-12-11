@@ -49,7 +49,7 @@ func BasicTopViewGeographicMapCellTypeFactory__init_2(this int, p_tileTypeToTile
     var l_STAIRS_UP_CELL_TYPE int = l_BLOCK_CELL_TYPE
     var l_STAIRS_DOWN_CELL_TYPE int = l_BLOCK_CELL_TYPE
     var l_OTHER_CELL_TYPE int = l_BLOCK_CELL_TYPE
-    var l_keyArray int = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
+    var l_keyArray int = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
     if (0 != jexc):
         return 0
     var l_size int = jr_alen(l_keyArray)
@@ -145,7 +145,7 @@ func BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this int) int:
     return jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this)), 0)
 func BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this int, p_cellType int) int:
     var l_cellType int = p_cellType
-    if jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)):
+    if jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)):
         return 1
     return 0
 func BasicTopViewGeographicMapCellTypeFactory__m_toString_0(this int) int:

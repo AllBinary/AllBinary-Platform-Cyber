@@ -107,15 +107,15 @@ func AbFile__m_list_0(this int) int:
     return jm_list_0(AbFile__uget_file(this))
 func AbFile__m_listWithFilter_1__pO(this int, p_filter int) int:
     var l_filter int = p_filter
-    return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
 func AbFile__m_listFiles_0(this int) int:
     return jm_listFiles_0(AbFile__uget_file(this))
 func AbFile__m_listFilesFileNameFilter_1__pO(this int, p_filter int) int:
     var l_filter int = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
 func AbFile__m_listFilesFileFilter_1__pO(this int, p_filter int) int:
     var l_filter int = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
 func AbFile__m_mkdir_0(this int) int:
     return jm_mkdir_0(AbFile__uget_file(this))
 func AbFile__m_mkdirs_0(this int) int:
@@ -159,7 +159,7 @@ func AbFile__m_getUsableSpace_0(this int) int:
     return jm_getUsableSpace_0(AbFile__uget_file(this))
 func AbFile__m_compareTo_1__pO(this int, p_pathname int) int:
     var l_pathname int = p_pathname
-    return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
 func AbFile__m_equals_1__pO(this int, p_obj int) int:
     var l_obj int = p_obj
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)

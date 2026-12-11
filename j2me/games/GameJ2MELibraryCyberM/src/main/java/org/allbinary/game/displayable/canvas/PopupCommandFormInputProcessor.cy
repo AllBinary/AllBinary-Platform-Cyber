@@ -32,7 +32,7 @@ func PopupCommandFormInputProcessor__m_processInput_1__pI(this int, p_key int) i
     return CommandFormInputProcessor__m_processInput_1__hI(this, l_key)
 func PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent)
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if (0 != jexc):
         return 0
     return 0

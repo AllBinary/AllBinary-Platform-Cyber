@@ -118,7 +118,7 @@ func BasicGeographicMapCellPositionFactory__m_visit_1__pO(this int, p_geographic
                         l_cellPosition = jm_getAt_2__hII(this, l_column, l_row)
                         if (0 != jexc):
                             break
-                        jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                        jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                         if (0 != jexc):
                             break
                 if (0 != jexc):

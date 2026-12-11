@@ -23,7 +23,7 @@ func CircleAnimation__init_3(this int, p_width int, p_height int, p_basicColor i
     CircleAnimation__initFields(this)
     CircleAnimation__uset_width(this, l_width)
     CircleAnimation__uset_height(this, l_height)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0
@@ -51,7 +51,7 @@ func CircleAnimation__m_getBasicColorP_0(this int) int:
     return Animation__m_getBasicColorP_0(this)
 func CircleAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0

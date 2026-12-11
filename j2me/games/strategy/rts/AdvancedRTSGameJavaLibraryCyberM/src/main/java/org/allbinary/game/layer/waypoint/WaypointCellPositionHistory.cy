@@ -43,10 +43,10 @@ func WaypointCellPositionHistory__s_getInstance_0() int:
 func WaypointCellPositionHistory__m_add_2__pOO(this int, p_cellPosition int, p_layerInterface int) int:
     var l_cellPosition int = p_cellPosition
     var l_layerInterface int = p_layerInterface
-    jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+    jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -62,7 +62,7 @@ func WaypointCellPositionHistory__m_addList_2__pOO(this int, p_list int, p_layer
             jfirst_N68961 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -70,7 +70,7 @@ func WaypointCellPositionHistory__m_addList_2__pOO(this int, p_list int, p_layer
     return 0
 func WaypointCellPositionHistory__m_remove_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    var l_index int = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+    var l_index int = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((l_index >= 0))):
@@ -84,8 +84,8 @@ func WaypointCellPositionHistory__m_remove_1__pO(this int, p_cellPosition int) i
 func WaypointCellPositionHistory__m_removeLayer_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     var l_index int = 0
-    while jt(jb((not jr_ieq(l_index, ((-1)))))):
-        l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
+    while jt(jb((not jr_ieq(l_index, (-1))))):
+        l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface)
         if (0 != jexc):
             break
         if jt(jb((l_index >= 0))):
@@ -108,7 +108,7 @@ func WaypointCellPositionHistory__m_clear_0(this int) int:
     return 0
 func WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+    return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
 func WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int, p_list int) int:
     var l_list int = p_list
     if true:
@@ -120,14 +120,14 @@ func WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int, p_li
             jfirst_N69772 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            if jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))):
+            if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))):
                 return 1
     if (0 != jexc):
         return 0
     return 0
 func WaypointCellPositionHistory__m_getLayerInterface_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    var l_index int = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
+    var l_index int = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((l_index >= 0))):

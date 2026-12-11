@@ -36,7 +36,7 @@ func DelayedConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDecim
 func DelayedConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
     var l_layer int = p_layer
     if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))):
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
         if (0 != jexc):
             return 0
     return 0

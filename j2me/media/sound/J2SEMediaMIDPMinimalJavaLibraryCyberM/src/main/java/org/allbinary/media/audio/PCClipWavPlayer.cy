@@ -26,10 +26,10 @@ func PCClipWavPlayer__init_1(this int, p_inputStream int) int:
     if (0 != jexc):
         return 0
     while true:
-        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
         if (0 != jexc):
             break
-        l_clip = jm_create_1__hO(this, l_audioInputStream)
+        l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream)
         if (0 != jexc):
             break
         if jt(jb((0 == l_clip))):
@@ -59,7 +59,7 @@ func PCClipWavPlayer__new_1(p_inputStream int) int:
         return 0
     return this
 func PCClipWavPlayer__m_close_0(this int) int:
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
     if (0 != jexc):
         return 0
     return 0
@@ -77,7 +77,7 @@ func PCClipWavPlayer__m_close2_0(this int) int:
 func PCClipWavPlayer__m_getContentType_0(this int) int:
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 func PCClipWavPlayer__m_start_0(this int) int:
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
     if (0 != jexc):
         return 0
     return 0
@@ -103,12 +103,12 @@ func PCClipWavPlayer__m_create_1__pO(this int, p_audioInputStream int) int:
     jm_addLineListener_1__hO(l_clip, this)
     if (0 != jexc):
         return 0
-    jm_open_1__hO(l_clip, l_audioInputStream)
+    jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream)
     if (0 != jexc):
         return 0
     return l_clip
 func PCClipWavPlayer__m_stop_0(this int) int:
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
     if (0 != jexc):
         return 0
     return 0
@@ -128,7 +128,7 @@ func PCClipWavPlayer__m_getControls_0(this int) int:
 func PCClipWavPlayer__m_setVolume_2__pII(this int, p_leftVolume int, p_rightVolume int) int:
     var l_leftVolume int = p_leftVolume
     var l_rightVolume int = p_rightVolume
-    jm_setVolumeF_1__hD(this, jd2f(jd((jf((jd2f(jl2d(l_leftVolume)))) / jf(jd((100.0)))))))
+    jm_setVolumeF_1__hD(this, jd2f(jd((jf((jd2f(jl2d(l_leftVolume)))) / jf(jd(100.0))))))
     if (0 != jexc):
         return 0
     return 0
@@ -136,17 +136,17 @@ func PCClipWavPlayer__m_getVolume_0(this int) int:
     var l_masterGainFloatControl int = jm_getControl_1__hU(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()))
     if (0 != jexc):
         return 0
-    return jd2f(Math__s_pow_2(jd((10.0)), jl2d(jd2f(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(jd((20.0)))))))))
+    return jd2f(Math__s_pow_2(jd(10.0), jl2d(jd2f(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(jd(20.0))))))))
 func PCClipWavPlayer__m_setVolumeF_1__pD(this int, p_volume int) int:
     var l_volume int = p_volume
-    if jt(jb((jt(jb((jf(l_volume) < jf(jd((0.0)))))) or jt(jb((jf(l_volume) > jf(jd((1.0))))))))):
+    if jt(jb((jt(jb((jf(l_volume) < jf(jd(0.0))))) or jt(jb((jf(l_volume) > jf(jd(1.0)))))))):
         jthrow(IllegalArgumentException__new_1(jr_concat(jr_str('Volume: '), jr_strOfFloat(l_volume))))
         if (0 != jexc):
             return 0
     var l_masterGainFloatControl int = jm_getControl_1__hU(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()))
     if (0 != jexc):
         return 0
-    jm_setValue_1__hD(l_masterGainFloatControl, jd2f(jd((jf(jd((20.0))) * jf(jd2f(Math__s_log10_1(l_volume)))))))
+    jm_setValue_1__hD(l_masterGainFloatControl, jd2f(jd((jf(jd(20.0)) * jf(jd2f(Math__s_log10_1(l_volume)))))))
     if (0 != jexc):
         return 0
     return 0

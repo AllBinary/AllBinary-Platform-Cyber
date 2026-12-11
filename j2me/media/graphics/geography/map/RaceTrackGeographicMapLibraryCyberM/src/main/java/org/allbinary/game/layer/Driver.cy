@@ -33,10 +33,10 @@ func Driver__init_3(this int, p_turnSpeed int, p_trackPathSelectionSkill int, p_
     if (0 != jexc):
         return 0
     Driver__initFields(this)
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed)
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed)
     if (0 != jexc):
         return 0
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill)
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill)
     if (0 != jexc):
         return 0
     Driver__uset_aggression(this, l_aggression)

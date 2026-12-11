@@ -35,7 +35,7 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
     var l_vectorUtil int = VectorUtil__s_getInstance_0()
     if (0 != jexc):
         return 0
-    var l_size int = jm_getSize_1__hO(l_vectorUtil, l_vector)
+    var l_size int = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
     if (0 != jexc):
         return 0
     jm_clear_0(CommandTextItemArrayFactory__uget_list(this))
@@ -54,25 +54,25 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
     var l_command int = 0
     if true:
         var l_index int = 0
-        var jfirst_N73682 bool = true
+        var jfirst_N73813 bool = true
         while true:
-            if (not jfirst_N73682):
+            if (not jfirst_N73813):
                 l_index = ji((l_index + 1))
-            jfirst_N73682 = false
+            jfirst_N73813 = false
             if (not jt(jb((l_index < l_size)))):
                 break
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
             if (0 != jexc):
                 break
             if jt(jb((jm_getPriority_0(l_command) < l_priorityLimit))):
-                var l_aBoolean int = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+                var l_aBoolean int = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
                 if (0 != jexc):
                     break
                 if jt(jm_booleanValue_0(l_aBoolean)):
                     l_textItem = CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor)
                     if (0 != jexc):
                         break
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                     if (0 != jexc):
                         break
     if (0 != jexc):
@@ -83,11 +83,11 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
     var l_size2 int = jr_alen(l_textItemArray)
     if true:
         var l_index int = 0
-        var jfirst_N74217 bool = true
+        var jfirst_N74348 bool = true
         while true:
-            if (not jfirst_N74217):
+            if (not jfirst_N74348):
                 l_index = ji((l_index + 1))
-            jfirst_N74217 = false
+            jfirst_N74348 = false
             if (not jt(jb((l_index < l_size2)))):
                 break
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))

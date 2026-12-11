@@ -29,7 +29,7 @@ func InputPersistance__new_1(p_name int) int:
     return this
 func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    var l_recordStore int = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    var l_recordStore int = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     if (0 != jexc):
         return 0
     var l_recordEnum int = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
@@ -56,7 +56,7 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
         l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (0 != jexc):
             break
-        jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable)
+        jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
         if (0 != jexc):
             break
         jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
@@ -71,16 +71,16 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
 func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_hashtable int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_hashtable int = p_hashtable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
-    var l_recordStore int = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+    var l_recordStore int = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
     if (0 != jexc):
         return 0
     var l_gameActionInput int = 0
     var l_list int = 0
     var l_input int = 0
-    var l_inputObjectArray int = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable)
+    var l_inputObjectArray int = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
     if (0 != jexc):
         return 0
     var l_size int = jr_alen(l_inputObjectArray)

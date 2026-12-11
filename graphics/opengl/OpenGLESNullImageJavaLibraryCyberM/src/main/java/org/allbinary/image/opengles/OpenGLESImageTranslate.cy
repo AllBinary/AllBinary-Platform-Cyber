@@ -38,7 +38,7 @@ func OpenGLESImageTranslate__m_translate_4__pOODD(this int, p_gl int, p_openGLES
     var l_openGLESImage int = p_openGLESImage
     var l_x int = p_x
     var l_y int = p_y
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0

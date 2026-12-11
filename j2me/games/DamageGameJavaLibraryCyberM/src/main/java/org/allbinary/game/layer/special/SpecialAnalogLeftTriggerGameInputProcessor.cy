@@ -27,7 +27,7 @@ func SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI(this in
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     var l_yAnalogValue int = p_yAnalogValue
-    jm_leftTrigger_3__hOOI(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+    jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
     if (0 != jexc):
         return 0
     return 0

@@ -55,14 +55,14 @@ func BasicPlayer__m_close_0(this int) int:
     return 0
 func BasicPlayer__m_addPlayerListener_1__pO(this int, p_playerListener int) int:
     var l_playerListener int = p_playerListener
-    if jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))):
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    if jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))):
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
         if (0 != jexc):
             return 0
     return 0
 func BasicPlayer__m_removePlayerListener_1__pO(this int, p_playerListener int) int:
     var l_playerListener int = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
     if (0 != jexc):
         return 0
     return 0

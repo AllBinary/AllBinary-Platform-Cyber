@@ -40,7 +40,7 @@ func MultiSelectPaintable__new_0() int:
     return this
 func MultiSelectPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_font int = jm_getFont_0(l_graphics)
@@ -89,21 +89,21 @@ func MultiSelectPaintable__m_update_1__pO(this int, p_list int) int:
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1))
+        var l_index int = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1))
         var jfirst_N78161 bool = true
         while true:
             if (not jfirst_N78161):
-                l_index_d1 = ji((l_index_d1 - 1))
+                l_index = ji((l_index - 1))
             jfirst_N78161 = false
-            if (not jt(jb((l_index_d1 >= 0)))):
+            if (not jt(jb((l_index >= 0)))):
                 break
-            var l_rootName int = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index_d1)
+            var l_rootName int = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index)
             if (0 != jexc):
                 break
             jm_append_1__hS(l_stringBuffer, l_rootName)
             if (0 != jexc):
                 break
-            if jt(jb((0 != l_index_d1))):
+            if jt(jb((0 != l_index))):
                 jm_append_1__hS(l_stringBuffer, l_COMMA_SEP)
                 if (0 != jexc):
                     break

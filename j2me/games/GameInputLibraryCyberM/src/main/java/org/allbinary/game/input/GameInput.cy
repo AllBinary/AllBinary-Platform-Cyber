@@ -38,10 +38,10 @@ func GameInput__new_2(p_gameKeyEventList int, p_removalGameKeyEventList int) int
     return this
 func GameInput__m_add_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    if jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) and jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))):
+    if jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) and jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))):
         return 0
     if jt(jb((0 != l_gameKeyEvent))):
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
         if (0 != jexc):
             return 0
     else:
@@ -51,13 +51,13 @@ func GameInput__m_add_1__pO(this int, p_gameKeyEvent int) int:
     return 0
 func GameInput__m_addForRemoval_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
 func GameInput__m_isForRemoval_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
 func GameInput__m_clear_0(this int) int:
     jm_clear_0(GameInput__uget_gameKeyEventList(this))
     if (0 != jexc):

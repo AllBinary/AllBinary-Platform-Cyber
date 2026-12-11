@@ -59,7 +59,7 @@ func AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII(this int, p_graphics
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    ImageArrayRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))))
+    ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))))
     if (0 != jexc):
         return 0
     return 0

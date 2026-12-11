@@ -134,7 +134,7 @@ func SelectionHudPaintable__m_getX_0(this int) int:
     return SelectionHudPaintable__uget_x(this)
 func SelectionHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setColor_1__hI(l_graphics, SelectionHudPaintable__uget_backgroundColor(this))

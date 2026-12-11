@@ -29,5 +29,5 @@ func CustomMapGeneratorBase__m_getCustomType_3__pIII(this int, p_column int, p_r
     var l_column int = p_column
     var l_row int = p_row
     var l_currentType int = p_currentType
-    return ((-1))
+    return (-1)
 

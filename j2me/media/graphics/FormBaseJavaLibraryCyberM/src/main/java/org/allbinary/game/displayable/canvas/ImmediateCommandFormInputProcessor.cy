@@ -34,7 +34,7 @@ func ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList int, p_playerI
 func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (0 != jexc):
             break
         if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))):
@@ -57,7 +57,7 @@ func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p
 func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (0 != jexc):
             break
         if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))):
@@ -80,7 +80,7 @@ func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_
 func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if (0 != jexc):
             break
         if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))):
@@ -103,7 +103,7 @@ func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_ga
 func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     while true:
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if (0 != jexc):
             break
         if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))):

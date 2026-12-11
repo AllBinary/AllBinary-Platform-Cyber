@@ -188,7 +188,7 @@ func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this int, p_e
             jfirst_N73379 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            if jt(jnot(jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList))):
+            if jt(jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList))):
                 var l_groupSize int = jm_getGroupSizeById_1__hI(this, l_index)
                 if (0 != jexc):
                     break
@@ -200,7 +200,7 @@ func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this int, p_e
 func GroupLayerManagerListener__m_init_1__pI(this int, p_total int) int:
     var l_total int = p_total
     while jt(jb((jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji((l_total + 1))))):
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
+        jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
         if (0 != jexc):
             break
     if (0 != jexc):
@@ -242,8 +242,8 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this int, p_la
                 jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('id: ')), l_id)), this, jr_str('onCreateLayerManagerEvent'))
                 if (0 != jexc):
                     break
-            if jt(jnot(jm_contains_1__hO(l_groupList, l_layerInterface))):
-                jm_add_1__hO(l_groupList, l_layerInterface)
+            if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface))):
+                jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
                 if (0 != jexc):
                     break
             else:
@@ -277,7 +277,7 @@ func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this int, p_la
             l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id)
             if (0 != jexc):
                 break
-            jm_remove_1__hO(l_groupList, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):

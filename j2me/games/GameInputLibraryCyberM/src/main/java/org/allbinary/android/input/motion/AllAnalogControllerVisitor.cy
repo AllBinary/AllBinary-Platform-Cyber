@@ -40,7 +40,7 @@ func AllAnalogControllerVisitor__m_process_2__pOO(this int, p_allbinaryLayerMana
             l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index)
             if (0 != jexc):
                 break
-            jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
             if (0 != jexc):
                 break
     if (0 != jexc):

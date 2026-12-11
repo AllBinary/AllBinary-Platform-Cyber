@@ -25,7 +25,7 @@ func FrictionProperties__new_0() int:
 func FrictionProperties__m_friction_2__pOI(this int, p_velocityProperties int, p_nominator int) int:
     var l_velocityProperties int = p_velocityProperties
     var l_nominator int = p_nominator
-    jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+    jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
     if (0 != jexc):
         return 0
     return 0

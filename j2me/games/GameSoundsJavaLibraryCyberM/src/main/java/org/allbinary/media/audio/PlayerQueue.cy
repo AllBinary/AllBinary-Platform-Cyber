@@ -43,8 +43,8 @@ func PlayerQueue__new_1(p_max int) int:
 func PlayerQueue__m_add_1__pO(this int, p_sound int) int:
     var l_sound int = p_sound
     while true:
-        if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))):
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+        if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))):
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
             if (0 != jexc):
                 break
         break

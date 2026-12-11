@@ -47,7 +47,7 @@ func ImageMiniMapLayer__m_paint_1__pO(this int, p_graphics int) int:
     jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
     if (0 != jexc):
         return 0
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0

@@ -33,7 +33,7 @@ func SelectableTextItem__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_stringComponent int = jm_getLabelStringComponent_0(this)

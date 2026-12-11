@@ -78,7 +78,7 @@ func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this int, p_partI
             l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
             if (0 != jexc):
                 break
-            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+            jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
             if (0 != jexc):
                 break
     if (0 != jexc):

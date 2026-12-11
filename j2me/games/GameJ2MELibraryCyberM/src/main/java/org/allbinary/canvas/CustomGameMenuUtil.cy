@@ -27,7 +27,7 @@ func CustomGameMenuUtil__s_add_1__pO(p_canvas int) int:
     var l_gameCommandsFactory int = GameCommandsFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    if jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas)):
+    if jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)):
         pass
     else jt(J2MEUtil__s_isHTML_0()):
         pass

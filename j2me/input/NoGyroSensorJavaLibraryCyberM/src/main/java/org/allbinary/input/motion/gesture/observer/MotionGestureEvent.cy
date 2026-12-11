@@ -49,7 +49,7 @@ func MotionGestureEvent__init_3(this int, p_source int, p_id int, p_motionGestur
         return 0
     MotionGestureEvent__initFields(this)
     MotionGestureEvent__uset_id(this, l_id)
-    jm_setMotionGesture_1__hO(this, l_motionGesture)
+    jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture)
     if (0 != jexc):
         return 0
     return 0

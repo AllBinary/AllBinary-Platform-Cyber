@@ -70,13 +70,13 @@ func DestroyedLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager 
                 break
             if jt(jb((0 != l_layerInterfaceCanBeNull))):
                 l_layerInterface = l_layerInterfaceCanBeNull
-                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+                jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
                 if (0 != jexc):
                     break
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
                 if (0 != jexc):
                     break
-                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+                jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
                 if (0 != jexc):
                     break
             else:

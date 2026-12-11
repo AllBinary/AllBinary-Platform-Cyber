@@ -61,7 +61,7 @@ func ImageCache__m_getIndex_1__pO(this int, p_key int) int:
                 return l_index
     if (0 != jexc):
         return 0
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('unable to find key: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('unable to find key: ')), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
     jthrow(RuntimeException__new_0())
@@ -99,28 +99,28 @@ func ImageCache__m_get_3__pSII(this int, p_caller int, p_width int, p_height int
                 if (0 != jexc):
                     return 0
                 ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1)))
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
             if (0 != jexc):
                 return 0
     return l_image
 func ImageCache__m_getWithKey_1__pO(this int, p_key int) int:
     var l_key int = p_key
-    var l_image int = jm_getImage_1__hO(this, l_key)
+    var l_image int = jm_getImage_1__hO__xAny(this, l_key)
     if (0 != jexc):
         return 0
     if jt(jb(jr_ieq(l_image, NullImage__sget_NULL_IMAGE()))):
         var l_resourceUtil int = ResourceUtil__s_getInstance_0()
         if (0 != jexc):
             return 0
-        var l_resourceInputStream int = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key)
+        var l_resourceInputStream int = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key)
         if (0 != jexc):
             return 0
         if jt(jb((0 == l_resourceInputStream))):
-            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Image resource is not available for key: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))))
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Image resource is not available for key: ')), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
             if (0 != jexc):
                 return 0
         while true:
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             if (0 != jexc):
                 break
             break
@@ -130,7 +130,7 @@ func ImageCache__m_getWithKey_1__pO(this int, p_key int) int:
             jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str('Exception: Trying Again After GC'), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 return 0
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('InputStream: ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('InputStream: ')), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
             if (0 != jexc):
                 return 0
             jm_gc_0(ImageCache__uget_tsUtil(this))
@@ -145,7 +145,7 @@ func ImageCache__m_getWithKey_1__pO(this int, p_key int) int:
             Thread__s_sleep_1__hI(100)
             if (0 != jexc):
                 return 0
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             if (0 != jexc):
                 return 0
         if (0 != jexc):
@@ -156,7 +156,7 @@ func ImageCache__m_getWithKey_1__pO(this int, p_key int) int:
             jm_close_0(l_resourceInputStream)
             if (0 != jexc):
                 return 0
-        jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image)
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image)
         if (0 != jexc):
             return 0
     return l_image

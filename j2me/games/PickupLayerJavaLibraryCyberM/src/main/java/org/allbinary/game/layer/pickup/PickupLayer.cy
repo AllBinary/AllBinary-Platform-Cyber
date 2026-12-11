@@ -37,7 +37,7 @@ func PickupLayer__init_7(this int, p_name int, p_remoteInfo int, p_total int, p_
     jm_setLayerHeight_1__hI(this, 10)
     if (0 != jexc):
         return 0
-    jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+    jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -76,7 +76,7 @@ func PickupLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_viewY int = jm_getY_0(l_viewPosition)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
     if (0 != jexc):
         return 0
     return 0
@@ -91,7 +91,7 @@ func PickupLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
     var l_viewY int = jm_getY_0(l_viewPosition)
     if (0 != jexc):
         return 0
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3)
     if (0 != jexc):
         return 0
     return 0
@@ -122,7 +122,7 @@ func PickupLayer__m_getDamage_1__pI(this int, p_damageType int) int:
 func PickupLayer__m_set_1__pO(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_openGLSurfaceChangedInterface int = PickupLayer__uget_animationInterface(this)
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+    jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
     if (0 != jexc):
         return 0
     return 0

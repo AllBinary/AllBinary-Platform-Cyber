@@ -95,7 +95,7 @@ func WeaponProperties__init_5(this int, p_reloadTime int, p_targetingTime int, p
     jm_setDissipation_1__hI(this, l_dissipation)
     if (0 != jexc):
         return 0
-    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+    jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(l_dissipation, WeaponProperties__uget_ZERO(this))))):

@@ -33,7 +33,7 @@ func PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this int, p_geographicMa
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
     var l_costFromStart int = p_costFromStart
     var l_costToEnd int = p_costToEnd
-    jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
+    jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
     if (0 != jexc):
         return 0
     return 0
@@ -42,7 +42,7 @@ func PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this int, p_goingToG
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
     var l_costFromStart int = p_costFromStart
     var l_costToEnd int = p_costToEnd
-    var l_pathFindingNodeCostInfo int = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
+    var l_pathFindingNodeCostInfo int = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_pathFindingNodeCostInfo))):
@@ -74,5 +74,5 @@ func PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this int, p_geograph
     var l_geographicMapInterface int = p_geographicMapInterface
     var l_comingFromGeographicMapCellPosition int = p_comingFromGeographicMapCellPosition
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    return jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
+    return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
 

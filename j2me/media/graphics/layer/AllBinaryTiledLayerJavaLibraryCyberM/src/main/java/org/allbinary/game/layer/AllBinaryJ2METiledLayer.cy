@@ -37,7 +37,7 @@ func AllBinaryJ2METiledLayer__new_4(p_dataId int, p_tiledLayer int, p_mapTwoDArr
     return this
 func AllBinaryJ2METiledLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -121,7 +121,7 @@ func AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this int, p_graphics int) int:
                 break
     if (0 != jexc):
         return 0
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     if (0 != jexc):
         return 0
     return 0

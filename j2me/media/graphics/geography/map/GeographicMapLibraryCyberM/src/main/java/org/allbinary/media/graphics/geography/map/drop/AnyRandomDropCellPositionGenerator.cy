@@ -63,8 +63,8 @@ func AnyRandomDropCellPositionGenerator__m_update_2__pOO(this int, p_allBinaryGa
             l_geographicMapCellPosition = jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow)
             if (0 != jexc):
                 break
-            if jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition)):
-                jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+            if jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)):
+                jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
                 if (0 != jexc):
                     break
     if (0 != jexc):

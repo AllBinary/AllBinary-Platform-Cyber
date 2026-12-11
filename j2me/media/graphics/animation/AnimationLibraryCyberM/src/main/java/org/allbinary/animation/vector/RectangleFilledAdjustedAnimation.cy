@@ -22,7 +22,7 @@ func RectangleFilledAdjustedAnimation__init_5(this int, p_width int, p_height in
     RectangleFilledAdjustedAnimation__initFields(this)
     RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX)
     RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0
@@ -42,7 +42,7 @@ func RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this int, p_graphics in
     jm_setBasicColorP3_3__hOOI(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if (0 != jexc):
         return 0
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
     if (0 != jexc):
         return 0
     return 0
@@ -58,7 +58,7 @@ func RectangleFilledAdjustedAnimation__m_getBasicColorP_0(this int) int:
     return RectangleFilledAnimation__m_getBasicColorP_0(this)
 func RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0

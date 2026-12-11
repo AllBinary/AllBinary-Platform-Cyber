@@ -67,7 +67,7 @@ func PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this int, p_geo
     jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
     if (0 != jexc):
         return 0
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
     if (0 != jexc):
         return 0
     jm_setPathFinder_1__hO(l_pathFindingInfo, PathFindingInfoFactory__uget_pathFinder(this))

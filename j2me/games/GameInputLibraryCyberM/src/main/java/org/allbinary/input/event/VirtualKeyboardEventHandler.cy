@@ -45,7 +45,7 @@ func VirtualKeyboardEventHandler__m_process_2__pOO(this int, p_eventObject int, 
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_virtualKeyboardEventListenerInterface int = l_eventListenerInterface
-    jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+    jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

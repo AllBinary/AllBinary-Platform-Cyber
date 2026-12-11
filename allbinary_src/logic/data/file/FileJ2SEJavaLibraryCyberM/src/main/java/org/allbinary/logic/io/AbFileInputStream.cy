@@ -26,7 +26,7 @@ func AbFileInputStream__new_1(p_name int) int:
 func AbFileInputStream__s_createFromAbFile_1__pO(p_file int) int:
     AbFileInputStream__clinit()
     var l_file int = p_file
-    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
 func AbFileInputStream__s_createFromFile_1__pO(p_file int) int:
     AbFileInputStream__clinit()
     var l_file int = p_file

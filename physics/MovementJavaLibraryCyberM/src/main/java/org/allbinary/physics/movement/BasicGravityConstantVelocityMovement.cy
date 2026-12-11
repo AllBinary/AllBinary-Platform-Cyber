@@ -29,7 +29,7 @@ func BasicGravityConstantVelocityMovement__new_1(p_speedBasicDecimal int) int:
     return this
 func BasicGravityConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
     var l_layer int = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if (0 != jexc):
         return 0
     jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))

@@ -70,21 +70,21 @@ func RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation int,
     var l_heading int = p_heading
     var l_columnTwoHeading int = p_columnTwoHeading
     var l_recordComparatorInterface int = p_recordComparatorInterface
-    var l_highScoresCanBeNull int = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
+    var l_highScoresCanBeNull int = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_highScoresCanBeNull))):
         var l_highScores int = RecordStoreHighScores__new_6(l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface)
         if (0 != jexc):
             return 0
-        jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+        jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
         if (0 != jexc):
             return 0
         return l_highScores
     return l_highScoresCanBeNull
 func RecordStoreHighScores__m_getRecordId_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
 func RecordStoreHighScores__m_addHighScore_1__pO(this int, p_newHighScore int) int:
     var l_newHighScore int = p_newHighScore
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -175,7 +175,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this int) int:
             var l_id int = jm_nextRecordId_0(l_recordEnum)
             if (0 != jexc):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
             if (0 != jexc):
                 break
             if jt(jb((0 != l_recordAsBytes))):
@@ -249,7 +249,7 @@ func RecordStoreHighScores__m_load_0(this int) int:
         l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
         if (0 != jexc):
             break
-        jm_setList_1__hO(this, BasicArrayListD__new_0())
+        jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         if (0 != jexc):
             break
         var l_recordEnum int = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
@@ -262,7 +262,7 @@ func RecordStoreHighScores__m_load_0(this int) int:
             var l_id int = jm_nextRecordId_0(l_recordEnum)
             if (0 != jexc):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
             if (0 != jexc):
                 break
             if jt(jb((0 != l_recordAsBytes))):
@@ -306,7 +306,7 @@ func RecordStoreHighScores__m_load_0(this int) int:
                                 break
                     if (0 != jexc):
                         break
-                    jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore)
+                    jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore)
                     if (0 != jexc):
                         break
                     break

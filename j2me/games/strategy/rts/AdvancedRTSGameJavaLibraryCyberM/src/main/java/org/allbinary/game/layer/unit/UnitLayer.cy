@@ -57,7 +57,7 @@ func UnitLayer__initFields(this int) int:
     UnitLayer__uset_accelerationBasicDecimal(this, BasicDecimal__new_1(1600))
     if (0 != jexc):
         return 0
-    UnitLayer__uset_decelerationBasicDecimal(this, BasicDecimal__new_1(((-1000))))
+    UnitLayer__uset_decelerationBasicDecimal(this, BasicDecimal__new_1((-1000)))
     if (0 != jexc):
         return 0
     UnitLayer__uset_resourceAnimation(this, jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0))
@@ -66,7 +66,7 @@ func UnitLayer__initFields(this int) int:
     UnitLayer__uset_pathAnimation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0))
     if (0 != jexc):
         return 0
-    UnitLayer__uset_captionAnimationHelper(this, CaptionAnimationHelper__new_5(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), ((-23)), ((-25)), 6, 0))
+    UnitLayer__uset_captionAnimationHelper(this, CaptionAnimationHelper__new_5(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), (-23), (-25), 6, 0))
     if (0 != jexc):
         return 0
     UnitLayer__uset_resourceLoad(this, 0)
@@ -118,7 +118,7 @@ func UnitLayer__init_25(this int, p_remoteInfo int, p_parentLayer int, p_advance
     if (0 != jexc):
         return 0
     UnitLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableUnitBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this, CollidableUnitBehavior__new_1(1))
     if (0 != jexc):
         return 0
     UnitLayer__uset_waypointLayerInterfaceFactoryInterface(this, l_waypointLayerInterfaceFactoryInterface)
@@ -139,7 +139,7 @@ func UnitLayer__init_25(this int, p_remoteInfo int, p_parentLayer int, p_advance
         if (0 != jexc):
             return 0
     if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0()))):
-        UnitLayer__uset_healthBar(this, HealthBar__new_4(this, jm_getHealthInterface_0(this), HealthBarTwodAnimation__new_2(this, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1))))
+        UnitLayer__uset_healthBar(this, HealthBar__new_4(this, jm_getHealthInterface_0(this), HealthBarTwodAnimation__new_2(this, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), (-1)))
         if (0 != jexc):
             return 0
     else:
@@ -152,14 +152,14 @@ func UnitLayer__init_25(this int, p_remoteInfo int, p_parentLayer int, p_advance
     UnitLayer__uset_initResourceAnimation(this, jm_getInstance_1__hI(l_resourceAnimationInterfaceFactoryInterface, 0))
     if (0 != jexc):
         return 0
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(this), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(this), l_direction)
     if (0 != jexc):
         return 0
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(this), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(this), l_direction)
     if (0 != jexc):
         return 0
     UnitLayer__uset_rotationAnimationInterfaceP(this, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction)
     if (0 != jexc):
         return 0
     jm_setMaxLevel_1__hI(this, 12)
@@ -182,10 +182,10 @@ func UnitLayer__new_25(p_remoteInfo int, p_parentLayer int, p_advancedRTSPropert
     return this
 func UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLayerManager int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
-    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if (0 != jexc):
         return 0
-    jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager)
     if (0 != jexc):
         return 0
     return 0
@@ -203,7 +203,7 @@ func UnitLayer__m_updateWaypointBehavior_1__pO(this int, p_geographicMapInterfac
     jm_put_2__hUU(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this))
     if (0 != jexc):
         return 0
-    jm_setWaypointBehavior_1__hO(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
+    jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
     if (0 != jexc):
         return 0
     var l_features int = Features__s_getInstance_0()
@@ -212,10 +212,10 @@ func UnitLayer__m_updateWaypointBehavior_1__pO(this int, p_geographicMapInterfac
     var l_waypoint int = (if (jt(J2MEUtil__s_isHTML_0())) MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0()) else NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), l_waypoint)
+    jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this), l_waypoint)
     if (0 != jexc):
         return 0
-    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if (0 != jexc):
         return 0
     jm_initRangeHack_0(this)
@@ -224,7 +224,7 @@ func UnitLayer__m_updateWaypointBehavior_1__pO(this int, p_geographicMapInterfac
     return 0
 func UnitLayer__m_construct_1__pO(this int, p_rtsPlayerLayerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
     jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this)
@@ -254,7 +254,7 @@ func UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this int) int:
         jm_clear_0(UnitLayer__uget_sensorGeographicMapCellPositionList(this))
         if (0 != jexc):
             return 0
-        jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition)
         if (0 != jexc):
             return 0
         var l_sensorRange int = ji((UnitLayer__uget_weaponRange(this) * UnitLayer__sget_SENSOR_RANGE_MULTIPLIER()))
@@ -314,8 +314,8 @@ func UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this int) int:
                         var l_geographicMapCellPosition int = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2)
                         if (0 != jexc):
                             break
-                        if jt(jnot(jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))):
-                            jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition)
+                        if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))):
+                            jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition)
                             if (0 != jexc):
                                 break
                 if (0 != jexc):
@@ -366,7 +366,7 @@ func UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this int, p_pathsList
     jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList)
     if (0 != jexc):
         return 0
-    var l_closestIndex int = ((-1))
+    var l_closestIndex int = (-1)
     var l_shortestDistance int = Integer__sget_MAX_VALUE()
     var l_currentDistance int = Integer__sget_MAX_VALUE()
     if true:
@@ -393,20 +393,20 @@ func UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this int, p_pathsList
     if (0 != jexc):
         return 0
     if jt(jb((l_closestIndex >= 0))):
-        var l_geographicMapCellPositionBasicArrayList_d1 int = jm_get_1__hI(l_pathsList, l_closestIndex)
+        var l_geographicMapCellPositionBasicArrayList int = jm_get_1__hI(l_pathsList, l_closestIndex)
         if (0 != jexc):
             return 0
-        var l_geographicMapCellPosition_d1 int = jm_get_1__hI(l_geographicMapCellPositionBasicArrayList_d1, 0)
+        var l_geographicMapCellPosition int = jm_get_1__hI(l_geographicMapCellPositionBasicArrayList, 0)
         if (0 != jexc):
             return 0
-        jm_teleportTo_1__hO(this, l_geographicMapCellPosition_d1)
+        jm_teleportTo_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
         if (0 != jexc):
             return 0
     return 0
 func UnitLayer__m_init_2__pOO(this int, p_geographicMapCellHistory int, p_geographicMapCellPositionBasicArrayList int) int:
     var l_geographicMapCellHistory int = p_geographicMapCellHistory
     var l_geographicMapCellPositionBasicArrayList int = p_geographicMapCellPositionBasicArrayList
-    jm_trackAll_1__hO(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
+    jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
     if (0 != jexc):
         return 0
     return 0
@@ -417,7 +417,7 @@ func UnitLayer__m_onMovement_1__pO(this int, p_trackingEvent int) int:
         if (0 != jexc):
             break
         if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0), jr_aget(jm_getGroupInterface_0(this), 0))))):
-            jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
+            jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
             if (0 != jexc):
                 break
             jm_onMovementFound_1__hO(l_layerInterface, jm_getTrackingEvent_0(this))
@@ -439,7 +439,7 @@ func UnitLayer__m_onMovementFound_1__pO(this int, p_trackingEvent int) int:
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0), jr_aget(jm_getGroupInterface_0(this), 0))))):
-        jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
+        jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
         if (0 != jexc):
             return 0
     return 0
@@ -503,13 +503,13 @@ func UnitLayer__m_processBuiltTick_1__pO(this int, p_allBinaryLayerManager int) 
             if (0 != jexc):
                 return 0
     else:
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if (0 != jexc):
             return 0
     jm_tick_0(UnitLayer__uget_captionAnimationHelper(this))
     if (0 != jexc):
         return 0
-    jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager)
+    jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager)
     if (0 != jexc):
         return 0
     return 0
@@ -531,7 +531,7 @@ func UnitLayer__m_getCurrentGeographicMapCellPosition_0(this int) int:
     if (0 != jexc):
         return 0
     var l_raceTrackGeographicMap int = l_geographicMapInterface
-    if jt(jnot(jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition))):
+    if jt(jnot(jm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap, l_geographicMapCellPosition))):
         jthrow(Exception__new_1(jr_concat(jr_str('Position is not really on the map: '), jr_strOf(l_geographicMapCellPosition))))
         if (0 != jexc):
             return 0
@@ -540,7 +540,7 @@ func UnitLayer__m_fire_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) 
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     if jt(jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this))):
-        jm_fireAll_1__hO(this, l_layerManager)
+        jm_fireAll_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         if (0 != jexc):
             return 0
     else:
@@ -631,7 +631,7 @@ func UnitLayer__m_processInput_1__pO(this int, p_layerManager int) int:
             var l_anyType int = jm_get_1__hI(l_list, l_index)
             if (0 != jexc):
                 break
-            var l_key int = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            var l_key int = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if (0 != jexc):
                 break
             jm_processEvent_2__hOU(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE())
@@ -669,7 +669,7 @@ func UnitLayer__m_fireAll_1__pO(this int, p_layerManager int) int:
     var l_salvoInterface int = jr_aget(jm_getPartInterfaceArray_0(this), 0)
     if (0 != jexc):
         return 0
-    jm_process_3__hOII(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
+    jm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
     if (0 != jexc):
         return 0
     return 0
@@ -916,7 +916,7 @@ func UnitLayer__m_fireOrMove_0(this int) int:
         if (0 != jexc):
             return 0
     else:
-        jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))
+        jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))
         if (0 != jexc):
             return 0
         jm_steeringFireOrStop_1__hO(UnitLayer__uget_rtsLayer2LogHelper(this), this)
@@ -969,23 +969,23 @@ func UnitLayer__m_move_0(this int) int:
                     break
                 var l_x int = ji((UnitLayer__uget_x(this) + ji(l_velocityXScaled)))
                 var l_y int = ji((UnitLayer__uget_y(this) + ji(l_velocityYScaled)))
-                l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this))
+                l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this))
                 if (0 != jexc):
                     break
-                l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this))
+                l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this))
                 if (0 != jexc):
                     break
                 jm_setPosition_3__hIIU(this, l_x, l_y, UnitLayer__uget_z(this))
                 if (0 != jexc):
                     break
             else:
-                var l_allbinaryLayer int = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
+                var l_allbinaryLayer int = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
                 if (0 != jexc):
                     break
                 jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0)
                 if (0 != jexc):
                     break
-                jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition)
+                jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition)
                 if (0 != jexc):
                     break
         if jt(jm_isMoving_0(jm_getUnitWaypointBehavior_0(this))):
@@ -1024,7 +1024,7 @@ func UnitLayer__m_allStop_0(this int) int:
 func UnitLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if jt(jm_isVisible_0(this)):
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if (0 != jexc):
             return 0
         var l_viewPosition int = jm_getViewPosition_0(this)
@@ -1036,28 +1036,28 @@ func UnitLayer__m_paint_1__pO(this int, p_graphics int) int:
         var l_viewY int = jm_getY_0(l_viewPosition)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
-        jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
         if (0 != jexc):
             return 0
-        jm_paint_1__hO(UnitLayer__uget_healthBar(this), l_graphics)
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(this), l_graphics)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
-        jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY)
         if (0 != jexc):
             return 0
     return 0
@@ -1066,7 +1066,7 @@ func UnitLayer__m_onBuildingEvent_1__pO(this int, p_event int) int:
     var l_buildingLayer int = jm_getRtsLayer_0(l_event)
     if (0 != jexc):
         return 0
-    jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(this), l_buildingLayer)
+    jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(this), l_buildingLayer)
     if (0 != jexc):
         return 0
     return 0

@@ -69,7 +69,7 @@ func CountedLayersHudPaintable__m_updateMeasurement_1__pO(this int, p_graphics i
     return 0
 func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_lastWidth int = jm_getLastWidth_0(CountedLayersHudPaintable__uget_displayInfoSingleton(this))
@@ -106,13 +106,13 @@ func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
                 jm_setPosition_3__hIII(l_layerInterface, l_widthEdge, l_y, jm_getZP_0(l_layerInterface))
                 if (0 != jexc):
                     break
-                jm_paint_1__hO(l_layerInterface, l_graphics)
+                jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
                 if (0 != jexc):
                     break
                 jm_setColor_1__hI(l_graphics, CountedLayersHudPaintable__uget_countedTotalStringColor(this))
                 if (0 != jexc):
                     break
-                jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+                jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
                 if (0 != jexc):
                     break
                 l_charArray = jm_getTotalString_0(l_countedLayerInterfaceFactory)

@@ -53,7 +53,7 @@ func PreLogUtil__s_putOE_4__pSOSO(p_specialMessage int, p_anyType int, p_functio
         l_className = jr_newString1(jr_classNameOf(l_anyType))
         if (0 != jexc):
             return 0
-    var l_message int = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    var l_message int = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     if (0 != jexc):
         return 0
     jr_print(PreLogUtil__sget_LOG_SUCCESS())
@@ -78,7 +78,7 @@ func PreLogUtil__s_putSE_4__pSSSO(p_specialMessage int, p_className int, p_funct
     var l_className int = p_className
     var l_functionName int = p_functionName
     var l_exception int = p_exception
-    var l_message int = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    var l_message int = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     if (0 != jexc):
         return 0
     jr_print(PreLogUtil__sget_LOG_SUCCESS())

@@ -65,7 +65,7 @@ func PreGameSelectionGameInputProcessor__m_onInput_1__pO(this int, p_list int) i
             var l_anyType int = jm_get_1__hI(l_list, l_index)
             if (0 != jexc):
                 break
-            var l_key int = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            var l_key int = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if (0 != jexc):
                 break
             if jt(jb((jt(jb((jt(jb((jt(jb(jr_ieq(l_key, Canvas__sget_LEFT()))) or jt(jb(jr_ieq(l_key, Canvas__sget_RIGHT())))))) or jt(jb(jr_ieq(l_key, Canvas__sget_UP())))))) or jt(jb(jr_ieq(l_key, Canvas__sget_DOWN())))))):
@@ -86,7 +86,7 @@ func PreGameSelectionGameInputProcessor__m_onInput_1__pO(this int, p_list int) i
                         jm_setRunning_1__hZ(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1)
                         if (0 != jexc):
                             break
-                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
+                        jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
                         if (0 != jexc):
                             break
                     break
@@ -111,7 +111,7 @@ func PreGameSelectionGameInputProcessor__m_getName_0(this int) int:
     return jm_toString_0(this)
 func PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this int) int:
     return PreGameSelectionGameInputProcessor__uget_playerGameInput(this)
--- jclass PreGameSelectionRunnable extends Processor
+-- jclass PreGameSelectionRunnable extends ABRunnable
 -- jfield PreGameSelectionRunnable jouter inputProcessor
 -- jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 var .PreGameSelectionRunnable__sinit int = 0
@@ -119,26 +119,27 @@ func PreGameSelectionRunnable__clinit() int:
     if (0 != PreGameSelectionRunnable__sinit):
         return 0
     PreGameSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     return 0
 func PreGameSelectionRunnable__initFields(this int) int:
     return 0
-func PreGameSelectionGameInputProcessor__init_1(this int, p_inputProcessor int) int:
+func PreGameSelectionRunnable__init_2(this int, p_jouter int, p_inputProcessor int) int:
+    PreGameSelectionRunnable__uset_jouter(this, p_jouter)
     var l_inputProcessor int = p_inputProcessor
-    Processor__init_0(this)
+    ABRunnable__init_0(this)
     if (0 != jexc):
         return 0
-    PreGameSelectionGameInputProcessor__initFields(this)
-    PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor)
+    PreGameSelectionRunnable__initFields(this)
+    PreGameSelectionRunnable__uset_inputProcessor(this, l_inputProcessor)
     return 0
-func PreGameSelectionGameInputProcessor__new_1(p_inputProcessor int) int:
-    PreGameSelectionGameInputProcessor__clinit()
-    var this int = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-    PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor)
+func PreGameSelectionRunnable__new_2(p_jouter int, p_inputProcessor int) int:
+    PreGameSelectionRunnable__clinit()
+    var this int = jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+    PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor)
     if (0 != jexc):
         return 0
     return this
-func PreGameSelectionGameInputProcessor__m_run_0(this int) int:
+func PreGameSelectionRunnable__m_run_0(this int) int:
     while true:
         jm_setRunning_1__hZ(this, 1)
         if (0 != jexc):
@@ -146,10 +147,10 @@ func PreGameSelectionGameInputProcessor__m_run_0(this int) int:
         jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         if (0 != jexc):
             break
-        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)))
         if (0 != jexc):
             break
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)))
         if (0 != jexc):
             break
         jm_setRunning_1__hZ(this, 0)

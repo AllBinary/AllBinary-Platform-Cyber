@@ -40,7 +40,7 @@ func FullScreenUtil__m_initOnRun_2__pOO(this int, p_fullScreenInterface int, p_c
     if (0 != jexc):
         return 0
     if jt(jb((0 != l_commandListener))):
-        jm_init_1__hO(this, l_fullScreenInterface)
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface)
         if (0 != jexc):
             return 0
     return 0

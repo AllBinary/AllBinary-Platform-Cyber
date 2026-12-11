@@ -41,5 +41,5 @@ func ShaderInitializer__m_init_3__pOAA(this int, p_gl int, p_shader int, p_attri
     var l_gl int = p_gl
     var l_shader int = p_shader
     var l_attributeArray int = p_attributeArray
-    return ((-1))
+    return (-1)
 

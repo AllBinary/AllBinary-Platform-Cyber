@@ -36,13 +36,13 @@ func CustomTextBoxIndexedAnimation__new_1(p_customTextBox int) int:
     return this
 func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+    jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     if (0 != jexc):
         return 0
     return 0
 func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
+    jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     if (0 != jexc):
         return 0
     return 0
@@ -91,7 +91,7 @@ func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, 
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0

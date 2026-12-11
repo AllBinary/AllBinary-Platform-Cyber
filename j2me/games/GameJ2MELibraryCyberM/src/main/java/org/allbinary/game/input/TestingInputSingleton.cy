@@ -112,7 +112,7 @@ func TestingInputSingleton__m_processInput_1__pO(this int, p_allbinaryLayerManag
     return 0
 func TestingInputSingleton__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

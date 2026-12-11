@@ -48,7 +48,7 @@ func Points30kPickedUpLayerInterfaceFactory__s_getInstance_0() int:
     return Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
 func Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
-    jm_visit_1__hO(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if (0 != jexc):
         return 0
     return 0

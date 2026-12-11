@@ -36,13 +36,13 @@ func InGameMenuBehavior__s_getInstance_0() int:
 func InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this int, p_allBinaryGameCanvas int, p_displayChangeEvent int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     var l_displayChangeEvent int = p_displayChangeEvent
-    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent)
+    jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent)
     if (0 != jexc):
         return 0
     return 0
 func InGameMenuBehavior__m_initSpecialPaint_1__pO(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
-    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
+    jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
     if (0 != jexc):
         return 0
     return 0

@@ -103,7 +103,7 @@ func Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this int, p_
     var l_anotherTargetDistance int = p_anotherTargetDistance
     var l_isShorterThanCurrentTargetDistance int = p_isShorterThanCurrentTargetDistance
     var l_isCurrentTargetDestroyed int = p_isCurrentTargetDestroyed
-    if jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) and jt(jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))):
+    if jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) and jt(jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))):
         var l_stringBuffer int = StringMaker__new_0()
         if (0 != jexc):
             return 0
@@ -362,7 +362,7 @@ func Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this int, 
     jm_append_1__hS(l_stringBuffer, jr_str(' Visited: '))
     if (0 != jexc):
         return 0
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
     if (0 != jexc):
         return 0
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('selected: processWaypoint'))
@@ -504,7 +504,7 @@ func Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this int, p_associ
     jm_append_1__hS(l_stringBuffer, jr_str(' Waypoints: '))
     if (0 != jexc):
         return 0
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
     if (0 != jexc):
         return 0
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('selected: removeWaypoint'))

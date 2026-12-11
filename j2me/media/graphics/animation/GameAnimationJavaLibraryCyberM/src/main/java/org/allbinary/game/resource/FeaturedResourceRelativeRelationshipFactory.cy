@@ -64,7 +64,7 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
                 if (0 != jexc):
                     break
                 if jt(jb((not jr_ieq(l_list, jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))))):
-                    return jm_duplicate_2__hOO(this, l_list, l_layer)
+                    return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer)
     if (0 != jexc):
         return 0
     jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Not available for current feature selection or Resource: ')), l_resource))))
@@ -95,7 +95,7 @@ func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this int, p
             var l_relativeRelationship int = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+            jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
             if (0 != jexc):
                 break
     if (0 != jexc):

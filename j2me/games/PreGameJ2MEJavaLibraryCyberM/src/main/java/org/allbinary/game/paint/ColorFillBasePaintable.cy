@@ -19,7 +19,7 @@ func ColorFillBasePaintable__init_1(this int, p_basicColor int) int:
     if (0 != jexc):
         return 0
     ColorFillBasePaintable__initFields(this)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0

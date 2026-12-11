@@ -45,19 +45,19 @@ func PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this int, p_svgPath int, p_p
         return 0
     if true:
         var l_i int = 0
-        var jfirst_N66171 bool = true
+        var jfirst_N66157 bool = true
         while true:
-            if (not jfirst_N66171):
+            if (not jfirst_N66157):
                 l_i = ji((l_i + 1))
-            jfirst_N66171 = false
+            jfirst_N66157 = false
             if (not jt(jb((l_i < jr_alen(l_pixelBuffer))))):
                 break
-            jr_aset(l_pixelBuffer, l_i, ji(4294967295))
+            jr_aset(l_pixelBuffer, l_i, ji(0xFFFFFFFF))
             if (0 != jexc):
                 break
     if (0 != jexc):
         return 0
-    jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015))
+    jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(0xFFFF00FF))
     if (0 != jexc):
         return 0
     return l_pixelBuffer
@@ -84,11 +84,11 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this int, p_polyX int, p_polyY
     var l_maxY int = 0
     if true:
         var l_i int = 0
-        var jfirst_N66781 bool = true
+        var jfirst_N66767 bool = true
         while true:
-            if (not jfirst_N66781):
+            if (not jfirst_N66767):
                 l_i = ji((l_i + 1))
-            jfirst_N66781 = false
+            jfirst_N66767 = false
             if (not jt(jb((l_i < l_numPoints)))):
                 break
             jr_aset(l_x, l_i, jm_toInt_1__hI(l_fixedPoint, jr_aget(l_polyX, l_i)))
@@ -116,26 +116,26 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this int, p_polyX int, p_polyY
         return 0
     if true:
         var l_scanY int = l_minY
-        var jfirst_N67299 bool = true
+        var jfirst_N67285 bool = true
         while true:
-            if (not jfirst_N67299):
+            if (not jfirst_N67285):
                 l_scanY = ji((l_scanY + 1))
-            jfirst_N67299 = false
+            jfirst_N67285 = false
             if (not jt(jb((l_scanY <= l_maxY)))):
                 break
             var l_intersectCount int = 0
             if true:
-                var l_i_d1 int = 0
-                var jfirst_N67334 bool = true
+                var l_i int = 0
+                var jfirst_N67320 bool = true
                 while true:
-                    if (not jfirst_N67334):
-                        l_i_d1 = ji((l_i_d1 + 1))
-                    jfirst_N67334 = false
-                    if (not jt(jb((l_i_d1 < l_numPoints)))):
+                    if (not jfirst_N67320):
+                        l_i = ji((l_i + 1))
+                    jfirst_N67320 = false
+                    if (not jt(jb((l_i < l_numPoints)))):
                         break
-                    var l_next int = jirem((ji((l_i_d1 + 1))), l_numPoints)
-                    var l_x1 int = jr_aget(l_x, l_i_d1)
-                    var l_y1 int = jr_aget(l_y, l_i_d1)
+                    var l_next int = jirem((ji((l_i + 1))), l_numPoints)
+                    var l_x1 int = jr_aget(l_x, l_i)
+                    var l_y1 int = jr_aget(l_y, l_i)
                     if (0 != jexc):
                         break
                     var l_x2 int = jr_aget(l_x, l_next)
@@ -151,28 +151,28 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this int, p_polyX int, p_polyY
             if (0 != jexc):
                 break
             if true:
-                var l_i_d2 int = 0
-                var jfirst_N67936 bool = true
+                var l_i int = 0
+                var jfirst_N67922 bool = true
                 while true:
-                    if (not jfirst_N67936):
-                        l_i_d2 = ji((l_i_d2 + 1))
-                    jfirst_N67936 = false
-                    if (not jt(jb((l_i_d2 < ji((l_intersectCount - 1)))))):
+                    if (not jfirst_N67922):
+                        l_i = ji((l_i + 1))
+                    jfirst_N67922 = false
+                    if (not jt(jb((l_i < ji((l_intersectCount - 1)))))):
                         break
                     if true:
-                        var l_j int = ji((l_i_d2 + 1))
-                        var jfirst_N67944 bool = true
+                        var l_j int = ji((l_i + 1))
+                        var jfirst_N67930 bool = true
                         while true:
-                            if (not jfirst_N67944):
+                            if (not jfirst_N67930):
                                 l_j = ji((l_j + 1))
-                            jfirst_N67944 = false
+                            jfirst_N67930 = false
                             if (not jt(jb((l_j < l_intersectCount)))):
                                 break
-                            if jt(jb((jr_aget(l_scanlineX, l_i_d2) > jr_aget(l_scanlineX, l_j)))):
-                                var l_temp int = jr_aget(l_scanlineX, l_i_d2)
+                            if jt(jb((jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j)))):
+                                var l_temp int = jr_aget(l_scanlineX, l_i)
                                 if (0 != jexc):
                                     break
-                                jr_aset(l_scanlineX, l_i_d2, jr_aget(l_scanlineX, l_j))
+                                jr_aset(l_scanlineX, l_i, jr_aget(l_scanlineX, l_j))
                                 if (0 != jexc):
                                     break
                                 jr_aset(l_scanlineX, l_j, l_temp)
@@ -183,20 +183,20 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this int, p_polyX int, p_polyY
             if (0 != jexc):
                 break
             if true:
-                var l_i_d3 int = 0
-                var jfirst_N68295 bool = true
+                var l_i int = 0
+                var jfirst_N68281 bool = true
                 while true:
-                    if (not jfirst_N68295):
-                        l_i_d3 = ji((l_i_d3 + 2))
-                    jfirst_N68295 = false
-                    if (not jt(jb((l_i_d3 < l_intersectCount)))):
+                    if (not jfirst_N68281):
+                        l_i = ji((l_i + 2))
+                    jfirst_N68281 = false
+                    if (not jt(jb((l_i < l_intersectCount)))):
                         break
-                    if jt(jb((ji((l_i_d3 + 1)) >= l_intersectCount))):
+                    if jt(jb((ji((l_i + 1)) >= l_intersectCount))):
                         break
-                    var l_startX int = jr_aget(l_scanlineX, l_i_d3)
+                    var l_startX int = jr_aget(l_scanlineX, l_i)
                     if (0 != jexc):
                         break
-                    var l_endX int = jr_aget(l_scanlineX, ji((l_i_d3 + 1)))
+                    var l_endX int = jr_aget(l_scanlineX, ji((l_i + 1)))
                     if (0 != jexc):
                         break
                     if jt(jb((l_startX < 0))):
@@ -206,11 +206,11 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this int, p_polyX int, p_polyY
                     var l_rowOffset int = ji((l_scanY * l_width))
                     if true:
                         var l_pixelX int = l_startX
-                        var jfirst_N68580 bool = true
+                        var jfirst_N68566 bool = true
                         while true:
-                            if (not jfirst_N68580):
+                            if (not jfirst_N68566):
                                 l_pixelX = ji((l_pixelX + 1))
-                            jfirst_N68580 = false
+                            jfirst_N68566 = false
                             if (not jt(jb((l_pixelX <= l_endX)))):
                                 break
                             jr_aset(l_buffer, ji((l_rowOffset + l_pixelX)), l_colorRGB)

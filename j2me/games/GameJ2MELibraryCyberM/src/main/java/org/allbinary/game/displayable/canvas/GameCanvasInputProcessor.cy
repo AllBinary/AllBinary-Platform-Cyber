@@ -63,10 +63,10 @@ func GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this int, p_keyCode i
             var l_gameKeyEvent int = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this), l_gameKey)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             if (0 != jexc):
                 break
         else:
@@ -76,10 +76,10 @@ func GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this int, p_keyCode i
         var l_keyCodeAsInteger int = jm_getAtNoThrow_1__hI(GameCanvasInputProcessor__uget_smallIntegerSingletonFactory(this), l_keyCode)
         if (0 != jexc):
             break
-        jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger)
+        jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger)
         if (0 != jexc):
             break
-        jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger)
+        jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger)
         if (0 != jexc):
             break
         break
@@ -96,7 +96,7 @@ func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this int, p_canvas 
     var l_canvas int = p_canvas
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId
-    jm_removeGameKeyEvent_4__hOIIZ(this, l_canvas, l_keyCode, l_deviceId, 0)
+    jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this, l_canvas, l_keyCode, l_deviceId, 0)
     if (0 != jexc):
         return 0
     return 0
@@ -106,18 +106,18 @@ func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this int, p_canvas 
     var l_deviceId int = p_deviceId
     var l_repeated int = p_repeated
     while true:
-        var l_gameKey int = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode)
+        var l_gameKey int = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode)
         if (0 != jexc):
             break
         if jt(jb((not jr_ieq(l_gameKey, GameCanvasInputProcessor__uget_NONE(this))))):
             var l_gameKeyEventSourceInterface int = l_canvas
-            var l_gameKeyEvent int = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
+            var l_gameKeyEvent int = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             if (0 != jexc):
                 break
         else:

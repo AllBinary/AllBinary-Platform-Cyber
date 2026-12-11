@@ -34,14 +34,14 @@ func TrueTypeFontUtil__init_0(this int) int:
         return 0
     TrueTypeFontUtil__initFields(this)
     if jt(AvianUtil__s_isAvian_0()):
-        TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOf(List[any]{jd((1504.0)), jd((967.0)), jd((527.0)), jd((961.0)), jd((957.0)), jd((1087.0)), jd((920.0)), jd((954.0)), jd((973.0)), jd((961.0)), jd((955.0)), jd((1296.0)), jd((1013.0)), jd((1106.0)), jd((1167.0)), jd((815.0)), jd((815.0)), jd((1216.0)), jd((1110.0)), jd((170.0)), jd((520.0)), jd((1056.0)), jd((815.0)), jd((1448.0)), jd((1142.0)), jd((1345.0)), jd((927.0)), jd((1345.0)), jd((1030.0)), jd((920.0)), jd((1096.0)), jd((1119.0)), jd((1219.0)), jd((1841.0)), jd((1166.0)), jd((1147.0)), jd((1005.0)), jd((879.0)), jd((965.0)), jd((792.0)), jd((964.0)), jd((927.0)), jd((753.0)), jd((1034.0)), jd((916.0)), jd((196.0)), jd((469.0)), jd((877.0)), jd((166.0)), jd((1563.0)), jd((916.0)), jd((1007.0)), jd((965.0)), jd((964.0)), jd((631.0)), jd((777.0)), jd((649.0)), jd((917.0)), jd((1026.0)), jd((1548.0)), jd((993.0)), jd((1028.0)), jd((795.0)), jd((241.0)), jd((798.0)), jd((241.0)), jd((905.0)), jd((1477.0)), jd((393.0)), jd((961.0)), jd((961.0)), jd((961.0)), jd((961.0)), jd((555.0)), jd((1029.0)), jd((1010.0)), jd((1378.0)), jd((952.0)), jd((952.0)), jd((952.0)), jd((952.0)), jd((463.0)), jd((463.0)), jd((926.0)), jd((961.0)), jd((491.0)), jd((930.0)), jd((457.0)), jd((457.0)), jd((644.0)), jd((643.0)), jd((326.0)), jd((186.0)), jd((1219.0)), jd((241.0)), jd((1599.0)), jd((961.0)), jd((302.0)), jd((711.0)), jd((961.0)), jd((961.0)), jd((710.0)), jd((141.0)), jd((1504.0)), jd((1504.0)), jd((1504.0)), jd((1504.0)), jd((1504.0)), jd((1504.0)), jd((1504.0)), jd((1504.0))}))
+        TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOf(List[any]{jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(961.0), jd(961.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(952.0), jd(952.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0), jd(1504.0)}))
         if (0 != jexc):
             return 0
     else:
-        TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOf(List[any]{jd((1504.0)), jd((967.0)), jd((527.0)), jd((961.0)), jd((957.0)), jd((1087.0)), jd((920.0)), jd((954.0)), jd((973.0)), jd((961.0)), jd((955.0)), jd((1296.0)), jd((1013.0)), jd((1106.0)), jd((1167.0)), jd((815.0)), jd((815.0)), jd((1216.0)), jd((1110.0)), jd((170.0)), jd((520.0)), jd((1056.0)), jd((815.0)), jd((1448.0)), jd((1142.0)), jd((1345.0)), jd((927.0)), jd((1345.0)), jd((1030.0)), jd((920.0)), jd((1096.0)), jd((1119.0)), jd((1219.0)), jd((1841.0)), jd((1166.0)), jd((1147.0)), jd((1005.0)), jd((879.0)), jd((965.0)), jd((792.0)), jd((964.0)), jd((927.0)), jd((753.0)), jd((1034.0)), jd((916.0)), jd((196.0)), jd((469.0)), jd((877.0)), jd((166.0)), jd((1563.0)), jd((916.0)), jd((1007.0)), jd((965.0)), jd((964.0)), jd((631.0)), jd((777.0)), jd((649.0)), jd((917.0)), jd((1026.0)), jd((1548.0)), jd((993.0)), jd((1028.0)), jd((795.0)), jd((241.0)), jd((798.0)), jd((241.0)), jd((905.0)), jd((1477.0)), jd((393.0)), jd((961.0)), jd((555.0)), jd((1029.0)), jd((1010.0)), jd((1378.0)), jd((952.0)), jd((463.0)), jd((463.0)), jd((926.0)), jd((961.0)), jd((491.0)), jd((930.0)), jd((457.0)), jd((457.0)), jd((644.0)), jd((643.0)), jd((326.0)), jd((186.0)), jd((1219.0)), jd((241.0)), jd((1599.0)), jd((961.0)), jd((302.0)), jd((711.0)), jd((961.0)), jd((961.0)), jd((710.0)), jd((141.0)), jd((1504.0)), jd((1504.0))}))
+        TrueTypeFontUtil__uset_widthFloatArray(this, jr_arrayOf(List[any]{jd(1504.0), jd(967.0), jd(527.0), jd(961.0), jd(957.0), jd(1087.0), jd(920.0), jd(954.0), jd(973.0), jd(961.0), jd(955.0), jd(1296.0), jd(1013.0), jd(1106.0), jd(1167.0), jd(815.0), jd(815.0), jd(1216.0), jd(1110.0), jd(170.0), jd(520.0), jd(1056.0), jd(815.0), jd(1448.0), jd(1142.0), jd(1345.0), jd(927.0), jd(1345.0), jd(1030.0), jd(920.0), jd(1096.0), jd(1119.0), jd(1219.0), jd(1841.0), jd(1166.0), jd(1147.0), jd(1005.0), jd(879.0), jd(965.0), jd(792.0), jd(964.0), jd(927.0), jd(753.0), jd(1034.0), jd(916.0), jd(196.0), jd(469.0), jd(877.0), jd(166.0), jd(1563.0), jd(916.0), jd(1007.0), jd(965.0), jd(964.0), jd(631.0), jd(777.0), jd(649.0), jd(917.0), jd(1026.0), jd(1548.0), jd(993.0), jd(1028.0), jd(795.0), jd(241.0), jd(798.0), jd(241.0), jd(905.0), jd(1477.0), jd(393.0), jd(961.0), jd(555.0), jd(1029.0), jd(1010.0), jd(1378.0), jd(952.0), jd(463.0), jd(463.0), jd(926.0), jd(961.0), jd(491.0), jd(930.0), jd(457.0), jd(457.0), jd(644.0), jd(643.0), jd(326.0), jd(186.0), jd(1219.0), jd(241.0), jd(1599.0), jd(961.0), jd(302.0), jd(711.0), jd(961.0), jd(961.0), jd(710.0), jd(141.0), jd(1504.0), jd(1504.0)}))
         if (0 != jexc):
             return 0
-    TrueTypeFontUtil__uset_widthScale(this, (if (jt((jb((2 == TrueTypeFontUtil__uget_scale(this)))))) jd((1.2)) else jd((1.0))))
+    TrueTypeFontUtil__uset_widthScale(this, (if (jt((jb((2 == TrueTypeFontUtil__uget_scale(this)))))) jd(1.2) else jd(1.0)))
     return 0
 func TrueTypeFontUtil__new_0() int:
     TrueTypeFontUtil__clinit()
@@ -71,29 +71,29 @@ func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this int, p_gl int, p_filename
                 jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                 if (0 != jexc):
                     break
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if (0 != jexc):
                     break
             else jt(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512)):
                 var l_FONT_ATLAS_512 int = jr_str('/font_512.png')
-                var l_image_d1 int = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512))
+                var l_image int = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512))
                 if (0 != jexc):
                     break
-                jm_setName_1__hS(l_image_d1, jgetf_FONT_ATLAS(l_canvasStrings))
+                jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                 if (0 != jexc):
                     break
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if (0 != jexc):
                     break
             else:
-                var l_FONT_ATLAS_512_d1 int = jr_str('/font_512.png')
-                var l_image_d2 int = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512_d1))
+                var l_FONT_ATLAS_512 int = jr_str('/font_512.png')
+                var l_image int = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512))
                 if (0 != jexc):
                     break
-                jm_setName_1__hS(l_image_d2, jgetf_FONT_ATLAS(l_canvasStrings))
+                jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
                 if (0 != jexc):
                     break
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if (0 != jexc):
                     break
             return TrueTypeFontUtil__uget_fontImage(this)
@@ -134,7 +134,7 @@ func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this int) int:
     jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
     if (0 != jexc):
         return 0
-    var l_imageData int = ImageData__new_4(l_width, l_height, 32, PaletteData__new_3(16711680, 65280, 255))
+    var l_imageData int = ImageData__new_4(l_width, l_height, 32, PaletteData__new_3(0xFF0000, 0xFF00, 0xFF))
     if (0 != jexc):
         return 0
     if true:
@@ -146,7 +146,7 @@ func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this int) int:
             jfirst_N81788 = false
             if (not jt(jb((l_index < jr_alen(l_pixels))))):
                 break
-            jr_aset(l_pixels, l_index, ((jr_aget(l_pixels, l_index) & 16777215)))
+            jr_aset(l_pixels, l_index, (jr_aget(l_pixels, l_index) & 0xFFFFFF))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -273,7 +273,7 @@ func TrueTypeFontUtil__m_getFontWidths_2__pSI(this int, p_filename int, p_fontSi
                 var l_shortPatternIndex int = jm_indexOf_1__hU(TrueTypeFontUtil__uget_shortPattern(this), jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0))
                 if (0 != jexc):
                     break
-                var l_w int = ji((jr_d2i((jd2f(jd((jf(jr_aget(TrueTypeFontUtil__uget_widthFloatArray(this), l_shortPatternIndex)) / jf(jd((75.0)))))))) + 19))
+                var l_w int = ji((jr_d2i((jd2f(jd((jf(jr_aget(TrueTypeFontUtil__uget_widthFloatArray(this), l_shortPatternIndex)) / jf(jd(75.0))))))) + 19))
                 if (0 != jexc):
                     break
                 jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, l_w)

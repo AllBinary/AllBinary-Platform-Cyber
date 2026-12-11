@@ -51,7 +51,7 @@ func GeographicMapCellType__init_2(this int, p_type int, p_reset int) int:
             if (0 != jexc):
                 return 0
         else:
-            if jt(jb((not jr_ieq(l_reset, ((-1)))))):
+            if jt(jb((not jr_ieq(l_reset, (-1))))):
                 jthrow(RuntimeException__new_0())
                 if (0 != jexc):
                     return 0

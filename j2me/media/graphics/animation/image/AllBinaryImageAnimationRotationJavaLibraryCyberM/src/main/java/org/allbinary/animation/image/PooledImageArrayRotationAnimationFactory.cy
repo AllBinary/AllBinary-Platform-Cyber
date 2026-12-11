@@ -53,7 +53,7 @@ func PooledImageArrayRotationAnimationFactory__init_7(this int, p_image int, p_w
     var l_totalAngle int = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
-    var l_imageArray int = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+    var l_imageArray int = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
     if (0 != jexc):
         return 0
     PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo(this, ImageArrayRotationAnimationInfo__new_5(l_imageArray, l_angleIncrement, l_totalAngle, l_dx, l_dy))

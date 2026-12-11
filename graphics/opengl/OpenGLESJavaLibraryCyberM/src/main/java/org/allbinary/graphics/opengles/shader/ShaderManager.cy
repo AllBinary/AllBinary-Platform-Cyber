@@ -15,7 +15,7 @@ func ShaderManager__clinit() int:
         return 0
     ShaderManager__sinit = 1
     Object__clinit()
-    ShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1)))
+    ShaderManager__sv_instance = ShaderManager__new_2((-1), (-1))
     return 0
 func ShaderManager__initFields(this int) int:
     ShaderManager__uset_commonStrings(this, CommonStrings__s_getInstance_0())
@@ -53,11 +53,11 @@ func ShaderManager__m_load_4__pOSAI(this int, p_gl int, p_resource int, p_shader
     var l_resource int = p_resource
     var l_shaderAsStringArray int = p_shaderAsStringArray
     var l_shaderType int = p_shaderType
-    return ((-1))
+    return (-1)
 func ShaderManager__m_loadShader_4__pOSOI(this int, p_gl int, p_resource int, p_stringList int, p_shaderType int) int:
     var l_gl int = p_gl
     var l_resource int = p_resource
     var l_stringList int = p_stringList
     var l_shaderType int = p_shaderType
-    return ((-1))
+    return (-1)
 

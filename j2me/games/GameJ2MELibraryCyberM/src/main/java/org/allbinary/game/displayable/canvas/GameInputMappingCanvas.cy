@@ -111,7 +111,7 @@ func GameInputMappingCanvas__m_initCommands_1__pO(this int, p_cmdListener int) i
     jm_addCommand_1__hU(this, GameInputMappingInstructionsCanvas__sget_DISPLAY())
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -156,7 +156,7 @@ func GameInputMappingCanvas__m_addGameKey_2__pIZ(this int, p_keyCode int, p_repe
         var l_input int = jm_getInstanceById_1__hI(GameInputMappingCanvas__uget_inputFactory(this), l_keyCode)
         if (0 != jexc):
             break
-        jm_processInputMapping_2__hOO(this, l_gameKey, l_input)
+        jm_processInputMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
         if (0 != jexc):
             break
         break
@@ -178,30 +178,30 @@ func GameInputMappingCanvas__m_processInputMapping_2__pOO(this int, p_gameKey in
     jm_append_1__hS(l_stringBuffer, jr_str('Start Passed GameKey: '))
     if (0 != jexc):
         return 0
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jr_str(' Input: '))
     if (0 != jexc):
         return 0
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))
     if (0 != jexc):
         return 0
     jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_PROCESS(GameInputMappingCanvas__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_NONE(this))))):
-        jm_gameActionCrud_2__hOO(this, l_gameKey, l_input)
+        jm_gameActionCrud_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
         if (0 != jexc):
             return 0
     else:
-        jm_setSelectedAction_1__hO(this, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
         if (0 != jexc):
             return 0
     return 0
 func GameInputMappingCanvas__m_setSelectedAction_1__pO(this int, p_gameKey int) int:
     var l_gameKey int = p_gameKey
-    jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Selected GameKey: ')), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str('setSelectedAction'))
+    jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Selected GameKey: ')), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str('setSelectedAction'))
     if (0 != jexc):
         return 0
     GameInputMappingCanvas__uset_selectedGameKey(this, l_gameKey)
@@ -238,11 +238,11 @@ func GameInputMappingCanvas__m_gameActionCrud_2__pOO(this int, p_gameKey int, p_
         var l_list int = jm_getMappedInput_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this))
         if (0 != jexc):
             return 0
-        var l_isInputAlreadyMappedToSelectedAction int = jm_contains_1__hO(l_list, l_input)
+        var l_isInputAlreadyMappedToSelectedAction int = jm_contains_1__hO__xInput(l_list, l_input)
         if (0 != jexc):
             return 0
         if jt(l_isInputAlreadyMappedToSelectedAction):
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Already Mapped Input: ')), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str('gameActionCrud'))
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Already Mapped Input: ')), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str('gameActionCrud'))
             if (0 != jexc):
                 return 0
             GameInputMappingCanvas__uset_selectedInput(this, l_input)
@@ -253,15 +253,15 @@ func GameInputMappingCanvas__m_gameActionCrud_2__pOO(this int, p_gameKey int, p_
             if (0 != jexc):
                 return 0
         else:
-            jm_addNewMapping_2__hOO(this, l_gameKey, l_input)
+            jm_addNewMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
             if (0 != jexc):
                 return 0
-    else jt(jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input)):
+    else jt(jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)):
         jm_deleteCurrentMapping_0(this)
         if (0 != jexc):
             return 0
     else:
-        jm_setSelectedAction_1__hO(this, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
         if (0 != jexc):
             return 0
     return 0
@@ -272,10 +272,10 @@ func GameInputMappingCanvas__m_addNewMapping_2__pOO(this int, p_gameKey int, p_i
     jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, l_METHOD_NAME)
     if (0 != jexc):
         return 0
-    var l_isInputAlreadyMapped int = jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input)
+    var l_isInputAlreadyMapped int = jm_isMapped_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input)
     if (0 != jexc):
         return 0
-    if jt(jb((jt(jnot(l_isInputAlreadyMapped)) and jt(jnot(jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input)))))):
+    if jt(jb((jt(jnot(l_isInputAlreadyMapped)) and jt(jnot(jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)))))):
         var l_stringBuffer int = StringMaker__new_0()
         if (0 != jexc):
             return 0
@@ -305,7 +305,7 @@ func GameInputMappingCanvas__m_addNewMapping_2__pOO(this int, p_gameKey int, p_i
         jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jr_str('Unable to add Mapping since one already exists or is MENU, HOME, or BACK key and setting selected action to what it is already mapped to'), this, l_METHOD_NAME)
         if (0 != jexc):
             return 0
-        jm_setSelectedAction_1__hO(this, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey)
         if (0 != jexc):
             return 0
     return 0
@@ -372,16 +372,16 @@ func GameInputMappingCanvas__m_update_0(this int) int:
     return 0
 func GameInputMappingCanvas__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(GameInputMappingCanvas__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this), l_graphics)
     if (0 != jexc):
         return 0
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0

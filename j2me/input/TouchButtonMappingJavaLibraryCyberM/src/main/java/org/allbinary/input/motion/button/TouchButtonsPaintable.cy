@@ -53,7 +53,7 @@ func TouchButtonsPaintable__m_paint_1__pO(this int, p_graphics int) int:
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_paint_1__hO(l_touchButton, l_graphics)
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -68,7 +68,7 @@ func TouchButtonsPaintable__m_paint_1__pO(this int, p_graphics int) int:
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_paintHint_1__hO(l_touchButton, l_graphics)
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             if (0 != jexc):
                 break
     if (0 != jexc):

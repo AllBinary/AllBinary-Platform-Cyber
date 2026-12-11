@@ -91,7 +91,7 @@ func AnimationDamageFloaters__m_paint_1__pO(this int, p_graphics int) int:
                     var l_delta int = ji((jm_getFrame_0(l_animationInterface) * 20))
                     if (0 != jexc):
                         break
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
                     if (0 != jexc):
                         break
                     jm_nextFrame_0(l_animationInterface)

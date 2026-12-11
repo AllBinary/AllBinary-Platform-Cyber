@@ -37,7 +37,7 @@ func ImageArrayRotationAnimationPool__s_getInstance_0() int:
     return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL()
 func ImageArrayRotationAnimationPool__m_remove_1__pO(this int, p_key int) int:
     var l_key int = p_key
-    var l_cacheableInterface int = BasicArrayListResetablePool__m_remove_1__hO(this, l_key)
+    var l_cacheableInterface int = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
     if (0 != jexc):
         return 0
     var l_allBinaryImageRotationAnimationInfo int = l_key

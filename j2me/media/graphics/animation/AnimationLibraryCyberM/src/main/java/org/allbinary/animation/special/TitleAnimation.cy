@@ -152,7 +152,7 @@ func TitleAnimation__m_paintFrameXY_4__pOIII(this int, p_graphics int, p_frame i
     jm_setFrame_1__hI(this, l_frame)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     return 0
@@ -186,7 +186,7 @@ func TitleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_ax int, p_ay 
                 jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index))
                 if (0 != jexc):
                     break
-            jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
             if (0 != jexc):
                 break
     if (0 != jexc):

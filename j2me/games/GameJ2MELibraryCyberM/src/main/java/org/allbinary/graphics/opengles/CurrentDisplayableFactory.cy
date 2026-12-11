@@ -95,19 +95,19 @@ func CurrentDisplayableFactory__new_0() int:
 func CurrentDisplayableFactory__m_setMyCanvas_1__pO(this int, p_displayable int) int:
     var l_displayable int = p_displayable
     if jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(this)), jcid_MyCanvas))):
-        if jt(jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this))):
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Child Displayable is already set for: ')), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this))
+        if jt(jm_hasChild_1__hO__xMyCanvas(l_displayable, CurrentDisplayableFactory__uget_displayable(this))):
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Child Displayable is already set for: ')), jm_toString_1__hO__xMyCanvas(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this))
             if (0 != jexc):
                 return 0
             return 0
-    jm_setDisplayable_1__hO(this, l_displayable)
+    jm_setDisplayable_1__hO__xMyCanvas(this, l_displayable)
     if (0 != jexc):
         return 0
     return 0
 func CurrentDisplayableFactory__m_setDisplayable_1__pO(this int, p_displayable int) int:
     var l_displayable int = p_displayable
     CurrentDisplayableFactory__uset_displayable(this, l_displayable)
-    jm_setOpenGlReadydisplayable_1__hO(this, l_displayable)
+    jm_setOpenGlReadydisplayable_1__hO__xDisplayable(this, l_displayable)
     if (0 != jexc):
         return 0
     return 0
@@ -122,7 +122,7 @@ func CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(this int) int:
     return CurrentDisplayableFactory__uget_openGlReadydisplayable(this)
 func CurrentDisplayableFactory__m_setRunnable_1__pO(this int, p_runnable int) int:
     var l_runnable int = p_runnable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this))
     if (0 != jexc):
         return 0
     CurrentDisplayableFactory__uset_runnable(this, l_runnable)
@@ -131,7 +131,7 @@ func CurrentDisplayableFactory__m_setRunnable_1__pO(this int, p_runnable int) in
         if (0 != jexc):
             return 0
     else:
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this))
         if (0 != jexc):
             return 0
     return 0
@@ -192,7 +192,7 @@ func CurrentDisplayableFactory__m_getUsedRunnable_0(this int) int:
     return CurrentDisplayableFactory__uget_usedRunnable(this)
 func CurrentDisplayableFactory__m_setUsedRunnable_1__pO(this int, p_usedRunnable int) int:
     var l_usedRunnable int = p_usedRunnable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this))
     if (0 != jexc):
         return 0
     CurrentDisplayableFactory__uset_usedRunnable(this, l_usedRunnable)

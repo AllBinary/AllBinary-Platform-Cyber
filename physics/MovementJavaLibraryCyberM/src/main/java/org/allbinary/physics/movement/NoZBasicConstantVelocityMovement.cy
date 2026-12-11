@@ -23,7 +23,7 @@ func NoZBasicConstantVelocityMovement__init_2(this int, p_basicDecimal int, p_ve
     if (0 != jexc):
         return 0
     NoZBasicConstantVelocityMovement__initFields(this)
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
     if (0 != jexc):
         return 0
     NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)

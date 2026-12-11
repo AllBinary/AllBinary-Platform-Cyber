@@ -48,10 +48,10 @@ func LayerManager__new_1(p_layerManagerLogging int) int:
     return this
 func LayerManager__m_contains_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
-    return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
 func LayerManager__m_update_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
-    var l_had int = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    var l_had int = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     if (0 != jexc):
         return 0
     if jt(l_had):
@@ -72,13 +72,13 @@ func LayerManager__m_update_1__pO(this int, p_layerInterface int) int:
                 if (0 != jexc):
                     break
                 if jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))):
-                    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+                    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
                     if (0 != jexc):
                         break
                     return 0
         if (0 != jexc):
             return 0
-        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if (0 != jexc):
             return 0
     return 0
@@ -101,42 +101,42 @@ func LayerManager__m_insert_1__pO(this int, p_layerInterface int) int:
             if (0 != jexc):
                 break
             if jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))):
-                jm_appendAt_2__hOI(this, l_layerInterface, l_index)
+                jm_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
                 if (0 != jexc):
                     break
                 return 0
     if (0 != jexc):
         return 0
-    jm_append_1__hO(this, l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
     if (0 != jexc):
         return 0
     return 0
 func LayerManager__m_append_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
-    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     if (0 != jexc):
         return 0
     return 0
 func LayerManager__m_appendAt_2__pOI(this int, p_layerInterface int, p_index int) int:
     var l_layerInterface int = p_layerInterface
     var l_index int = p_index
-    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
+    jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
     if (0 != jexc):
         return 0
-    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
     if (0 != jexc):
         return 0
     return 0
 func LayerManager__m_remove_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if true:
-        jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+        jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
         if (0 != jexc):
             return 0
-        var l_result int = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        var l_result int = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if (0 != jexc):
             return 0
         jm_removeResult_3__hOOZ(LayerManager__uget_layerManagerLogging(this), this, l_layerInterface, l_result)
@@ -180,7 +180,7 @@ func LayerManager__m_paint_3__pOII(this int, p_g int, p_x int, p_y int) int:
                 if (0 != jexc):
                     break
                 if jt(jb((jt(jb((0 != l_comp))) and jt(jm_isVisible_0(l_comp))))):
-                    jm_paint_1__hO(l_comp, l_g)
+                    jm_paint_1__hO__xGraphics(l_comp, l_g)
                     if (0 != jexc):
                         break
         if (0 != jexc):

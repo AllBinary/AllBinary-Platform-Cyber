@@ -41,7 +41,7 @@ func PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface int, p_width 
     var l_graphics int = jm_getGraphics_0(l_image)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(l_paintableInterface, l_graphics)
+    jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
     if (0 != jexc):
         return 0
     return l_image

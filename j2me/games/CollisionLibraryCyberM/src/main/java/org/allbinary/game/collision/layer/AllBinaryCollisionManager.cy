@@ -53,7 +53,7 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this int, p_layerManager int, 
             var l_collidableInterfaceCompositeInterface2 int = jm_getLayerAt_1__hI(l_layerManager, l_index)
             if (0 != jexc):
                 break
-            jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+            jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -69,12 +69,12 @@ func AllBinaryCollisionManager__m_collide_3__pOOO(this int, p_layerManager int, 
     var l_collidableBase int = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface)
     if (0 != jexc):
         return 0
-    if jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)):
-        if jt(jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)):
-            jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)):
+        if jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)):
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if (0 != jexc):
                 return 0
-            jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
             if (0 != jexc):
                 return 0
     return 0

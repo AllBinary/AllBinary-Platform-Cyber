@@ -27,13 +27,13 @@ func Aggression__init_3(this int, p_ram int, p_projectile int, p_drops int) int:
     if (0 != jexc):
         return 0
     Aggression__initFields(this)
-    jm_setRam_1__hO(this, l_ram)
+    jm_setRam_1__hO__xInteger(this, l_ram)
     if (0 != jexc):
         return 0
-    jm_setProjectile_1__hO(this, l_projectile)
+    jm_setProjectile_1__hO__xInteger(this, l_projectile)
     if (0 != jexc):
         return 0
-    jm_setDrops_1__hO(this, l_drops)
+    jm_setDrops_1__hO__xInteger(this, l_drops)
     if (0 != jexc):
         return 0
     return 0

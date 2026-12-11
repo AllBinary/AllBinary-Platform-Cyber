@@ -44,10 +44,10 @@ func BuildingLayer__init_17(this int, p_remoteInfo int, p_buildingPropertiesFact
     if (0 != jexc):
         return 0
     BuildingLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1))
     if (0 != jexc):
         return 0
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
     if (0 != jexc):
         return 0
     BuildingLayer__uset_damageFloaters(this, jm_getDamageFloaters_1__hO(l_buildingPropertiesFactory, this))
@@ -97,13 +97,13 @@ func BuildingLayer__m_initVisibility_1__pO(this int, p_rtsPlayerLayerInterface i
             return 0
     else:
         BuildingLayer__uset_local(this, 0)
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
     return 0
 func BuildingLayer__m_construct_1__pO(this int, p_rtsPlayerLayerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
     jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this)
@@ -173,7 +173,7 @@ func BuildingLayer__m_processBuiltTick_1__pO(this int, p_allBinaryLayerManager i
             if (0 != jexc):
                 return 0
     else:
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if (0 != jexc):
             return 0
     jm_nextFrame_0(BuildingLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
@@ -290,19 +290,19 @@ func BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this int) int:
                     l_surroundGeographicMapCellPosition = jm_get_1__hI(l_surroundList, l_index)
                     if (0 != jexc):
                         break
-                    if jt(jb((not jr_ieq(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition), l_NO_DIRECTION)))):
+                    if jt(jb((not jr_ieq(jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition), l_NO_DIRECTION)))):
                         l_list = BasicArrayListS__new_1(1)
                         if (0 != jexc):
                             break
-                        jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition)
+                        jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition)
                         if (0 != jexc):
                             break
-                        jm_add_1__hO(l_pathsList, l_list)
+                        jm_add_1__hO__xBasicArrayList(l_pathsList, l_list)
                         if (0 != jexc):
                             break
             if (0 != jexc):
                 break
-            jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
+            jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -310,7 +310,7 @@ func BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this int) int:
     return 0
 func BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    var l_pathsList int = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
+    var l_pathsList int = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
     return l_pathsList
@@ -321,13 +321,13 @@ func BuildingLayer__m_shouldHandleStartSameAsEnd_0(this int) int:
 func BuildingLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if jt(jm_isVisible_0(this)):
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if (0 != jexc):
             return 0
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
         if (0 != jexc):
             return 0
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics)
         if (0 != jexc):
             return 0
     return 0
@@ -353,13 +353,13 @@ func BuildingLayer__m_addVisibility_0(this int) int:
     var l_occupyList int = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
     if (0 != jexc):
         return 0
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     if (0 != jexc):
         return 0
     var l_surroundList int = jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
     if (0 != jexc):
         return 0
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     if (0 != jexc):
         return 0
     return 0
@@ -367,13 +367,13 @@ func BuildingLayer__m_removeVisibility_0(this int) int:
     var l_occupyList int = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     if (0 != jexc):
         return 0
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     if (0 != jexc):
         return 0
     var l_surroundList int = jm_getSurroundingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
     if (0 != jexc):
         return 0
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     if (0 != jexc):
         return 0
     return 0

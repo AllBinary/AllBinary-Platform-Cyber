@@ -105,7 +105,7 @@ func HealthHudWidget__m_onHealthChange_0(this int) int:
     return 0
 func HealthHudWidget__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     if true:
@@ -118,7 +118,7 @@ func HealthHudWidget__m_paint_1__pO(this int, p_graphics int) int:
             if (not jt(jb((l_index < HealthHudWidget__uget_max(this))))):
                 break
             if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))):
-                jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+                jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
                 if (0 != jexc):
                     break
     if (0 != jexc):

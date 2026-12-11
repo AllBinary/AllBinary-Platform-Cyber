@@ -39,28 +39,28 @@ func OpenGLESGL10Image__new_3(p_image int, p_bitmapFactory int, p_textureFactory
         return 0
     return this
 func OpenGLESGL10Image__m_initVertices_0(this int) int:
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
     jm_rewind_0(OpenGLESGL10Image__uget_textureVertexFloatBuffer(this))
@@ -70,7 +70,7 @@ func OpenGLESGL10Image__m_initVertices_0(this int) int:
 func OpenGLESGL10Image__m_set_1__pO(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_gl10 int = l_gl
-    if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)):
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)):
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if (0 != jexc):
             return 0
@@ -92,7 +92,7 @@ func OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHei
     var l_x int = p_x
     var l_y int = p_y
     var l_z int = p_z
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
     if (0 != jexc):
         return 0
     return 0
@@ -101,7 +101,7 @@ func OpenGLESGL10Image__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_
     var l_x int = p_x
     var l_y int = p_y
     var l_z int = p_z
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
     if (0 != jexc):
         return 0
     return 0
@@ -126,7 +126,7 @@ func OpenGLESGL10Image_1__initFields(this int) int:
     OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
-    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0))}))
+    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0)}))
     if (0 != jexc):
         return 0
     OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
@@ -204,10 +204,10 @@ func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewH
     jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 7, jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5))
     if (0 != jexc):
         return 0
-    var l_u_center int = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2)))) / jf(jd((2.0))))))
+    var l_u_center int = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2)))) / jf(jd(2.0)))))
     if (0 != jexc):
         return 0
-    var l_v_center int = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1)))) / jf(jd((2.0))))))
+    var l_v_center int = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1)))) / jf(jd(2.0)))))
     if (0 != jexc):
         return 0
     jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center)
@@ -304,28 +304,28 @@ func OpenGLESGL10Image_1__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, 
     jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 10, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 7))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jd((0.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jd(0.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jd((1.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jd(1.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jd((1.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jd(1.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 3, jd((1.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 3, jd(1.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 4, jd((0.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 4, jd(0.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jd((0.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jd(0.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 6, jd((1.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 6, jd(1.0))
     if (0 != jexc):
         return 0
-    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 7, jd((0.0)))
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 7, jd(0.0))
     if (0 != jexc):
         return 0
     jm_glPushMatrix_0(l_gl)
@@ -365,7 +365,7 @@ func OpenGLESGL10Image_1__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, 
     jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY())
     if (0 != jexc):
         return 0
-    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd((0.5)), jd((0.5)))
+    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5))
     if (0 != jexc):
         return 0
     jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0)

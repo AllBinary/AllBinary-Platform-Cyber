@@ -89,7 +89,7 @@ func VectorExplosionGenerator__m_getInstance_3__pAIO(this int, p_points int, p_h
     var l_tempBasicArrayList int = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), 0)
     if (0 != jexc):
         return 0
-    var l_newPoints int = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
+    var l_newPoints int = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
     if (0 != jexc):
         return 0
     return l_newPoints
@@ -115,7 +115,7 @@ func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_poin
             l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
             if (0 != jexc):
                 break
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             if (0 != jexc):
                 break
             l_frameIndex = ji((l_frameIndex + 1))
@@ -158,11 +158,11 @@ func VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this int, p_tempB
                 break
         if (0 != jexc):
             break
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch)
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch)
         if (0 != jexc):
             break
         if jt(jb(jr_ieq(l_type, VectorExplosionGenerator__uget_ROTATION(this)))):
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
             if (0 != jexc):
                 break
         var l_size int = jm_size_0(l_sectionBasicArrayList)

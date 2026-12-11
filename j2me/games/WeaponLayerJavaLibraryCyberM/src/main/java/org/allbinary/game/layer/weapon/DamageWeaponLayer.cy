@@ -25,7 +25,7 @@ func DamageWeaponLayer__init_11(this int, p_name int, p_remoteInfo int, p_moveme
     if (0 != jexc):
         return 0
     DamageWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this, CollidableDamageWeaponBehavior__new_1(1))
     if (0 != jexc):
         return 0
     return 0

@@ -40,8 +40,8 @@ func GeographicMapCellPositionEventHandler__new_0() int:
     return this
 func GeographicMapCellPositionEventHandler__m_addListener_1__pO(this int, p_miniMapLayer int) int:
     var l_miniMapLayer int = p_miniMapLayer
-    if jt(jnot(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer))):
-        jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
+    if jt(jnot(jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer))):
+        jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
         if (0 != jexc):
             return 0
     return 0
@@ -55,10 +55,10 @@ func GeographicMapCellPositionEventHandler__m_removeAllListeners_0(this int) int
     return 0
 func GeographicMapCellPositionEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -75,7 +75,7 @@ func GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(this int, p_eventO
                 var l_miniMapLayer int = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
                 if (0 != jexc):
                     break
-                jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+                jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -89,7 +89,7 @@ func GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(this int, p_eventO
                 break
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if (0 != jexc):
         return 0
     return 0
@@ -107,7 +107,7 @@ func GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(this int, p_
                 var l_miniMapLayer int = jm_get_1__hI(GeographicMapCellPositionEventHandler__uget_list(this), l_index)
                 if (0 != jexc):
                     break
-                jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+                jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -127,27 +127,27 @@ func GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(this int, p_
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N71359 bool = true
         while true:
             if (not jfirst_N71359):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N71359 = false
-            if (not jt(jb((l_index_d1 < l_size)))):
+            if (not jt(jb((l_index < l_size)))):
                 break
             while true:
-                l_eventListenerInterface = jm_get_1__hI(l_list, l_index_d1)
+                l_eventListenerInterface = jm_get_1__hI(l_list, l_index)
                 if (0 != jexc):
                     break
                 l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
-                jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+                jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
                 if (0 != jexc):
                     break
                 break
             if ((0 != jexc) and (jr_catch(jcid_Exception))):
-                var l_e_d1 int = jexc
+                var l_e int = jexc
                 jexc = 0
-                jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e_d1)
+                jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
                 if (0 != jexc):
                     break
             if (0 != jexc):
@@ -159,7 +159,7 @@ func GeographicMapCellPositionEventHandler__m_process_2__pOO(this int, p_eventOb
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_geographicMapCellPositionEventListenerInterface int = (l_eventListenerInterface)
-    jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+    jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

@@ -52,5 +52,5 @@ func LayerCollisionUtil__new_0() int:
 func LayerCollisionUtil__m_isCollision_2__pOO(this int, p_myLayer int, p_myLayer2 int) int:
     var l_myLayer int = p_myLayer
     var l_myLayer2 int = p_myLayer2
-    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
+    return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
 

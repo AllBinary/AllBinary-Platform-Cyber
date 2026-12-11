@@ -25,7 +25,7 @@ func LineAnimation__init_1(this int, p_basicColor int) int:
     if (0 != jexc):
         return 0
     LineAnimation__initFields(this)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0
@@ -93,7 +93,7 @@ func LineAnimation__m_getBasicColorP_0(this int) int:
     return Animation__m_getBasicColorP_0(this)
 func LineAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return 0

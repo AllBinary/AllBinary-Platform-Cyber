@@ -119,7 +119,7 @@ func SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(this int, p_graphi
             jfirst_N70184 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -137,7 +137,7 @@ func SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this int, 
             jfirst_N70423 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -152,7 +152,7 @@ func SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(this int
             jfirst_N70690 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
+            jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -167,7 +167,7 @@ func SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(this int, p_
             jfirst_N70873 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
+            jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -211,7 +211,7 @@ func SimultaneousCompoundRotationAnimation__m_set_1__pO(this int, p_gl int) int:
             jfirst_N71547 = false
             if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if (0 != jexc):
                 break
     if (0 != jexc):

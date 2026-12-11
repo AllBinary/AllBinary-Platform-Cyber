@@ -58,7 +58,7 @@ func BasicHud_1__init_4(this int, p_location int, p_direction int, p_bufferZone 
     jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     BasicHud_1__uset_color(this, jm_intValue_0(l_basicColor))
@@ -199,7 +199,7 @@ func BasicHud_1__m_paintSSO_4__pOSSI(this int, p_graphics int, p_string int, p_s
     var l_string int = p_string
     var l_string2 int = p_string2
     var l_offset int = p_offset
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
@@ -218,7 +218,7 @@ func BasicHud_1__m_paintSSOO_5__pOSSII(this int, p_graphics int, p_string int, p
     var l_string2 int = p_string2
     var l_offset int = p_offset
     var l_offset2 int = p_offset2
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setColor_1__hI(l_graphics, jm_getColor_0(this))
@@ -241,7 +241,7 @@ func BasicHud_1__m_paintDXY_9__pOAIIAIIII(this int, p_graphics int, p_charArray 
     var l_len2 int = p_len2
     var l_xOffset int = p_xOffset
     var l_xOffset2 int = p_xOffset2
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
@@ -266,7 +266,7 @@ func BasicHud_1__m_paintDX_8__pOAIIAIII(this int, p_graphics int, p_charArray in
     var l_offset2 int = p_offset2
     var l_len2 int = p_len2
     var l_xOffset int = p_xOffset
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
@@ -287,7 +287,7 @@ func BasicHud_1__m_paintOffsetAndLength_4__pOAII(this int, p_graphics int, p_cha
     var l_charArray int = p_charArray
     var l_offset int = p_offset
     var l_len int = p_len
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
@@ -303,7 +303,7 @@ func BasicHud_1__m_paintOffsetAndLength_4__pOAII(this int, p_graphics int, p_cha
 func BasicHud_1__m_paintString_2__pOS(this int, p_graphics int, p_string int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))

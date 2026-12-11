@@ -27,7 +27,7 @@ func EndGamePaintable__new_1(p_gameCanvas int) int:
     return this
 func EndGamePaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics)
+    jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

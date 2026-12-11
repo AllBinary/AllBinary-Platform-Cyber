@@ -84,7 +84,7 @@ func SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this
     return 0
 func SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this int, p_rtsLayer int) int:
     var l_rtsLayer int = p_rtsLayer
-    if jt(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)):
+    if jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)):
         return 1
     else:
         return 0
@@ -264,8 +264,8 @@ func SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this int, p_s
         if (0 != jexc):
             return 0
     else:
-        if jt(jnot(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))):
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+        if jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))):
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
             if (0 != jexc):
                 return 0
     SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
@@ -288,7 +288,7 @@ func SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this int, p_s
     SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
     if (0 != jexc):
         return 0
     jm_deselectAll_0(this)
@@ -307,7 +307,7 @@ func SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this int, p_s
         if (0 != jexc):
             return 0
     if jt(jb((not jr_ieq(l_selectedLayer, CollidableDestroyableDamageableLayer__s_getNullInstance_0())))):
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
         if (0 != jexc):
             return 0
     SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))

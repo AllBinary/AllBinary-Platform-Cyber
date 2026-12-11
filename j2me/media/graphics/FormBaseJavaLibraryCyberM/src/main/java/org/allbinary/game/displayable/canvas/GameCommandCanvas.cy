@@ -81,7 +81,7 @@ func GameCommandCanvas__init_4(this int, p_cmdListener int, p_name int, p_backgr
     GameCommandCanvas__uset_backgroundColor(this, jm_intValue_0(GameCommandCanvas__uget_backgroundBasicColor(this)))
     if (0 != jexc):
         return 0
-    jm_initCommands_1__hO(this, l_cmdListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(l_cmdListener, NullCommandListener__sget_NULL_COMMAND_LISTENER())))):
@@ -115,7 +115,7 @@ func GameCommandCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
         var l_font int = jm_getFont_0(l_graphics)
         if (0 != jexc):
             break
-        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
+        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
         if (0 != jexc):
             break
         GameCommandCanvas__uset_fontHeight(this, jm_getHeight_0(l_font))
@@ -164,7 +164,7 @@ func GameCommandCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -174,7 +174,7 @@ func GameCommandCanvas__m_initMenu_0(this int) int:
         return 0
     GameCommandCanvas__uset_menuForm(this, l_form)
     if jt(jb((not jr_ieq(l_form, ScrollSelectionFormNoneFactory__s_getInstance_0())))):
-        jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
+        jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
         if (0 != jexc):
             return 0
         GameCommandCanvas__uset_menuPaintable(this, FormPaintable__new_1(l_form))
@@ -295,10 +295,10 @@ func GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this int, p_keyCode int, p_dev
             var l_gameKeyEvent int = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             if (0 != jexc):
                 break
         else:
@@ -327,10 +327,10 @@ func GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this int, p_keyCode int, p_
             var l_gameKeyEvent int = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
             if (0 != jexc):
                 break
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
             if (0 != jexc):
                 break
         else:
@@ -349,10 +349,10 @@ func GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this int, p_keyCode int, p_
     return 0
 func GameCommandCanvas__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
     jm_repaint_1__hO(GameCommandCanvas__uget_repaintBehavior(this), this)

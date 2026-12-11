@@ -129,17 +129,17 @@ func PathParser__s_parsePath_4__pSAAI(p_d int, p_outX int, p_outY int, p_maxPoin
             if (0 != jexc):
                 break
         else jt(jb((jt(jb((76 == l_cmd))) or jt(jb((108 == l_cmd)))))):
-            var l_x_d1 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+            var l_x int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
             if (0 != jexc):
                 break
-            var l_y_d1 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+            var l_y int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
             if (0 != jexc):
                 break
             if jt(jb((108 == l_cmd))):
-                l_x_d1 = ji((l_x_d1 + l_curX))
-                l_y_d1 = ji((l_y_d1 + l_curY))
-            l_curX = l_x_d1
-            l_curY = l_y_d1
+                l_x = ji((l_x + l_curX))
+                l_y = ji((l_y + l_curY))
+            l_curX = l_x
+            l_curY = l_y
             jr_aset(l_outX, jr_aget(l_count, 0), l_curX)
             if (0 != jexc):
                 break
@@ -150,12 +150,12 @@ func PathParser__s_parsePath_4__pSAAI(p_d int, p_outX int, p_outY int, p_maxPoin
             if (0 != jexc):
                 break
         else jt(jb((jt(jb((86 == l_cmd))) or jt(jb((118 == l_cmd)))))):
-            var l_y_d2 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+            var l_y int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
             if (0 != jexc):
                 break
             if jt(jb((118 == l_cmd))):
-                l_y_d2 = ji((l_y_d2 + l_curY))
-            l_curY = l_y_d2
+                l_y = ji((l_y + l_curY))
+            l_curY = l_y
             jr_aset(l_outX, jr_aget(l_count, 0), l_curX)
             if (0 != jexc):
                 break
@@ -210,17 +210,17 @@ func PathParser__s_parsePath_4__pSAAI(p_d int, p_outX int, p_outY int, p_maxPoin
                 break
         while jt(jb((jt(jb((l_idx < jr_alen(l_tokens)))) and jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx))))))):
             if jt(jb((jt(jb((jt(jb((jt(jb((77 == l_cmd))) or jt(jb((109 == l_cmd)))))) or jt(jb((76 == l_cmd)))))) or jt(jb((108 == l_cmd)))))):
-                var l_x_d2 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+                var l_x int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
                 if (0 != jexc):
                     break
-                var l_y_d3 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+                var l_y int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
                 if (0 != jexc):
                     break
                 if jt(jb((jt(jb((109 == l_cmd))) or jt(jb((108 == l_cmd)))))):
-                    l_x_d2 = ji((l_x_d2 + l_curX))
-                    l_y_d3 = ji((l_y_d3 + l_curY))
-                l_curX = l_x_d2
-                l_curY = l_y_d3
+                    l_x = ji((l_x + l_curX))
+                    l_y = ji((l_y + l_curY))
+                l_curX = l_x
+                l_curY = l_y
                 jr_aset(l_outX, jr_aget(l_count, 0), l_curX)
                 if (0 != jexc):
                     break
@@ -231,12 +231,12 @@ func PathParser__s_parsePath_4__pSAAI(p_d int, p_outX int, p_outY int, p_maxPoin
                 if (0 != jexc):
                     break
             else jt(jb((jt(jb((86 == l_cmd))) or jt(jb((118 == l_cmd)))))):
-                var l_y_d4 int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
+                var l_y int = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(*l_idx))))
                 if (0 != jexc):
                     break
                 if jt(jb((118 == l_cmd))):
-                    l_y_d4 = ji((l_y_d4 + l_curY))
-                l_curY = l_y_d4
+                    l_y = ji((l_y + l_curY))
+                l_curY = l_y
                 jr_aset(l_outX, jr_aget(l_count, 0), l_curX)
                 if (0 != jexc):
                     break

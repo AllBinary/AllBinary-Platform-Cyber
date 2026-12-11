@@ -177,7 +177,7 @@ func RTSLayer__new_16(p_remoteInfo int, p_groupInterface int, p_rootName int, p_
     return this
 func RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLayerManager int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
-    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if (0 != jexc):
         return 0
     var l_geographicMapCompositeInterface int = RTSLayer__uget_allBinaryGameLayerManagerP(this)
@@ -190,22 +190,22 @@ func RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLay
     var l_viewPosition2 int = jm_getViewPosition_0(this)
     if (0 != jexc):
         return 0
-    jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer)
     if (0 != jexc):
         return 0
-    jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if (0 != jexc):
         return 0
     return 0
 func RTSLayer__m_updateWaypointBehavior_1__pO(this int, p_geographicMapInterface int) int:
     var l_geographicMapInterface int = p_geographicMapInterface
-    jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     if (0 != jexc):
         return 0
     return 0
 func RTSLayer__m_construct_1__pO(this int, p_rtsPlayerLayerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
-    jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this)
+    jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this)
     if (0 != jexc):
         return 0
     RTSLayer__uset_animationInterface(this, RTSLayer__uget_buildAnimationInterface(this))
@@ -251,7 +251,7 @@ func RTSLayer__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     while true:
         if jt(jm_isCompleted_0(this)):
-            jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+            jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if (0 != jexc):
                 break
         else:
@@ -281,7 +281,7 @@ func RTSLayer__m_onMovementFound_1__pO(this int, p_trackingEvent int) int:
     return 0
 func RTSLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics)
+    MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_viewPosition int = jm_getViewPosition_0(this)
@@ -293,7 +293,7 @@ func RTSLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_viewY int = jm_getY_0(l_viewPosition)
     if (0 != jexc):
         return 0
-    jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
     if (0 != jexc):
         return 0
     return 0
@@ -367,13 +367,13 @@ func RTSLayer__m_setAnimationInterface_1__pO(this int, p_animationInterface int)
     return 0
 func RTSLayer__m_setTarget_1__pO(this int, p_targetGameLayer int) int:
     var l_targetGameLayer int = p_targetGameLayer
-    var l_anotherTargetDistance int = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
+    var l_anotherTargetDistance int = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
     if (0 != jexc):
         return 0
     var l_waypointBehaviorBase int = jm_getWaypointBehavior_0(this)
     if (0 != jexc):
         return 0
-    jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
+    jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
     if (0 != jexc):
         return 0
     return 0

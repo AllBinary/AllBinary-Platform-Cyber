@@ -87,7 +87,7 @@ func DiveAndDirectionalTrackingAI__m_processAI_1__pO(this int, p_allBinaryLayerM
         if (0 != jexc):
             return 0
     if jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this))):
-        jm_target_1__hO(this, l_allBinaryLayerManager)
+        jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if (0 != jexc):
             return 0
     else:
@@ -171,7 +171,7 @@ func DiveAndDirectionalTrackingAI__m_target_1__pO(this int, p_allBinaryLayerMana
             if (0 != jexc):
                 return 0
         else:
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
             if (0 != jexc):
                 return 0
     return 0
@@ -316,7 +316,7 @@ func DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this int, p_eventObject int) 
     return 0
 func DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this int, p_trackingEvent int) int:
     var l_trackingEvent int = p_trackingEvent
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
     if (0 != jexc):
         return 0
     return 0

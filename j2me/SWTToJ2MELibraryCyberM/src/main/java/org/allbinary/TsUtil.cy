@@ -74,7 +74,7 @@ func TsUtil__m_equalIgnoreCase_2__pSS(this int, p_a int, p_b int) int:
 func TsUtil__m_equalsNotstring_2__pOO(this int, p_anyType int, p_object2 int) int:
     var l_anyType int = p_anyType
     var l_object2 int = p_object2
-    return jm_equals_1__hO(l_anyType, l_object2)
+    return jm_equals_1__hO__xAny(l_anyType, l_object2)
 func TsUtil__m_getClassClassLoader_1__pO(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return jm_getClassLoader_0(jr_classNameOf(l_anyType))

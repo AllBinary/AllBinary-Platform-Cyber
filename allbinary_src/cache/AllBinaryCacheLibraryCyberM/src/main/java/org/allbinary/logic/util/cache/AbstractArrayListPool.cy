@@ -44,7 +44,7 @@ func AbstractArrayListPool__m_remove_1__pO(this int, p_key int) int:
     return 0
 func AbstractArrayListPool__m_add_1__pO(this int, p_cacheableInterface int) int:
     var l_cacheableInterface int = p_cacheableInterface
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
     if (0 != jexc):
         return 0
     return 0

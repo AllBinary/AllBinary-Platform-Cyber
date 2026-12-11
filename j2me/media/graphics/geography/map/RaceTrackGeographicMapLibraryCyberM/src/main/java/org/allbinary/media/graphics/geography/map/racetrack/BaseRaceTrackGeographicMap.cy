@@ -45,14 +45,14 @@ func BaseRaceTrackGeographicMap__init_7(this int, p_raceTrackInfo int, p_raceTra
         if (0 != jexc):
             return 0
     if jt(jb((not jr_ieq(jm_getRows_0(l_miniTiledLayer), jm_getRows_0(jm_getGeographicMapCellPositionFactory_0(this)))))):
-        var l_error_d1 int = jr_str('RaceTrackMap has incorrect Mini Map rows')
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_error int = jr_str('RaceTrackMap has incorrect Mini Map rows')
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d1), this, jgetf_CONSTRUCTOR(l_commonStrings_d1))
+        jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings))
         if (0 != jexc):
             return 0
-        jthrow(Exception__new_1(l_error_d1))
+        jthrow(Exception__new_1(l_error))
         if (0 != jexc):
             return 0
     return 0
@@ -97,7 +97,7 @@ func BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this int,
     return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId)
 func BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 func BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(this int) int:
     return BasicGeographicMap__m_getForegroundBasicColor_0(this)
 func BaseRaceTrackGeographicMap__m_getBackgroundBasicColor_0(this int) int:

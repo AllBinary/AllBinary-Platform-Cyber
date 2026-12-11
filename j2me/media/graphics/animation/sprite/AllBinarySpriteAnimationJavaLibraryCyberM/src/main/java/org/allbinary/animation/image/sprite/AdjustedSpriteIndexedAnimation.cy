@@ -42,7 +42,7 @@ func AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics 
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
     if (0 != jexc):
         return 0
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -53,7 +53,7 @@ func AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_x in
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
     if (0 != jexc):
         return 0
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if (0 != jexc):
         return 0
     return 0
@@ -62,7 +62,7 @@ func AdjustedSpriteIndexedAnimation__m_paint_1__pO(this int, p_g int) int:
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
     if (0 != jexc):
         return 0
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if (0 != jexc):
         return 0
     return 0

@@ -36,11 +36,11 @@ func AdvancedRTSGameLayerPositionFinder__new_0() int:
     return this
 func AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    var l_layerInterface int = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    var l_layerInterface int = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
     if jt(jb(jr_ieq(l_layerInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()))):
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if (0 != jexc):
             return 0
     return l_layerInterface

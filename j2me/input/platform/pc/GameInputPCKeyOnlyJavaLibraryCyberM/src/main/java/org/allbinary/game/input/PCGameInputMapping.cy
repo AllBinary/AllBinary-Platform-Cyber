@@ -30,14 +30,14 @@ func PCGameInputMapping__m_init_1__pO(this int, p_abeClientInformation int) int:
     PCKeyFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
         return 0
     if jt(jb((jt(jb((0 == jm_getTotalMapped_0(this)))) or jt(jm_isDefaultNew_0(this))))):
         jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this))
         if (0 != jexc):
             return 0
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (0 != jexc):
             return 0
     return 0

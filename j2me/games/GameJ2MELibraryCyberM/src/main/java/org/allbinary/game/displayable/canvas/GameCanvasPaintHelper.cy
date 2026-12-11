@@ -29,7 +29,7 @@ func GameCanvasPaintHelper__m_process_0(this int) int:
     return 0
 func GameCanvasPaintHelper__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
+    jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

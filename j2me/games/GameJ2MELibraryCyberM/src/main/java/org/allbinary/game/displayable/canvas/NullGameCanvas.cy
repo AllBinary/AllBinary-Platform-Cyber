@@ -116,7 +116,7 @@ func NullGameCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_removeAllCommands_0(this)
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0

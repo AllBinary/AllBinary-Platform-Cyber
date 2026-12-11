@@ -29,12 +29,12 @@ func CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this int, p_ownerLaye
     var l_collisionTypeFactory int = CollisionTypeFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    var l_collisionType int = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    var l_collisionType int = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if (0 != jexc):
         return 0
     if jt(jb(jr_ieq(l_collisionType, jgetf_PICKUP(l_collisionTypeFactory)))):
         var l_collidableDestroyableDamageableLayer int = l_ownerLayer
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
         if (0 != jexc):
             return 0
     else:

@@ -68,7 +68,7 @@ func HighScoreTextBox__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -126,10 +126,10 @@ func HighScoreTextBox__m_update_0(this int) int:
     return 0
 func HighScoreTextBox__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    CustomTextBox__m_paint_1__hO(this, l_graphics)
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

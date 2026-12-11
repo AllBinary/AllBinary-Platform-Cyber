@@ -84,7 +84,7 @@ func BufferedWriterUtil__m_overwrite_2__pSS(this int, p_path int, p_data int) in
             jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
             if (0 != jexc):
                 return 0
-    jm_write_2__hOS(this, l_abFile, l_data)
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
     if (0 != jexc):
         return 0
     return 0
@@ -123,14 +123,14 @@ func BufferedWriterUtil__m_overwrite_2__pOS(this int, p_abFile int, p_data int) 
             jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)))
             if (0 != jexc):
                 return 0
-    jm_write_2__hOS(this, l_abFile, l_data)
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
     if (0 != jexc):
         return 0
     return 0
 func BufferedWriterUtil__m_write_2__pOS(this int, p_abFile int, p_data int) int:
     var l_abFile int = p_abFile
     var l_data int = p_data
-    var l_fileOut int = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)))
+    var l_fileOut int = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)))
     if (0 != jexc):
         return 0
     jm_write_3__hSII(l_fileOut, l_data, 0, jm_length_0(l_data))

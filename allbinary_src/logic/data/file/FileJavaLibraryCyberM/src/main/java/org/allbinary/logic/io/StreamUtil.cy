@@ -76,7 +76,7 @@ func StreamUtil__m_getByteArray_3__pOOA(this int, p_inputStream int, p_outputStr
     if true:
         var jsave_N69233 int = jexc
         jexc = 0
-        jm_close_1__hO(this, l_outputStream)
+        jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
         if (0 != jexc):
             return 0
         if (0 == jexc):

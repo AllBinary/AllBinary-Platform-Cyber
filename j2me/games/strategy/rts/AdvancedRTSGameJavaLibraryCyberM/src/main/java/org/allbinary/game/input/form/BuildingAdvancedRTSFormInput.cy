@@ -36,7 +36,7 @@ func BuildingAdvancedRTSFormInput__new_2(p_groupInterface int, p_isUnitProducer 
     return this
 func BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this int, p_allBinaryGameLayerManager int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if (0 != jexc):
         return 0
     var l_geographicMapCompositeInterface int = l_allBinaryGameLayerManager
@@ -72,12 +72,12 @@ func BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this int, p_rtsP
             if (0 != jexc):
                 return 0
         return 0
-    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface)
+    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface)
 func BuildingAdvancedRTSFormInput__m_add_3__pOOO(this int, p_rtsPlayerLayerInterface int, p_layerManager int, p_layerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
     var l_layerManager int = p_layerManager
     var l_layerInterface int = p_layerInterface
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
     if (0 != jexc):
         return 0
     jm_fireEvent_1__hO(BuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
@@ -87,7 +87,7 @@ func BuildingAdvancedRTSFormInput__m_add_3__pOOO(this int, p_rtsPlayerLayerInter
         jm_fireEvent_1__hO(LocalPlayerBuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this))
         if (0 != jexc):
             return 0
-    BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
     if (0 != jexc):
         return 0
     return 0

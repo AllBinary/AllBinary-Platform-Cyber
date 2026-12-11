@@ -44,13 +44,13 @@ func BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this int, p_direction int,
     var jcont_N69721 bool = false
     while true:
         var jswitch_N69721 int = l_direction
-        if (0 == jswitch_N69721):
+        if ((0 == jswitch_N69721)):
             return jm_getRow_0(l_oldGeographicMapCellPosition)
-        else (1 == jswitch_N69721):
+        else ((1 == jswitch_N69721)):
             return jm_getRow_0(l_oldGeographicMapCellPosition)
-        else (2 == jswitch_N69721):
+        else ((2 == jswitch_N69721)):
             return ji((jm_getRow_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
-        else (3 == jswitch_N69721):
+        else ((3 == jswitch_N69721)):
             return ji((jm_getRow_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
         else:
             jthrow(Exception__new_1(jr_str('Only Four Directions')))
@@ -67,13 +67,13 @@ func BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this int, p_direction i
     var jcont_N70056 bool = false
     while true:
         var jswitch_N70056 int = l_direction
-        if (0 == jswitch_N70056):
+        if ((0 == jswitch_N70056)):
             return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
-        else (1 == jswitch_N70056):
+        else ((1 == jswitch_N70056)):
             return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
-        else (2 == jswitch_N70056):
+        else ((2 == jswitch_N70056)):
             return jm_getColumn_0(l_oldGeographicMapCellPosition)
-        else (3 == jswitch_N70056):
+        else ((3 == jswitch_N70056)):
             return jm_getColumn_0(l_oldGeographicMapCellPosition)
         else:
             jthrow(Exception__new_1(jr_str('Only Four Directions')))

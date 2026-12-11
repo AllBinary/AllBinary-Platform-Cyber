@@ -51,7 +51,7 @@ func TouchButtonsListBuilder__m_addList_1__pO(this int, p_list int) int:
     return 0
 func TouchButtonsListBuilder__m_add_1__pO(this int, p_baseTouchInput int) int:
     var l_baseTouchInput int = p_baseTouchInput
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
     if (0 != jexc):
         return 0
     return 0

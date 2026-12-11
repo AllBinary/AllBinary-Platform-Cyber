@@ -45,12 +45,12 @@ func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this int, p_hasht
             jfirst_N71220 = false
             if (not jt(jb((l_index < jr_alen(l_integerArray))))):
                 break
-            var l_integerCanBeNull int = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+            var l_integerCanBeNull int = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
             if (0 != jexc):
                 break
             if jt(jb((0 == l_integerCanBeNull))):
                 break
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if (0 != jexc):
                 break
     if (0 != jexc):

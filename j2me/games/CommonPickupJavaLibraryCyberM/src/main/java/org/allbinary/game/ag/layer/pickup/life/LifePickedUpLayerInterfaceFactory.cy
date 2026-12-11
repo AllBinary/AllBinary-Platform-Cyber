@@ -48,7 +48,7 @@ func LifePickedUpLayerInterfaceFactory__s_getInstance_0() int:
     return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
 func LifePickedUpLayerInterfaceFactory__m_process_1__pO(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
-    jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if (0 != jexc):
         return 0
     return 0

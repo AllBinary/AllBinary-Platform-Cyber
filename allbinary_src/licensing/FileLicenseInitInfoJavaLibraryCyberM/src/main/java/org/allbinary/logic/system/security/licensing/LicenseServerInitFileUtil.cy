@@ -108,7 +108,7 @@ func LicenseServerInitFileUtil__m_write_0(this int) int:
     if true:
         var jsave_N71670 int = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+        jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
         if (0 != jexc):
             return 0
         if (0 == jexc):

@@ -96,7 +96,7 @@ func InputToGameKeyMapping__m_addMapping_1__pO(this int, p_inputToGameKeyMapping
             if (0 != jexc):
                 break
             if jt(jb((not jr_ieq(l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))))):
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
                 if (0 != jexc):
                     break
     if (0 != jexc):
@@ -117,7 +117,7 @@ func InputToGameKeyMapping__m_addAll_2__pOO(this int, p_input int, p_list int) i
             var l_mappedToInput int = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
-            jm_add_2__hOO(this, l_input, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -126,20 +126,20 @@ func InputToGameKeyMapping__m_addAll_2__pOO(this int, p_input int, p_list int) i
 func InputToGameKeyMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
-    InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput)
+    InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     if (0 != jexc):
         return 0
-    jm_set_2__hOO(this, l_input, l_mappedToInput)
+    jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     if (0 != jexc):
         return 0
     return 0
 func InputToGameKeyMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(' == ')), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str('InputToGameKeyMapping::remove'))
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(' == ')), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str('InputToGameKeyMapping::remove'))
     if (0 != jexc):
         return 0
-    InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput)
+    InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
     if (0 != jexc):
         return 0
     jm_set_2__hOU(this, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))
@@ -181,7 +181,7 @@ func InputToGameKeyMapping__m_getReverseInstance_1__pI(this int, p_id int) int:
                 if (0 != jexc):
                     break
                 if jt(jb((0 != l_input))):
-                    jm_add_1__hO(l_list, l_input)
+                    jm_add_1__hO__xInput(l_list, l_input)
                     if (0 != jexc):
                         break
     if (0 != jexc):
@@ -232,7 +232,7 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
         var l_negativePlatformToGameKeyMapping int = jr_newArray(0)
         if (0 != jexc):
             break
-        var l_smallestKey int = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas)
+        var l_smallestKey int = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas)
         if (0 != jexc):
             break
         if jt(jb((l_smallestKey < 0))):

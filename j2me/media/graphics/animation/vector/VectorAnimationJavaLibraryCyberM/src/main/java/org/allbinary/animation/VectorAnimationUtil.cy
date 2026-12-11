@@ -57,7 +57,7 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFram
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
             if (0 != jexc):
                 break
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if (0 != jexc):
                 break
             if true:
@@ -102,7 +102,7 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this int, 
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
             if (0 != jexc):
                 break
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if (0 != jexc):
                 break
             jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2))

@@ -30,7 +30,7 @@ func AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image int, p_a
     AllBinarySpriteRotationAnimationFactory__clinit()
     var l_image int = p_image
     var l_animationBehaviorFactory int = p_animationBehaviorFactory
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
 func AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image int, p_dx int, p_dy int, p_animationBehaviorFactory int) int:
     AllBinarySpriteRotationAnimationFactory__clinit()
     var l_image int = p_image

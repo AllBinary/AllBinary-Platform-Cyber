@@ -233,7 +233,7 @@ func OpenGLConfiguration__m_write_0(this int) int:
     if true:
         var jsave_N75077 int = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+        jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
         if (0 != jexc):
             return 0
         if (0 == jexc):
@@ -310,7 +310,7 @@ func OpenGLConfiguration__m_update_2__pOZ(this int, p_gameFeature int, p_colorLo
         return 0
     var l_modified int = 0
     if jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL(l_openGLFeatureFactory)))):
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
             if jt(jnot(jm_isOpenGL_0(this))):
                 jm_setOpenGL_1__hZ(this, 1)
                 if (0 != jexc):
@@ -323,16 +323,16 @@ func OpenGLConfiguration__m_update_2__pOZ(this int, p_gameFeature int, p_colorLo
                     return 0
                 l_modified = 1
     if jt(jb((jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)))) or jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))))))):
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
             if jt(jb((not jr_ieq(l_gameFeature, jm_getType_0(this))))):
-                jm_setType_1__hO(this, l_gameFeature)
+                jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature)
                 if (0 != jexc):
                     return 0
                 l_modified = 1
     if jt(jb((jt(jb((jt(jb(jr_ieq(l_gameFeature, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) or jt(jb(jr_ieq(l_gameFeature, jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) or jt(jb(jr_ieq(l_gameFeature, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))):
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
             if jt(jb((not jr_ieq(jm_getImageColor_0(this), l_gameFeature)))):
-                jm_setImageColor_1__hO(this, l_gameFeature)
+                jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                 if (0 != jexc):
                     return 0
                 if jt(l_colorLocked):
@@ -350,15 +350,15 @@ func OpenGLConfiguration__m_update_2__pOZ(this int, p_gameFeature int, p_colorLo
                             return 0
                 l_modified = 1
     if jt(jb((jt(jb((jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) or jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) or jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))):
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
             if jt(jb((not jr_ieq(jm_getColor_0(this), l_gameFeature)))):
-                jm_setColor_1__hO(this, l_gameFeature)
+                jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                 if (0 != jexc):
                     return 0
                 l_modified = 1
     if jt(jb((jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) or jt(jb(jr_ieq(l_gameFeature, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))))))):
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)):
-            jm_setVersionSelector_1__hO(this, l_gameFeature)
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)):
+            jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature)
             if (0 != jexc):
                 return 0
         l_modified = 1

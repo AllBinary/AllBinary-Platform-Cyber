@@ -48,7 +48,7 @@ func Feature__s_add_2__pSO(p_name int, p_gameFeature int) int:
     Feature__clinit()
     var l_name int = p_name
     var l_gameFeature int = p_gameFeature
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
     if (0 != jexc):
         return 0
     return 0

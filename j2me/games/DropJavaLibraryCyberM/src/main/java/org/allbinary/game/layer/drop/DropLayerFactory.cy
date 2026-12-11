@@ -52,7 +52,7 @@ func DropLayerFactory__m_getRandomInstance_0(this int) int:
     return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this))
 func DropLayerFactory__m_add_1__pO(this int, p_layerInterfaceFactoryInterface int) int:
     var l_layerInterfaceFactoryInterface int = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if (0 != jexc):
         return 0
     return 0

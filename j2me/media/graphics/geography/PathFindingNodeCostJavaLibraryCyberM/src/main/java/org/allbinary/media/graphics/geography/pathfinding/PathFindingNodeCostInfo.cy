@@ -59,7 +59,7 @@ func PathFindingNodeCostInfo__m_addCostFromStart_1__pL(this int, p_cost int) int
 func PathFindingNodeCostInfo__m_compareTo_1__pO(this int, p_pathFindingNodeCostInfo int) int:
     var l_pathFindingNodeCostInfo int = p_pathFindingNodeCostInfo
     if jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo)))):
-        return ((-1))
+        return (-1)
     else jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo)))):
         return 1
     return 0

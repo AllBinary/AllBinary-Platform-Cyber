@@ -38,7 +38,7 @@ func BoundsChangeEventHandler__m_process_2__pOO(this int, p_eventObject int, p_e
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_boundsChangeEventListener int = l_eventListenerInterface
-    jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject)
+    jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

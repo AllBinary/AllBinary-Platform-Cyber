@@ -38,21 +38,21 @@ func CollidableDamageWeaponBehavior__m_init_1__pO(this int, p_sourceLayerInterfa
     jm_setCollided_1__hZ(this, 0)
     if (0 != jexc):
         return 0
-    jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface)
     if (0 != jexc):
         return 0
     return 0
 func CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
-    if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)):
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)):
         if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0), jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))):
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer)
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     return 0
 func CollidableDamageWeaponBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
-    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer)
+    CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     if (0 != jexc):
         return 0
     CollidableDamageWeaponBehavior__uset_collided(this, 1)
@@ -60,16 +60,16 @@ func CollidableDamageWeaponBehavior__m_collide_2__pOO(this int, p_ownerLayer int
 func CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
-    if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)):
+    if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)):
         var l_layerInterface int = l_collidableInterfaceCompositeInterface
         if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0), jr_aget(jm_getGroupInterface_0(l_layerInterface), 0))))):
-            if jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)):
+            if jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)):
                 return 1
     return 0
 func CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
-    jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     if (0 != jexc):
         return 0
     CollidableDamageWeaponBehavior__uset_collided(this, 1)

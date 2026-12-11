@@ -37,7 +37,7 @@ func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this int, p_
     jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z)
     if (0 != jexc):
         return 0
-    jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+    jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
     if (0 != jexc):
         return 0
     return l_weaponLayer

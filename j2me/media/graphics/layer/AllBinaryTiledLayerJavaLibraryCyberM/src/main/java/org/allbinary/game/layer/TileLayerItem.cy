@@ -54,7 +54,7 @@ func TileLayerItem__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int
     jm_setPosition_3__hIII(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this)))
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics)
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

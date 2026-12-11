@@ -50,10 +50,10 @@ func NumberStringHud__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
         return 0
-    NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font))))
+    NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))))
     if (0 != jexc):
         return 0
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -93,7 +93,7 @@ func NumberStringHud__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y i
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_charArray int = NumberStringHud__uget_PREPEND_STRING(this)

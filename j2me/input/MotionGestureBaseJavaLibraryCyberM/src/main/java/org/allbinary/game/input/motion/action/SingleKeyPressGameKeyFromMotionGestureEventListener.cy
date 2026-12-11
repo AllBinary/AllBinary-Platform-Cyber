@@ -38,7 +38,7 @@ func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGest
         var l_gameKeyEvent int = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent)
         if (0 != jexc):
             break
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+        jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
         if (0 != jexc):
             break
         break

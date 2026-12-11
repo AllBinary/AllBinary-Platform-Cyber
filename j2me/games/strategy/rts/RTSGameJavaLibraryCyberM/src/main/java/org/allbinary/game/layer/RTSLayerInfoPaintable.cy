@@ -33,7 +33,7 @@ func RTSLayerInfoPaintable__m_update_0(this int) int:
     return 0
 func RTSLayerInfoPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

@@ -75,16 +75,16 @@ func PersistentInputMapping__m_setDefault_1__pO(this int, p_abeClientInformation
     jm_addMapping_1__hO(jm_getInputMapping_0(this), jm_getDefault_0(this))
     if (0 != jexc):
         return 0
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
         return 0
     return 0
 func PersistentInputMapping__m_update_1__pO(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+    jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
     if (0 != jexc):
         return 0
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
         return 0
     return 0
@@ -107,7 +107,7 @@ func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) 
     if (0 != jexc):
         return 0
     while true:
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if (0 != jexc):
             break
         break
@@ -117,13 +117,13 @@ func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) 
         PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if (0 != jexc):
             return 0
-        jm_setDefault_1__hO(this, l_abeClientInformation)
+        jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (0 != jexc):
             return 0
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if (0 != jexc):
             return 0
     if (0 != jexc):
@@ -154,15 +154,15 @@ func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) 
             l_enumeration = jm_keys_0(l_hashtable)
             if (0 != jexc):
                 break
-            while jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)):
-                l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+            while jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)):
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
                 if (0 != jexc):
                     break
-                l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+                l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
                 if (0 != jexc):
                     break
                 l_totalMappedTo = ji((l_totalMappedTo + 1))
-                jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+                jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
                 if (0 != jexc):
                     break
             if (0 != jexc):

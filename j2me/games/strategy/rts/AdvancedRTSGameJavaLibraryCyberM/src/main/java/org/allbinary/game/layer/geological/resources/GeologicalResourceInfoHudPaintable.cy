@@ -40,7 +40,7 @@ func GeologicalResourceInfoHudPaintable__new_0() int:
     return this
 func GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     var l_font int = jm_getFont_0(l_graphics)
@@ -80,7 +80,7 @@ func GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this int) int:
     return 0
 func GeologicalResourceInfoHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics)
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     jm_paint_2__hOU(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, (ji((GeologicalResourceInfoHudPaintable__uget_y(this) + GeologicalResourceInfoHudPaintable__uget_fontHeight(this)))))

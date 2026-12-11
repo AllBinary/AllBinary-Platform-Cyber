@@ -49,13 +49,13 @@ func PathFindingInfo__m_getPathFinder_0(this int) int:
     return PathFindingInfo__uget_pathFinder(this)
 func PathFindingInfo__m_addStartPathFindingNode_1__pO(this int, p_startPathFindingNode int) int:
     var l_startPathFindingNode int = p_startPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
     if (0 != jexc):
         return 0
     return 0
 func PathFindingInfo__m_addEndPathFindingNode_1__pO(this int, p_endPathFindingNode int) int:
     var l_endPathFindingNode int = p_endPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
     if (0 != jexc):
         return 0
     return 0

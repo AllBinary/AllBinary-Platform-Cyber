@@ -45,17 +45,17 @@ func HashtableUtil__m_putAll_2__pOO(this int, p_fromHashtable int, p_hashtable i
         return 0
     var l_keyCanBeNull int = 0
     var l_valueCanBeNull int = 0
-    while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
-        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
+        l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
         if (0 != jexc):
             break
-        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull)
+        l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull)
         if (0 != jexc):
             break
         if jt(jb((0 == l_valueCanBeNull))):
             pass
         else:
-            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+            jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -70,8 +70,8 @@ func HashtableUtil__m_getKeysAsArray_1__pO(this int, p_hashtable int) int:
     var l_enumeration int = jm_keys_0(l_hashtable)
     if (0 != jexc):
         return 0
-    while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
-        jr_aset(l_objectArray, jr_postinc(*l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
+        jr_aset(l_objectArray, jr_postinc(*l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if (0 != jexc):
             break
     if (0 != jexc):
@@ -85,8 +85,8 @@ func HashtableUtil__m_getKeysAsList_1__pO(this int, p_hashtable int) int:
     var l_enumeration int = jm_keys_0(l_hashtable)
     if (0 != jexc):
         return 0
-    while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
-        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
+        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if (0 != jexc):
             break
     if (0 != jexc):

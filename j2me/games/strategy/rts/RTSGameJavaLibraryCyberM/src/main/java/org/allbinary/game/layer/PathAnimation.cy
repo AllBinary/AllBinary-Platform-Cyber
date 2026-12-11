@@ -94,7 +94,7 @@ func PathAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int
                             jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                             if (0 != jexc):
                                 break
-                        else jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)):
+                        else jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)):
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
                             if (0 != jexc):
                                 break
@@ -120,7 +120,7 @@ func PathAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int
                         l_nextPoint = jm_getMidPoint_0(l_geographicMapCellPosition)
                         if (0 != jexc):
                             break
-                        jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                        jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                         if (0 != jexc):
                             break
                 if (0 != jexc):

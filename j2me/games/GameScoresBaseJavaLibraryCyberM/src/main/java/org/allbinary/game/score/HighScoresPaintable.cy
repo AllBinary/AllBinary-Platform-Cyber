@@ -59,7 +59,7 @@ func HighScoresPaintable__m_onEvent_1__pO(this int, p_eventObject int) int:
     return 0
 func HighScoresPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_width int = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this))

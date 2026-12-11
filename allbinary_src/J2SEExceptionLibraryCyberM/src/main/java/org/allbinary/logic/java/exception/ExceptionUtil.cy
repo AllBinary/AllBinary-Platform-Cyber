@@ -56,7 +56,7 @@ func ExceptionUtil__m_getStackTrace_1__pO(this int, p_e int) int:
         var l_printStream int = PrintStream__new_1(l_byteArrayOutputStream)
         if (0 != jexc):
             return 0
-        jm_printStackTrace_1__hO(l_e, l_printStream)
+        jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
         if (0 != jexc):
             return 0
         var l_output int = jm_toString_0(l_byteArrayOutputStream)

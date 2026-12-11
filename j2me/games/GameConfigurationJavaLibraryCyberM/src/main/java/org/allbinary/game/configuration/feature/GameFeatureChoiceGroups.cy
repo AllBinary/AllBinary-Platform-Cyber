@@ -55,7 +55,7 @@ func GameFeatureChoiceGroups__m_get_0(this int) int:
 func GameFeatureChoiceGroups__m_add_2__pSO(this int, p_name int, p_list int) int:
     var l_name int = p_name
     var l_list int = p_list
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
     if (0 != jexc):
         return 0
     return 0

@@ -28,7 +28,7 @@ func LoadGameForm__init_4(this int, p_commandListener int, p_title int, p_backgr
     jm_update_0(this)
     if (0 != jexc):
         return 0
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if (0 != jexc):
         return 0
     return 0
@@ -56,7 +56,7 @@ func LoadGameForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0
@@ -68,7 +68,7 @@ func LoadGameForm__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jb((jm_size_0(l_list) > 0))):
-        jm_add_3__hOSI(this, l_list, jr_str('Select A Saved Game'), Choice__sget_EXCLUSIVE())
+        jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str('Select A Saved Game'), Choice__sget_EXCLUSIVE())
         if (0 != jexc):
             return 0
         LoadGameForm__uset_areChoices(this, 1)
@@ -85,7 +85,7 @@ func LoadGameForm__m_add_3__pOSI(this int, p_list int, p_name int, p_option int)
     var l_list int = p_list
     var l_name int = p_name
     var l_option int = p_option
-    var l_choiceGroup int = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    var l_choiceGroup int = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     if (0 != jexc):
         return 0
     if jt(jb((jm_size_0(l_list) > 0))):
@@ -110,11 +110,11 @@ func LoadGameForm__m_getChoiceGroup_3__pOSI(this int, p_list int, p_name int, p_
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N80747 bool = true
+        var jfirst_N81117 bool = true
         while true:
-            if (not jfirst_N80747):
+            if (not jfirst_N81117):
                 l_index = ji((l_index + 1))
-            jfirst_N80747 = false
+            jfirst_N81117 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_anyType int = jr_aget(jgetf_objectArray(l_list), l_index)

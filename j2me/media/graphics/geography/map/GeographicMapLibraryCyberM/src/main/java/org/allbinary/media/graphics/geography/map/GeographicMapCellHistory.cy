@@ -107,7 +107,7 @@ func GeographicMapCellHistory__m_trackAll_1__pO(this int, p_list int) int:
             l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index)
             if (0 != jexc):
                 break
-            jm_track_1__hO(this, l_geographicMapCellPosition)
+            jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -115,8 +115,8 @@ func GeographicMapCellHistory__m_trackAll_1__pO(this int, p_list int) int:
     return 0
 func GeographicMapCellHistory__m_track_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    if jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition))):
-        jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+    if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition))):
+        jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
         if (0 != jexc):
             return 0
         jm_add_1__hU(GeographicMapCellHistory__uget_visitedList(this), jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this)))
@@ -130,7 +130,7 @@ func GeographicMapCellHistory__m_getVisited_0(this int) int:
 func GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
     var l_localList int = GeographicMapCellHistory__uget_list(this)
-    var l_index int = jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition)
+    var l_index int = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((jm_size_0(l_localList) > ji((l_index + 1))))):
@@ -205,8 +205,8 @@ func GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this int, p_pathLi
             l_geographicMapCellPosition = jm_get_1__hI(l_pathList, l_index)
             if (0 != jexc):
                 break
-            if jt(jnot(jm_contains_1__hO(l_localList, l_geographicMapCellPosition))):
-                jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition)
+            if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition))):
+                jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition)
                 if (0 != jexc):
                     break
     if (0 != jexc):
@@ -214,10 +214,10 @@ func GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this int, p_pathLi
     return l_inPathButNotTrackedList
 func GeographicMapCellHistory__m_isVisited_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    var l_index int = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+    var l_index int = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
-    if jt(jb((not jr_ieq(l_index, ((-1)))))):
+    if jt(jb((not jr_ieq(l_index, (-1))))):
         var l_value int = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index)
         if (0 != jexc):
             return 0
@@ -228,17 +228,17 @@ func GeographicMapCellHistory__m_isVisited_1__pO(this int, p_geographicMapCellPo
     return 0
 func GeographicMapCellHistory__m_visit_1__pO(this int, p_geographicMapCellPosition int) int:
     var l_geographicMapCellPosition int = p_geographicMapCellPosition
-    var l_index int = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+    var l_index int = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
     var l_value int = 0
-    if jt(jb((not jr_ieq(l_index, ((-1)))))):
+    if jt(jb((not jr_ieq(l_index, (-1))))):
         l_value = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index)
         if (0 != jexc):
             return 0
         var l_TRUE int = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this))
         if jt(jb((not jr_ieq(l_value, l_TRUE)))):
-            jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
+            jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
             if (0 != jexc):
                 return 0
             GeographicMapCellHistory__uset_totalVisited(this, ji((GeographicMapCellHistory__uget_totalVisited(this) + 1)))
@@ -289,7 +289,7 @@ func GeographicMapCellHistory__m_reset_0(this int) int:
             jfirst_N77356 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean)
+            jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -311,7 +311,7 @@ func GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(this int
         if (0 != jexc):
             return 0
     var l_height int = ji((2 * GeographicMapCellHistory__uget_fontHeight(this)))
-    jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))))
+    jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))))
     if (0 != jexc):
         return 0
     return 0
@@ -319,7 +319,7 @@ func GeographicMapCellHistory__m_paintNotVisited_2__pOO(this int, p_graphics int
     var l_graphics int = p_graphics
     var l_geographicMapInterface int = p_geographicMapInterface
     while true:
-        jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
         if (0 != jexc):
             break
         jm_setColor_1__hI(l_graphics, GeographicMapCellHistory__uget_RED(this))

@@ -59,7 +59,7 @@ func TsUtil__m_equalIgnoreCase_2__pSS(this int, p_a int, p_b int) int:
 func TsUtil__m_equalsNotstring_2__pOO(this int, p_anyType int, p_object2 int) int:
     var l_anyType int = p_anyType
     var l_object2 int = p_object2
-    return jm_equals_1__hO(l_anyType, l_object2)
+    return jm_equals_1__hO__xAny(l_anyType, l_object2)
 func TsUtil__m_toNumberFromChar_1__pC(this int, p_value int) int:
     var l_value int = p_value
     return l_value

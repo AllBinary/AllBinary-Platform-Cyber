@@ -48,7 +48,7 @@ func GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_
                     break
             GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent)
             if jt(jb((jt(jb((0 != l_gameKeyEvent))) and jt(jb((not jr_ieq(l_gameKeyEvent, GameKeyEvent__sget_NONE()))))))):
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 if (0 != jexc):
                     break
         break

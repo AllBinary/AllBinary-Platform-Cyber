@@ -101,10 +101,10 @@ func RTSLayerCostAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int,
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if (0 != jexc):
         return 0
     var l_adjustedCostY int = ji((jm_getHeight_0(RTSLayerCostAnimation__uget_image(this)) - RTSLayerCostAnimation__uget_fontHeight(this)))

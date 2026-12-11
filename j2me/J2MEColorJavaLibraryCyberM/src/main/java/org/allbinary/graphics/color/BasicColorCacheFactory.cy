@@ -40,20 +40,20 @@ func BasicColorCacheFactory__new_0() int:
     return this
 func BasicColorCacheFactory__m_add_1__pO(this int, p_basicDefaultColor int) int:
     var l_basicDefaultColor int = p_basicDefaultColor
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
     if (0 != jexc):
         return 0
     return 0
 func BasicColorCacheFactory__m_getAndOrCreate_1__pO(this int, p_integer int) int:
     var l_integer int = p_integer
-    var l_basicColor int = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer)
+    var l_basicColor int = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
     if (0 != jexc):
         return 0
     if jt(jb((0 == l_basicColor))):
         l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer))
         if (0 != jexc):
             return 0
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
         if (0 != jexc):
             return 0
     return l_basicColor

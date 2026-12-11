@@ -35,7 +35,7 @@ func DataOutputStreamFactory__s_getInstance_0() int:
     return DataOutputStreamFactory__sget_instance()
 func DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this int, p_file int) int:
     var l_file int = p_file
-    var l_idFileOutputStream int = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    var l_idFileOutputStream int = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     if (0 != jexc):
         return 0
     var l_idOutData int = AbDataOutputStream__new_1(l_idFileOutputStream)

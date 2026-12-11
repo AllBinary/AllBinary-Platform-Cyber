@@ -69,7 +69,7 @@ func ImageUtil__m_create_2__pII(this int, p_width int, p_height int) int:
     var l_display int = jm_getDisplay_0(BareMain__sget_shell())
     if (0 != jexc):
         return 0
-    return Image__new_3(l_display, l_width, l_height)
+    return SwtGraphicsImage__new_3(l_display, l_width, l_height)
 func ImageUtil__m_createBufferedImage_3__pAIZ(this int, p_bufferedImageArray int, p_percent int, p_scale int) int:
     var l_bufferedImageArray int = p_bufferedImageArray
     var l_percent int = p_percent
@@ -82,11 +82,11 @@ func ImageUtil__m_createBufferedImage_3__pAIZ(this int, p_bufferedImageArray int
     var l_imageData int = 0
     if true:
         var l_index int = 0
-        var jfirst_N91094 bool = true
+        var jfirst_N96555 bool = true
         while true:
-            if (not jfirst_N91094):
+            if (not jfirst_N96555):
                 l_index = ji((l_index + 1))
-            jfirst_N91094 = false
+            jfirst_N96555 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
@@ -97,7 +97,7 @@ func ImageUtil__m_createBufferedImage_3__pAIZ(this int, p_bufferedImageArray int
                 break
             var l_newWidth int = (jidiv(ji((jgetf_width(l_imageData) * l_percent)), 100))
             var l_newHeight int = (jidiv(ji((jgetf_height(l_imageData) * l_percent)), 100))
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -115,11 +115,11 @@ func ImageUtil__m_createBufferedImage2_3__pADZ(this int, p_bufferedImageArray in
     var l_imageData int = 0
     if true:
         var l_index int = 0
-        var jfirst_N91769 bool = true
+        var jfirst_N97230 bool = true
         while true:
-            if (not jfirst_N91769):
+            if (not jfirst_N97230):
                 l_index = ji((l_index + 1))
-            jfirst_N91769 = false
+            jfirst_N97230 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
@@ -130,7 +130,7 @@ func ImageUtil__m_createBufferedImage2_3__pADZ(this int, p_bufferedImageArray in
                 break
             var l_newWidth int = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent))))))
             var l_newHeight int = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent))))))
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -147,11 +147,11 @@ func ImageUtil__m_createBufferedImage3_4__pAIIZ(this int, p_bufferedImageArray i
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N92372 bool = true
+        var jfirst_N97833 bool = true
         while true:
-            if (not jfirst_N92372):
+            if (not jfirst_N97833):
                 l_index = ji((l_index + 1))
-            jfirst_N92372 = false
+            jfirst_N97833 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
@@ -164,13 +164,13 @@ func ImageUtil__m_createBufferedImage4_3__pOII(this int, p_bufferedImage int, p_
     var l_bufferedImage int = p_bufferedImage
     var l_newWidth int = p_newWidth
     var l_newHeight int = p_newHeight
-    return jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
+    return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
 func ImageUtil__m_createBufferedImage5_4__pOIIZ(this int, p_bufferedImage int, p_newWidth int, p_newHeight int, p_scale int) int:
     var l_bufferedImage int = p_bufferedImage
     var l_newWidth int = p_newWidth
     var l_newHeight int = p_newHeight
     var l_scale int = p_scale
-    return jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+    return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
 func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this int, p_bufferedImage int, p_newWidth int, p_newHeight int, p_scale int, p_allowTranslate int) int:
     var l_bufferedImage int = p_bufferedImage
     var l_newWidth int = p_newWidth
@@ -186,23 +186,23 @@ func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this int, p_bufferedImage int, 
     var l_d_newHeight int = jd2f(jl2d(l_newHeight))
     var l_widthRatio int = jd2f(jd((jf(l_d_newWidth) / jf(l_width))))
     var l_heightRatio int = jd2f(jd((jf(l_d_newHeight) / jf(l_height))))
-    var l_ratioX int = jd((1.0))
-    var l_ratioY int = jd((1.0))
+    var l_ratioX int = jd(1.0)
+    var l_ratioY int = jd(1.0)
     if jt(l_scale):
         l_ratioX = l_widthRatio
         l_ratioY = l_heightRatio
     jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_heightRatio)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
     if (0 != jexc):
         return 0
-    var l_dx int = jd((0.0))
-    var l_dy int = jd((0.0))
+    var l_dx int = jd(0.0)
+    var l_dy int = jd(0.0)
     if jt(jb((jt(jnot(l_scale)) and jt(l_allowTranslate)))):
-        l_dx = jd2f(jd((jf((jd2f(jd((jf(jd2f(jl2d(l_newWidth))) - jf(l_width)))))) / jf(jd((2.0))))))
-        l_dy = jd2f(jd((jf((jd2f(jd((jf(jd2f(jl2d(l_newHeight))) - jf(l_height)))))) / jf(jd((2.0))))))
+        l_dx = jd2f(jd((jf((jd2f(jd((jf(jd2f(jl2d(l_newWidth))) - jf(l_width)))))) / jf(jd(2.0)))))
+        l_dy = jd2f(jd((jf((jd2f(jd((jf(jd2f(jl2d(l_newHeight))) - jf(l_height)))))) / jf(jd(2.0)))))
         jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str('Translate dx: ')), l_dx), jr_str(' dy: ')), l_dy)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
         if (0 != jexc):
             return 0
-    var l_newBufferedImage int = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+    var l_newBufferedImage int = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
     if (0 != jexc):
         return 0
     var l_gc int = GC__new_1(l_newBufferedImage)
@@ -217,7 +217,7 @@ func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this int, p_bufferedImage int, 
     jm_translate_2__hDD(l_affineTransform, l_dx, l_dy)
     if (0 != jexc):
         return 0
-    jm_setTransform_1__hO(l_gc, l_affineTransform)
+    jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform)
     if (0 != jexc):
         return 0
     jm_setAntialias_1__hI(l_gc, SWT__sget_ON())
@@ -226,7 +226,7 @@ func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this int, p_bufferedImage int, 
     jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
     if (0 != jexc):
         return 0
-    jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+    jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
     if (0 != jexc):
         return 0
     jm_dispose_0(l_gc)
@@ -240,10 +240,10 @@ func ImageUtil__m_drawTransformedImage_6__pOOIIII(this int, p_image int, p_paren
     var l_dy int = p_dy
     var l_width int = p_width
     var l_height int = p_height
-    var l_imageCanvas int = Canvas__new_2(l_parent, SWT__sget_NONE())
+    var l_imageCanvas int = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
     if (0 != jexc):
         return 0
-    jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
+    jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
     if (0 != jexc):
         return 0
     return l_imageCanvas
@@ -317,7 +317,7 @@ func ImageUtil_1__m_paintControl_1__pO(this int, p_event int) int:
     jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
     if (0 != jexc):
         return 0
-    jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+    jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
     if (0 != jexc):
         return 0
     return 0

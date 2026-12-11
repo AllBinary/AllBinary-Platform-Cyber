@@ -31,7 +31,7 @@ func HighScoresCanvasInputProcessor__m_close_0(this int) int:
     return 0
 func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     jm_update_0(this)
@@ -40,7 +40,7 @@ func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gam
     return 0
 func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     jm_update_0(this)
@@ -49,7 +49,7 @@ func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_game
     return 0
 func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     jm_update_0(this)

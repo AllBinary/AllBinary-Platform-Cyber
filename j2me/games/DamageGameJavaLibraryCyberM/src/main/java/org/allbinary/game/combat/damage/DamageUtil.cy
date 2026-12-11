@@ -77,7 +77,7 @@ func DamageUtil__m_debugDamage_2__pOO(this int, p_collidableInterfaceCompositeIn
         jm_appendint_1__hI(l_stringBuffer, l_damage)
         if (0 != jexc):
             return 0
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
         if (0 != jexc):
             return 0
     return 0

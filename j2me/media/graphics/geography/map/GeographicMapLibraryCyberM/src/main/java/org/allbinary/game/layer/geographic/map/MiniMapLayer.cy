@@ -65,7 +65,7 @@ func MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this int, p_ge
     var l_colorCompositeInterface int = jm_getSource_0(l_geographicMapCellPositionEvent)
     if (0 != jexc):
         return 0
-    var l_index int = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+    var l_index int = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
     if (0 != jexc):
         return 0
     if jt(jb((l_index >= 0))):
@@ -84,7 +84,7 @@ func MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this int, p_geograph
     var l_colorCompositeInterface int = jm_getSource_0(l_geographicMapCellPositionEvent)
     if (0 != jexc):
         return 0
-    var l_layerIndex int = ((-1))
+    var l_layerIndex int = (-1)
     var l_size int = jm_size_0(MiniMapLayer__uget_list(this))
     if (0 != jexc):
         return 0
@@ -112,24 +112,24 @@ func MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this int, p_geograph
     var l_point int = jm_getPoint_0(l_geographicMapCellPosition)
     if (0 != jexc):
         return 0
-    if jt(jb(jr_ieq(l_layerIndex, ((-1))))):
-        jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+    if jt(jb(jr_ieq(l_layerIndex, (-1)))):
+        jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
         if (0 != jexc):
             return 0
         var l_basicColor int = jm_getBasicColorP_0(l_colorCompositeInterface)
         if (0 != jexc):
             return 0
-        jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor)
+        jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor)
         if (0 != jexc):
             return 0
-        jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point)
+        jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point)
         if (0 != jexc):
             return 0
         l_layerIndex = ji((jm_size_0(MiniMapLayer__uget_basicColorList(this)) - 1))
         if (0 != jexc):
             return 0
     else:
-        jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
+        jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
         if (0 != jexc):
             return 0
     return 0
@@ -158,7 +158,7 @@ func MiniMapLayer__m_paintDots_1__pO(this int, p_graphics int) int:
             jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
             if (0 != jexc):
                 break
-            jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor)
+            jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor)
             if (0 != jexc):
                 break
             jm_paintXY_3__hOUU(MiniMapLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_point) + MiniMapLayer__uget_x(this))), ji((jm_getY_0(l_point) + MiniMapLayer__uget_y(this))))
@@ -169,10 +169,10 @@ func MiniMapLayer__m_paintDots_1__pO(this int, p_graphics int) int:
     return 0
 func MiniMapLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
+    jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
     if (0 != jexc):
         return 0
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0

@@ -34,7 +34,7 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
     var l_abeClientInformation int = p_abeClientInformation
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
     while true:
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (0 != jexc):
             break
         var l_recordEnum int = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
@@ -73,7 +73,7 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
             jm_putF_3__hSOS(InputPersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(InputPersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
             if (0 != jexc):
                 break
-            l_recordAsBytes = jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(this), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id)
             if (0 != jexc):
                 break
             if jt(jb((0 != l_recordAsBytes))):
@@ -149,12 +149,12 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
                                 break
                     else:
                         pass
-                    jm_put_2__hOO(l_hashtable, l_input, l_gameActionInput)
+                    jm_put_2__hOO__xInput_Input(l_hashtable, l_input, l_gameActionInput)
                     if (0 != jexc):
                         break
                 if (0 != jexc):
                     break
-                jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable)
+                jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
                 if (0 != jexc):
                     break
                 jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
@@ -194,10 +194,10 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
         var l_stringBuffer int = StringMaker__new_0()
         if (0 != jexc):
             break
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
         if (0 != jexc):
             break
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (0 != jexc):
             break
         var l_byteArrayOutputStream int = ByteArrayOutputStream__new_0()
@@ -216,7 +216,7 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
         var l_smallIntegerSingletonFactory int = SmallIntegerSingletonFactory__s_getInstance_0()
         if (0 != jexc):
             break
-        var l_inputObjectArray int = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable)
+        var l_inputObjectArray int = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
         if (0 != jexc):
             break
         var l_size int = jr_alen(l_inputObjectArray)
@@ -232,7 +232,7 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
                 l_gameActionInput = jr_aget(l_inputObjectArray, l_index)
                 if (0 != jexc):
                     break
-                l_list = jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index))
+                l_list = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index))
                 if (0 != jexc):
                     break
                 if true:

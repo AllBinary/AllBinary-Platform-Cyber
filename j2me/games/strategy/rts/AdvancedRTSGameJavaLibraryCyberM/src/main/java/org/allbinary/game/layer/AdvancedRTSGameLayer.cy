@@ -51,13 +51,13 @@ func AdvancedRTSGameLayer__init_18(this int, p_remoteInfo int, p_parentLayer int
     jm_setVisible_1__hZ(this, 0)
     if (0 != jexc):
         return 0
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
     if (0 != jexc):
         return 0
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-    jm_setParentLayer_1__hO(this, l_parentLayer)
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
     if (0 != jexc):
         return 0
     return 0
@@ -70,7 +70,7 @@ func AdvancedRTSGameLayer__new_18(p_remoteInfo int, p_parentLayer int, p_advance
     return this
 func AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this int, p_geographicMapInterface int) int:
     var l_geographicMapInterface int = p_geographicMapInterface
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if (0 != jexc):
         return 0
     jm_setAllBinaryGameLayerManager_1__hU(jm_getWaypoint_0(jm_getWaypointBehavior_0(this)), AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP(this))
@@ -91,10 +91,10 @@ func AdvancedRTSGameLayer__m_initVisibility_1__pO(this int, p_rtsPlayerLayerInte
     return 0
 func AdvancedRTSGameLayer__m_construct_1__pO(this int, p_rtsPlayerLayerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
     jm_addListenerInterface_1__hU(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)))
@@ -154,7 +154,7 @@ func AdvancedRTSGameLayer__m_buildingChase_2__pOO(this int, p_allbinaryLayer int
     var l_geographicMapCellPosition int = jm_getCurrentGeographicMapCellPosition_0(this)
     if (0 != jexc):
         return 0
-    var l_buildingDirection int = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+    var l_buildingDirection int = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
     if (0 != jexc):
         return 0
     var l_angleInfo int = jm_getAngleInfoP_0(jm_getRotationAnimationInterface_0(this))
@@ -262,7 +262,7 @@ func AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(this 
     var l_geographicMapInterface int = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
     if (0 != jexc):
         return 0
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     if (0 != jexc):
         return 0
     return jm_getSurroundingGeographicMapCellPositionList_0(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this))

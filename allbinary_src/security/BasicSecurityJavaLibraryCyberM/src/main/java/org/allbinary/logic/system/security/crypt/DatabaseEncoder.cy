@@ -69,7 +69,7 @@ func DatabaseEncoder__s_decode_1__pS(p_value int) int:
         var l_tokenizer int = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
         if (0 != jexc):
             break
-        var l_vector int = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+        var l_vector int = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
         if (0 != jexc):
             break
         var l_size int = jm_size_0(l_vector)

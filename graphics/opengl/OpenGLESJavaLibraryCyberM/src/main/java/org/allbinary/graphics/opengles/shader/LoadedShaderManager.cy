@@ -14,7 +14,7 @@ func LoadedShaderManager__clinit() int:
         return 0
     LoadedShaderManager__sinit = 1
     Object__clinit()
-    LoadedShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1)))
+    LoadedShaderManager__sv_instance = ShaderManager__new_2((-1), (-1))
     return 0
 func LoadedShaderManager__initFields(this int) int:
     return 0

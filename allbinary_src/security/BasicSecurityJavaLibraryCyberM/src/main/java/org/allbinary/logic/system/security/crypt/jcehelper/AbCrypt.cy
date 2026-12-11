@@ -38,7 +38,7 @@ func AbCrypt__m_init_1__pS(this int, p_keyAsString int) int:
         return 0
     while true:
         while true:
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
             if (0 != jexc):
                 break
             break
@@ -59,7 +59,7 @@ func AbCrypt__m_init_1__pS(this int, p_keyAsString int) int:
         var l_keyFactory int = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
         if (0 != jexc):
             break
-        var l_secretKey int = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+        var l_secretKey int = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
         if (0 != jexc):
             break
         var l_cipher int = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))

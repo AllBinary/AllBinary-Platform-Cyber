@@ -49,7 +49,7 @@ func AnalogLocationInputFactory__m_addPlayer_1__pI(this int, p_playerInputId int
         l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId)
         if (0 != jexc):
             return 0
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
+        jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
         if (0 != jexc):
             return 0
     return 0

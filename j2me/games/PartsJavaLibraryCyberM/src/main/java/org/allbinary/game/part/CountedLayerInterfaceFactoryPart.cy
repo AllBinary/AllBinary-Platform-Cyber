@@ -44,7 +44,7 @@ func CountedLayerInterfaceFactoryPart__init_2(this int, p_total int, p_countedPi
     CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000))
     if (0 != jexc):
         return 0
-    jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory)
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory)
     if (0 != jexc):
         return 0
     return 0
@@ -70,7 +70,7 @@ func CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this int, p_gra
 func CountedLayerInterfaceFactoryPart__m_init_2__pIO(this int, p_total int, p_countedPickedUpLayerInterfaceFactory int) int:
     var l_total int = p_total
     var l_countedPickedUpLayerInterfaceFactory int = p_countedPickedUpLayerInterfaceFactory
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory)
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
     if (0 != jexc):
         return 0
     CountedLayerInterfaceFactoryPart__uset_total(this, l_total)
@@ -84,7 +84,7 @@ func CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this int, p_hashta
         jm_setTotal_1__hI(this, ji((CountedLayerInterfaceFactoryPart__uget_total(this) - 1)))
         if (0 != jexc):
             return 0
-        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
     else:
         jthrow(Exception__new_1(jr_str('No more left. Could use a listener to automatically remove')))
         if (0 != jexc):
@@ -102,7 +102,7 @@ func CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this int, p_total int) i
     return 0
 func CountedLayerInterfaceFactoryPart__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

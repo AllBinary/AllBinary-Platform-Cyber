@@ -90,8 +90,8 @@ func CustomMapGenerator__m_getCustomType_3__pIII(this int, p_column int, p_row i
     var l_cellPosition int = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)
     if (0 != jexc):
         return 0
-    if jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)):
-        var l_layer int = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
+    if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)):
+        var l_layer int = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
         if (0 != jexc):
             return 0
         if jt(jb(jr_ieq(l_layer, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()))):

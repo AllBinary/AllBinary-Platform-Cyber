@@ -108,7 +108,7 @@ func GameConfigurationCentral__m_load_1__pO(this int, p_abeClientInformation int
         jm_clear_0(l_keyValuePersistance)
         if (0 != jexc):
             break
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         if (0 != jexc):
             break
         var l_list int = jm_getIds_0(l_keyValuePersistance)
@@ -121,7 +121,7 @@ func GameConfigurationCentral__m_load_1__pO(this int, p_abeClientInformation int
             var l_anyType int = jm_getName_0(GameConfigurationCentral__uget_SCALE(this))
             if (0 != jexc):
                 break
-            var l_value int = jm_get_1__hO(l_hashtable, l_anyType)
+            var l_value int = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             if (0 != jexc):
                 break
             jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))

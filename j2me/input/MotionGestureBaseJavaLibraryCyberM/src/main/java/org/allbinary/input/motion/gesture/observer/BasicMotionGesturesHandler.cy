@@ -38,7 +38,7 @@ func BasicMotionGesturesHandler__m_process_2__pOO(this int, p_eventObject int, p
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_baseMotionGestureEventListener int = l_eventListenerInterface
-    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

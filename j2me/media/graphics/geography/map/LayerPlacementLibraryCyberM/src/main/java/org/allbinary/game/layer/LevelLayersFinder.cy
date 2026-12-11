@@ -51,18 +51,18 @@ func LevelLayersFinder__m_get_1__pO(this int, p_hashtable int) int:
     var l_layerHashtableCanBeNull int = 0
     var l_integerCanBeNull int = 0
     var l_cachedIntegerCanBeNull int = 0
-    while jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)):
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)):
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
         if (0 != jexc):
             break
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID())
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID())
         if (0 != jexc):
             break
         l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull))
         if (0 != jexc):
             break
-        if jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))):
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull)
+        if jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))):
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)
             if (0 != jexc):
                 break
     if (0 != jexc):

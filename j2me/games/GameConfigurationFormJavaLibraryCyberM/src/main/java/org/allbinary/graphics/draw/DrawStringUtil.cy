@@ -109,7 +109,7 @@ func DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this int, p_graphics int, p_
                             break
                         if jt(jb((l_currentLength <= 4))):
                             l_currentLength = l_linePortion
-                    jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(*l_extraLines)))) * l_charHeight))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(*l_extraLines)))) * l_charHeight))))))
                     if (0 != jexc):
                         break
                     l_offset = ji((l_offset + l_currentLength))

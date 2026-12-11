@@ -46,10 +46,10 @@ func PreGameSelectorPaintable__m_paint_1__pO(this int, p_graphics int) int:
     jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
     if (0 != jexc):
         return 0
-    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
+    jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

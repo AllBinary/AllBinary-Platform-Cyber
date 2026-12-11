@@ -25,7 +25,7 @@ func SimpleWeaponLayer__init_8(this int, p_name int, p_remoteInfo int, p_multiPl
     if (0 != jexc):
         return 0
     SimpleWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1))
     if (0 != jexc):
         return 0
     return 0

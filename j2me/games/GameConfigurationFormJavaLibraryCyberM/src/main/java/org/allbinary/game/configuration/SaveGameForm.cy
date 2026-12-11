@@ -53,7 +53,7 @@ func SaveGameForm__init_4(this int, p_commandListener int, p_title int, p_backgr
     jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str('Name: '), l_timeString, 30, TextField__sget_ANY()))
     if (0 != jexc):
         return 0
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if (0 != jexc):
         return 0
     return 0
@@ -78,7 +78,7 @@ func SaveGameForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
     jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
     if (0 != jexc):
         return 0
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if (0 != jexc):
         return 0
     return 0

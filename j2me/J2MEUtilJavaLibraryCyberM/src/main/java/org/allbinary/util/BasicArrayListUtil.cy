@@ -45,7 +45,7 @@ func BasicArrayListUtil__s_getInstance_0() int:
     return BasicArrayListUtil__sget_instance()
 func BasicArrayListUtil__m_getRandom_1__pO(this int, p_list int) int:
     var l_list int = p_list
-    var l_i_random int = jm_getRandomIndex_1__hO(this, l_list)
+    var l_i_random int = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
     if (0 != jexc):
         return 0
     return jr_aget(jgetf_objectArray(l_list), l_i_random)
@@ -76,7 +76,7 @@ func BasicArrayListUtil__m_reverse_1__pO(this int, p_list int) int:
             jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
             if (0 != jexc):
                 break
-            jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp)
+            jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -156,7 +156,7 @@ func BasicArrayListUtil__s_main_1__pA(p_args int) int:
     jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings))
     if (0 != jexc):
         return 0
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
     if (0 != jexc):
         return 0
     jr_println(jm_toString_0(l_list))

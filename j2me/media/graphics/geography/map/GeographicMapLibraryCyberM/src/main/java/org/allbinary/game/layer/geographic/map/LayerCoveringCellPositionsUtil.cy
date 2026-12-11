@@ -46,7 +46,7 @@ func LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this int, p_geographic
     var l_topLeftGeographicMapCellPosition int = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y)
     if (0 != jexc):
         return 0
-    return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
 func LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this int, p_geographicMapInterface int, p_topLeftGeographicMapCellPosition int, p_layerInterface int, p_reusableList int) int:
     var l_geographicMapInterface int = p_geographicMapInterface
     var l_topLeftGeographicMapCellPosition int = p_topLeftGeographicMapCellPosition
@@ -65,5 +65,5 @@ func LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this int, p_geographicMap
         l_columns = 1
     if jt(jb((0 == l_rows))):
         l_rows = 1
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
 

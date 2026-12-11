@@ -24,10 +24,10 @@ func WaypointLayer__init_10(this int, p_remoteInfo int, p_parentLayer int, p_gro
     if (0 != jexc):
         return 0
     WaypointLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
     if (0 != jexc):
         return 0
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
     if (0 != jexc):
         return 0
     jm_setAnimationInterface_1__hU(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
@@ -44,14 +44,14 @@ func WaypointLayer__new_10(p_remoteInfo int, p_parentLayer int, p_groupInterface
 func WaypointLayer__m_construct_1__pO(this int, p_rtsPlayerLayerInterface int) int:
     var l_rtsPlayerLayerInterface int = p_rtsPlayerLayerInterface
     WaypointLayer__uset_percentCompleteP(this, 100)
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if (0 != jexc):
         return 0
     return 0
 func WaypointLayer__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if jt(jm_isVisible_0(this)):
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if (0 != jexc):
             return 0
     return 0

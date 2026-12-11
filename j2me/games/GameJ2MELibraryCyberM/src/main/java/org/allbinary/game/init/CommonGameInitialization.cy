@@ -32,7 +32,7 @@ func CommonGameInitialization__m_init_3__pOOI(this int, p_abeClientInformation i
     var l_abeClientInformation int = p_abeClientInformation
     var l_commandListener int = p_commandListener
     var l_level int = p_level
-    BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level)
     if (0 != jexc):
         return 0
     var l_resourceLoadingLevelFactory int = ResourceLoadingLevelFactory__s_getInstance_0()

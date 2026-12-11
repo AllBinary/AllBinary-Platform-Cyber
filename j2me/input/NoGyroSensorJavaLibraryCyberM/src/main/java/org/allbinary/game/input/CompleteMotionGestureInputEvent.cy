@@ -30,7 +30,7 @@ func CompleteMotionGestureInputEvent__init_2(this int, p_name int, p_motionGestu
     if (0 != jexc):
         return 0
     while true:
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
         if (0 != jexc):
             break
         break

@@ -77,7 +77,7 @@ func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this int, p_colorAsInt 
     l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 0x00FFFFFF), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     if (0 != jexc):
         return 0
-    jm_add_1__hO(this, l_basicColor)
+    jm_add_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):
         return 0
     return l_basicColor

@@ -46,10 +46,10 @@ func DropCellPositionHistory__s_getInstance_0() int:
 func DropCellPositionHistory__m_add_2__pOO(this int, p_cellPosition int, p_layerInterface int) int:
     var l_cellPosition int = p_cellPosition
     var l_layerInterface int = p_layerInterface
-    jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
-    jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -65,7 +65,7 @@ func DropCellPositionHistory__m_addAll_2__pOO(this int, p_list int, p_layerInter
             jfirst_N69148 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -73,7 +73,7 @@ func DropCellPositionHistory__m_addAll_2__pOO(this int, p_list int, p_layerInter
     return 0
 func DropCellPositionHistory__m_remove_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    var l_index int = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    var l_index int = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((l_index >= 0))):
@@ -87,8 +87,8 @@ func DropCellPositionHistory__m_remove_1__pO(this int, p_cellPosition int) int:
 func DropCellPositionHistory__m_removeAll_1__pO(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     var l_index int = 0
-    while jt(jb((not jr_ieq(l_index, ((-1)))))):
-        l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+    while jt(jb((not jr_ieq(l_index, (-1))))):
+        l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
         if (0 != jexc):
             break
         if jt(jb((l_index >= 0))):
@@ -111,7 +111,7 @@ func DropCellPositionHistory__m_clear_0(this int) int:
     return 0
 func DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    return jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
 func DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int, p_list int) int:
     var l_list int = p_list
     if true:
@@ -123,7 +123,7 @@ func DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int, p_list i
             jfirst_N69994 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            if jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))):
+            if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))):
                 return 1
     if (0 != jexc):
         return 0
@@ -143,14 +143,14 @@ func DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this int, p_list i
             l_cellPosition = jm_get_1__hI(l_list, l_index)
             if (0 != jexc):
                 break
-            if jt(jm_isCellPositionWithDrop_1__hO(this, l_cellPosition)):
+            if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition)):
                 return l_cellPosition
     if (0 != jexc):
         return 0
     return jgetf_NONE(DropCellPositionHistory__uget_cellPositionFactory(this))
 func DropCellPositionHistory__m_getLayerInterface_1__pO(this int, p_cellPosition int) int:
     var l_cellPosition int = p_cellPosition
-    var l_index int = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+    var l_index int = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     if (0 != jexc):
         return 0
     if jt(jb((l_index >= 0))):

@@ -63,7 +63,7 @@ func BaseGameBehavior__m_unPause_1__pO(this int, p_allBinaryGameCanvas int) int:
         jm_setRunnable_1__hU(l_currentDisplayableFactory, jgetf_gameRunnable(l_allBinaryGameCanvas))
         if (0 != jexc):
             return 0
-        jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas)
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas)
         if (0 != jexc):
             return 0
     return 0
@@ -116,7 +116,7 @@ func BaseGameBehavior__m_setHighScore_6__pOOSLZZ(this int, p_abeClientInformatio
     var l_score int = p_score
     var l_autoSubmit int = p_autoSubmit
     var l_isLast int = p_isLast
-    jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
     if (0 != jexc):
         return 0
     return 0

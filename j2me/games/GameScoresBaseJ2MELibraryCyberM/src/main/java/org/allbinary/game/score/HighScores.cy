@@ -47,7 +47,7 @@ func HighScores__m_getTotal_0(this int) int:
     return jm_size_0(jm_getList_0(this))
 func HighScores__m_addHighScore_1__pO(this int, p_newHighScore int) int:
     var l_newHighScore int = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
     if (0 != jexc):
         return 0
     return 0

@@ -84,39 +84,39 @@ func PropsTileMapPlacementVisitor__m_visit_2__pOA(this int, p_lastMap int, p_map
                                 if (0 != jexc):
                                     break
                         else jt(jb((17 == jr_aget(jr_aget(l_mapArray, l_index), l_index2)))):
-                            var l_randomInt_d1 int = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3)
+                            var l_randomInt int = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3)
                             if (0 != jexc):
                                 break
-                            if jt(jb((0 == l_randomInt_d1))):
+                            if jt(jb((0 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 17)
                                 if (0 != jexc):
                                     break
-                            else jt(jb((1 == l_randomInt_d1))):
+                            else jt(jb((1 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 81)
                                 if (0 != jexc):
                                     break
-                            else jt(jb((2 == l_randomInt_d1))):
+                            else jt(jb((2 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 97)
                                 if (0 != jexc):
                                     break
                     if jt(jb((0 == jirem(l_index2, 7)))):
                         if jt(jb((34 == jr_aget(jr_aget(l_mapArray, l_index), l_index2)))):
-                            var l_randomInt_d2 int = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 4)
+                            var l_randomInt int = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 4)
                             if (0 != jexc):
                                 break
-                            if jt(jb((0 == l_randomInt_d2))):
+                            if jt(jb((0 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 33)
                                 if (0 != jexc):
                                     break
-                            else jt(jb((1 == l_randomInt_d2))):
+                            else jt(jb((1 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 65)
                                 if (0 != jexc):
                                     break
-                            else jt(jb((2 == l_randomInt_d2))):
+                            else jt(jb((2 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 81)
                                 if (0 != jexc):
                                     break
-                            else jt(jb((3 == l_randomInt_d2))):
+                            else jt(jb((3 == l_randomInt))):
                                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 97)
                                 if (0 != jexc):
                                     break

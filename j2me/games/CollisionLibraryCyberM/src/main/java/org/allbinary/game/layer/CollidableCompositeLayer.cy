@@ -68,7 +68,7 @@ func CollidableCompositeLayer__m_toStringAppend_1__pO(this int, p_stringBuffer i
     var l_commonSeps int = CommonSeps__s_getInstance_0()
     if (0 != jexc):
         return 0
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
@@ -82,7 +82,7 @@ func CollidableCompositeLayer__m_toString_0(this int) int:
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
         return 0
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)

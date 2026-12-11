@@ -15,7 +15,7 @@ func OpenGLESGL11VBOImage__initFields(this int) int:
     OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
-    OpenGLESGL11VBOImage__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0)), jd((0.0))}))
+    OpenGLESGL11VBOImage__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0)}))
     if (0 != jexc):
         return 0
     OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
@@ -54,28 +54,28 @@ func OpenGLESGL11VBOImage__new_3(p_image int, p_bitmapFactory int, p_textureFact
         return 0
     return this
 func OpenGLESGL11VBOImage__m_initVertices_0(this int) int:
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((1.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(1.0))
     if (0 != jexc):
         return 0
-    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd((0.0)))
+    jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(0.0))
     if (0 != jexc):
         return 0
     jm_rewind_0(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this))
@@ -85,7 +85,7 @@ func OpenGLESGL11VBOImage__m_initVertices_0(this int) int:
 func OpenGLESGL11VBOImage__m_set_1__pO(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_gl10 int = l_gl
-    if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)):
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)):
         jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if (0 != jexc):
             return 0

@@ -81,23 +81,23 @@ func MyCanvas__m_getCommandStack_0(this int) int:
     return MyCanvas__uget_commandStack(this)
 func MyCanvas__m_isCommand_1__pO(this int, p_command int) int:
     var l_command int = p_command
-    return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
 func MyCanvas__m_addCommand_1__pO(this int, p_command int) int:
     var l_command int = p_command
-    if jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command))):
-        jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))):
+        jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         if (0 != jexc):
             return 0
-        Canvas__m_addCommand_1__hO(this, l_command)
+        Canvas__m_addCommand_1__hO__xCommand(this, l_command)
         if (0 != jexc):
             return 0
     return 0
 func MyCanvas__m_removeCommand_1__pO(this int, p_command int) int:
     var l_command int = p_command
-    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     if (0 != jexc):
         return 0
-    Canvas__m_removeCommand_1__hO(this, l_command)
+    Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
     if (0 != jexc):
         return 0
     return 0
@@ -114,7 +114,7 @@ func MyCanvas__m_removeAllCommands_0(this int) int:
             jfirst_N80596 = false
             if (not jt(jb((l_index < l_size)))):
                 break
-            Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+            Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -122,7 +122,7 @@ func MyCanvas__m_removeAllCommands_0(this int) int:
     return 0
 func MyCanvas__m_setCommandListener_1__pO(this int, p_l int) int:
     var l_l int = p_l
-    Canvas__m_setCommandListener_1__hO(this, l_l)
+    Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
     if (0 != jexc):
         return 0
     MyCanvas__uset_commandListener(this, l_l)

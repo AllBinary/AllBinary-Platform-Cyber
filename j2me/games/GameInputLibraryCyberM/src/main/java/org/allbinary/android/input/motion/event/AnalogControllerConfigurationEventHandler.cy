@@ -40,8 +40,8 @@ func AnalogControllerConfigurationEventHandler__new_0() int:
     return this
 func AnalogControllerConfigurationEventHandler__m_addListener_1__pO(this int, p_analogControllerConfigurationEventListenerInterface int) int:
     var l_analogControllerConfigurationEventListenerInterface int = p_analogControllerConfigurationEventListenerInterface
-    if jt(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))):
-        jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
+    if jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))):
+        jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
@@ -55,10 +55,10 @@ func AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(this int)
     return 0
 func AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
-    jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
@@ -75,7 +75,7 @@ func AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this int, p_ev
                 var l_playerGameInput int = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index)
                 if (0 != jexc):
                     break
-                jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject)
+                jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_playerGameInput, l_eventObject)
                 if (0 != jexc):
                     break
                 break
@@ -89,7 +89,7 @@ func AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this int, p_ev
                 break
     if (0 != jexc):
         return 0
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if (0 != jexc):
         return 0
     return 0
@@ -97,7 +97,7 @@ func AnalogControllerConfigurationEventHandler__m_process_2__pOO(this int, p_eve
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_analogControllerConfigurationEventListenerInterface int = (l_eventListenerInterface)
-    jm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
+    jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent(l_analogControllerConfigurationEventListenerInterface, l_eventObject)
     if (0 != jexc):
         return 0
     return 0

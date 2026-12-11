@@ -72,7 +72,7 @@ func SpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics int, p_f
     jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
@@ -83,13 +83,13 @@ func SpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int
     jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y)
     if (0 != jexc):
         return 0
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
 func SpriteIndexedAnimation__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0

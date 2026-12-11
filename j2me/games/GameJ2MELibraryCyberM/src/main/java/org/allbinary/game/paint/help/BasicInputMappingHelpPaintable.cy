@@ -64,13 +64,13 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey
             l_gameKey = jm_getGameKey_0(l_gameInputMapping)
             if (0 != jexc):
                 break
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             if (0 != jexc):
                 break
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
             if (0 != jexc):
                 break
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
             if (0 != jexc):
                 break
     if (0 != jexc):

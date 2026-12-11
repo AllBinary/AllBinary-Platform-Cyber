@@ -50,7 +50,7 @@ func MotionGestureConfiguration__new_0() int:
 func MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this int, p_list int, p_commandAction int) int:
     var l_list int = p_list
     var l_commandAction int = p_commandAction
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
     if (0 != jexc):
         return 0
     return 0

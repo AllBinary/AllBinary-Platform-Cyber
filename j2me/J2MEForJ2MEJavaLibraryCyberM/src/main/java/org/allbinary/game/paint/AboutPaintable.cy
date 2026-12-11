@@ -102,7 +102,7 @@ func AboutPaintable__m_getPaintableArrayInstance_0(this int) int:
     return AboutPaintable__uget_paintableArray(this)
 func AboutPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     var l_halfWidth int = jm_getLastHalfWidth_0(AboutPaintable__uget_displayInfoSingleton(this))

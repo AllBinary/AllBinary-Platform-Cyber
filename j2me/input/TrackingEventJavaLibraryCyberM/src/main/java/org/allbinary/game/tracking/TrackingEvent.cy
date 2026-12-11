@@ -20,7 +20,7 @@ func TrackingEvent__init_1(this int, p_allBinaryLayerInterface int) int:
         return 0
     TrackingEvent__initFields(this)
     if jt(jb((not jr_ieq(l_allBinaryLayerInterface, TrackingEventHandler__s_getInstance_0())))):
-        jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface)
         if (0 != jexc):
             return 0
     return 0
@@ -33,7 +33,7 @@ func TrackingEvent__new_1(p_allBinaryLayerInterface int) int:
     return this
 func TrackingEvent__m_init_1__pO(this int, p_anyType int) int:
     var l_anyType int = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if (0 != jexc):
         return 0
     return 0

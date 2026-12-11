@@ -30,5 +30,5 @@ func ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII(this int, p_index int
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
-    return jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
+    return jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
 

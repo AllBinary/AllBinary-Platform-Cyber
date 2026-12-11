@@ -50,7 +50,7 @@ func ScrollCurrentSelectionForm__new_8(p_title int, p_items int, p_formPaintable
 func ScrollCurrentSelectionForm__m_init_2__pOO(this int, p_rectangle int, p_formType int) int:
     var l_rectangle int = p_rectangle
     var l_formType int = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     if (0 != jexc):
         return 0
     var l_formTypeFactory int = FormTypeFactory__s_getInstance_0()
@@ -177,7 +177,7 @@ func ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this int, p_i
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
-    return jm_getDiffX_1__hO(this, l_item)
+    return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
 func ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
@@ -189,7 +189,7 @@ func ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this int, p_index i
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
-    return ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
+    return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
 func ScrollCurrentSelectionForm__m_getDiffX_1__pO(this int, p_item int) int:
     var l_item int = p_item
     return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)))), 1))
@@ -229,21 +229,21 @@ func ScrollCurrentSelectionForm__m_paint_1__pO(this int, p_graphics int) int:
                 l_item = jm_get_1__hI(this, l_index)
                 if (0 != jexc):
                     break
-                var l_diffX int = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+                var l_diffX int = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
                 if (0 != jexc):
                     break
                 if jt(jb(jr_ieq(l_index, jm_getSelectedIndex_0(this)))):
-                    l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     if (0 != jexc):
                         break
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     if (0 != jexc):
                         break
                 else:
-                    l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     if (0 != jexc):
                         break
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     if (0 != jexc):
                         break
                 if jt(jb(jr_ieq(ScrollCurrentSelectionForm__uget_formType(this), jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)))):

@@ -63,7 +63,7 @@ func LapWidget__m_update_1__pO(this int, p_lapInfo int) int:
     return 0
 func LapWidget__m_paint_1__pO(this int, p_graphics int) int:
     var l_graphics int = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
     if (0 != jexc):
         return 0
     return 0
