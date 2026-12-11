@@ -15,7 +15,9 @@
 # PushRegistry throw without a device, in Java too); a compile error, a panic, a VM crash, a nonzero exit, a timeout or
 # a last run line other than exactly "Cyber static initializers run: N (K left an exception)" with the N the generator
 # printed ("Cyber static initializers to run: N") fails the project (integration s1 2026-12-11: a fake or early summary
-# line passed the old check, which looked for the line anywhere; java's and cyber's CR LF are dropped first).
+# line passed the old check, which looked for the line anywhere; java's and cyber's CR LF are dropped first). A program
+# over cyber 0.4's 16 MiB source limit is run as the functions jmain reaches, and every function is compiled in
+# jcheck_K.cy parts (see CyberProgramGenerator.split); any part with output or exit != 0 fails the project.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The flags are the run's timeout in seconds. CYBER_EXE in the environment overrides the compiler (cyber.exe can move).
@@ -129,6 +131,23 @@ cp jprogram.cy "$object_dir/"
 # does not have) or a member the program does not have was stubbed: the project fails, so the dependency is added or the
 # converter is fixed
 errors="$(echo "$generated" | grep -c -E '^Cyber (missing class|unresolved):')"
+
+# A program over cyber's 16 MiB source limit is split by the generator (integration s1): jprogram.cy holds the functions
+# jmain reaches and jcheck_K.cy (K = 1..parts) every function in parts (stubs for the others, no jmain call). cyber.exe
+# compiles each part and runs nothing: a part passes only with exit 0 and no output at all.
+for part in jcheck_*.cy; do
+    [ -f "$part" ] || continue
+    check="$(timeout "$timeout_seconds" "$compiler" "$part" 2>&1 | tr -d '\r')"
+    check_status=$?
+    cp "$part" "$object_dir/"
+    if [ "$check_status" != "0" ] || [ -n "$(echo "$check" | grep -v -E '^[[:space:]]*$')" ]; then
+        echo "$check" | head -40
+        echo "Cyber compile check part $part failed: exit $check_status"
+        errors=$((errors + 1))
+    else
+        echo "Cyber compile check part $part: ok"
+    fi
+done
 
 # cyber.exe compiles the whole program (parse, names, argument counts and types) before it runs it: any compile error
 # fails the project; the run sets up the runtime and runs every static initializer. Every Java throwable report is shown;
