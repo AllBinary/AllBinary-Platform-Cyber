@@ -25,8 +25,8 @@ func TrueTypeFontUtilBase__new_1(p_scale int) int:
     return this
 func TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this int, p_textureSize int) int:
     var l_textureSize int = p_textureSize
-    return ((-1))
+    return (-1)
 func TrueTypeFontUtilBase__m_getCellSize_1__pI(this int, p_cellSize int) int:
     var l_cellSize int = p_cellSize
-    return ((-1))
+    return (-1)
 

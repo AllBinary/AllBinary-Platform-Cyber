@@ -67,15 +67,15 @@ func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this int, p_partI
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N69846 bool = true
         while true:
             if (not jfirst_N69846):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N69846 = false
-            if (not jt(jb((l_index_d1 < l_size)))):
+            if (not jt(jb((l_index < l_size)))):
                 break
-            l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index_d1)
+            l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
             if (0 != jexc):
                 break
             jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
@@ -109,15 +109,15 @@ func MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this int, p_partI
         return 0
     var l_newSize int = jr_alen(l_newPartInterfaceArray)
     if true:
-        var l_index_d2 int = 0
+        var l_index int = 0
         var jfirst_N70449 bool = true
         while true:
             if (not jfirst_N70449):
-                l_index_d2 = ji((l_index_d2 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N70449 = false
-            if (not jt(jb((l_index_d2 < l_newSize)))):
+            if (not jt(jb((l_index < l_newSize)))):
                 break
-            jr_aset(l_newPartInterfaceArray, l_index_d2, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index_d2))
+            jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index))
             if (0 != jexc):
                 break
     if (0 != jexc):

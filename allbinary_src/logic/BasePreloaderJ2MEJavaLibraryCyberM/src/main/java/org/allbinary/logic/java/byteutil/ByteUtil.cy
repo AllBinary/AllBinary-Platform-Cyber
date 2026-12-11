@@ -47,7 +47,7 @@ func ByteUtil__m_xor_2__pAI(this int, p_array int, p_mask int) int:
         l_currentByte = jr_aget(l_array, l_index)
         if (0 != jexc):
             break
-        jr_aset(l_bytes, l_index, jr_i8((((l_currentByte || l_mask)))))
+        jr_aset(l_bytes, l_index, jr_i8(((l_currentByte || l_mask))))
         if (0 != jexc):
             break
         l_index = ji((l_index + 1))
@@ -88,7 +88,7 @@ func ByteUtil__m_xorByte_2__pAI(this int, p_array int, p_index int) int:
     if jt(jb((6 == l_index))):
         l_mask = 64
     if jt(jb((7 == l_index))):
-        l_mask = jr_i8(((-127)))
+        l_mask = jr_i8((-127))
     return jm_xor_2__hAI(this, l_array, l_mask)
 func ByteUtil__m_compare_2__pAA(this int, p_newByteArray int, p_oldByteArray int) int:
     var l_newByteArray int = p_newByteArray
@@ -118,7 +118,7 @@ func ByteUtil__m_compareWithStats_4__pAIAA(this int, p_newByteArray int, p_newSi
     var l_oldByteArray int = p_oldByteArray
     var l_stats int = p_stats
     if jt(jb((not jr_ieq(l_newSize, jr_alen(l_oldByteArray))))):
-        jr_aset(l_stats, 0, ((-1)))
+        jr_aset(l_stats, 0, (-1))
         if (0 != jexc):
             return 0
         jr_aset(l_stats, 2, l_newSize)

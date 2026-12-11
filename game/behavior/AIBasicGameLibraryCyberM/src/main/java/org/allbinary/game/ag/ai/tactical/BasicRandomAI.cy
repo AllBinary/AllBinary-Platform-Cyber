@@ -48,7 +48,7 @@ func BasicRandomAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int
         var l_repeatLikelyhoodIntegerArray int = jm_getRepeatLikelyhoodIntegerArray_0(BasicRandomAI__uget_inputProbability(this))
         if (0 != jexc):
             return 0
-        if jt(jb((jt(jb((not jr_ieq(jm_getLastKey_0(this), ((-1)))))) and jt(jb((jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= BasicRandomAI__uget_i_random(this))))))):
+        if jt(jb((jt(jb((not jr_ieq(jm_getLastKey_0(this), (-1))))) and jt(jb((jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= BasicRandomAI__uget_i_random(this))))))):
             l_repeat = 1
         if jt(jnot(l_repeat)):
             var l_likelyhoodIntegerArray int = jm_getLikelyhoodIntegerArray_0(BasicRandomAI__uget_inputProbability(this))

@@ -47,7 +47,7 @@ func AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this int, p_image i
     if jt(jb((jt(jb((0 != l_scaleWidth))) and jt(jb((0 != l_scaleHeight)))))):
         var l_scaleX int = jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width)))))))
         var l_scaleY int = jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height)))))))
-        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((1.0)))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd((1.0)))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((0.0)))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd((0.0))))))))))))):
+        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(1.0))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd(1.0))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(0.0))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd(0.0)))))))))))):
             l_scaledImage = l_image
         else:
             var l_scaledWidth int = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))))
@@ -69,7 +69,7 @@ func AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this int, p_baseImage
             return 0
         var l_scaleX int = jd2f(jd((jf((jd2f(jl2d(jgetf_scaleWidth(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_width(l_animationFactoryInitializationVisitor))))))))
         var l_scaleY int = jd2f(jd((jf((jd2f(jl2d(jgetf_scaleHeight(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_height(l_animationFactoryInitializationVisitor))))))))
-        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((1.0)))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd((1.0)))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((0.0)))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd((0.0))))))))))))):
+        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(1.0))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd(1.0))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(0.0))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd(0.0)))))))))))):
             pass
         else:
             jsetf_dx(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_originalDx(l_animationFactoryInitializationVisitor)))) * jf(l_scaleX)))))))

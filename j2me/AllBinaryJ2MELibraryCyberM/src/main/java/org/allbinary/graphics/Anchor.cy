@@ -14,7 +14,7 @@ func Anchor__clinit() int:
         return 0
     Anchor__sinit = 1
     Object__clinit()
-    Anchor__sv_TOP_LEFT = ((Graphics__sget_TOP() & Graphics__sget_LEFT()))
+    Anchor__sv_TOP_LEFT = (Graphics__sget_TOP() & Graphics__sget_LEFT())
     return 0
 func Anchor__initFields(this int) int:
     return 0

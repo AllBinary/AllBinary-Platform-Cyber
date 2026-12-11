@@ -141,9 +141,9 @@ func LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this int, p_eventObject i
                 break
             break
         if ((0 != jexc) and (jr_catch(jcid_Exception))):
-            var l_e_d1 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e_d1)
+            jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if (0 != jexc):
                 break
         if (0 != jexc):

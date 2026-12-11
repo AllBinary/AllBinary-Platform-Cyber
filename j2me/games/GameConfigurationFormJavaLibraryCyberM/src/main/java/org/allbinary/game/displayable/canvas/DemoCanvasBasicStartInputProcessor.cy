@@ -12,7 +12,7 @@ func DemoCanvasBasicStartInputProcessor__initFields(this int) int:
 func DemoCanvasBasicStartInputProcessor__init_2(this int, p_gameKeyEventList int, p_gameCanvas int) int:
     var l_gameKeyEventList int = p_gameKeyEventList
     var l_gameCanvas int = p_gameCanvas
-    BasicMenuInputProcessor__init_3(this, l_gameKeyEventList, ((-1)), l_gameCanvas)
+    BasicMenuInputProcessor__init_3(this, l_gameKeyEventList, (-1), l_gameCanvas)
     if (0 != jexc):
         return 0
     DemoCanvasBasicStartInputProcessor__initFields(this)

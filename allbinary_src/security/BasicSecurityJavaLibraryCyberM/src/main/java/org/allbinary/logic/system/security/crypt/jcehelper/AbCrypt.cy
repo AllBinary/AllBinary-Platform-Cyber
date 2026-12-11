@@ -70,9 +70,9 @@ func AbCrypt__m_init_1__pS(this int, p_keyAsString int) int:
             break
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str('init Failed'), this, jgetf_INIT(l_commonStrings), l_e_d1)
+        PreLogUtil__s_putOE_4__hSOSU(jr_str('init Failed'), this, jgetf_INIT(l_commonStrings), l_e)
         if (0 != jexc):
             return 0
     if (0 != jexc):

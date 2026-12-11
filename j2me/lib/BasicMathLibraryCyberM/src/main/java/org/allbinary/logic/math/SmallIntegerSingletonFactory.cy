@@ -21,7 +21,7 @@ func SmallIntegerSingletonFactory__initFields(this int) int:
     SmallIntegerSingletonFactory__uset_NEGATIVE_MAX(this, 500)
     if (0 != jexc):
         return 0
-    SmallIntegerSingletonFactory__uset_POSITIVE_MAX(this, 721)
+    SmallIntegerSingletonFactory__uset_POSITIVE_MAX(this, 0x2D1)
     if (0 != jexc):
         return 0
     SmallIntegerSingletonFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) + SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))))
@@ -57,24 +57,24 @@ func SmallIntegerSingletonFactory__m_getMin_0(this int) int:
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('Android InputFactory was initialized before GameMidlet: ')), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str('getMin'))
             if (0 != jexc):
                 return 0
-            jm_initWithRange_2__hII(this, 657, 6)
+            jm_initWithRange_2__hII(this, 0x291, 6)
             if (0 != jexc):
                 return 0
         else:
-            var l_logUtil_d1 int = LogUtil__s_getInstance_0()
+            var l_logUtil int = LogUtil__s_getInstance_0()
             if (0 != jexc):
                 return 0
-            jm_putF_3__hSOS(l_logUtil_d1, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: ')), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str('getMin'))
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str('InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: ')), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str('getMin'))
             if (0 != jexc):
                 return 0
-            jm_initWithRange_2__hII(this, 720, 6)
+            jm_initWithRange_2__hII(this, 0x2D0, 6)
             if (0 != jexc):
                 return 0
     if jt(jb((SmallIntegerSingletonFactory__uget_MIN(this) <= l_minAllowed))):
-        var l_logUtil_d2 int = LogUtil__s_getInstance_0()
+        var l_logUtil int = LogUtil__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSO(l_logUtil_d2, jr_str('This means you loaded the InputFactory before determining the platform input size requirements.'), this, jr_str('getMin'), Exception__new_0())
+        jm_put_4__hSOSO(l_logUtil, jr_str('This means you loaded the InputFactory before determining the platform input size requirements.'), this, jr_str('getMin'), Exception__new_0())
         if (0 != jexc):
             return 0
     return SmallIntegerSingletonFactory__uget_MIN(this)
@@ -83,7 +83,7 @@ func SmallIntegerSingletonFactory__m_getMinAllowed_0(this int) int:
         return 0
     else:
         if jt(AndroidUtil__s_isAndroid_0()):
-            return 257
+            return 0x101
         else:
             return 23
     return 0
@@ -105,15 +105,15 @@ func SmallIntegerSingletonFactory__m_initWithRange_2__pII(this int, p_value int,
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = ji((l_negativeValue - 1))
+        var l_index int = ji((l_negativeValue - 1))
         var jfirst_N68627 bool = true
         while true:
             if (not jfirst_N68627):
-                l_index_d1 = ji((l_index_d1 - 1))
+                l_index = ji((l_index - 1))
             jfirst_N68627 = false
-            if (not jt(jb((l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
+            if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
                 break
-            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index_d1, Integer__new_1(ji((0 - l_index_d1))))
+            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -141,15 +141,15 @@ func SmallIntegerSingletonFactory__m_init_0(this int) int:
         if (0 != jexc):
             return 0
         if true:
-            var l_index_d1 int = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1))
+            var l_index int = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1))
             var jfirst_N69216 bool = true
             while true:
                 if (not jfirst_N69216):
-                    l_index_d1 = ji((l_index_d1 - 1))
+                    l_index = ji((l_index - 1))
                 jfirst_N69216 = false
-                if (not jt(jb((l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
+                if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
                     break
-                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index_d1, Integer__new_1(ji((0 - l_index_d1))))
+                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))))
                 if (0 != jexc):
                     break
         if (0 != jexc):
@@ -180,7 +180,7 @@ func SmallIntegerSingletonFactory__m_getAt_1__pI(this int, p_index int) int:
 func SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI(this int, p_index int) int:
     var l_index int = p_index
     if jt(jb((ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))) > ji((jr_alen(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this)) - 1))))):
-        return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((((-1)) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))
+        return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji(((-1) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))
     return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))
 func SmallIntegerSingletonFactory__m_createInstance_1__pI(this int, p_index int) int:
     var l_index int = p_index

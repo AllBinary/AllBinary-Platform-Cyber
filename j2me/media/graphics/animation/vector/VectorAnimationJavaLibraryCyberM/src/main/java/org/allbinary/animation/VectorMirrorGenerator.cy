@@ -91,15 +91,15 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
         if (0 != jexc):
             break
         if true:
-            var l_index_d1 int = 0
+            var l_index int = 0
             var jfirst_N69097 bool = true
             while true:
                 if (not jfirst_N69097):
-                    l_index_d1 = ji((l_index_d1 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N69097 = false
-                if (not jt(jb((l_index_d1 < jr_alen(l_points))))):
+                if (not jt(jb((l_index < jr_alen(l_points))))):
                     break
-                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index_d1), l_width))
+                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
                 if (0 != jexc):
                     break
         if (0 != jexc):

@@ -54,13 +54,13 @@ func UpDownVectorAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) in
             return 0
         UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)))
     else jt(jb((UpDownVectorAI__uget_index(this) < 10))):
-        var l_basicDecimal_d1 int = jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this))
+        var l_basicDecimal int = jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this))
         if (0 != jexc):
             return 0
-        jm_setint_1__hI(l_basicDecimal_d1, 0)
+        jm_setint_1__hI(l_basicDecimal, 0)
         if (0 != jexc):
             return 0
-        jm_subtractint_1__hI(l_basicDecimal_d1, l_y)
+        jm_subtractint_1__hI(l_basicDecimal, l_y)
         if (0 != jexc):
             return 0
         UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)))

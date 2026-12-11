@@ -88,7 +88,7 @@ func GameMidlet__init_1(this int, p_clientInformationFactory int) int:
     if (0 != jexc):
         return 0
     GameMidlet__initFields(this)
-    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 657, 6)
+    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 0x291, 6)
     if (0 != jexc):
         return 0
     GameMidlet__uset_loadGameForm(this, CommandForm__s_getNullCommandForm_0())
@@ -408,8 +408,8 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
         else jt(jb(jr_ieq(l_command, jgetf_QUIT_COMMAND(l_gameCommandsFactory)))):
             if jt(jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this))):
                 if jt(jb(jisa(jclass(l_displayable), jcid_HighScoreTextBox))):
-                    var l_menuListener_d1 int = l_displayable
-                    jm_close_0(l_menuListener_d1)
+                    var l_menuListener int = l_displayable
+                    jm_close_0(l_menuListener)
                     if (0 != jexc):
                         break
                 jm_stopGameCanvasRunnableInterface_0(this)
@@ -440,8 +440,8 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             jm_pauseAppBackground_1__hZ(this, 0)
             if (0 != jexc):
                 break
-            var l_menuListener_d2 int = l_displayable
-            jm_open_0(l_menuListener_d2)
+            var l_menuListener int = l_displayable
+            jm_open_0(l_menuListener)
             if (0 != jexc):
                 break
             jm_setDisplay_1__hO(this, l_displayable)
@@ -468,11 +468,11 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             jm_unPauseAppBackground_1__hZ(this, 0)
             if (0 != jexc):
                 break
-            var l_gameCanvas_d1 int = l_allbinaryGameCanvasRunnableInterface
-            jm_addCommand_1__hU(l_gameCanvas_d1, jgetf_START_TRACE(l_gameCommandsFactory))
+            var l_gameCanvas int = l_allbinaryGameCanvasRunnableInterface
+            jm_addCommand_1__hU(l_gameCanvas, jgetf_START_TRACE(l_gameCommandsFactory))
             if (0 != jexc):
                 break
-            jm_removeCommand_1__hU(l_gameCanvas_d1, jgetf_STOP_TRACE(l_gameCommandsFactory))
+            jm_removeCommand_1__hU(l_gameCanvas, jgetf_STOP_TRACE(l_gameCommandsFactory))
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_command, jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)))):
@@ -482,9 +482,9 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
                 if (0 != jexc):
                     break
         else jt(jb(jr_ieq(l_command, GameInputMappingInstructionsCanvas__sget_DISPLAY()))):
-            var l_tempDisplayable_d1 int = l_displayable
-            if jt(jb(jisa(jclass(l_tempDisplayable_d1), jcid_GameInputMappingCanvas))):
-                var l_gameInputMappingCanvas int = l_tempDisplayable_d1
+            var l_tempDisplayable int = l_displayable
+            if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas))):
+                var l_gameInputMappingCanvas int = l_tempDisplayable
                 jm_update_0(l_gameInputMappingCanvas)
                 if (0 != jexc):
                     break
@@ -492,9 +492,9 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
         else jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)):
-            var l_tempDisplayable_d2 int = l_displayable
-            if jt(jb(jisa(jclass(l_tempDisplayable_d2), jcid_HighScoresCanvas))):
-                var l_highScoresCanvas int = l_tempDisplayable_d2
+            var l_tempDisplayable int = l_displayable
+            if jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))):
+                var l_highScoresCanvas int = l_tempDisplayable
                 jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
                 if (0 != jexc):
                     break
@@ -503,8 +503,8 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_command, GameInputMappingInstructionsCanvas__sget_CLOSE()))):
-            var l_menuListener_d3 int = l_displayable
-            jm_close_0(l_menuListener_d3)
+            var l_menuListener int = l_displayable
+            jm_close_0(l_menuListener)
             if (0 != jexc):
                 break
             jm_commandAction_2__hUU(this, GameInputMappingCanvas__sget_DISPLAY(), NullCanvas__sget_NULL_CANVAS())
@@ -519,10 +519,10 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_command, GameInputMappingCanvas__sget_DEFAULT()))):
-            var l_tempDisplayable_d3 int = l_displayable
-            if jt(jb(jisa(jclass(l_tempDisplayable_d3), jcid_GameInputMappingCanvas))):
-                var l_gameInputMappingCanvas_d1 int = l_tempDisplayable_d3
-                jm_setDefault_0(l_gameInputMappingCanvas_d1)
+            var l_tempDisplayable int = l_displayable
+            if jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameInputMappingCanvas))):
+                var l_gameInputMappingCanvas int = l_tempDisplayable
+                jm_setDefault_0(l_gameInputMappingCanvas)
                 if (0 != jexc):
                     break
         else jt(jb(jr_ieq(l_command, InGameOptionsForm__sget_DISPLAY()))):
@@ -554,10 +554,10 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_command, InGameOptionsForm__sget_DEFAULT()))):
-            var l_inGameOptionsForm_d1 int = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
+            var l_inGameOptionsForm int = jm_get_0(InGameOptionsFormFactory__s_getInstance_0())
             if (0 != jexc):
                 break
-            jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm_d1)
+            jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
             if (0 != jexc):
                 break
         else jt(jb(jr_ieq(l_command, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory)))):
@@ -631,10 +631,10 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
             if jt(jb(jr_ieq(jm_getLoadGameForm_0(this), CommandForm__s_getNullCommandForm_0()))):
-                var l_layerManager_d1 int = jm_createGameLayerManager_0(this)
+                var l_layerManager int = jm_createGameLayerManager_0(this)
                 if (0 != jexc):
                     break
-                jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str('Load Game'), jm_getBackgroundBasicColor_0(l_layerManager_d1), jm_getForegroundBasicColor_0(l_layerManager_d1)))
+                jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str('Load Game'), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
                 if (0 != jexc):
                     break
             else:
@@ -651,17 +651,17 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             var l_index int = jm_getSelectedId_0(l_loadGameForm)
             if (0 != jexc):
                 break
-            if jt(jb((not jr_ieq(l_index, ((-1)))))):
-                var l_keyValuePersistance_d1 int = GamePersistanceSingleton__s_getInstance_0()
+            if jt(jb((not jr_ieq(l_index, (-1))))):
+                var l_keyValuePersistance int = GamePersistanceSingleton__s_getInstance_0()
                 if (0 != jexc):
                     break
-                jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance_d1, l_index))
+                jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance, l_index))
                 if (0 != jexc):
                     break
-                var l_menuListener_d4 int = jm_getLoadGameForm_0(this)
+                var l_menuListener int = jm_getLoadGameForm_0(this)
                 if (0 != jexc):
                     break
-                jm_close_0(l_menuListener_d4)
+                jm_close_0(l_menuListener)
                 if (0 != jexc):
                     break
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this, GameMidlet__uget_COMMAND_ACTION(this))
@@ -674,36 +674,36 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
                 if (0 != jexc):
                     break
         else jt(jb(jr_ieq(l_command, jgetf_DELETE_FILE(l_gameCommandsFactory)))):
-            var l_loadGameForm_d1 int = jm_getLoadGameForm_0(this)
+            var l_loadGameForm int = jm_getLoadGameForm_0(this)
             if (0 != jexc):
                 break
-            var l_index_d1 int = jm_getSelectedText_0(l_loadGameForm_d1)
+            var l_index int = jm_getSelectedText_0(l_loadGameForm)
             if (0 != jexc):
                 break
-            if jt(jb((not jr_ieq(l_index_d1, ((-1)))))):
-                var l_keyValuePersistance_d2 int = GamePersistanceSingleton__s_getInstance_0()
+            if jt(jb((not jr_ieq(l_index, (-1))))):
+                var l_keyValuePersistance int = GamePersistanceSingleton__s_getInstance_0()
                 if (0 != jexc):
                     break
-                jm_delete_2__hUI(l_keyValuePersistance_d2, GameMidlet__uget_abeClientInformation(this), l_index_d1)
+                jm_delete_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), l_index)
                 if (0 != jexc):
                     break
-                jm_clear_0(l_keyValuePersistance_d2)
+                jm_clear_0(l_keyValuePersistance)
                 if (0 != jexc):
                     break
-                jm_loadAllSize_2__hUI(l_keyValuePersistance_d2, GameMidlet__uget_abeClientInformation(this), 1)
+                jm_loadAllSize_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), 1)
                 if (0 != jexc):
                     break
                 jm_update_0(jm_getLoadGameForm_0(this))
                 if (0 != jexc):
                     break
         else jt(jb(jr_ieq(l_command, jgetf_SAVE(l_gameCommandsFactory)))):
-            var l_keyValuePersistance_d3 int = GamePersistanceSingleton__s_getInstance_0()
+            var l_keyValuePersistance int = GamePersistanceSingleton__s_getInstance_0()
             if (0 != jexc):
                 break
             jm_pauseAppBackground_1__hZ(this, 0)
             if (0 != jexc):
                 break
-            jm_save_2__hUO(l_keyValuePersistance_d3, GameMidlet__uget_abeClientInformation(this), jm_getCurrentStateHashtable_0(this))
+            jm_save_2__hUO(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), jm_getCurrentStateHashtable_0(this))
             if (0 != jexc):
                 break
             jm_unPauseAppBackground_1__hZ(this, 0)
@@ -738,18 +738,18 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
             if (0 != jexc):
                 break
         else jt(jb((0 == jm_compareTo_2__hSS(GameMidlet__uget_tsUtil(this), jm_getLabel_0(l_command), jm_getLabel_0(jgetf_TOGGLE_FULLSCREEN(l_gameCommandsFactory)))))):
-            var l_mainFeatureFactory_d1 int = MainFeatureFactory__s_getInstance_0()
+            var l_mainFeatureFactory int = MainFeatureFactory__s_getInstance_0()
             if (0 != jexc):
                 break
-            var l_isFullScreen int = jm_isFeature_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory_d1))
+            var l_isFullScreen int = jm_isFeature_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory))
             if (0 != jexc):
                 break
             if jt(l_isFullScreen):
-                jm_removeDefault_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory_d1))
+                jm_removeDefault_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory))
                 if (0 != jexc):
                     break
             else:
-                jm_addDefault_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory_d1))
+                jm_addDefault_1__hU(GameMidlet__uget_features(this), jgetf_FULL_SCREEN(l_mainFeatureFactory))
                 if (0 != jexc):
                     break
             jm_updateFullScreen_0(this)

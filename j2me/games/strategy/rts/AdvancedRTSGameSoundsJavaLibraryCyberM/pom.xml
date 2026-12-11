@@ -44,6 +44,141 @@
             <!-- AllBinary Platform Version End -->
         </dependency>
 
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryCyber</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- Cyber integration s1 (from the Lobster s1 pom) (from the C3 integration pom, C3 s1) (from the Teal integration pom, Teal s1): optional provider of classes a dependency uses (strict C3 program) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotCyber</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: ProgressCanvasFactory of ProgressJ2MEJavaLibraryCyber is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryCyber</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

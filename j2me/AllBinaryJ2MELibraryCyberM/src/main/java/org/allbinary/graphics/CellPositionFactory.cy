@@ -21,7 +21,7 @@ func CellPositionFactory__initFields(this int) int:
     CellPositionFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (0 != jexc):
         return 0
-    CellPositionFactory__uset_NONE(this, CellPosition__new_4(((-1)), ((-1)), ((-1)), ((-1))))
+    CellPositionFactory__uset_NONE(this, CellPosition__new_4((-1), (-1), (-1), (-1)))
     if (0 != jexc):
         return 0
     CellPositionFactory__uset_cellPositionArray(this, jr_newArray2(0, 0))

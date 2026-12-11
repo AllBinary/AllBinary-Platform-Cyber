@@ -39,7 +39,7 @@ func Sound__m_setPlayerP_1__pO(this int, p_player int) int:
 func Sound__m_init_0(this int) int:
     return 0
 func Sound__m_getDuration_0(this int) int:
-    return ((-1))
+    return (-1)
 func Sound__m_run_0(this int) int:
     while true:
         jm_start_0(Sound__uget_player(this))

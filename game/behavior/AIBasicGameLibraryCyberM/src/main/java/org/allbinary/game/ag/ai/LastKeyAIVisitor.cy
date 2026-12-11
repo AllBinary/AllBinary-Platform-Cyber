@@ -36,7 +36,7 @@ func LastKeyAIVisitor__m_visit_1__pO(this int, p_anyType int) int:
         var l_key int = jm_getLastKey_0(l_basicAI)
         if (0 != jexc):
             break
-        if jt(jb((not jr_ieq(l_key, ((-1)))))):
+        if jt(jb((not jr_ieq(l_key, (-1))))):
             jm_processKeyAI_1__hI(l_basicAI, l_key)
             if (0 != jexc):
                 break

@@ -30,10 +30,10 @@ func LurchAI__new_2(p_ownerLayerInterface int, p_gameInput int) int:
     return this
 func LurchAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
-    if jt(jb(jr_ieq(LurchAI__uget_currentSpeed(this), ((-1))))):
+    if jt(jb(jr_ieq(LurchAI__uget_currentSpeed(this), (-1)))):
         LurchAI__uset_currentSpeed(this, 5)
     else:
-        LurchAI__uset_currentSpeed(this, ((-1)))
+        LurchAI__uset_currentSpeed(this, (-1))
     var l_ownerLayerInterface int = jm_getOwnerLayerInterface_0(this)
     if (0 != jexc):
         return 0

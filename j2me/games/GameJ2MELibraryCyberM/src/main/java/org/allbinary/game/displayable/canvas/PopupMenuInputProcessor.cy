@@ -91,7 +91,7 @@ func PopupMenuInputProcessor__m_processInputList_0(this int) int:
         if jt(jb((jt(jb((l_size > 0))) or jt(jb((l_motionInputsIndex >= 0)))))):
             return 1
         else:
-            return ((-1))
+            return (-1)
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
@@ -99,7 +99,7 @@ func PopupMenuInputProcessor__m_processInputList_0(this int) int:
         jm_put_4__hSOSU(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e)
         if (0 != jexc):
             return 0
-        return ((-1))
+        return (-1)
     if (0 != jexc):
         return 0
     return 0

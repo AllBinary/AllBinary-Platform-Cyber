@@ -14,7 +14,7 @@ func GameTickTimeDelayHelperFactory__clinit() int:
         return 0
     GameTickTimeDelayHelperFactory__sinit = 1
     Object__clinit()
-    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1(((-1)))
+    GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1((-1))
     return 0
 func GameTickTimeDelayHelperFactory__initFields(this int) int:
     return 0

@@ -63,7 +63,7 @@ func AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this int, p_image 
     if jt(jb((jt(jb((0 != l_scaleWidth))) and jt(jb((0 != l_scaleHeight)))))):
         var l_scaleX int = jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width)))))))
         var l_scaleY int = jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height)))))))
-        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((1.0)))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd((1.0)))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd((0.0)))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd((0.0))))))))))))):
+        if jt(jb((jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(1.0))))) and jt(jb(jr_feq(jf(l_scaleY), jf(jd(1.0))))))))) or jt((jb((jt(jb(jr_feq(jf(l_scaleX), jf(jd(0.0))))) or jt(jb(jr_feq(jf(l_scaleY), jf(jd(0.0)))))))))))):
             l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
             if (0 != jexc):
                 return 0
@@ -72,10 +72,10 @@ func AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this int, p_image 
                 return 0
         else:
             if jt(jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)):
-                var l_width2 int = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd((0.5)))))))
+                var l_width2 int = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5))))))
                 if (0 != jexc):
                     return 0
-                var l_height2 int = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleHeight)))) - jf(jd((0.5)))))))
+                var l_height2 int = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleHeight)))) - jf(jd(0.5))))))
                 if (0 != jexc):
                     return 0
                 var l_multiplesOf16Width int = jidiv(l_width2, 16)
@@ -85,10 +85,10 @@ func AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this int, p_image 
                 var l_by16Height int = ji((l_multiplesOf16Height * 16))
                 l_scaleY = jd2f(jd((jf((jd2f(jl2d(l_by16Height)))) / jf(jd2f(jl2d(l_height))))))
                 if jt(jb((l_scaleWidth < l_width))):
-                    l_scaleX = jd2f(jd((jf(l_scaleX) * jf(jd((2.35))))))
+                    l_scaleX = jd2f(jd((jf(l_scaleX) * jf(jd(2.35)))))
                 if jt(jb((l_scaleHeight < l_height))):
-                    l_scaleY = jd2f(jd((jf(l_scaleY) * jf(jd((2.35))))))
-            l_scaledImage = jm_createImage2_7__hOODDDDZ(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, jd((1.0)), l_scaleY, jd((1.0)), 1)
+                    l_scaleY = jd2f(jd((jf(l_scaleY) * jf(jd(2.35)))))
+            l_scaledImage = jm_createImage2_7__hOODDDDZ(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, jd(1.0), l_scaleY, jd(1.0), 1)
             if (0 != jexc):
                 return 0
             l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))))

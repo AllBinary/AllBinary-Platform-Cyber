@@ -259,10 +259,10 @@ func StartCanvas__m_getCustomCommands_0(this int) int:
         jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
         if (0 != jexc):
             return 0
-        var l_commandArray_d1 int = jm_toArray_0(l_commandList)
+        var l_commandArray int = jm_toArray_0(l_commandList)
         if (0 != jexc):
             return 0
-        return l_commandArray_d1
+        return l_commandArray
     return 0
 func StartCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener

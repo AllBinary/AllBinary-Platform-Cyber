@@ -136,10 +136,10 @@ func ThreadPool__m_runTaskWithPriority_1__pO(this int, p_task int) int:
                 if (0 != jexc):
                     return 0
             else:
-                var l_index_d1 int = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+                var l_index int = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
                 if (0 != jexc):
                     return 0
-                jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index_d1, l_task)
+                jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
                 if (0 != jexc):
                     return 0
             jm_notify_0(this)

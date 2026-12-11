@@ -82,15 +82,15 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
         return 0
     var l_size2 int = jr_alen(l_textItemArray)
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N74217 bool = true
         while true:
             if (not jfirst_N74217):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N74217 = false
-            if (not jt(jb((l_index_d1 < l_size2)))):
+            if (not jt(jb((l_index < l_size2)))):
                 break
-            jr_aset(l_textItemArray, l_index_d1, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index_d1))
+            jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))
             if (0 != jexc):
                 break
     if (0 != jexc):

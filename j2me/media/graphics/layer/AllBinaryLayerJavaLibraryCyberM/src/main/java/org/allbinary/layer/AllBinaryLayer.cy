@@ -158,9 +158,9 @@ func AllBinaryLayer__m_implmentsCollidableInterface_0(this int) int:
 func AllBinaryLayer__m_implementsThreedInterface_0(this int) int:
     return jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())
 func AllBinaryLayer__m_getType_0(this int) int:
-    return ((-1))
+    return (-1)
 func AllBinaryLayer__m_getMultiPlayerType_0(this int) int:
-    return ((-1))
+    return (-1)
 func AllBinaryLayer__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     var l_commonSeps int = CommonSeps__s_getInstance_0()

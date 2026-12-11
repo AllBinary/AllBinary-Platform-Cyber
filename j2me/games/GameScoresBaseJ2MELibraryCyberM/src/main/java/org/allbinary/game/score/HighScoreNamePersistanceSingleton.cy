@@ -198,9 +198,9 @@ func HighScoreNamePersistanceSingleton__m_load_2__pOO(this int, p_abeClientInfor
                     break
             break
         if ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-            var l_e_d1 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e_d1)
+            jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 return 0
         if (0 != jexc):
@@ -258,9 +258,9 @@ func HighScoreNamePersistanceSingleton__m_save_3__pOOS(this int, p_abeClientInfo
                     break
             break
         if ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-            var l_e_d1 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e_d1)
+            jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 return 0
         if (0 != jexc):

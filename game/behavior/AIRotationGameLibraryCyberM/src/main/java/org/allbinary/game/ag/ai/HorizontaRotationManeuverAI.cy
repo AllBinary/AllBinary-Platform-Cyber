@@ -142,10 +142,10 @@ func HorizontaRotationManeuverAI__m_reverse_0(this int) int:
         if (0 != jexc):
             return 0
     else jt(jb(jr_ieq(l_frame, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))))):
-        var l_rotationAnimationInterfaceCompositeInterface_d1 int = jm_getOwnerLayerInterface_0(this)
+        var l_rotationAnimationInterfaceCompositeInterface int = jm_getOwnerLayerInterface_0(this)
         if (0 != jexc):
             return 0
-        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface_d1, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))
         if (0 != jexc):
             return 0
         jm_zero_0(HorizontaRotationManeuverAI__uget_baseVelocityInterface(this))

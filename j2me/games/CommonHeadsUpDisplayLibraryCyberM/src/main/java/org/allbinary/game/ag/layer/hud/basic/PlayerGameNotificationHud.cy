@@ -153,7 +153,7 @@ func PlayerGameNotificationHud__m_processTick_0(this int) int:
         if (0 != jexc):
             return 0
         if jt(jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this))):
-            PlayerGameNotificationHud__uset_offsetY(this, ((-54)))
+            PlayerGameNotificationHud__uset_offsetY(this, (-54))
         else:
             PlayerGameNotificationHud__uset_offsetY(this, 0)
         if jt(jb((jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this)) > 0))):

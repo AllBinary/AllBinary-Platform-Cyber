@@ -278,5 +278,5 @@ func RunnableCanvas__m_run_0(this int) int:
 func RunnableCanvas__m_end2_0(this int) int:
     return 0
 func RunnableCanvas__m_getType_0(this int) int:
-    return ((-1))
+    return (-1)
 

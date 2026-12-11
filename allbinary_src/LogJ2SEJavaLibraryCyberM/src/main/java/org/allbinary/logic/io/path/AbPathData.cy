@@ -53,9 +53,9 @@ func AbPathData__m_getExtensionIndex_1__pS(this int, p_filePath int) int:
     if (0 != jexc):
         return 0
     if jt(jb((l_indexOfFileExtensionDelmiter < 0))):
-        return ((-1))
+        return (-1)
     if jt(jb((l_indexOfFileExtensionDelmiter < l_indexOfLatDelimiter))):
-        return ((-1))
+        return (-1)
     return l_indexOfFileExtensionDelmiter
 func AbPathData__m_getExtensionWithDot_1__pS(this int, p_filePath int) int:
     var l_filePath int = p_filePath
@@ -100,10 +100,10 @@ func AbPathData__m_getNameFromPath_1__pS(this int, p_path int) int:
             return 0
         return jm_getNameFromPath_1__hS(this, l_categoryName)
     else:
-        var l_categoryName_d1 int = jm_substring_1__hI(l_path, ji((l_endIndex + 1)))
+        var l_categoryName int = jm_substring_1__hI(l_path, ji((l_endIndex + 1)))
         if (0 != jexc):
             return 0
-        return l_categoryName_d1
+        return l_categoryName
     return 0
 func AbPathData__m_removeNameFromPath_1__pS(this int, p_path int) int:
     var l_path int = p_path

@@ -9,7 +9,7 @@ func HudTimer__clinit() int:
     Object__clinit()
     return 0
 func HudTimer__initFields(this int) int:
-    HudTimer__uset_startTime(this, ((-1)))
+    HudTimer__uset_startTime(this, (-1))
     if (0 != jexc):
         return 0
     HudTimer__uset_hundrethsString(this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()))

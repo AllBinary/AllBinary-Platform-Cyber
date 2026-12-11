@@ -21,7 +21,7 @@ func BasicColorUtil__initFields(this int) int:
     BasicColorUtil__uset_ZERO_ARRAY(this, jr_newArray(0))
     if (0 != jexc):
         return 0
-    BasicColorUtil__uset_ALPHA(this, ji(4278190080))
+    BasicColorUtil__uset_ALPHA(this, ji(0xFF000000))
     if (0 != jexc):
         return 0
     BasicColorUtil__uset_isAlpha(this, 1)
@@ -54,21 +54,21 @@ func BasicColorUtil__m_getRGB_3__pIII(this int, p_red int, p_green int, p_blue i
     if jt(BasicColorUtil__uget_isAlpha(this)):
         if jt(BasicColorUtil__uget_ffOpaque(this)):
             l_value = BasicColorUtil__uget_ALPHA(this)
-    l_value = (((jishl(l_red, 16)) | l_value))
-    l_value = (((jishl(l_green, 8)) | l_value))
-    l_value = ((l_blue | l_value))
+    l_value = ((jishl(l_red, 16)) | l_value)
+    l_value = ((jishl(l_green, 8)) | l_value)
+    l_value = (l_blue | l_value)
     return l_value
 func BasicColorUtil__m_getARGB_4__pIIII(this int, p_alphaValue int, p_r int, p_g int, p_b int) int:
     var l_alphaValue int = p_alphaValue
     var l_r int = p_r
     var l_g int = p_g
     var l_b int = p_b
-    return ji((ji((ji((((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this)))) + ((((jishl(l_r, 16)) & 16711680))))) + ((((jishl(l_g, 8)) & 65280))))) + (((l_b & 255)))))
+    return ji((ji((ji(((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + (((jishl(l_r, 16)) & 0x00FF0000)))) + (((jishl(l_g, 8)) & 0x0000FF00)))) + ((l_b & 0x000000FF))))
 func BasicColorUtil__m_get_2__pII(this int, p_alphaValue int, p_color int) int:
     var l_alphaValue int = p_alphaValue
     var l_color int = p_color
-    return ji((((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this)))) + l_color))
+    return ji(((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + l_color))
 func BasicColorUtil__m_invert_1__pI(this int, p_color int) int:
     var l_color int = p_color
-    return (((ji((16777215 - l_color))) | BasicColorUtil__uget_ALPHA(this)))
+    return ((ji((0xFFFFFF - l_color))) | BasicColorUtil__uget_ALPHA(this))
 

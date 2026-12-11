@@ -118,11 +118,11 @@ func BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII(this int, p_width int, p_he
     if jt(jb(jr_ieq(jgetf_BOTTOMLEFT(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = ji((BasicHud_1__uget_bufferZone(this) + 2))
         l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this)))
-        l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_LEFT()))
+        l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_LEFT())
     else jt(jb(jr_ieq(jgetf_BOTTOMRIGHT(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = ji((l_width - l_maxWidth))
         l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this)))
-        l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_RIGHT()))
+        l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_RIGHT())
     else jt(jb(jr_ieq(jgetf_TOPLEFT(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = ji((BasicHud_1__uget_bufferZone(this) + 2))
         l_y = ji((BasicHud_1__uget_bufferZone(this) + 5))
@@ -130,15 +130,15 @@ func BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII(this int, p_width int, p_he
     else jt(jb(jr_ieq(jgetf_TOPRIGHT(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = ji((l_width - l_maxWidth))
         l_y = ji((BasicHud_1__uget_bufferZone(this) + 5))
-        l_anchor = ((Graphics__sget_TOP() & Graphics__sget_RIGHT()))
+        l_anchor = (Graphics__sget_TOP() & Graphics__sget_RIGHT())
     else jt(jb(jr_ieq(jgetf_TOPCENTER(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = (jidiv((ji((l_width - l_maxWidth))), 2))
         l_y = ji((BasicHud_1__uget_bufferZone(this) + 5))
-        l_anchor = ((Graphics__sget_TOP() & Graphics__sget_HCENTER()))
+        l_anchor = (Graphics__sget_TOP() & Graphics__sget_HCENTER())
     else jt(jb(jr_ieq(jgetf_BOTTOMCENTER(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = (jidiv((ji((l_width - l_maxWidth))), 2))
         l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this)))
-        l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_HCENTER()))
+        l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_HCENTER())
     else jt(jb(jr_ieq(jgetf_ABSOLUTE(l_basicHudFactory), jm_getLocation_0(this)))):
         l_x = l_maxHeight
         l_y = l_maxWidth

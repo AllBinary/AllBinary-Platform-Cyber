@@ -77,7 +77,7 @@ func ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title int, p_items int, p_fo
     var l_foregroundBasicColor int = p_foregroundBasicColor
     while true:
         if jt(jb(jr_ieq(l_formPaintableFactory, ItemPaintableFactory__s_getInstance_0()))):
-            return ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor)
+            return ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor)
         else:
             var l_commonStrings int = CommonStrings__s_getInstance_0()
             if (0 != jexc):
@@ -93,13 +93,13 @@ func ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title int, p_items int, p_fo
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        var l_logUtil_d1 int = LogUtil__s_getInstance_0()
+        var l_logUtil int = LogUtil__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSU(l_logUtil_d1, jgetf_EXCEPTION(l_commonStrings_d1), l_logUtil_d1, jgetf_EXCEPTION(l_commonStrings_d1), l_e)
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_e)
         if (0 != jexc):
             return 0
         return PaintableForm__s_getNullPaintableForm_0()
@@ -237,7 +237,7 @@ func ScrollSelectionForm__m_getSelectedItem_1__pO(this int, p_point int) int:
     var l_index int = jm_getSelectedIndexForPoint_1__hO(this, l_point)
     if (0 != jexc):
         return 0
-    if jt(jb((not jr_ieq(l_index, ((-1)))))):
+    if jt(jb((not jr_ieq(l_index, (-1))))):
         return jm_get_1__hI(this, l_index)
     else:
         return ABCustomItem__s_getNullInstance_0()
@@ -264,7 +264,7 @@ func ScrollSelectionForm__m_getItemIndex_1__pO(this int, p_item int) int:
                 return l_index
     if (0 != jexc):
         return 0
-    return ((-1))
+    return (-1)
 func ScrollSelectionForm__m_getStartIndex_0(this int) int:
     return 0
 func ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this int, p_point int) int:
@@ -372,14 +372,14 @@ func ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this int, p_point int
                     break
     if (0 != jexc):
         return 0
-    return ((-1))
+    return (-1)
 func ScrollSelectionForm__m_processInputKey_1__pI(this int, p_gameKeyCode int) int:
     var l_gameKeyCode int = p_gameKeyCode
     var l_formTypeFactory int = FormTypeFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
     if jt(jb((0 == jm_size_0(this)))):
-        return ((-1))
+        return (-1)
     var l_index int = jm_getSelectedIndex_0(this)
     if (0 != jexc):
         return 0
@@ -414,7 +414,7 @@ func ScrollSelectionForm__m_processInputKey_1__pI(this int, p_gameKeyCode int) i
         jm_setSelectedIndex_1__hI(this, l_index)
         if (0 != jexc):
             return 0
-    return ((-1))
+    return (-1)
 func ScrollSelectionForm__m_isInForm_1__pO(this int, p_point int) int:
     var l_point int = p_point
     if jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point))):

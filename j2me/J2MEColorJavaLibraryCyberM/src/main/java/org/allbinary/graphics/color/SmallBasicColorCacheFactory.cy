@@ -73,8 +73,8 @@ func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this int, p_colorAsInt 
                 return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index)
     if (0 != jexc):
         return 0
-    var l_ALPHA_MASK int = ji(4278190080)
-    l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), ((l_colorAsInt & l_ALPHA_MASK)), ((l_colorAsInt & 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    var l_ALPHA_MASK int = ji(0xFF000000)
+    l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 0x00FFFFFF), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     if (0 != jexc):
         return 0
     jm_add_1__hO(this, l_basicColor)

@@ -136,7 +136,7 @@ func LoadGameForm__m_getSelectedId_0(this int) int:
             return 0
         return jm_getSelectedIndex_0(l_choiceGroup)
     else:
-        return ((-1))
+        return (-1)
     return 0
 func LoadGameForm__m_getSelectedText_0(this int) int:
     if jt(LoadGameForm__uget_areChoices(this)):
@@ -148,6 +148,6 @@ func LoadGameForm__m_getSelectedText_0(this int) int:
             return 0
         return l_value
     else:
-        return ((-1))
+        return (-1)
     return 0
 

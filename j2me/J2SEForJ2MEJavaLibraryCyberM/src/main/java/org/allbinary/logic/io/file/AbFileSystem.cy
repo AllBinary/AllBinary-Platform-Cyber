@@ -89,13 +89,13 @@ func AbFileSystem__m_readAsString_2__pSA(this int, p_fileName int, p_bytes int) 
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N70595 int = jexc
+        var jsave_N70581 int = jexc
         jexc = 0
         jm_close_1__hO(this, l_closeable)
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N70595
+            jexc = jsave_N70581
     if (0 != jexc):
         return 0
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())

@@ -78,5 +78,5 @@ func HealthBarAnimation__m_getY_0(this int) int:
         return ji((jm_getY_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) - 4))
     else jt(jb(jr_ieq(HealthBarAnimation__uget_location(this), jgetf_BOTTOMLEFT(l_basicHudFactory)))):
         return ji((jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) + 4))
-    return ((-1))
+    return (-1)
 

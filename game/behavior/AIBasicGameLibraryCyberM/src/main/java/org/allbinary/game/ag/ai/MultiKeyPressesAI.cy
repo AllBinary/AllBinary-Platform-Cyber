@@ -57,7 +57,7 @@ func MultiKeyPressesAI__m_update_0(this int) int:
                 var l_key int = jm_intValue_0(jr_aget(l_keys, l_index))
                 if (0 != jexc):
                     break
-                if jt(jb((not jr_ieq(l_key, ((-1)))))):
+                if jt(jb((not jr_ieq(l_key, (-1))))):
                     jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                     if (0 != jexc):
                         break
@@ -65,19 +65,19 @@ func MultiKeyPressesAI__m_update_0(this int) int:
             return 0
     else:
         if true:
-            var l_index_d1 int = 0
+            var l_index int = 0
             var jfirst_N71564 bool = true
             while true:
                 if (not jfirst_N71564):
-                    l_index_d1 = ji((l_index_d1 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N71564 = false
-                if (not jt(jb((l_index_d1 < l_size)))):
+                if (not jt(jb((l_index < l_size)))):
                     break
-                var l_key_d1 int = jm_intValue_0(jr_aget(l_keys, l_index_d1))
+                var l_key int = jm_intValue_0(jr_aget(l_keys, l_index))
                 if (0 != jexc):
                     break
-                if jt(jb((not jr_ieq(l_key_d1, ((-1)))))):
-                    jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key_d1))
+                if jt(jb((not jr_ieq(l_key, (-1))))):
+                    jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                     if (0 != jexc):
                         break
         if (0 != jexc):

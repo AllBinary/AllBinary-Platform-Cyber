@@ -65,10 +65,10 @@ func AbeClientInformation__m_init_0(this int) int:
         var l_logUtil int = LogUtil__s_getInstance_0()
         if (0 != jexc):
             return 0
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings_d1), this, jgetf_CONSTRUCTOR(l_commonStrings_d1), l_e)
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if (0 != jexc):
             return 0
     if (0 != jexc):

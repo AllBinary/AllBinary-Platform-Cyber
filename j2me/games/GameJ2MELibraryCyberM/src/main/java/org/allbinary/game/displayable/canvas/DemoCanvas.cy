@@ -129,7 +129,7 @@ func DemoCanvas__initFields(this int) int:
     DemoCanvas__uset_gameKeyEventFactory(this, GameKeyEventFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
-    DemoCanvas__uset_lastKeyNotMapped(this, ((-1)))
+    DemoCanvas__uset_lastKeyNotMapped(this, (-1))
     if (0 != jexc):
         return 0
     DemoCanvas__uset_SET_STATE(this, jr_str('setState'))
@@ -287,10 +287,10 @@ func DemoCanvas__m_getCustomCommands_0(this int) int:
         jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
         if (0 != jexc):
             return 0
-        var l_commandArray_d1 int = jm_toArray_0(l_commandList)
+        var l_commandArray int = jm_toArray_0(l_commandList)
         if (0 != jexc):
             return 0
-        return l_commandArray_d1
+        return l_commandArray
     return 0
 func DemoCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
@@ -370,7 +370,7 @@ func DemoCanvas__m_initMenu_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(jm_getMenuForm_0(this), ScrollSelectionFormNoneFactory__s_getInstance_0())))):
-        jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this, jm_getMenuForm_0(this)))
+        jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, jm_getMenuForm_0(this)))
         if (0 != jexc):
             return 0
     jm_open_0(this)
@@ -913,16 +913,16 @@ func DemoCanvas__m_run_0(this int) int:
             if (0 != jexc):
                 break
         if jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) or jt(J2MEUtil__s_isHTML_0())))):
-            var l_demoGameRunnable_d1 int = DemoGameRunnable__new_1(this)
+            var l_demoGameRunnable int = DemoGameRunnable__new_1(this)
             if (0 != jexc):
                 break
-            var l_currentDisplayableFactory_d1 int = CurrentDisplayableFactory__s_getInstance_0()
+            var l_currentDisplayableFactory int = CurrentDisplayableFactory__s_getInstance_0()
             if (0 != jexc):
                 break
-            jm_setRunnable_1__hO(l_currentDisplayableFactory_d1, l_demoGameRunnable_d1)
+            jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
             if (0 != jexc):
                 break
-            jm_setMyCanvas_1__hO(l_currentDisplayableFactory_d1, this)
+            jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this)
             if (0 != jexc):
                 break
         else:

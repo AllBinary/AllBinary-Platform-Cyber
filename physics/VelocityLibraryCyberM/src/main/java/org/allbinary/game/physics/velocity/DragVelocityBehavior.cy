@@ -45,13 +45,13 @@ func DragVelocityBehavior__m_reduce_3__pOII(this int, p_velocityProperties int, 
         if (0 != jexc):
             return 0
     if jt(jb((0 != jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties))))):
-        var l_basicDecimal_d1 int = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
+        var l_basicDecimal int = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
         if (0 != jexc):
             return 0
-        jm_multiplyint_1__hI(l_basicDecimal_d1, l_nominator)
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
         if (0 != jexc):
             return 0
-        jm_divideint_1__hI(l_basicDecimal_d1, l_denominator)
+        jm_divideint_1__hI(l_basicDecimal, l_denominator)
         if (0 != jexc):
             return 0
     return 0

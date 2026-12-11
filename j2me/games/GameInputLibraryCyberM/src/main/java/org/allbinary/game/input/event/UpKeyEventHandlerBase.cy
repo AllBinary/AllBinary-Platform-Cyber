@@ -104,11 +104,11 @@ func UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this int, p_eventObject 
                 break
     if (0 != jexc):
         return 0
-    var l_index_d1 int = 0
+    var l_index int = 0
     var l_eventListenerInterface int = 0
-    while jt(jb((l_index_d1 < jm_size_0(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this))))):
+    while jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this))))):
         while true:
-            l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index_d1)
+            l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index)
             if (0 != jexc):
                 break
             jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface)
@@ -116,14 +116,14 @@ func UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this int, p_eventObject 
                 break
             break
         if ((0 != jexc) and (jr_catch(jcid_Exception))):
-            var l_e_d1 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e_d1)
+            jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if (0 != jexc):
                 break
         if (0 != jexc):
             break
-        l_index_d1 = ji((l_index_d1 + 1))
+        l_index = ji((l_index + 1))
     if (0 != jexc):
         return 0
     return 0

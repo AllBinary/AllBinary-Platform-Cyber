@@ -67,7 +67,7 @@ func ABCustomItem__m_setHeight_1__pI(this int, p_height int) int:
     var l_height int = p_height
     return 0
 func ABCustomItem__m_getValue_0(this int) int:
-    return jd((0.0))
+    return jd(0.0)
 func ABCustomItem__m_setValue_1__pD(this int, p_value int) int:
     var l_value int = p_value
     return 0

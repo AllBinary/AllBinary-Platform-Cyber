@@ -141,18 +141,18 @@ func BasicArrayList__m_remove_1__pO(this int, p_anyType int) int:
             return 0
     else:
         if true:
-            var l_index_d1 int = 0
+            var l_index int = 0
             var jfirst_N68906 bool = true
             while true:
                 if (not jfirst_N68906):
-                    l_index_d1 = ji((l_index_d1 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N68906 = false
-                if (not jt(jb((l_index_d1 < BasicArrayList__uget_currentIndex(this))))):
+                if (not jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))):
                     break
-                if jt(jb((jt(jb(jr_ieq(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index_d1)))) or jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index_d1)))))):
-                    var l_numMoved_d1 int = ji((ji((BasicArrayList__uget_currentIndex(this) - l_index_d1)) - 1))
-                    if jt(jb((l_numMoved_d1 > 0))):
-                        jr_arraycopy(BasicArrayList__uget_objectArray(this), ji((l_index_d1 + 1)), BasicArrayList__uget_objectArray(this), l_index_d1, l_numMoved_d1)
+                if jt(jb((jt(jb(jr_ieq(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index)))) or jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index)))))):
+                    var l_numMoved int = ji((ji((BasicArrayList__uget_currentIndex(this) - l_index)) - 1))
+                    if jt(jb((l_numMoved > 0))):
+                        jr_arraycopy(BasicArrayList__uget_objectArray(this), ji((l_index + 1)), BasicArrayList__uget_objectArray(this), l_index, l_numMoved)
                         if (0 != jexc):
                             break
                     jr_aset(BasicArrayList__uget_objectArray(this), BasicArrayList__uset_currentIndex(this, ji((BasicArrayList__uget_currentIndex(this) - 1))), 0)
@@ -258,19 +258,19 @@ func BasicArrayList__m_indexOf_1__pO(this int, p_anyType int) int:
             return 0
     else:
         if true:
-            var l_i_d1 int = 0
+            var l_i int = 0
             var jfirst_N71272 bool = true
             while true:
                 if (not jfirst_N71272):
-                    l_i_d1 = ji((l_i_d1 + 1))
+                    l_i = ji((l_i + 1))
                 jfirst_N71272 = false
-                if (not jt(jb((l_i_d1 < BasicArrayList__uget_currentIndex(this))))):
+                if (not jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))):
                     break
-                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i_d1))):
-                    return l_i_d1
+                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))):
+                    return l_i
         if (0 != jexc):
             return 0
-    return ((-1))
+    return (-1)
 func BasicArrayList__m_lastIndexOf_1__pO(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     if jt(jb((0 == l_anyType))):
@@ -289,19 +289,19 @@ func BasicArrayList__m_lastIndexOf_1__pO(this int, p_anyType int) int:
             return 0
     else:
         if true:
-            var l_i_d1 int = ji((BasicArrayList__uget_currentIndex(this) - 1))
+            var l_i int = ji((BasicArrayList__uget_currentIndex(this) - 1))
             var jfirst_N71656 bool = true
             while true:
                 if (not jfirst_N71656):
-                    l_i_d1 = ji((l_i_d1 - 1))
+                    l_i = ji((l_i - 1))
                 jfirst_N71656 = false
-                if (not jt(jb((l_i_d1 >= 0)))):
+                if (not jt(jb((l_i >= 0)))):
                     break
-                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i_d1))):
-                    return l_i_d1
+                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))):
+                    return l_i
         if (0 != jexc):
             return 0
-    return ((-1))
+    return (-1)
 func BasicArrayList__m_get_1__pI(this int, p_index int) int:
     var l_index int = p_index
     if jt(jb((l_index >= BasicArrayList__uget_currentIndex(this)))):

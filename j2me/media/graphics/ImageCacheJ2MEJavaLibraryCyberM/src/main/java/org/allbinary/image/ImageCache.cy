@@ -90,7 +90,7 @@ func ImageCache__m_get_3__pSII(this int, p_caller int, p_width int, p_height int
             return 0
         var l_widths int = ImageCache__uget_widths(this)
         if jt(jb((ImageCache__uget_nextIndex(this) > ji((jr_alen(l_widths) - 1))))):
-            if jt(jb(jr_ieq(l_foundIndex, ((-1))))):
+            if jt(jb(jr_ieq(l_foundIndex, (-1)))):
                 l_foundIndex = ImageCache__uget_nextIndex(this)
                 jr_aset(l_widths, ImageCache__uget_nextIndex(this), l_width)
                 if (0 != jexc):

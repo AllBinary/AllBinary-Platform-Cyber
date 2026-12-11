@@ -23,7 +23,7 @@ func GameInfo__clinit() int:
         return 0
     GameInfo__sinit = 1
     Object__clinit()
-    GameInfo__sv_NONE = GameInfo__new_5(jgetf_NONE(GameTypeFactory__s_getInstance_0()), GameMode__sget_NONE(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), ((-1)), ((-1)))
+    GameInfo__sv_NONE = GameInfo__new_5(jgetf_NONE(GameTypeFactory__s_getInstance_0()), GameMode__sget_NONE(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), (-1), (-1))
     GameInfo__sv_LEVEL_NAME = jr_str('LEVEL')
     return 0
 func GameInfo__initFields(this int) int:

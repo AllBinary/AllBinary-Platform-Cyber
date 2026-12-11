@@ -81,15 +81,15 @@ func AboutPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
         return 0
     var l_size int = jr_alen(AboutPaintable__uget_developers(this))
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N70593 bool = true
         while true:
             if (not jfirst_N70593):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N70593 = false
-            if (not jt(jb((l_index_d1 < l_size)))):
+            if (not jt(jb((l_index < l_size)))):
                 break
-            jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index_d1, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index_d1)), 1)))
+            jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -128,15 +128,15 @@ func AboutPaintable__m_paint_1__pO(this int, p_graphics int) int:
         return 0
     var l_size int = jr_alen(AboutPaintable__uget_developers(this))
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N71377 bool = true
         while true:
             if (not jfirst_N71377):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N71377 = false
-            if (not jt(jb((l_index_d1 < l_size)))):
+            if (not jt(jb((l_index < l_size)))):
                 break
-            jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index_d1), ji((l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index_d1))), ji(((ji((ji((5 + l_infoSize)) + l_index_d1))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this))
+            jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index))), ji(((ji((ji((5 + l_infoSize)) + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this))
             if (0 != jexc):
                 break
     if (0 != jexc):

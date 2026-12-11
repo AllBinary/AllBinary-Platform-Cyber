@@ -21,7 +21,7 @@ func SmallLongFactory__initFields(this int) int:
     SmallLongFactory__uset_NEGATIVE_MAX(this, 500)
     if (0 != jexc):
         return 0
-    SmallLongFactory__uset_POSITIVE_MAX(this, 721)
+    SmallLongFactory__uset_POSITIVE_MAX(this, 0x2D1)
     if (0 != jexc):
         return 0
     SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this)))))
@@ -61,15 +61,15 @@ func SmallLongFactory__m_initWithRange_2__pII(this int, p_value int, p_negativeV
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = ji((l_negativeValue - 1))
+        var l_index int = ji((l_negativeValue - 1))
         var jfirst_N66615 bool = true
         while true:
             if (not jfirst_N66615):
-                l_index_d1 = ji((l_index_d1 - 1))
+                l_index = ji((l_index - 1))
             jfirst_N66615 = false
-            if (not jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this))))):
+            if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))):
                 break
-            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0 - l_index_d1))))
+            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0 - l_index))))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -98,15 +98,15 @@ func SmallLongFactory__m_init_0(this int) int:
             if (0 != jexc):
                 return 0
             if true:
-                var l_index_d1 int = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1))
+                var l_index int = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1))
                 var jfirst_N67239 bool = true
                 while true:
                     if (not jfirst_N67239):
-                        l_index_d1 = ji((l_index_d1 - 1))
+                        l_index = ji((l_index - 1))
                     jfirst_N67239 = false
-                    if (not jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this))))):
+                    if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))):
                         break
-                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0 - l_index_d1))))
+                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0 - l_index))))
                     if (0 != jexc):
                         break
             if (0 != jexc):
@@ -130,7 +130,7 @@ func SmallLongFactory__new_0() int:
 func SmallLongFactory__m_getInstanceNoThrow_1__pL(this int, p_index int) int:
     var l_index int = p_index
     if jt(jb((jladd(l_index, SmallLongFactory__uget_NEGATIVE_MAX(this)) > ji((jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(this)) - 1))))):
-        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((((-1)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
+        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(((-1) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
     return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(((ji(l_index)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
 func SmallLongFactory__m_getString_1__pI(this int, p_index int) int:
     var l_index int = p_index

@@ -47,7 +47,7 @@ func StreamUtil__m_get_3__pOOA(this int, p_inputStream int, p_outputStream int, 
         l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
         if (0 != jexc):
             break
-        if jt(jb((not jr_ieq(l_len, ((-1)))))):
+        if jt(jb((not jr_ieq(l_len, (-1))))):
             pass
         else:
             break

@@ -123,7 +123,7 @@ func PlayerComposite__m_setMediaTime_1__pL(this int, p_now int) int:
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str('setMediaTime'), l_e)
         if (0 != jexc):
             return 0
-        return ((-1))
+        return (-1)
     if (0 != jexc):
         return 0
     return 0

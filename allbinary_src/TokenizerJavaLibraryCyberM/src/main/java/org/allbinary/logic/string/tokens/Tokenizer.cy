@@ -53,11 +53,11 @@ func Tokenizer__m_getInsideSep_1__pS(this int, p_string int) int:
         l_index = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this), l_index)
         if (0 != jexc):
             break
-        if jt(jb((not jr_ieq(l_index, ((-1)))))):
+        if jt(jb((not jr_ieq(l_index, (-1))))):
             var l_end int = jm_indexOf_2__hSI(l_string, Tokenizer__uget_endSep(this), ji((l_index + jm_length_0(Tokenizer__uget_sep(this)))))
             if (0 != jexc):
                 break
-            if jt(jb((not jr_ieq(l_end, ((-1)))))):
+            if jt(jb((not jr_ieq(l_end, (-1))))):
                 jm_add_1__hS(l_tokenList, jm_substring_2__hII(l_string, ji((l_index + jm_length_0(Tokenizer__uget_sep(this)))), ji((l_end - (ji((jm_length_0(Tokenizer__uget_endSep(this)) - 1)))))))
                 if (0 != jexc):
                     break
@@ -80,7 +80,7 @@ func Tokenizer__m_getTokensFromString_2__pSO(this int, p_string int, p_tokenVect
         l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this), l_index)
         if (0 != jexc):
             break
-        if jt(jb((not jr_ieq(l_end, ((-1)))))):
+        if jt(jb((not jr_ieq(l_end, (-1))))):
             jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, l_end))
             if (0 != jexc):
                 break

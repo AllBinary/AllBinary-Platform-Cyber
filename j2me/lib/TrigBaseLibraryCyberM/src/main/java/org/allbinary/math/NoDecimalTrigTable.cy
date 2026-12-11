@@ -589,541 +589,541 @@ func NoDecimalTrigTable__init_0(this int) int:
     jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 180, 0)
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 181, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 181, (-174))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 182, ((-348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 182, (-348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 183, ((-523)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 183, (-523))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 184, ((-697)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 184, (-697))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 185, ((-871)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 185, (-871))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 186, ((-1045)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 186, (-1045))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 187, ((-1218)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 187, (-1218))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 188, ((-1391)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 188, (-1391))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 189, ((-1564)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 189, (-1564))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 190, ((-1736)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 190, (-1736))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 191, ((-1908)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 191, (-1908))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 192, ((-2079)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 192, (-2079))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 193, ((-2249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 193, (-2249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 194, ((-2419)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 194, (-2419))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 195, ((-2588)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 195, (-2588))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 196, ((-2756)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 196, (-2756))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 197, ((-2923)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 197, (-2923))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 198, ((-3090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 198, (-3090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 199, ((-3255)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 199, (-3255))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 200, ((-3420)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 200, (-3420))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 201, ((-3583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 201, (-3583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 202, ((-3746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 202, (-3746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 203, ((-3907)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 203, (-3907))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 204, ((-4067)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 204, (-4067))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 205, ((-4226)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 205, (-4226))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 206, ((-4383)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 206, (-4383))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 207, ((-4539)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 207, (-4539))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 208, ((-4694)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 208, (-4694))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 209, ((-4848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 209, (-4848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 210, ((-5000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 210, (-5000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 211, ((-5150)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 211, (-5150))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 212, ((-5299)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 212, (-5299))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 213, ((-5446)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 213, (-5446))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 214, ((-5591)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 214, (-5591))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 215, ((-5735)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 215, (-5735))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 216, ((-5877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 216, (-5877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 217, ((-6018)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 217, (-6018))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 218, ((-6156)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 218, (-6156))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 219, ((-6293)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 219, (-6293))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 220, ((-6427)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 220, (-6427))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 221, ((-6560)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 221, (-6560))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 222, ((-6691)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 222, (-6691))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 223, ((-6819)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 223, (-6819))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 224, ((-6946)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 224, (-6946))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 225, ((-7071)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 225, (-7071))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 226, ((-7193)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 226, (-7193))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 227, ((-7313)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 227, (-7313))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 228, ((-7431)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 228, (-7431))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 229, ((-7547)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 229, (-7547))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 230, ((-7660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 230, (-7660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 231, ((-7771)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 231, (-7771))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 232, ((-7880)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 232, (-7880))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 233, ((-7986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 233, (-7986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 234, ((-8090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 234, (-8090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 235, ((-8191)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 235, (-8191))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 236, ((-8290)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 236, (-8290))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 237, ((-8386)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 237, (-8386))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 238, ((-8480)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 238, (-8480))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 239, ((-8571)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 239, (-8571))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 240, ((-8660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 240, (-8660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 241, ((-8746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 241, (-8746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 242, ((-8829)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 242, (-8829))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 243, ((-8910)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 243, (-8910))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 244, ((-8987)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 244, (-8987))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 245, ((-9063)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 245, (-9063))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 246, ((-9135)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 246, (-9135))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 247, ((-9205)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 247, (-9205))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 248, ((-9271)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 248, (-9271))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 249, ((-9335)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 249, (-9335))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 250, ((-9396)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 250, (-9396))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 251, ((-9455)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 251, (-9455))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 252, ((-9510)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 252, (-9510))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 253, ((-9563)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 253, (-9563))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 254, ((-9612)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 254, (-9612))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 255, ((-9659)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 255, (-9659))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 256, ((-9702)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 256, (-9702))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 257, ((-9743)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 257, (-9743))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 258, ((-9781)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 258, (-9781))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 259, ((-9816)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 259, (-9816))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 260, ((-9848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 260, (-9848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 261, ((-9876)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 261, (-9876))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 262, ((-9902)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 262, (-9902))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 263, ((-9925)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 263, (-9925))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 264, ((-9945)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 264, (-9945))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 265, ((-9961)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 265, (-9961))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 266, ((-9975)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 266, (-9975))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 267, ((-9986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 267, (-9986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 268, ((-9993)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 268, (-9993))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 269, ((-9998)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 269, (-9998))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 270, ((-10000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 270, (-10000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 271, ((-9998)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 271, (-9998))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 272, ((-9993)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 272, (-9993))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 273, ((-9986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 273, (-9986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 274, ((-9975)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 274, (-9975))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 275, ((-9961)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 275, (-9961))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 276, ((-9945)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 276, (-9945))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 277, ((-9925)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 277, (-9925))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 278, ((-9902)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 278, (-9902))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 279, ((-9876)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 279, (-9876))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 280, ((-9848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 280, (-9848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 281, ((-9816)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 281, (-9816))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 282, ((-9781)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 282, (-9781))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 283, ((-9743)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 283, (-9743))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 284, ((-9702)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 284, (-9702))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 285, ((-9659)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 285, (-9659))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 286, ((-9612)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 286, (-9612))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 287, ((-9563)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 287, (-9563))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 288, ((-9510)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 288, (-9510))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 289, ((-9455)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 289, (-9455))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 290, ((-9396)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 290, (-9396))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 291, ((-9335)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 291, (-9335))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 292, ((-9271)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 292, (-9271))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 293, ((-9205)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 293, (-9205))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 294, ((-9135)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 294, (-9135))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 295, ((-9063)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 295, (-9063))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 296, ((-8987)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 296, (-8987))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 297, ((-8910)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 297, (-8910))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 298, ((-8829)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 298, (-8829))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 299, ((-8746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 299, (-8746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 300, ((-8660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 300, (-8660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 301, ((-8571)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 301, (-8571))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 302, ((-8480)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 302, (-8480))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 303, ((-8386)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 303, (-8386))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 304, ((-8290)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 304, (-8290))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 305, ((-8191)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 305, (-8191))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 306, ((-8090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 306, (-8090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 307, ((-7986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 307, (-7986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 308, ((-7880)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 308, (-7880))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 309, ((-7771)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 309, (-7771))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 310, ((-7660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 310, (-7660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 311, ((-7547)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 311, (-7547))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 312, ((-7431)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 312, (-7431))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 313, ((-7313)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 313, (-7313))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 314, ((-7193)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 314, (-7193))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 315, ((-7071)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 315, (-7071))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 316, ((-6946)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 316, (-6946))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 317, ((-6819)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 317, (-6819))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 318, ((-6691)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 318, (-6691))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 319, ((-6560)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 319, (-6560))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 320, ((-6427)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 320, (-6427))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 321, ((-6293)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 321, (-6293))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 322, ((-6156)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 322, (-6156))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 323, ((-6018)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 323, (-6018))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 324, ((-5877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 324, (-5877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 325, ((-5735)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 325, (-5735))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 326, ((-5591)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 326, (-5591))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 327, ((-5446)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 327, (-5446))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 328, ((-5299)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 328, (-5299))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 329, ((-5150)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 329, (-5150))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 330, ((-5000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 330, (-5000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 331, ((-4848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 331, (-4848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 332, ((-4694)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 332, (-4694))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 333, ((-4539)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 333, (-4539))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 334, ((-4383)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 334, (-4383))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 335, ((-4226)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 335, (-4226))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 336, ((-4067)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 336, (-4067))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 337, ((-3907)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 337, (-3907))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 338, ((-3746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 338, (-3746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 339, ((-3583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 339, (-3583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 340, ((-3420)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 340, (-3420))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 341, ((-3255)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 341, (-3255))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 342, ((-3090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 342, (-3090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 343, ((-2923)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 343, (-2923))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 344, ((-2756)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 344, (-2756))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 345, ((-2588)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 345, (-2588))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 346, ((-2419)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 346, (-2419))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 347, ((-2249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 347, (-2249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 348, ((-2079)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 348, (-2079))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 349, ((-1908)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 349, (-1908))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 350, ((-1736)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 350, (-1736))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 351, ((-1564)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 351, (-1564))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 352, ((-1391)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 352, (-1391))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 353, ((-1218)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 353, (-1218))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 354, ((-1045)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 354, (-1045))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 355, ((-871)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 355, (-871))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 356, ((-697)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 356, (-697))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 357, ((-523)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 357, (-523))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 358, ((-348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 358, (-348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 359, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 359, (-174))
     if (0 != jexc):
         return 0
     jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 0, 10000)
@@ -1399,541 +1399,541 @@ func NoDecimalTrigTable__init_0(this int) int:
     jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 90, 0)
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 91, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 91, (-174))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 92, ((-348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 92, (-348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 93, ((-523)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 93, (-523))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 94, ((-697)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 94, (-697))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 95, ((-871)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 95, (-871))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 96, ((-1045)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 96, (-1045))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 97, ((-1218)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 97, (-1218))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 98, ((-1391)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 98, (-1391))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 99, ((-1564)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 99, (-1564))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 100, ((-1736)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 100, (-1736))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 101, ((-1908)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 101, (-1908))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 102, ((-2079)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 102, (-2079))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 103, ((-2249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 103, (-2249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 104, ((-2419)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 104, (-2419))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 105, ((-2588)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 105, (-2588))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 106, ((-2756)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 106, (-2756))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 107, ((-2923)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 107, (-2923))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 108, ((-3090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 108, (-3090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 109, ((-3255)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 109, (-3255))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 110, ((-3420)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 110, (-3420))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 111, ((-3583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 111, (-3583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 112, ((-3746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 112, (-3746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 113, ((-3907)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 113, (-3907))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 114, ((-4067)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 114, (-4067))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 115, ((-4226)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 115, (-4226))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 116, ((-4383)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 116, (-4383))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 117, ((-4539)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 117, (-4539))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 118, ((-4694)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 118, (-4694))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 119, ((-4848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 119, (-4848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 120, ((-4999)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 120, (-4999))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 121, ((-5150)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 121, (-5150))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 122, ((-5299)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 122, (-5299))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 123, ((-5446)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 123, (-5446))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 124, ((-5591)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 124, (-5591))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 125, ((-5735)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 125, (-5735))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 126, ((-5877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 126, (-5877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 127, ((-6018)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 127, (-6018))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 128, ((-6156)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 128, (-6156))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 129, ((-6293)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 129, (-6293))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 130, ((-6427)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 130, (-6427))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 131, ((-6560)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 131, (-6560))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 132, ((-6691)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 132, (-6691))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 133, ((-6819)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 133, (-6819))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 134, ((-6946)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 134, (-6946))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 135, ((-7071)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 135, (-7071))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 136, ((-7193)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 136, (-7193))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 137, ((-7313)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 137, (-7313))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 138, ((-7431)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 138, (-7431))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 139, ((-7547)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 139, (-7547))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 140, ((-7660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 140, (-7660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 141, ((-7771)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 141, (-7771))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 142, ((-7880)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 142, (-7880))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 143, ((-7986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 143, (-7986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 144, ((-8090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 144, (-8090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 145, ((-8191)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 145, (-8191))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 146, ((-8290)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 146, (-8290))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 147, ((-8386)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 147, (-8386))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 148, ((-8480)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 148, (-8480))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 149, ((-8571)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 149, (-8571))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 150, ((-8660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 150, (-8660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 151, ((-8746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 151, (-8746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 152, ((-8829)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 152, (-8829))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 153, ((-8910)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 153, (-8910))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 154, ((-8987)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 154, (-8987))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 155, ((-9063)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 155, (-9063))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 156, ((-9135)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 156, (-9135))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 157, ((-9205)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 157, (-9205))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 158, ((-9271)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 158, (-9271))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 159, ((-9335)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 159, (-9335))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 160, ((-9396)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 160, (-9396))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 161, ((-9455)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 161, (-9455))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 162, ((-9510)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 162, (-9510))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 163, ((-9563)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 163, (-9563))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 164, ((-9612)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 164, (-9612))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 165, ((-9659)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 165, (-9659))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 166, ((-9702)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 166, (-9702))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 167, ((-9743)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 167, (-9743))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 168, ((-9781)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 168, (-9781))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 169, ((-9816)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 169, (-9816))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 170, ((-9848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 170, (-9848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 171, ((-9876)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 171, (-9876))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 172, ((-9902)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 172, (-9902))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 173, ((-9925)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 173, (-9925))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 174, ((-9945)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 174, (-9945))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 175, ((-9961)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 175, (-9961))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 176, ((-9975)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 176, (-9975))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 177, ((-9986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 177, (-9986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 178, ((-9993)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 178, (-9993))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 179, ((-9998)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 179, (-9998))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 180, ((-10000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 180, (-10000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 181, ((-9998)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 181, (-9998))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 182, ((-9993)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 182, (-9993))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 183, ((-9986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 183, (-9986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 184, ((-9975)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 184, (-9975))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 185, ((-9961)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 185, (-9961))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 186, ((-9945)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 186, (-9945))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 187, ((-9925)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 187, (-9925))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 188, ((-9902)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 188, (-9902))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 189, ((-9876)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 189, (-9876))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 190, ((-9848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 190, (-9848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 191, ((-9816)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 191, (-9816))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 192, ((-9781)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 192, (-9781))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 193, ((-9743)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 193, (-9743))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 194, ((-9702)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 194, (-9702))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 195, ((-9659)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 195, (-9659))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 196, ((-9612)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 196, (-9612))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 197, ((-9563)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 197, (-9563))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 198, ((-9510)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 198, (-9510))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 199, ((-9455)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 199, (-9455))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 200, ((-9396)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 200, (-9396))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 201, ((-9335)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 201, (-9335))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 202, ((-9271)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 202, (-9271))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 203, ((-9205)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 203, (-9205))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 204, ((-9135)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 204, (-9135))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 205, ((-9063)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 205, (-9063))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 206, ((-8987)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 206, (-8987))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 207, ((-8910)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 207, (-8910))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 208, ((-8829)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 208, (-8829))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 209, ((-8746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 209, (-8746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 210, ((-8660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 210, (-8660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 211, ((-8571)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 211, (-8571))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 212, ((-8480)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 212, (-8480))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 213, ((-8386)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 213, (-8386))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 214, ((-8290)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 214, (-8290))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 215, ((-8191)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 215, (-8191))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 216, ((-8090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 216, (-8090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 217, ((-7986)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 217, (-7986))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 218, ((-7880)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 218, (-7880))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 219, ((-7771)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 219, (-7771))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 220, ((-7660)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 220, (-7660))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 221, ((-7547)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 221, (-7547))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 222, ((-7431)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 222, (-7431))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 223, ((-7313)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 223, (-7313))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 224, ((-7193)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 224, (-7193))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 225, ((-7071)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 225, (-7071))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 226, ((-6946)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 226, (-6946))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 227, ((-6819)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 227, (-6819))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 228, ((-6691)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 228, (-6691))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 229, ((-6560)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 229, (-6560))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 230, ((-6427)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 230, (-6427))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 231, ((-6293)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 231, (-6293))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 232, ((-6156)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 232, (-6156))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 233, ((-6018)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 233, (-6018))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 234, ((-5877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 234, (-5877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 235, ((-5735)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 235, (-5735))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 236, ((-5591)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 236, (-5591))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 237, ((-5446)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 237, (-5446))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 238, ((-5299)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 238, (-5299))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 239, ((-5150)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 239, (-5150))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 240, ((-5000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 240, (-5000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 241, ((-4848)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 241, (-4848))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 242, ((-4694)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 242, (-4694))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 243, ((-4539)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 243, (-4539))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 244, ((-4383)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 244, (-4383))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 245, ((-4226)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 245, (-4226))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 246, ((-4067)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 246, (-4067))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 247, ((-3907)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 247, (-3907))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 248, ((-3746)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 248, (-3746))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 249, ((-3583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 249, (-3583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 250, ((-3420)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 250, (-3420))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 251, ((-3255)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 251, (-3255))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 252, ((-3090)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 252, (-3090))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 253, ((-2923)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 253, (-2923))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 254, ((-2756)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 254, (-2756))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 255, ((-2588)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 255, (-2588))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 256, ((-2419)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 256, (-2419))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 257, ((-2249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 257, (-2249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 258, ((-2079)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 258, (-2079))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 259, ((-1908)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 259, (-1908))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 260, ((-1736)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 260, (-1736))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 261, ((-1564)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 261, (-1564))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 262, ((-1391)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 262, (-1391))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 263, ((-1218)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 263, (-1218))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 264, ((-1045)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 264, (-1045))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 265, ((-871)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 265, (-871))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 266, ((-697)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 266, (-697))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 267, ((-523)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 267, (-523))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 268, ((-348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 268, (-348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 269, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 269, (-174))
     if (0 != jexc):
         return 0
     jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 270, 0)
@@ -2479,271 +2479,271 @@ func NoDecimalTrigTable__init_0(this int) int:
     jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 90, l_MAX_VALUE)
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 91, ((-572899)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 91, (-572899))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 92, ((-286362)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 92, (-286362))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 93, ((-190811)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 93, (-190811))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 94, ((-143006)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 94, (-143006))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 95, ((-114300)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 95, (-114300))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 96, ((-95143)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 96, (-95143))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 97, ((-81443)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 97, (-81443))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 98, ((-71153)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 98, (-71153))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 99, ((-63137)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 99, (-63137))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 100, ((-56712)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 100, (-56712))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 101, ((-51445)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 101, (-51445))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 102, ((-47046)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 102, (-47046))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 103, ((-43314)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 103, (-43314))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 104, ((-40107)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 104, (-40107))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 105, ((-37320)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 105, (-37320))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 106, ((-34874)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 106, (-34874))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 107, ((-32708)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 107, (-32708))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 108, ((-30776)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 108, (-30776))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 109, ((-29042)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 109, (-29042))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 110, ((-27474)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 110, (-27474))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 111, ((-26050)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 111, (-26050))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 112, ((-24750)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 112, (-24750))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 113, ((-23558)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 113, (-23558))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 114, ((-22460)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 114, (-22460))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 115, ((-21445)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 115, (-21445))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 116, ((-20503)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 116, (-20503))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 117, ((-19626)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 117, (-19626))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 118, ((-18807)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 118, (-18807))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 119, ((-18040)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 119, (-18040))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 120, ((-17320)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 120, (-17320))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 121, ((-16642)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 121, (-16642))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 122, ((-16003)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 122, (-16003))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 123, ((-15398)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 123, (-15398))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 124, ((-14825)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 124, (-14825))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 125, ((-14281)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 125, (-14281))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 126, ((-13763)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 126, (-13763))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 127, ((-13270)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 127, (-13270))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 128, ((-12799)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 128, (-12799))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 129, ((-12348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 129, (-12348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 130, ((-11917)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 130, (-11917))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 131, ((-11503)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 131, (-11503))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 132, ((-11106)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 132, (-11106))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 133, ((-10723)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 133, (-10723))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 134, ((-10355)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 134, (-10355))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 135, ((-10000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 135, (-10000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 136, ((-9656)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 136, (-9656))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 137, ((-9325)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 137, (-9325))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 138, ((-9004)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 138, (-9004))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 139, ((-8692)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 139, (-8692))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 140, ((-8390)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 140, (-8390))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 141, ((-8097)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 141, (-8097))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 142, ((-7812)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 142, (-7812))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 143, ((-7535)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 143, (-7535))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 144, ((-7265)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 144, (-7265))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 145, ((-7002)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 145, (-7002))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 146, ((-6745)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 146, (-6745))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 147, ((-6494)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 147, (-6494))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 148, ((-6248)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 148, (-6248))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 149, ((-6008)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 149, (-6008))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 150, ((-5773)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 150, (-5773))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 151, ((-5543)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 151, (-5543))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 152, ((-5317)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 152, (-5317))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 153, ((-5095)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 153, (-5095))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 154, ((-4877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 154, (-4877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 155, ((-4663)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 155, (-4663))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 156, ((-4452)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 156, (-4452))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 157, ((-4244)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 157, (-4244))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 158, ((-4040)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 158, (-4040))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 159, ((-3838)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 159, (-3838))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 160, ((-3639)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 160, (-3639))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 161, ((-3443)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 161, (-3443))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 162, ((-3249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 162, (-3249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 163, ((-3057)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 163, (-3057))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 164, ((-2867)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 164, (-2867))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 165, ((-2679)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 165, (-2679))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 166, ((-2493)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 166, (-2493))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 167, ((-2308)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 167, (-2308))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 168, ((-2125)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 168, (-2125))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 169, ((-1943)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 169, (-1943))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 170, ((-1763)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 170, (-1763))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 171, ((-1583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 171, (-1583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 172, ((-1405)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 172, (-1405))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 173, ((-1227)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 173, (-1227))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 174, ((-1051)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 174, (-1051))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 175, ((-874)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 175, (-874))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 176, ((-699)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 176, (-699))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 177, ((-524)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 177, (-524))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 178, ((-349)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 178, (-349))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 179, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 179, (-174))
     if (0 != jexc):
         return 0
     jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 180, 0)
@@ -3019,274 +3019,274 @@ func NoDecimalTrigTable__init_0(this int) int:
     jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 270, l_MAX_VALUE)
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 271, ((-572899)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 271, (-572899))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 272, ((-286362)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 272, (-286362))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 273, ((-190811)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 273, (-190811))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 274, ((-143006)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 274, (-143006))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 275, ((-114300)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 275, (-114300))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 276, ((-95143)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 276, (-95143))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 277, ((-81443)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 277, (-81443))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 278, ((-71153)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 278, (-71153))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 279, ((-63137)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 279, (-63137))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 280, ((-56712)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 280, (-56712))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 281, ((-51445)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 281, (-51445))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 282, ((-47046)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 282, (-47046))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 283, ((-43314)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 283, (-43314))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 284, ((-40107)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 284, (-40107))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 285, ((-37320)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 285, (-37320))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 286, ((-34874)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 286, (-34874))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 287, ((-32708)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 287, (-32708))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 288, ((-30776)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 288, (-30776))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 289, ((-29042)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 289, (-29042))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 290, ((-27474)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 290, (-27474))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 291, ((-26050)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 291, (-26050))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 292, ((-24750)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 292, (-24750))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 293, ((-23558)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 293, (-23558))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 294, ((-22460)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 294, (-22460))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 295, ((-21445)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 295, (-21445))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 296, ((-20503)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 296, (-20503))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 297, ((-19626)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 297, (-19626))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 298, ((-18807)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 298, (-18807))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 299, ((-18040)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 299, (-18040))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 300, ((-17320)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 300, (-17320))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 301, ((-16642)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 301, (-16642))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 302, ((-16003)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 302, (-16003))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 303, ((-15398)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 303, (-15398))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 304, ((-14825)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 304, (-14825))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 305, ((-14281)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 305, (-14281))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 306, ((-13763)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 306, (-13763))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 307, ((-13270)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 307, (-13270))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 308, ((-12799)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 308, (-12799))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 309, ((-12348)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 309, (-12348))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 310, ((-11917)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 310, (-11917))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 311, ((-11503)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 311, (-11503))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 312, ((-11106)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 312, (-11106))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 313, ((-10723)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 313, (-10723))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 314, ((-10355)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 314, (-10355))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 315, ((-10000)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 315, (-10000))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 316, ((-9656)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 316, (-9656))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 317, ((-9325)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 317, (-9325))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 318, ((-9004)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 318, (-9004))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 319, ((-8692)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 319, (-8692))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 320, ((-8390)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 320, (-8390))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 321, ((-8097)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 321, (-8097))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 322, ((-7812)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 322, (-7812))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 323, ((-7535)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 323, (-7535))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 324, ((-7265)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 324, (-7265))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 325, ((-7002)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 325, (-7002))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 326, ((-6745)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 326, (-6745))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 327, ((-6494)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 327, (-6494))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 328, ((-6248)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 328, (-6248))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 329, ((-6008)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 329, (-6008))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 330, ((-5773)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 330, (-5773))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 331, ((-5543)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 331, (-5543))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 332, ((-5317)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 332, (-5317))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 333, ((-5095)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 333, (-5095))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 334, ((-4877)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 334, (-4877))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 335, ((-4663)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 335, (-4663))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 336, ((-4452)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 336, (-4452))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 337, ((-4244)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 337, (-4244))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 338, ((-4040)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 338, (-4040))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 339, ((-3838)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 339, (-3838))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 340, ((-3639)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 340, (-3639))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 341, ((-3443)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 341, (-3443))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 342, ((-3249)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 342, (-3249))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 343, ((-3057)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 343, (-3057))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 344, ((-2867)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 344, (-2867))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 345, ((-2679)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 345, (-2679))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 346, ((-2493)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 346, (-2493))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 347, ((-2308)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 347, (-2308))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 348, ((-2125)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 348, (-2125))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 349, ((-1943)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 349, (-1943))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 350, ((-1763)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 350, (-1763))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 351, ((-1583)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 351, (-1583))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 352, ((-1405)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 352, (-1405))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 353, ((-1227)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 353, (-1227))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 354, ((-1051)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 354, (-1051))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 355, ((-874)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 355, (-874))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 356, ((-699)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 356, (-699))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 357, ((-524)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 357, (-524))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 358, ((-349)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 358, (-349))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 359, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 359, (-174))
     if (0 != jexc):
         return 0
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 0, ((-174)))
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 0, (-174))
     if (0 != jexc):
         return 0
     return 0
@@ -3338,47 +3338,47 @@ func NoDecimalTrigTable__m_antiTan_2__pII(this int, p_dx int, p_dy int) int:
             return 0
     else jt((jb((jt(jb((l_dx < 0))) and jt(jb((l_dy <= 0))))))):
         if true:
-            var l_index_d1 int = 270
+            var l_index int = 270
             var jfirst_N106432 bool = true
             while true:
                 if (not jfirst_N106432):
-                    l_index_d1 = ji((l_index_d1 - 1))
+                    l_index = ji((l_index - 1))
                 jfirst_N106432 = false
-                if (not jt(jb((l_index_d1 > 180)))):
+                if (not jt(jb((l_index > 180)))):
                     break
-                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index_d1)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index_d1 - 1))))))))):
-                    return (jr_i16(l_index_d1))
+                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))):
+                    return (jr_i16(l_index))
         if (0 != jexc):
             return 0
     else jt((jb((jt(jb((l_dx < 0))) and jt(jb((l_dy > 0))))))):
         if true:
-            var l_index_d2 int = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1)))
+            var l_index int = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1)))
             var jfirst_N106089 bool = true
             while true:
                 if (not jfirst_N106089):
-                    l_index_d2 = ji((l_index_d2 - 1))
+                    l_index = ji((l_index - 1))
                 jfirst_N106089 = false
-                if (not jt(jb((l_index_d2 > 270)))):
+                if (not jt(jb((l_index > 270)))):
                     break
-                if jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index_d2)))):
-                    if jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index_d2 - 1)))))):
-                        return (jr_i16(l_index_d2))
-                    else jt(jb((jt(jb(jr_ieq(jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index_d2 - 1))), l_MAX_VALUE))) and jt(jb((l_ratio >= l_MIN_VALUE)))))):
-                        return (jr_i16(l_index_d2))
+                if jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))):
+                    if jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1)))))):
+                        return (jr_i16(l_index))
+                    else jt(jb((jt(jb(jr_ieq(jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))), l_MAX_VALUE))) and jt(jb((l_ratio >= l_MIN_VALUE)))))):
+                        return (jr_i16(l_index))
         if (0 != jexc):
             return 0
     else jt((jb((jt(jb((l_dx >= 0))) and jt(jb((l_dy >= 0))))))):
         if true:
-            var l_index_d3 int = 90
+            var l_index int = 90
             var jfirst_N105886 bool = true
             while true:
                 if (not jfirst_N105886):
-                    l_index_d3 = ji((l_index_d3 - 1))
+                    l_index = ji((l_index - 1))
                 jfirst_N105886 = false
-                if (not jt(jb((l_index_d3 > 0)))):
+                if (not jt(jb((l_index > 0)))):
                     break
-                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index_d3)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index_d3 - 1))))))))):
-                    return (jr_i16(l_index_d3))
+                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))):
+                    return (jr_i16(l_index))
         if (0 != jexc):
             return 0
     var l_stringBuffer int = StringMaker__new_0()

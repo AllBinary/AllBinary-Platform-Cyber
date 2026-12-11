@@ -29,7 +29,7 @@ func KeyFactoryInitializer__m_init_0(this int) int:
     jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
-    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 720, 6)
+    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 0x2D0, 6)
     if (0 != jexc):
         return 0
     return 0

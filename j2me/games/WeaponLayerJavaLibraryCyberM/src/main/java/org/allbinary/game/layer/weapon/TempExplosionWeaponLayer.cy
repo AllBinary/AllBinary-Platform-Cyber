@@ -9,7 +9,7 @@ func TempExplosionWeaponLayer__clinit() int:
     SimpleWeaponLayer__clinit()
     return 0
 func TempExplosionWeaponLayer__initFields(this int) int:
-    TempExplosionWeaponLayer__uset_weaponProperties(this, WeaponProperties__new_5(((-1)), ((-1)), 0, 1000, jr_i16(0)))
+    TempExplosionWeaponLayer__uset_weaponProperties(this, WeaponProperties__new_5((-1), (-1), 0, 1000, jr_i16(0)))
     if (0 != jexc):
         return 0
     TempExplosionWeaponLayer__uset_timeDelayHelper(this, TimeDelayHelper__new_1(0))
@@ -23,7 +23,7 @@ func TempExplosionWeaponLayer__init_6(this int, p_name int, p_movement int, p_an
     var l_rectangle int = p_rectangle
     var l_viewPosition int = p_viewPosition
     var l_timeDelay int = p_timeDelay
-    SimpleWeaponLayer__init_8(this, l_name, RemoteInfo__sget_REMOTE_INFO(), ((-1)), l_movement, l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), l_rectangle, l_viewPosition)
+    SimpleWeaponLayer__init_8(this, l_name, RemoteInfo__sget_REMOTE_INFO(), (-1), l_movement, l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), l_rectangle, l_viewPosition)
     if (0 != jexc):
         return 0
     TempExplosionWeaponLayer__initFields(this)

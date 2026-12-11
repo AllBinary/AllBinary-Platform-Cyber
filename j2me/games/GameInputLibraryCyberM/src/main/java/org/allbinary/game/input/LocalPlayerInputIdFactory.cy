@@ -54,7 +54,7 @@ func LocalPlayerInputIdFactory__init_0(this int) int:
             jfirst_N67697 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, ((-1)))
+            jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, (-1))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -80,7 +80,7 @@ func LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this int, p_deviceId 
         var l_playerInputId int = jr_aget(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_deviceId)
         if (0 != jexc):
             return 0
-        if jt(jb((not jr_ieq(l_playerInputId, ((-1)))))):
+        if jt(jb((not jr_ieq(l_playerInputId, (-1))))):
             return l_playerInputId
     else:
         if true:

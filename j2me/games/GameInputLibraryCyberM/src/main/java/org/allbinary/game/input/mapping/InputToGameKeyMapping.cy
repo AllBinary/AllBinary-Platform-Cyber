@@ -237,8 +237,8 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
             break
         if jt(jb((l_smallestKey < 0))):
             l_smallestKey = ji((l_smallestKey - 1))
-            if jt(jb((l_smallestKey < ((-256))))):
-                l_smallestKey = ((-256))
+            if jt(jb((l_smallestKey < (-256)))):
+                l_smallestKey = (-256)
             l_negativePlatformToGameKeyMapping = jr_newArray(ji((0 - l_smallestKey)))
             if (0 != jexc):
                 break
@@ -256,13 +256,13 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
                 break
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping)
         if true:
-            var l_index_d1 int = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
+            var l_index int = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
             var jfirst_N78762 bool = true
             while true:
                 jfirst_N78762 = false
-                if (not jt(jb((jr_predec(*l_index_d1) >= 0)))):
+                if (not jt(jb((jr_predec(*l_index) >= 0)))):
                     break
-                jm_initGameKey_2__hOO(this, l_canvas, jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this), l_index_d1))
+                jm_initGameKey_2__hOO(this, l_canvas, jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this), l_index))
                 if (0 != jexc):
                     break
         if (0 != jexc):

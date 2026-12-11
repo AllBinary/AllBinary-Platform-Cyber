@@ -9,7 +9,7 @@ func TimeDelayHelper__clinit() int:
     Object__clinit()
     return 0
 func TimeDelayHelper__initFields(this int) int:
-    TimeDelayHelper__uset_startTime(this, ((-1)))
+    TimeDelayHelper__uset_startTime(this, (-1))
     if (0 != jexc):
         return 0
     TimeDelayHelper__uset_elapsedTimeAtPause(this, Long__sget_MIN_VALUE())

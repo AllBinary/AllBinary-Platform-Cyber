@@ -12,7 +12,7 @@ func ProgressCanvas__initFields(this int) int:
     ProgressCanvas__uset_GAUGE_PAINTABLE(this, ProgressPaintable__new_1(this))
     if (0 != jexc):
         return 0
-    ProgressCanvas__uset_maxValue(this, jd((100.0)))
+    ProgressCanvas__uset_maxValue(this, jd(100.0))
     if (0 != jexc):
         return 0
     ProgressCanvas__uset_TEXT(this, jgetf_LOADING(ProgressCanvas__uget_commonStrings(this)))

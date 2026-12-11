@@ -22,7 +22,7 @@ func NoMenuInputProcessor__s_getInstance_0() int:
     NoMenuInputProcessor__clinit()
     return NoMenuInputProcessor__sget_SINGLETON()
 func NoMenuInputProcessor__init_0(this int) int:
-    BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1)), NullCanvas__sget_NULL_CANVAS())
+    BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), (-1), NullCanvas__sget_NULL_CANVAS())
     if (0 != jexc):
         return 0
     NoMenuInputProcessor__initFields(this)

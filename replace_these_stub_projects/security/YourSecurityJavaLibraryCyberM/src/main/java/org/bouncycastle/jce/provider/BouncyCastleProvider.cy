@@ -28,7 +28,7 @@ func BouncyCastleProvider__clinit() int:
 func BouncyCastleProvider__initFields(this int) int:
     return 0
 func BouncyCastleProvider__init_0(this int) int:
-    Provider__init_3(this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd((1.41)), BouncyCastleProvider__sget_info())
+    Provider__init_3(this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd(1.41), BouncyCastleProvider__sget_info())
     if (0 != jexc):
         return 0
     BouncyCastleProvider__initFields(this)

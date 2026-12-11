@@ -147,15 +147,15 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
         if (0 != jexc):
             return 0
         if true:
-            var l_index_d1 int = 0
+            var l_index int = 0
             var jfirst_N71419 bool = true
             while true:
                 if (not jfirst_N71419):
-                    l_index_d1 = ji((l_index_d1 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N71419 = false
-                if (not jt(jb((l_index_d1 < l_size2)))):
+                if (not jt(jb((l_index < l_size2)))):
                     break
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index_d1)))
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)))
                 if (0 != jexc):
                     break
                 jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0()))
@@ -170,18 +170,18 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
         if (0 != jexc):
             return 0
         if true:
-            var l_index_d2 int = 0
+            var l_index int = 0
             var jfirst_N71660 bool = true
             while true:
                 if (not jfirst_N71660):
-                    l_index_d2 = ji((l_index_d2 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N71660 = false
-                if (not jt(jb((l_index_d2 < l_size)))):
+                if (not jt(jb((l_index < l_size)))):
                     break
                 jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
                 if (0 != jexc):
                     break
-                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index_d2)
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
                 if (0 != jexc):
                     break
                 if jt(jm_isFeature_0(l_featureInterface)):
@@ -203,36 +203,36 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
         if (0 != jexc):
             return 0
     else:
-        var l_stringBuffer_d1 int = StringMaker__new_0()
+        var l_stringBuffer int = StringMaker__new_0()
         if (0 != jexc):
             return 0
         if true:
-            var l_index_d3 int = 0
+            var l_index int = 0
             var jfirst_N70538 bool = true
             while true:
                 if (not jfirst_N70538):
-                    l_index_d3 = ji((l_index_d3 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N70538 = false
-                if (not jt(jb((l_index_d3 < l_size)))):
+                if (not jt(jb((l_index < l_size)))):
                     break
-                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index_d3)
+                l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
                 if (0 != jexc):
                     break
-                jm_append_1__hS(l_stringBuffer_d1, jm_toString_0(l_featureInterface))
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_featureInterface))
                 if (0 != jexc):
                     break
-                jm_append_1__hS(l_stringBuffer_d1, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
                 if (0 != jexc):
                     break
         if (0 != jexc):
             return 0
-        var l_result int = jm_toString_0(l_stringBuffer_d1)
+        var l_result int = jm_toString_0(l_stringBuffer)
         if (0 != jexc):
             return 0
-        jm_delete_2__hII(l_stringBuffer_d1, 0, jm_length_0(l_stringBuffer_d1))
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
         if (0 != jexc):
             return 0
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer_d1, jr_str('No feature resource type available for Resource: ')), l_resource), jr_str(' Resource Factories Available: ')), l_result))))
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str('No feature resource type available for Resource: ')), l_resource), jr_str(' Resource Factories Available: ')), l_result))))
         if (0 != jexc):
             return 0
     return 0

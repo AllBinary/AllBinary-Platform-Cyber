@@ -57,7 +57,7 @@ func TextAnimation__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     TextAnimation__uset_fontHeight(this, jm_getHeight_0(l_font))
     if (0 != jexc):
         return 0
-    var l_adjustedFontHeight int = jr_d2i(jd(((0.0) - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd((2.0))))))))))
+    var l_adjustedFontHeight int = jr_d2i(jd((0.0 - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00)))))))))
     TextAnimation__uset_offsetY(this, (if (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()))) l_adjustedFontHeight else 0))
     if (0 != jexc):
         return 0
@@ -150,15 +150,15 @@ func TextAnimation__m_setText_1__pS(this int, p_text int) int:
         if (0 != jexc):
             return 0
         if true:
-            var l_index_d1 int = 0
+            var l_index int = 0
             var jfirst_N78436 bool = true
             while true:
                 if (not jfirst_N78436):
-                    l_index_d1 = ji((l_index_d1 + 1))
+                    l_index = ji((l_index + 1))
                 jfirst_N78436 = false
-                if (not jt(jb((l_index_d1 < l_size)))):
+                if (not jt(jb((l_index < l_size)))):
                     break
-                jr_aset(l_textArray, l_index_d1, jm_get_1__hI(l_list, l_index_d1))
+                jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index))
                 if (0 != jexc):
                     break
         if (0 != jexc):

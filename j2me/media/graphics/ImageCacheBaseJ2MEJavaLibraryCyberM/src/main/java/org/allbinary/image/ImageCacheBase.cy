@@ -60,15 +60,15 @@ func ImageCacheBase__init_0(this int) int:
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
+        var l_index int = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
         var jfirst_N74966 bool = true
         while true:
             if (not jfirst_N74966):
-                l_index_d1 = ji((l_index_d1 - 1))
+                l_index = ji((l_index - 1))
             jfirst_N74966 = false
-            if (not jt(jb((l_index_d1 >= 0)))):
+            if (not jt(jb((l_index >= 0)))):
                 break
-            jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index_d1, BasicArrayListD__new_0())
+            jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0())
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -114,7 +114,7 @@ func ImageCacheBase__m_releaseAll_0(this int) int:
 func ImageCacheBase__m_getIndexWH_2__pII(this int, p_width int, p_height int) int:
     var l_width int = p_width
     var l_height int = p_height
-    var l_foundIndex int = ((-1))
+    var l_foundIndex int = (-1)
     var l_size int = jr_alen(ImageCacheBase__uget_widths(this))
     if true:
         var l_index int = 0
@@ -135,7 +135,7 @@ func ImageCacheBase__m_getFromAvailable_3__pIII(this int, p_foundIndex int, p_wi
     var l_foundIndex int = p_foundIndex
     var l_width int = p_width
     var l_height int = p_height
-    if jt(jb((not jr_ieq(l_foundIndex, ((-1)))))):
+    if jt(jb((not jr_ieq(l_foundIndex, (-1))))):
         if jt(jb((jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)) > 0))):
             var l_list int = jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)
             if (0 != jexc):

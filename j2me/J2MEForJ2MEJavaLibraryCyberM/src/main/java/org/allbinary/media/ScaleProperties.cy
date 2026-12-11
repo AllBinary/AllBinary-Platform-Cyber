@@ -18,10 +18,10 @@ func ScaleProperties__clinit() int:
     ScaleProperties__sv_instance = ScaleProperties__new_0()
     return 0
 func ScaleProperties__initFields(this int) int:
-    ScaleProperties__uset_scaleX(this, jd((1.0)))
+    ScaleProperties__uset_scaleX(this, jd(1.0))
     if (0 != jexc):
         return 0
-    ScaleProperties__uset_scaleY(this, jd((1.0)))
+    ScaleProperties__uset_scaleY(this, jd(1.0))
     if (0 != jexc):
         return 0
     return 0

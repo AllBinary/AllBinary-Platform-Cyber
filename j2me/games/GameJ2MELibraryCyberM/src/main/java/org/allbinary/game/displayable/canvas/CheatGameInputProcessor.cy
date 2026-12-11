@@ -27,7 +27,7 @@ func CheatGameInputProcessor__initFields(this int) int:
     return 0
 func CheatGameInputProcessor__init_1(this int, p_gameCanvas int) int:
     var l_gameCanvas int = p_gameCanvas
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1))
     if (0 != jexc):
         return 0
     CheatGameInputProcessor__initFields(this)

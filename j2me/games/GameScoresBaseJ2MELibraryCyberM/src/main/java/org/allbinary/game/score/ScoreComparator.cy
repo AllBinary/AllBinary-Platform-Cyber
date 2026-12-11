@@ -71,21 +71,21 @@ func ScoreComparator__m_compare_2__pAA(this int, p_recordOne int, p_recordTwo in
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_IOException))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d1), this, jr_str('compare'), l_e_d1)
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str('compare'), l_e)
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d2 int = jexc
+        var l_e int = jexc
         jexc = 0
-        var l_commonStrings_d2 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d2), this, jr_str('compare'), l_e_d2)
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str('compare'), l_e)
         if (0 != jexc):
             return 0
     if (0 != jexc):

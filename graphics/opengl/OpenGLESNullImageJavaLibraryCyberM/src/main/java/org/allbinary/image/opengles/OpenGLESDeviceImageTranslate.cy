@@ -9,16 +9,16 @@ func OpenGLESDeviceImageTranslate__clinit() int:
     OpenGLESImageTranslate__clinit()
     return 0
 func OpenGLESDeviceImageTranslate__initFields(this int) int:
-    OpenGLESDeviceImageTranslate__uset_translateX(this, jd((0.0)))
+    OpenGLESDeviceImageTranslate__uset_translateX(this, jd(0.0))
     if (0 != jexc):
         return 0
-    OpenGLESDeviceImageTranslate__uset_translateY(this, jd((0.0)))
+    OpenGLESDeviceImageTranslate__uset_translateY(this, jd(0.0))
     if (0 != jexc):
         return 0
-    OpenGLESDeviceImageTranslate__uset_translateX2(this, jd((0.0)))
+    OpenGLESDeviceImageTranslate__uset_translateX2(this, jd(0.0))
     if (0 != jexc):
         return 0
-    OpenGLESDeviceImageTranslate__uset_translateY2(this, jd((0.0)))
+    OpenGLESDeviceImageTranslate__uset_translateY2(this, jd(0.0))
     if (0 != jexc):
         return 0
     return 0

@@ -24,7 +24,7 @@ func ComparableObject__new_0() int:
 func ComparableObject__m_compareTo_1__pO(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))):
-        return ((-1))
+        return (-1)
     else jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))):
         return 1
     return 0

@@ -81,10 +81,10 @@ func PooledThread__m_run_0(this int) int:
         if ((0 != jexc) and (jr_catch(jcid_Exception))):
             var l_e int = jexc
             jexc = 0
-            var l_logUtil_d1 int = LogUtil__s_getInstance_0()
+            var l_logUtil int = LogUtil__s_getInstance_0()
             if (0 != jexc):
                 break
-            jm_put_4__hSOSU(l_logUtil_d1, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 break
         if (0 != jexc):

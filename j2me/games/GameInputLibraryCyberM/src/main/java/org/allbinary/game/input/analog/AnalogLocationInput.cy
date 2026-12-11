@@ -15,7 +15,7 @@ func AnalogLocationInput__clinit() int:
         return 0
     AnalogLocationInput__sinit = 1
     Object__clinit()
-    AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1(((-1)))
+    AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1((-1))
     return 0
 func AnalogLocationInput__initFields(this int) int:
     return 0

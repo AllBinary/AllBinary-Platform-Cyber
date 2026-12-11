@@ -38,25 +38,25 @@ func ReverseVelocityBoundsVisitor__m_getY_0(this int) int:
     return jm_getYP_0(ReverseVelocityBoundsVisitor__uget_layerInterface(this))
 func ReverseVelocityBoundsVisitor__m_minX_0(this int) int:
     if jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0))):
-        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1)))
+        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1))
         if (0 != jexc):
             return 0
     return 0
 func ReverseVelocityBoundsVisitor__m_maxX_0(this int) int:
     if jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0))):
-        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1)))
+        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1))
         if (0 != jexc):
             return 0
     return 0
 func ReverseVelocityBoundsVisitor__m_minY_0(this int) int:
     if jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0))):
-        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1)))
+        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1))
         if (0 != jexc):
             return 0
     return 0
 func ReverseVelocityBoundsVisitor__m_maxY_0(this int) int:
     if jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0))):
-        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1)))
+        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1))
         if (0 != jexc):
             return 0
     return 0

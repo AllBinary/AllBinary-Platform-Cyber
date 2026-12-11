@@ -15,7 +15,7 @@ func GameKeyEvent__clinit() int:
         return 0
     GameKeyEvent__sinit = 1
     AllBinaryEventObject__clinit()
-    GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), ((-1)), ((-1)), ((-1)), ((-1)), 0)
+    GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), (-1), (-1), (-1), (-1), 0)
     return 0
 func GameKeyEvent__initFields(this int) int:
     return 0

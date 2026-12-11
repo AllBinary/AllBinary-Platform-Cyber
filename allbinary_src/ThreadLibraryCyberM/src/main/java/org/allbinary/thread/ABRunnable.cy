@@ -37,5 +37,5 @@ func ABRunnable__m_setRunning_1__pZ(this int, p_running int) int:
 func ABRunnable__m_run_0(this int) int:
     return 0
 func ABRunnable__m_getType_0(this int) int:
-    return ((-1))
+    return (-1)
 

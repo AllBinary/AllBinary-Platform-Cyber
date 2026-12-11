@@ -18,13 +18,13 @@ func ItemColorFactory__clinit() int:
     ItemColorFactory__sv_instance = ItemColorFactory__new_0()
     return 0
 func ItemColorFactory__initFields(this int) int:
-    ItemColorFactory__uset_INVERT_PAINT(this, ji(4278190080))
+    ItemColorFactory__uset_INVERT_PAINT(this, ji(0xFF000000))
     if (0 != jexc):
         return 0
-    ItemColorFactory__uset_PAINT(this, ji(4292900632))
+    ItemColorFactory__uset_PAINT(this, ji(0xFFe07718))
     if (0 != jexc):
         return 0
-    ItemColorFactory__uset_TEXT_FIELD_NO_FOCUS(this, 8355711)
+    ItemColorFactory__uset_TEXT_FIELD_NO_FOCUS(this, 0x7F7F7F)
     if (0 != jexc):
         return 0
     return 0

@@ -174,7 +174,7 @@ func GameCommandCanvas__m_initMenu_0(this int) int:
         return 0
     GameCommandCanvas__uset_menuForm(this, l_form)
     if jt(jb((not jr_ieq(l_form, ScrollSelectionFormNoneFactory__s_getInstance_0())))):
-        jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this, l_form))
+        jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
         if (0 != jexc):
             return 0
         GameCommandCanvas__uset_menuPaintable(this, FormPaintable__new_1(l_form))

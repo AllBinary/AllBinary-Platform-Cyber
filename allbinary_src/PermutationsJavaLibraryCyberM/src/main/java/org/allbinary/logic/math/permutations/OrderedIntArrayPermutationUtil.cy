@@ -88,11 +88,11 @@ func OrderedIntArrayPermutationUtil__m_factorial_1__pI(this int, p_dataLength in
     if jt(jb((l_dataLength > 1))):
         if true:
             var l_i int = 1
-            var jfirst_N67704 bool = true
+            var jfirst_N67690 bool = true
             while true:
-                if (not jfirst_N67704):
+                if (not jfirst_N67690):
                     l_i = ji((l_i + 1))
-                jfirst_N67704 = false
+                jfirst_N67690 = false
                 if (not jt(jb((l_i <= l_dataLength)))):
                     break
                 l_temp = jlmul(l_temp, l_i)
@@ -111,11 +111,11 @@ func OrderedIntArrayPermutationUtil__m_generate_2__pAO(this int, p_data int, p_v
         return 0
     if true:
         var l_count int = 0
-        var jfirst_N67994 bool = true
+        var jfirst_N67980 bool = true
         while true:
-            if (not jfirst_N67994):
+            if (not jfirst_N67980):
                 l_count = jladd(l_count, 1)
-            jfirst_N67994 = false
+            jfirst_N67980 = false
             if (not jt(jb((l_count < jlsub(l_iterations, 1))))):
                 break
             jm_getNext_1__hA(this, l_data)
@@ -139,11 +139,11 @@ func OrderedIntArrayPermutationUtil__s_main_1__pA(p_args int) int:
         return 0
     if true:
         var l_i int = 0
-        var jfirst_N68330 bool = true
+        var jfirst_N68316 bool = true
         while true:
-            if (not jfirst_N68330):
+            if (not jfirst_N68316):
                 l_i = ji((l_i + 1))
-            jfirst_N68330 = false
+            jfirst_N68316 = false
             if (not jt(jb((l_i < l_TOTAL)))):
                 break
             jr_aset(l_data, l_i, l_i)

@@ -22,7 +22,7 @@ func NoPlayerGameInput__s_getInstance_0() int:
     NoPlayerGameInput__clinit()
     return NoPlayerGameInput__sget_SINGLETON()
 func NoPlayerGameInput__init_0(this int) int:
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1))
     if (0 != jexc):
         return 0
     NoPlayerGameInput__initFields(this)

@@ -81,7 +81,7 @@ func TitleAnimation__m_isComplete_0(this int) int:
     var l_indexedAnimationBehavior int = jm_getAnimationBehavior_0(this)
     if (0 != jexc):
         return 0
-    if jt(jb((jt(jb((jt(jb(jr_ieq(jgetf_loopTotal(l_indexedAnimationBehavior), ((-1))))) or jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))))))) or jt(jb((0 != jm_getFrame_0(this))))))):
+    if jt(jb((jt(jb((jt(jb(jr_ieq(jgetf_loopTotal(l_indexedAnimationBehavior), (-1)))) or jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))))))) or jt(jb((0 != jm_getFrame_0(this))))))):
         return 0
     else:
         return 1

@@ -25,23 +25,23 @@ func BasicColor__init_3(this int, p_alphaValue int, p_value int, p_name int) int
         return 0
     if jt(jgetf_isAlpha(l_basicColorUtil)):
         if jt(jgetf_ffOpaque(l_basicColorUtil)):
-            l_tempValue = ((l_alphaValue | l_value))
+            l_tempValue = (l_alphaValue | l_value)
         else:
-            l_tempValue = ((0 | l_value))
+            l_tempValue = (0x00000000 | l_value)
     else:
         l_tempValue = l_value
-    var l_alphaInt int = ((((jishr(l_tempValue, 24)) & 255)))
+    var l_alphaInt int = (((jishr(l_tempValue, 24)) & 255))
     BasicColor__uset_alpha(this, jr_i16(l_alphaInt))
-    BasicColor__uset_alphaComponent(this, jd2f(jd((jf((jd2f(jl2d(l_alphaInt)))) / jf(jd((255.0)))))))
-    var l_redInt int = ((((jishr(l_tempValue, 16)) & 255)))
+    BasicColor__uset_alphaComponent(this, jd2f(jd((jf((jd2f(jl2d(l_alphaInt)))) / jf(jd(255.0))))))
+    var l_redInt int = (((jishr(l_tempValue, 16)) & 255))
     BasicColor__uset_red(this, jr_i16(l_redInt))
-    BasicColor__uset_redComponent(this, jd2f(jd((jf((jd2f(jl2d(l_redInt)))) / jf(jd((255.0)))))))
-    var l_greenInt int = ((((jishr(l_tempValue, 8)) & 255)))
+    BasicColor__uset_redComponent(this, jd2f(jd((jf((jd2f(jl2d(l_redInt)))) / jf(jd(255.0))))))
+    var l_greenInt int = (((jishr(l_tempValue, 8)) & 255))
     BasicColor__uset_green(this, jr_i16(l_greenInt))
-    BasicColor__uset_greenComponent(this, jd2f(jd((jf((jd2f(jl2d(l_greenInt)))) / jf(jd((255.0)))))))
-    var l_blueInt int = ((((l_tempValue) & 255)))
+    BasicColor__uset_greenComponent(this, jd2f(jd((jf((jd2f(jl2d(l_greenInt)))) / jf(jd(255.0))))))
+    var l_blueInt int = (((l_tempValue) & 255))
     BasicColor__uset_blue(this, jr_i16(l_blueInt))
-    BasicColor__uset_blueComponent(this, jd2f(jd((jf((jd2f(jl2d(l_blueInt)))) / jf(jd((255.0)))))))
+    BasicColor__uset_blueComponent(this, jd2f(jd((jf((jd2f(jl2d(l_blueInt)))) / jf(jd(255.0))))))
     BasicColor__uset_value(this, l_tempValue)
     return 0
 func BasicColor__new_3(p_alphaValue int, p_value int, p_name int) int:

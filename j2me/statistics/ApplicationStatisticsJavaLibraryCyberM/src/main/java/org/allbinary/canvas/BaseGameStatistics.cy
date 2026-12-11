@@ -128,12 +128,12 @@ func BaseGameStatistics__m_to2DCharArray_0(this int) int:
             if (0 != jexc):
                 return 0
         else jt(jb((l_refreshesPerSec < 100))):
-            var l_tens_d1 int = jidiv(l_refreshesPerSec, 10)
-            var l_removeTens_d1 int = ji((l_tens_d1 * 10))
+            var l_tens int = jidiv(l_refreshesPerSec, 10)
+            var l_removeTens int = ji((l_tens * 10))
             jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 3), 0, jr_aget(jgetf_NUMBER_CHAR_ARRAY(BaseGameStatistics__uget_primitiveLongSingleton(this)), jidiv(l_refreshesPerSec, 10)))
             if (0 != jexc):
                 return 0
-            jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 3), 1, jr_aget(jgetf_NUMBER_CHAR_ARRAY(BaseGameStatistics__uget_primitiveLongSingleton(this)), ji((l_refreshesPerSec - l_removeTens_d1))))
+            jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 3), 1, jr_aget(jgetf_NUMBER_CHAR_ARRAY(BaseGameStatistics__uget_primitiveLongSingleton(this)), ji((l_refreshesPerSec - l_removeTens))))
             if (0 != jexc):
                 return 0
         else:

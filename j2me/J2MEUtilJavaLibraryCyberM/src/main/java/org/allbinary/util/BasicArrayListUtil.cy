@@ -62,11 +62,11 @@ func BasicArrayListUtil__m_reverse_1__pO(this int, p_list int) int:
     var l_secondSwapIndex int = 0
     if true:
         var l_index int = 0
-        var jfirst_N68128 bool = true
+        var jfirst_N68114 bool = true
         while true:
-            if (not jfirst_N68128):
+            if (not jfirst_N68114):
                 l_index = ji((l_index + 1))
-            jfirst_N68128 = false
+            jfirst_N68114 = false
             if (not jt(jb((l_index <= l_size)))):
                 break
             l_secondSwapIndex = ji((l_lastMinusOneIndex - l_index))
@@ -99,11 +99,11 @@ func BasicArrayListUtil__m_log_1__pO(this int, p_list int) int:
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N68654 bool = true
+        var jfirst_N68640 bool = true
         while true:
-            if (not jfirst_N68654):
+            if (not jfirst_N68640):
                 l_index = ji((l_index - 1))
-            jfirst_N68654 = false
+            jfirst_N68640 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_usedList int = jr_aget(jgetf_objectArray(l_list), l_index)

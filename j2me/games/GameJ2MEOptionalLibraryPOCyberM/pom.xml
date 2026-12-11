@@ -63,7 +63,7 @@
         <module>../../../../workcyber/j2me/media/graphics/FormJSEJavaLibraryCyberM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryCyberM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryCyberM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryCyberM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryCyberM</module>-->
 

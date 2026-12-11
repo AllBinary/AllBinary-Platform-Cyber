@@ -23,7 +23,7 @@ func CommandCurrentSelectionForm__init_6(this int, p_title int, p_items int, p_b
     var l_moveForSmallScreen int = p_moveForSmallScreen
     var l_backgroundBasicColor int = p_backgroundBasicColor
     var l_foregroundBasicColor int = p_foregroundBasicColor
-    ScrollCurrentSelectionForm__init_8(this, l_title, l_items, ItemPaintableFactory__s_getInstance_0(), l_border, ((-3)), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
+    ScrollCurrentSelectionForm__init_8(this, l_title, l_items, ItemPaintableFactory__s_getInstance_0(), l_border, (-3), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
     if (0 != jexc):
         return 0
     CommandCurrentSelectionForm__initFields(this)
@@ -67,13 +67,13 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this int) int:
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
+        var l_index int = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
         var jfirst_N75438 bool = true
         while true:
             jfirst_N75438 = false
-            if (not jt(jb((jr_predec(*l_index_d1) >= 0)))):
+            if (not jt(jb((jr_predec(*l_index) >= 0)))):
                 break
-            jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index_d1, l_nullAnimation)
+            jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -187,61 +187,61 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO(this int, p_index int, p_ite
         if (0 != jexc):
             return 0
     else:
-        var l_rectangleAdjustedAnimation_d1 int = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index)
+        var l_rectangleAdjustedAnimation int = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index)
         if (0 != jexc):
             return 0
-        jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d1, l_rectWidth)
+        jm_setWidth_1__hI(l_rectangleAdjustedAnimation, l_rectWidth)
         if (0 != jexc):
             return 0
-        jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d1, l_rectHeight)
+        jm_setHeight_1__hI(l_rectangleAdjustedAnimation, l_rectHeight)
         if (0 != jexc):
             return 0
-        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d1, l_offset)
+        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d1, l_offset)
+        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         if (0 != jexc):
             return 0
     l_adjustedBorder = 4
     if jt(jb((jt(J2MEUtil__s_isJ2ME_0()) or jt(J2MEUtil__s_isHTML_0())))):
-        var l_rectangleAdjustedAnimation_d2 int = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index)
+        var l_rectangleAdjustedAnimation int = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index)
         if (0 != jexc):
             return 0
-        jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d2, l_rectWidth)
+        jm_setWidth_1__hI(l_rectangleAdjustedAnimation, l_rectWidth)
         if (0 != jexc):
             return 0
-        jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d2, l_rectHeight)
+        jm_setHeight_1__hI(l_rectangleAdjustedAnimation, l_rectHeight)
         if (0 != jexc):
             return 0
-        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d2, l_offset)
+        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d2, l_offset)
+        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d2, l_buttonColor)
+        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
         if (0 != jexc):
             return 0
     else:
-        var l_rectangleAdjustedAnimation_d3 int = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index)
+        var l_rectangleAdjustedAnimation int = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index)
         if (0 != jexc):
             return 0
-        jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d3, l_rectWidth)
+        jm_setWidth_1__hI(l_rectangleAdjustedAnimation, l_rectWidth)
         if (0 != jexc):
             return 0
-        jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d3, l_rectHeight)
+        jm_setHeight_1__hI(l_rectangleAdjustedAnimation, l_rectHeight)
         if (0 != jexc):
             return 0
-        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d3, l_offset)
+        jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d3, l_offset)
+        jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset)
         if (0 != jexc):
             return 0
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d3, l_buttonColor)
+        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
         if (0 != jexc):
             return 0
     return 0

@@ -38,10 +38,10 @@ func HighScoresHelperBase__m_setHighScoresArray_1__pA(this int, p_highScoresArra
         if (0 != jexc):
             return 0
     else:
-        var l_commonStrings_d1 int = CommonStrings__s_getInstance_0()
+        var l_commonStrings int = CommonStrings__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings_d1), this, jr_str('setHighScoresArray'))
+        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str('setHighScoresArray'))
         if (0 != jexc):
             return 0
     HighScoresHelperBase__uset_highScoresArrayP(this, l_highScoresArrayP)

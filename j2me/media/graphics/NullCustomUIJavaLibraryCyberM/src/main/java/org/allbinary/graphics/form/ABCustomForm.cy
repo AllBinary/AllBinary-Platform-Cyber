@@ -49,7 +49,7 @@ func ABCustomForm__m_delete_1__pI(this int, p_itemNum int) int:
     return 0
 func ABCustomForm__m_append_1__pO(this int, p_item int) int:
     var l_item int = p_item
-    return ((-1))
+    return (-1)
 func ABCustomForm__m_insert_2__pIO(this int, p_itemNum int, p_item int) int:
     var l_itemNum int = p_itemNum
     var l_item int = p_item

@@ -21,7 +21,7 @@ func MineCountedPickedUpLayerInterfaceFactory__initFields(this int) int:
     MineCountedPickedUpLayerInterfaceFactory__uset_weaponLayerCircularStaticPool(this, MineLayerCircularStaticPool__s_getInstance_0())
     if (0 != jexc):
         return 0
-    MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties(this, WeaponProperties__new_5(((-1)), ((-1)), 0, 8000, jr_i16(10)))
+    MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties(this, WeaponProperties__new_5((-1), (-1), 0, 8000, jr_i16(10)))
     if (0 != jexc):
         return 0
     MineCountedPickedUpLayerInterfaceFactory__uset_smallIntegerSingletonFactory(this, SmallIntegerSingletonFactory__s_getInstance_0())

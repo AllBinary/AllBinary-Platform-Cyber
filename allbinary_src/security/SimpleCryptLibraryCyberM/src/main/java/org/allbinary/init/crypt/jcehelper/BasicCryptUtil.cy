@@ -54,7 +54,7 @@ func BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this int, p_inputStream in
         l_ch = jm_read_0(l_inputStream)
         if (0 != jexc):
             break
-        if jt(jb(jr_ieq(l_ch, ((-1))))):
+        if jt(jb(jr_ieq(l_ch, (-1)))):
             break
         jm_write_1__hI(l_buffer, l_ch)
         if (0 != jexc):

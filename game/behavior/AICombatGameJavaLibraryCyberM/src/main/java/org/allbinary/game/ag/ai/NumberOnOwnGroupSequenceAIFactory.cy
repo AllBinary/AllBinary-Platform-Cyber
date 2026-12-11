@@ -91,15 +91,15 @@ func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this int, p_hasht
     if (0 != jexc):
         return 0
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N71984 bool = true
         while true:
             if (not jfirst_N71984):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N71984 = false
-            if (not jt(jb((l_index_d1 < jr_alen(l_numberOnSameTeam))))):
+            if (not jt(jb((l_index < jr_alen(l_numberOnSameTeam))))):
                 break
-            jr_aset(l_numberOnSameTeam, l_index_d1, jr_aget(jgetf_objectArray(l_list), l_index_d1))
+            jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
             if (0 != jexc):
                 break
     if (0 != jexc):

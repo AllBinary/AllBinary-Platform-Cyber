@@ -9,28 +9,28 @@ func OpenGLESImageProperties__clinit() int:
     Object__clinit()
     return 0
 func OpenGLESImageProperties__initFields(this int) int:
-    OpenGLESImageProperties__uset_textureID(this, ((-1)))
+    OpenGLESImageProperties__uset_textureID(this, (-1))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_scaleX(this, jd((1.0)))
+    OpenGLESImageProperties__uset_scaleX(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_scaleY(this, jd((1.0)))
+    OpenGLESImageProperties__uset_scaleY(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_scaleX2(this, jd((1.0)))
+    OpenGLESImageProperties__uset_scaleX2(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_scaleY2(this, jd((1.0)))
+    OpenGLESImageProperties__uset_scaleY2(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_redf(this, jd((1.0)))
+    OpenGLESImageProperties__uset_redf(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_greenf(this, jd((1.0)))
+    OpenGLESImageProperties__uset_greenf(this, jd(1.0))
     if (0 != jexc):
         return 0
-    OpenGLESImageProperties__uset_bluef(this, jd((1.0)))
+    OpenGLESImageProperties__uset_bluef(this, jd(1.0))
     if (0 != jexc):
         return 0
     return 0

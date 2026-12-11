@@ -64,7 +64,7 @@ func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this int, p_hashtable
     var l_hashtable int = p_hashtable
     return 0
 func NullGameCanvasRunnable__m_getType_0(this int) int:
-    return ((-1))
+    return (-1)
 func NullGameCanvasRunnable__m_setGameState_1__pO(this int, p_gameState int) int:
     var l_gameState int = p_gameState
     return 0

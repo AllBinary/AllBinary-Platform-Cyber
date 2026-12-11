@@ -144,8 +144,8 @@ func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this int, p_cu
     if (0 != jexc):
         return 0
     var l_newMotionGesture int = jgetf_NO_MOTION(l_touchMotionGestureFactory)
-    var l_diagonalToleranceHigher int = jd((12.0))
-    var l_diagonalToleranceLower int = jd((12.0))
+    var l_diagonalToleranceHigher int = jd(12.0)
+    var l_diagonalToleranceLower int = jd(12.0)
     if jt(jm_isDiagonalMotionGestureAllowed_0(l_conf)):
         l_diagonalToleranceHigher = jl2d((ji((90 - jm_getDiagonalTolerance_0(l_conf)))))
         if (0 != jexc):
@@ -154,24 +154,24 @@ func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this int, p_cu
         if (0 != jexc):
             return 0
     if jt(jb((jf(l_absGradient) > jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceHigher)))))):
-        if jt(jb((jf(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))) > jf(jd((0.0)))))):
+        if jt(jb((jf(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0))))):
             l_newMotionGesture = jgetf_UP(l_touchMotionGestureFactory)
         else:
             l_newMotionGesture = jgetf_DOWN(l_touchMotionGestureFactory)
     else:
         if jt(jb((jf(l_absGradient) < jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceLower)))))):
-            if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd((0.0)))))):
+            if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0))))):
                 l_newMotionGesture = jgetf_LEFT(l_touchMotionGestureFactory)
             else:
                 l_newMotionGesture = jgetf_RIGHT(l_touchMotionGestureFactory)
         else:
-            if jt(jb((jf(l_gradient) > jf(jd((0.0)))))):
-                if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd((0.0)))))):
+            if jt(jb((jf(l_gradient) > jf(jd(0.0))))):
+                if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0))))):
                     l_newMotionGesture = jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory)
                 else:
                     l_newMotionGesture = jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory)
             else:
-                if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd((0.0)))))):
+                if jt(jb((jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0))))):
                     l_newMotionGesture = jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory)
                 else:
                     l_newMotionGesture = jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory)

@@ -54,7 +54,7 @@ func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this int, 
         return 0
     return 0
 func CountedPickedUpLayerInterfaceFactory__m_getTotal_0(this int) int:
-    return ((-1))
+    return (-1)
 func CountedPickedUpLayerInterfaceFactory__m_getId_0(this int) int:
     return CountedPickedUpLayerInterfaceFactory__uget_id(this)
 

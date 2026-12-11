@@ -22,7 +22,7 @@ func TopToBottomImageAnimation__init_3(this int, p_image int, p_sequenceArray in
         return 0
     TopToBottomImageAnimation__initFields(this)
     TopToBottomImageAnimation__uset_currentHeight(this, 0)
-    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), (-1)))):
         jm_setFrame_1__hI(this, ji((jm_getSize_0(this) - 1)))
         if (0 != jexc):
             return 0
@@ -35,7 +35,7 @@ func TopToBottomImageAnimation__new_3(p_image int, p_sequenceArray int, p_animat
         return 0
     return this
 func TopToBottomImageAnimation__m_nextFrame_0(this int) int:
-    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), (-1)))):
         ImageSegmentAnimation__m_previousFrame_0(this)
         if (0 != jexc):
             return 0
@@ -48,7 +48,7 @@ func TopToBottomImageAnimation__m_nextFrame_0(this int) int:
         return 0
     return 0
 func TopToBottomImageAnimation__m_previousFrame_0(this int) int:
-    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), ((-1))))):
+    if jt(jb(jr_ieq(jr_aget(jm_getSequence_0(this), 0), (-1)))):
         ImageSegmentAnimation__m_nextFrame_0(this)
         if (0 != jexc):
             return 0

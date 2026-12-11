@@ -122,17 +122,17 @@ func LayerPlacer__m_getPoint_1__pO(this int, p_layerPlacementInterface int) int:
             return 0
         return jm_createXY_2__hII(l_pointFactory, l_x, l_y)
     else jt(jb(jr_ieq(l_layerPlacementType, jgetf_UP(LayerPlacementTypeFactory__s_getInstance_0())))):
-        var l_width_d1 int = jm_getWidth_0(l_layerPlacementInterface)
+        var l_width int = jm_getWidth_0(l_layerPlacementInterface)
         if (0 != jexc):
             return 0
-        var l_height_d1 int = jm_getHeight_0(l_layerPlacementInterface)
+        var l_height int = jm_getHeight_0(l_layerPlacementInterface)
         if (0 != jexc):
             return 0
-        var l_x_d1 int = (jidiv((ji((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width_d1))), 2))
+        var l_x int = (jidiv((ji((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width))), 2))
         if (0 != jexc):
             return 0
-        var l_y_d1 int = ji((0 - l_height_d1))
-        return jm_createXY_2__hII(l_pointFactory, l_x_d1, l_y_d1)
+        var l_y int = ji((0 - l_height))
+        return jm_createXY_2__hII(l_pointFactory, l_x, l_y)
     else:
         jthrow(Exception__new_1(jr_str('PlacementType Not Recognized')))
         if (0 != jexc):

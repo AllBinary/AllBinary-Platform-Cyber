@@ -16,7 +16,7 @@ func GameInputProcessorComposite__initFields(this int) int:
 func GameInputProcessorComposite__init_2(this int, p_name int, p_gameInputProcessorInterface int) int:
     var l_name int = p_name
     var l_gameInputProcessorInterface int = p_gameInputProcessorInterface
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1))
     if (0 != jexc):
         return 0
     GameInputProcessorComposite__initFields(this)

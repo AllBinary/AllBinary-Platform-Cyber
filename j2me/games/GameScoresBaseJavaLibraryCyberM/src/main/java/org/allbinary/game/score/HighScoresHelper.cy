@@ -12,7 +12,7 @@ func HighScoresHelper__initFields(this int) int:
     HighScoresHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0))
     if (0 != jexc):
         return 0
-    HighScoresHelper__uset_lastIndex(this, ((-1)))
+    HighScoresHelper__uset_lastIndex(this, (-1))
     if (0 != jexc):
         return 0
     return 0

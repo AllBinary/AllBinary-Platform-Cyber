@@ -119,15 +119,15 @@ func RecordStoreHighScores__m_addHighScore_1__pO(this int, p_newHighScore int) i
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_IOException))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d1)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d2 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d2)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     if true:
@@ -143,9 +143,9 @@ func RecordStoreHighScores__m_addHighScore_1__pO(this int, p_newHighScore int) i
                     break
             break
         if ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-            var l_e_d3 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d3)
+            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 return 0
         if (0 != jexc):
@@ -165,7 +165,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this int) int:
         if (0 != jexc):
             break
         var l_scoreComparator int = (RecordStoreHighScores__uget_recordComparatorInterface(this))
-        var l_bestHighScore int = HighScore__new_4(((-1)), jr_str('none'), GameInfo__sget_NONE(), jm_getBestScore_0(l_scoreComparator))
+        var l_bestHighScore int = HighScore__new_4((-1), jr_str('none'), GameInfo__sget_NONE(), jm_getBestScore_0(l_scoreComparator))
         if (0 != jexc):
             break
         var l_recordAsBytes int = 0
@@ -198,7 +198,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this int) int:
                     l_bestHighScore = l_nextCurrentHighScore
         if (0 != jexc):
             break
-        if jt(jb((not jr_ieq(jm_getId_0(l_bestHighScore), ((-1)))))):
+        if jt(jb((not jr_ieq(jm_getId_0(l_bestHighScore), (-1))))):
             jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jr_str('Removing Lowest HighScore: ')), jm_getScore_0(l_bestHighScore))), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)))
             if (0 != jexc):
                 break
@@ -213,9 +213,9 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this int) int:
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str('removeLowestHighScore'), l_e_d1)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str('removeLowestHighScore'), l_e)
         if (0 != jexc):
             return 0
     if true:
@@ -231,9 +231,9 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this int) int:
                     break
             break
         if ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-            var l_e_d2 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str('removeLowestHighScore'), l_e_d2)
+            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str('removeLowestHighScore'), l_e)
             if (0 != jexc):
                 return 0
         if (0 != jexc):
@@ -325,27 +325,27 @@ func RecordStoreHighScores__m_load_0(this int) int:
             break
         break
     if ((0 != jexc) and (jr_catch(jcid_RecordStoreNotFoundException))):
-        var l_e_d1 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jr_str('No High Scores'), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d1)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jr_str('No High Scores'), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-        var l_e_d2 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d2)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_IOException))):
-        var l_e_d3 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d3)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     else ((0 != jexc) and (jr_catch(jcid_Exception))):
-        var l_e_d4 int = jexc
+        var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d4)
+        jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
         if (0 != jexc):
             return 0
     if true:
@@ -361,9 +361,9 @@ func RecordStoreHighScores__m_load_0(this int) int:
                     break
             break
         if ((0 != jexc) and (jr_catch(jcid_RecordStoreException))):
-            var l_e_d5 int = jexc
+            var l_e int = jexc
             jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e_d5)
+            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (0 != jexc):
                 return 0
         if (0 != jexc):

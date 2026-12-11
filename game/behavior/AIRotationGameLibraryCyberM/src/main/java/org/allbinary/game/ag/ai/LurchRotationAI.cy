@@ -55,14 +55,14 @@ func LurchRotationAI__m_update_0(this int) int:
         if (0 != jexc):
             return 0
     else jt(jb((180 == LurchRotationAI__uget_currentRelativeAngle(this)))):
-        var l_rotationAnimationInterface_d1 int = LurchRotationAI__uget_rotationAnimationInterface(this)
-        var l_angleIncrementInfo_d1 int = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface_d1))
+        var l_rotationAnimationInterface int = LurchRotationAI__uget_rotationAnimationInterface(this)
+        var l_angleIncrementInfo int = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))
         if (0 != jexc):
             return 0
-        var l_rotationAnimationInterfaceCompositeInterface_d1 int = jm_getOwnerLayerInterface_0(this)
+        var l_rotationAnimationInterfaceCompositeInterface int = jm_getOwnerLayerInterface_0(this)
         if (0 != jexc):
             return 0
-        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface_d1, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo_d1)))
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))
         if (0 != jexc):
             return 0
     return 0

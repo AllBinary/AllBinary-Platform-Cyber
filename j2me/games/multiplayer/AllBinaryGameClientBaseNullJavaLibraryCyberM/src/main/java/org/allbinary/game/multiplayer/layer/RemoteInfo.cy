@@ -23,7 +23,7 @@ func RemoteInfo__clinit() int:
     RemoteInfo__sinit = 1
     Object__clinit()
     RemoteInfo__sv_NEW_PLAYER_ID = 0
-    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID())
+    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID())
     return 0
 func RemoteInfo__initFields(this int) int:
     return 0

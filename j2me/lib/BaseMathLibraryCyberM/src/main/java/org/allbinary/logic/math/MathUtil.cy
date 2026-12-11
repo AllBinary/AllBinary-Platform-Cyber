@@ -61,9 +61,9 @@ func MathUtil__m_sqrt_1__pI(this int, p_value int) int:
 func MathUtil__m_sqrtd_1__pI(this int, p_x int) int:
     var l_x int = p_x
     if jt(jb((0 == l_x))):
-        return jd((0.0))
+        return jd(0.0)
     if jt(jb((l_x < 0))):
-        return jd(((0.0) - jf(jd((1.0)))))
+        return jd((0.0 - jf(jd(1.0))))
     var l_result int = jl2d(l_x)
     if true:
         var l_index int = 0
@@ -74,7 +74,7 @@ func MathUtil__m_sqrtd_1__pI(this int, p_x int) int:
             jfirst_N66452 = false
             if (not jt(jb((l_index < MathUtil__uget_ACCURACY(this))))):
                 break
-            l_result = jd((jf((jd((jf(l_result) + jf((jd((jf(jl2d(l_x)) / jf(l_result))))))))) / jf(jd((2.0)))))
+            l_result = jd((jf((jd((jf(l_result) + jf((jd((jf(jl2d(l_x)) / jf(l_result))))))))) / jf(jd(2.0))))
     return l_result
 func MathUtil__m_abs_1__pI(this int, p_value int) int:
     var l_value int = p_value

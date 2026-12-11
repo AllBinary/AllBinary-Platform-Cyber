@@ -49,5 +49,5 @@ func BasicMenuInputProcessor__m_setCanvas_1__pO(this int, p_canvas int) int:
 func BasicMenuInputProcessor__m_getCanvas_0(this int) int:
     return BasicMenuInputProcessor__uget_canvas(this)
 func BasicMenuInputProcessor__m_processInputList_0(this int) int:
-    return ((-1))
+    return (-1)
 

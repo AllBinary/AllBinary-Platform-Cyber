@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks and runs the Cyber files the Cyber converter generated. The Cyber files are the Goose converter's output
+# Own converter and runtime (2026-12): the Cyber files now come from the Cyber converter's own XSL (converter/cyber),
+# not from the Goose output translated as said below, and the runtime class files in workcyber J2SEForCyberLibraryCyberM are
+# Cyber source (the Goose route that first made them is retired: planned_language_build/cyber/retired_goose_route).
+# Checks and runs the Cyber files the Cyber converter generated. The Cyber files were once the Goose converter's output
 # translated to Cyber, so a project is one program like Goose: the hand written runtime, the Cyber sources of the
 # dependencies (META-INF/cyber/src of their jars) and this project are copied to one tree and CyberProgramGenerator
 # writes jprogram.cy (class ids, the runtime, every file, method dispatchers, field accessors, and a jmain that runs the
@@ -9,8 +12,10 @@
 # a wrong argument count or type fails the project), then the program runs: it sets up the runtime and runs every static
 # initializer. An exception a static initializer leaves is reported ("Cyber static initializer X__clinit left exception")
 # and reset, not fatal (Tier 3, as GNU Awk, Lobster, Daslang and Umka: microemu Alert, List, DateField, Launcher and
-# PushRegistry throw without a device, in Java too); a compile error, a panic, a VM crash, a nonzero exit or a missing
-# "Cyber static initializers run" line fails the project.
+# PushRegistry throw without a device, in Java too); a compile error, a panic, a VM crash, a nonzero exit, a timeout or
+# a last run line other than exactly "Cyber static initializers run: N (K left an exception)" with the N the generator
+# printed ("Cyber static initializers to run: N") fails the project (integration s1 2026-12-11: a fake or early summary
+# line passed the old check, which looked for the line anywhere; java's and cyber's CR LF are dropped first).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The flags are the run's timeout in seconds. CYBER_EXE in the environment overrides the compiler (cyber.exe can move).
@@ -107,10 +112,17 @@ short_tree="$(mktemp -d /tmp/cyXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.cy -clinits)" || { echo "$generated"; exit 1; }
+generated="$(java "$generator" . jprogram.cy -clinits | tr -d '\r')" || { echo "$generated"; echo "Cyber build failed: $artifact (generator)" >&2; exit 1; }
 echo "$generated" | grep -v 'same name interface'
+to_run_line="$(echo "$generated" | grep -E '^Cyber static initializers to run: [0-9]+$' | tail -1)"
+to_run="${to_run_line##* }"
+if [ -z "$to_run_line" ]; then
+    echo "Cyber errors: the generator printed no \"Cyber static initializers to run: N\" line"
+    echo "Cyber build failed: $artifact" >&2
+    exit 1
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^-- j(class|interface) [A-Za-z0-9_]+" -r --include='*.cy' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^-- j(class|interface) [A-Za-z0-9_]+" -r --include='*.cy' . | while read -r _ _ name; do echo "$name"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.cy "$object_dir/"
 
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
@@ -119,24 +131,23 @@ cp jprogram.cy "$object_dir/"
 errors="$(echo "$generated" | grep -c -E '^Cyber (missing class|unresolved):')"
 
 # cyber.exe compiles the whole program (parse, names, argument counts and types) before it runs it: any compile error
-# fails the project; the run sets up the runtime and runs every static initializer and must print the summary line.
-# A crash without any message (exit 139, a dev build) is retried once and logged as "Cyber crash retry".
-run_status=0
-output=""
-for attempt in 1 2; do
-    output="$(timeout "$timeout_seconds" "$compiler" jprogram.cy 2>&1)"
-    run_status=$?
-    if [ "$attempt" = "1" ] && { [ "$run_status" = "139" ] || [ "$run_status" = "134" ]; } && [ -z "$(echo "$output" | grep -v -E '^\s*$')" ]; then
-        echo "Cyber crash retry: exit $run_status without a message"
-        continue
-    fi
-    break
-done
+# fails the project; the run sets up the runtime and runs every static initializer. Every Java throwable report is shown;
+# the run passes only with exit 0 and the exact count line as its last non-empty line. A crash (exit 139 / 134, with or
+# without a message) is not retried (integration s1: the old single retry of a messageless crash is gone; 12-01 and 12-08
+# root builds never needed it).
+output="$(timeout "$timeout_seconds" "$compiler" jprogram.cy 2>&1 | tr -d '\r')"
+run_status=$?
 problems="$(echo "$output" | grep -c -E '^(ParseError|CompileError|TokenError|panic|error)')"
+echo "$output" | grep -E '^Cyber static initializer .* left exception ' | head -2000
 echo "$output" | grep -A6 -E '^(ParseError|CompileError|TokenError|panic|error)' | head -60
-echo "$output" | grep -E 'Cyber static initializers run' | tail -1
-if [ "$run_status" != "0" ] || ! echo "$output" | grep -q 'Cyber static initializers run'; then
-    [ "$problems" = "0" ] && { echo "$output" | tail -20; problems=1; }
+echo "$output" | grep -v -E '^Cyber static initializer .* left exception ' | tail -8
+last="$(echo "$output" | grep -v -E '^[[:space:]]*$' | tail -1)"
+if [ "$run_status" = "0" ] && ! [[ "$last" =~ ^Cyber\ static\ initializers\ run:\ ${to_run}\ \([0-9]+\ left\ an\ exception\)$ ]]; then
+    echo "Cyber errors: the last run line is not \"Cyber static initializers run: $to_run (K left an exception)\": $last"
+    run_status=1
+fi
+if [ "$run_status" != "0" ]; then
+    [ "$problems" = "0" ] && problems=1
     echo "Cyber run failed: exit $run_status"
 fi
 errors=$((errors + problems))

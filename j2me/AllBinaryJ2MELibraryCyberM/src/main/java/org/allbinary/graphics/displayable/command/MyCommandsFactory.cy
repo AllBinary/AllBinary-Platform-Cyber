@@ -18,7 +18,7 @@ func MyCommandsFactory__clinit() int:
     MyCommandsFactory__sv_instance = MyCommandsFactory__new_0()
     return 0
 func MyCommandsFactory__initFields(this int) int:
-    MyCommandsFactory__uset_NO_COMMAND(this, Command__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1))))
+    MyCommandsFactory__uset_NO_COMMAND(this, Command__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1)))
     if (0 != jexc):
         return 0
     MyCommandsFactory__uset_GAUGE_CHANGE(this, Command__new_4(jr_str('GAUGE_CHANGE'), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_ITEM(), 1))

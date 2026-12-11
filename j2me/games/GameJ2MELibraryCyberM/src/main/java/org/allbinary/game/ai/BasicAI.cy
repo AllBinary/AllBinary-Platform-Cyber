@@ -36,7 +36,7 @@ func BasicAI__initFields(this int) int:
     BasicAI__uset_gameKeyEventFactory(this, GameKeyEventFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
-    BasicAI__uset_lastKey(this, ((-1)))
+    BasicAI__uset_lastKey(this, (-1))
     if (0 != jexc):
         return 0
     return 0
@@ -65,7 +65,7 @@ func BasicAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
     return 0
 func BasicAI__m_processKeyAI_1__pI(this int, p_key int) int:
     var l_key int = p_key
-    if jt(jb((not jr_ieq(l_key, ((-1)))))):
+    if jt(jb((not jr_ieq(l_key, (-1))))):
         jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
         if (0 != jexc):
             return 0

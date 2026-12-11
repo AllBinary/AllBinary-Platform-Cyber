@@ -23,13 +23,13 @@ func BaseScalable__new_0() int:
     return this
 func BaseScalable__m_getRatio_1__pD(this int, p_ratio int) int:
     var l_ratio int = p_ratio
-    return jd((1.0))
+    return jd(1.0)
 func BaseScalable__m_getLeft_1__pI(this int, p_xOffset int) int:
     var l_xOffset int = p_xOffset
-    return ((-1))
+    return (-1)
 func BaseScalable__m_getTop_1__pI(this int, p_yOffset int) int:
     var l_yOffset int = p_yOffset
-    return ((-1))
+    return (-1)
 func BaseScalable__m_scale_1__pD(this int, p_ratio int) int:
     var l_ratio int = p_ratio
     return 0

@@ -84,7 +84,7 @@ func LicenseServerInitFileUtil__m_write_0(this int) int:
             l_b = jm_read_0(l_inputStream)
             if (0 != jexc):
                 break
-            if jt(jb(jr_ieq(l_b, ((-1))))):
+            if jt(jb(jr_ieq(l_b, (-1)))):
                 break
             jm_write_1__hI(l_fileOutputStream, l_b)
             if (0 != jexc):

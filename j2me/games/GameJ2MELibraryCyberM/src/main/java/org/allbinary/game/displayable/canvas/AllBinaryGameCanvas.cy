@@ -392,7 +392,7 @@ func AllBinaryGameCanvas__m_processSleep_0(this int) int:
             jm_process_0(AllBinaryGameCanvas__uget_secondaryPlayerQueue(this))
             if (0 != jexc):
                 return 0
-    if jt(jb((not jr_ieq(jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(this)), ((-1)))))):
+    if jt(jb((not jr_ieq(jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(this)), (-1))))):
         jm_process_0(AllBinaryGameCanvas__uget_runnableCanvasRefreshHelper(this))
         if (0 != jexc):
             return 0
@@ -409,7 +409,7 @@ func AllBinaryGameCanvas__m_initPopupMenu_0(this int) int:
             jm_setOpenMenuPaintable_1__hO(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
             if (0 != jexc):
                 return 0
-            jm_setPopupMenuInputProcessor_1__hO(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this, l_popupMenuRectangle))
+            jm_setPopupMenuInputProcessor_1__hO(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_popupMenuRectangle))
             if (0 != jexc):
                 return 0
     else:
@@ -459,7 +459,7 @@ func AllBinaryGameCanvas__m_initMenu2_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))):
-        AllBinaryGameCanvas__uset_mainMenuInputProcessor(this, PopupCommandFormInputProcessor__new_5(BasicArrayListD__new_0(), ((-1)), this, l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(this)))
+        AllBinaryGameCanvas__uset_mainMenuInputProcessor(this, PopupCommandFormInputProcessor__new_5(BasicArrayListD__new_0(), (-1), this, l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(this)))
         if (0 != jexc):
             return 0
     else:

@@ -63,7 +63,7 @@ func DisplayInfoSingleton__initFields(this int) int:
     DisplayInfoSingleton__uset_scalableListener(this, BaseScalable__new_0())
     if (0 != jexc):
         return 0
-    DisplayInfoSingleton__uset_ratio(this, jd((1.0)))
+    DisplayInfoSingleton__uset_ratio(this, jd(1.0))
     if (0 != jexc):
         return 0
     DisplayInfoSingleton__uset_SET_LAST_SIZE_METHOD_NAME(this, jr_str('setLastSize'))
@@ -145,9 +145,9 @@ func DisplayInfoSingleton__init_0(this int) int:
     if (0 != jexc):
         return 0
     if jt(AndroidUtil__s_isAndroid_0()):
-        DisplayInfoSingleton__uset_scaleLargestTo(this, jd((640.0)))
+        DisplayInfoSingleton__uset_scaleLargestTo(this, jd(640.0))
     else:
-        DisplayInfoSingleton__uset_scaleLargestTo(this, jd((1080.0)))
+        DisplayInfoSingleton__uset_scaleLargestTo(this, jd(1080.0))
     return 0
 func DisplayInfoSingleton__new_0() int:
     DisplayInfoSingleton__clinit()
@@ -222,7 +222,7 @@ func DisplayInfoSingleton__m_setLastSizeForce_3__pIIS(this int, p_aLastWidth int
                 if (0 != jexc):
                     return 0
             else:
-                DisplayInfoSingleton__uset_ratio(this, jd((1.0)))
+                DisplayInfoSingleton__uset_ratio(this, jd(1.0))
                 jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this))
                 if (0 != jexc):
                     return 0
@@ -242,7 +242,7 @@ func DisplayInfoSingleton__m_setLastSizeForce_3__pIIS(this int, p_aLastWidth int
                 if (0 != jexc):
                     return 0
             else:
-                DisplayInfoSingleton__uset_ratio(this, jd((1.0)))
+                DisplayInfoSingleton__uset_ratio(this, jd(1.0))
                 jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this))
                 if (0 != jexc):
                     return 0
@@ -417,7 +417,7 @@ func DisplayInfoSingleton__m_update_2__pOS(this int, p_displayable int, p_reason
                         if (0 != jexc):
                             return 0
                     else:
-                        DisplayInfoSingleton__uset_ratio(this, jd((1.0)))
+                        DisplayInfoSingleton__uset_ratio(this, jd(1.0))
                         jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this))
                         if (0 != jexc):
                             return 0
@@ -437,7 +437,7 @@ func DisplayInfoSingleton__m_update_2__pOS(this int, p_displayable int, p_reason
                         if (0 != jexc):
                             return 0
                     else:
-                        DisplayInfoSingleton__uset_ratio(this, jd((1.0)))
+                        DisplayInfoSingleton__uset_ratio(this, jd(1.0))
                         jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this))
                         if (0 != jexc):
                             return 0

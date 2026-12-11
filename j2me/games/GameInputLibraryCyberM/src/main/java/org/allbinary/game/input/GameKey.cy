@@ -14,7 +14,7 @@ func GameKey__clinit() int:
         return 0
     GameKey__sinit = 1
     Input__clinit()
-    GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()))
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2((-1), jgetf_NULL_STRING(StringUtil__s_getInstance_0()))
     return 0
 func GameKey__initFields(this int) int:
     return 0

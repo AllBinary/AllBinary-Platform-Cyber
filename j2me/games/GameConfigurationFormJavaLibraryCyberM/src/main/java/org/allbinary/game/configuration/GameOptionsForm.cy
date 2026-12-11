@@ -242,15 +242,15 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
         return 0
     var l_integer int = 0
     if true:
-        var l_index_d1 int = 0
+        var l_index int = 0
         var jfirst_N84577 bool = true
         while true:
             if (not jfirst_N84577):
-                l_index_d1 = ji((l_index_d1 + 1))
+                l_index = ji((l_index + 1))
             jfirst_N84577 = false
-            if (not jt(jb((l_index_d1 < l_size2)))):
+            if (not jt(jb((l_index < l_size2)))):
                 break
-            l_integer = jr_aget(jgetf_objectArray(l_list), l_index_d1)
+            l_integer = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
                 break
             jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))

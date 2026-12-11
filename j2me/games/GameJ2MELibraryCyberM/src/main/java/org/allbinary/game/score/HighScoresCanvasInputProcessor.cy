@@ -12,7 +12,7 @@ func HighScoresCanvasInputProcessor__initFields(this int) int:
     return 0
 func HighScoresCanvasInputProcessor__init_1(this int, p_highScoresCanvas int) int:
     var l_highScoresCanvas int = p_highScoresCanvas
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1))
     if (0 != jexc):
         return 0
     HighScoresCanvasInputProcessor__initFields(this)
