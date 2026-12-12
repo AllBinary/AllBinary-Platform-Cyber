@@ -35,7 +35,7 @@ func BasicLayerPlacement__m_getHeight_0(this int) int:
     return BasicLayerPlacement__uget_height(this)
 func BasicLayerPlacement__m_getLayerType_0(this int) int:
     return BasicLayerPlacement__uget_layerType(this)
-func BasicLayerPlacement__m_setLayerType_1__pO(this int, p_layerType int) int:
+func BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this int, p_layerType int) int:
     var l_layerType int = p_layerType
     BasicLayerPlacement__uset_layerType(this, l_layerType)
     return 0

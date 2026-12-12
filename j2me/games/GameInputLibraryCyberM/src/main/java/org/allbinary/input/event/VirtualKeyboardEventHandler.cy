@@ -41,7 +41,7 @@ func VirtualKeyboardEventHandler__new_0() int:
 func VirtualKeyboardEventHandler__s_getInstance_0() int:
     VirtualKeyboardEventHandler__clinit()
     return VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
-func VirtualKeyboardEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_virtualKeyboardEventListenerInterface int = l_eventListenerInterface

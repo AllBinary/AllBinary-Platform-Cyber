@@ -41,7 +41,7 @@ func ImageRotationUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageRotationUtil__m_rotateImage_3__pOOI(this int, p_originalImage int, p_image int, p_totalAngle int) int:
+func ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this int, p_originalImage int, p_image int, p_totalAngle int) int:
     var l_originalImage int = p_originalImage
     var l_image int = p_image
     var l_totalAngle int = p_totalAngle
@@ -70,7 +70,7 @@ func ImageRotationUtil__m_rotateImage_3__pOOI(this int, p_originalImage int, p_i
         l_gc = jm_getGc_0(l_swtImage)
         if (0 != jexc):
             return 0
-        jm_rotateImage_4__hOOOI__xImage_Image_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         if (0 != jexc):
             return 0
     else:
@@ -78,7 +78,7 @@ func ImageRotationUtil__m_rotateImage_3__pOOI(this int, p_originalImage int, p_i
         if (0 != jexc):
             return 0
     return 0
-func ImageRotationUtil__m_createRotatedImage_2__pOI(this int, p_originalImage int, p_rotationInDegrees int) int:
+func ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this int, p_originalImage int, p_rotationInDegrees int) int:
     var l_originalImage int = p_originalImage
     var l_rotationInDegrees int = p_rotationInDegrees
     return l_originalImage

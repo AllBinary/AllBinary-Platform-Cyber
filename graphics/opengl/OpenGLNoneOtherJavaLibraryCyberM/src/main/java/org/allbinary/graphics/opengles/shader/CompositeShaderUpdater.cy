@@ -42,12 +42,12 @@ func CompositeShaderUpdater__new_4(p_uniformBlockArray int, p_uniformArray int, 
     if (0 != jexc):
         return 0
     return this
-func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this int, p_gl int, p_eglConfig int, p_programHandle int) int:
+func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(this int, p_gl int, p_eglConfig int, p_programHandle int) int:
     var l_gl int = p_gl
     var l_eglConfig int = p_eglConfig
     var l_programHandle int = p_programHandle
     return 0
-func CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this int, p_gl int) int:
+func CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 

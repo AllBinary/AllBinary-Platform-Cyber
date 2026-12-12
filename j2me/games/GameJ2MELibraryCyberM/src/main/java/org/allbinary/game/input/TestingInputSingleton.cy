@@ -46,7 +46,7 @@ func TestingInputSingleton__new_0() int:
     return this
 func TestingInputSingleton__m_initInputProcessors_0(this int) int:
     return 0
-func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this int, p_aTestInputInterface int) int:
+func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this int, p_aTestInputInterface int) int:
     var l_aTestInputInterface int = p_aTestInputInterface
     var l_testInputInterface int = l_aTestInputInterface
     TestingInputSingleton__uset_testInputPaintable(this, l_testInputInterface)
@@ -72,7 +72,7 @@ func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this int, p_
     if (0 != jexc):
         return 0
     return 0
-func TestingInputSingleton__m_processInputList_2__pOO(this int, p_allbinaryLayerManager int, p_list int) int:
+func TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this int, p_allbinaryLayerManager int, p_list int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_list int = p_list
     var l_key int = 0
@@ -82,11 +82,11 @@ func TestingInputSingleton__m_processInputList_2__pOO(this int, p_allbinaryLayer
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N79115 bool = true
+        var jfirst_N84497 bool = true
         while true:
-            if (not jfirst_N79115):
+            if (not jfirst_N84497):
                 l_index = ji((l_index + 1))
-            jfirst_N79115 = false
+            jfirst_N84497 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index))
@@ -101,7 +101,7 @@ func TestingInputSingleton__m_processInputList_2__pOO(this int, p_allbinaryLayer
     if (0 != jexc):
         return 0
     return 0
-func TestingInputSingleton__m_processInput_1__pO(this int, p_allbinaryLayerManager int) int:
+func TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this int, p_allbinaryLayerManager int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
     if (0 != jexc):
@@ -110,7 +110,7 @@ func TestingInputSingleton__m_processInput_1__pO(this int, p_allbinaryLayerManag
     if (0 != jexc):
         return 0
     return 0
-func TestingInputSingleton__m_paint_1__pO(this int, p_graphics int) int:
+func TestingInputSingleton__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
     if (0 != jexc):
@@ -136,7 +136,7 @@ func TestingInputSingleton_1__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_1__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this))
@@ -161,7 +161,7 @@ func TestingInputSingleton_2__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_2__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this))
@@ -186,7 +186,7 @@ func TestingInputSingleton_3__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_3__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this))
@@ -211,7 +211,7 @@ func TestingInputSingleton_4__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_4__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this))
@@ -236,7 +236,7 @@ func TestingInputSingleton_5__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_5__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this))
@@ -261,7 +261,7 @@ func TestingInputSingleton_6__new_2(p_jouter int, p_c_testInputInterface int) in
     if (0 != jexc):
         return 0
     return this
-func TestingInputSingleton_6__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this))

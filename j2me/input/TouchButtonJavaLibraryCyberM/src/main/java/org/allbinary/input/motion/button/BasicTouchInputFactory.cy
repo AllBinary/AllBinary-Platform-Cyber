@@ -90,7 +90,7 @@ func BasicTouchInputFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BasicTouchInputFactory__m_init_1__pO(this int, p_inputToGameKeyMapping int) int:
+func BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     if jt(jnot(BasicTouchInputFactory__uget_initialized(this))):
         BasicTouchInputFactory__uset_initialized(this, 1)
@@ -137,13 +137,13 @@ func BasicTouchInputFactory__m_init_1__pO(this int, p_inputToGameKeyMapping int)
         if (0 != jexc):
             return 0
     return 0
-func BasicTouchInputFactory__m_updateAll_1__pO(this int, p_inputToGameKeyMapping int) int:
+func BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping)
     if (0 != jexc):
         return 0
     return 0
-func BasicTouchInputFactory__m_updateAllFromList_2__pOO(this int, p_list int, p_inputToGameKeyMapping int) int:
+func BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this int, p_list int, p_inputToGameKeyMapping int) int:
     var l_list int = p_list
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str('updateAll'))
@@ -152,11 +152,11 @@ func BasicTouchInputFactory__m_updateAllFromList_2__pOO(this int, p_list int, p_
     var l_touchButtonInput int = 0
     if true:
         var l_index int = ji((jm_size_0(l_list) - 1))
-        var jfirst_N71622 bool = true
+        var jfirst_N70818 bool = true
         while true:
-            if (not jfirst_N71622):
+            if (not jfirst_N70818):
                 l_index = ji((l_index - 1))
-            jfirst_N71622 = false
+            jfirst_N70818 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_touchButtonInput = jr_aget(jgetf_objectArray(l_list), l_index)

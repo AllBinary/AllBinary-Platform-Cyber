@@ -22,7 +22,7 @@ func CollidableAlwaysPickupNeverCollideBehavior__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this int, p_layerInterface int) int:
+func CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
 

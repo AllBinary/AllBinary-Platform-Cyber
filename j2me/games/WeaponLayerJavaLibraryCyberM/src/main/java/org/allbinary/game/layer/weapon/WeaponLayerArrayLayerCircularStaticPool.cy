@@ -52,11 +52,11 @@ func WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() int:
 func WeaponLayerArrayLayerCircularStaticPool__m_init_0(this int) int:
     if true:
         var l_index int = 0
-        var jfirst_N72117 bool = true
+        var jfirst_N73799 bool = true
         while true:
-            if (not jfirst_N72117):
+            if (not jfirst_N73799):
                 l_index = ji((l_index + 1))
-            jfirst_N72117 = false
+            jfirst_N73799 = false
             if (not jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))))):
                 break
             jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1))

@@ -41,21 +41,21 @@ func OpenGLImageCache__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLImageCache__m_addListener_1__pO(this int, p_renderer int) int:
+func OpenGLImageCache__m_addListener_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     OpenGLImageCache__uset_renderer(this, l_renderer)
     return 0
-func OpenGLImageCache__m_update_1__pO(this int, p_gl int) int:
+func OpenGLImageCache__m_update_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     OpenGLImageCache__uset_gl(this, l_gl)
     if true:
         if true:
             var l_index int = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1))
-            var jfirst_N77471 bool = true
+            var jfirst_N75587 bool = true
             while true:
-                if (not jfirst_N77471):
+                if (not jfirst_N75587):
                     l_index = ji((l_index - 1))
-                jfirst_N77471 = false
+                jfirst_N75587 = false
                 if (not jt(jb((l_index >= 0)))):
                     break
                 var l_openGLESImage int = (jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index))
@@ -91,7 +91,7 @@ func OpenGLImageCache__m_createImage_3__pSII(this int, p_caller int, p_width int
             if (0 != jexc):
                 return 0
     return l_image
-func OpenGLImageCache__m_createImageFromInputStream_2__pOO(this int, p_key int, p_inputStream int) int:
+func OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this int, p_key int, p_inputStream int) int:
     var l_key int = p_key
     var l_inputStream int = p_inputStream
     var l_cachedImage int = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
@@ -108,7 +108,7 @@ func OpenGLImageCache__m_createImageFromInputStream_2__pOO(this int, p_key int, 
     return l_image
 func OpenGLImageCache__m_getGlP_0(this int) int:
     return OpenGLImageCache__uget_gl(this)
-func OpenGLImageCache__m_init_1__pO(this int, p_image int) int:
+func OpenGLImageCache__m_init_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     while true:
         if true:

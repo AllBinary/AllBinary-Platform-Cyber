@@ -44,10 +44,10 @@ func VectorRotationGenerator__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func VectorRotationGenerator__m_getInstance_1__pO(this int, p_vectorRotationInfo int) int:
+func VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this int, p_vectorRotationInfo int) int:
     var l_vectorRotationInfo int = p_vectorRotationInfo
-    return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
-func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this int, p_width int, p_height int, p_points int, p_frames int) int:
+    return jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
+func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this int, p_width int, p_height int, p_points int, p_frames int) int:
     var l_width int = p_width
     var l_height int = p_height
     var l_points int = p_points
@@ -67,21 +67,21 @@ func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this int, p_width int
         var l_size int = jr_alen(l_points)
         if true:
             var l_index int = 0
-            var jfirst_N69311 bool = true
+            var jfirst_N68158 bool = true
             while true:
-                if (not jfirst_N69311):
+                if (not jfirst_N68158):
                     l_index = ji((l_index + 1))
-                jfirst_N69311 = false
+                jfirst_N68158 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
-                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+                jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
                 if (0 != jexc):
                     break
         if (0 != jexc):
             break
         var l_index int = 0
         while jt(jb((l_index < l_totalAngle))):
-            jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
+            jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
             if (0 != jexc):
                 break
             l_index = ji((l_index + l_angleIncrement))
@@ -90,7 +90,10 @@ func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this int, p_width int
         var l_newPoints int = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
         if (0 != jexc):
             break
-        return l_newPoints
+        var jreturn_N68589 int = l_newPoints
+        if (jexc != 0):
+            break
+        return jreturn_N68589
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -104,7 +107,7 @@ func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this int, p_width int
     if (0 != jexc):
         return 0
     return 0
-func VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this int, p_width int, p_height int, p_pointBasicArrayList int, p_angle int) int:
+func VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this int, p_width int, p_height int, p_pointBasicArrayList int, p_angle int) int:
     var l_width int = p_width
     var l_height int = p_height
     var l_pointBasicArrayList int = p_pointBasicArrayList

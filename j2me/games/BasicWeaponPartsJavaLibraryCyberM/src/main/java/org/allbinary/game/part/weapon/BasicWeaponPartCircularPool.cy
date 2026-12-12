@@ -34,13 +34,13 @@ func BasicWeaponPartCircularPool__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BasicWeaponPartCircularPool__m_init_1__pO(this int, p_basicWeaponPartFactoryInterface int) int:
+func BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(this int, p_basicWeaponPartFactoryInterface int) int:
     var l_basicWeaponPartFactoryInterface int = p_basicWeaponPartFactoryInterface
     BasicWeaponPartCircularPool__uset_basicWeaponPart(this, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
     if (0 != jexc):
         return 0
     return 0
-func BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this int, p_sourceLayerInterface int, p_weaponProperties int, p_scoreableInterface int, p_relativeRelationship int) int:
+func BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this int, p_sourceLayerInterface int, p_weaponProperties int, p_scoreableInterface int, p_relativeRelationship int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_weaponProperties int = p_weaponProperties
     var l_scoreableInterface int = p_scoreableInterface

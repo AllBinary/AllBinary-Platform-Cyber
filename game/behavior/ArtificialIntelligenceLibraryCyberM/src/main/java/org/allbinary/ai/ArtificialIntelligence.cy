@@ -43,7 +43,7 @@ func ArtificialIntelligence__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ArtificialIntelligence__m_processAI_1__pO(this int, p_layerManager int) int:
+func ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_layerManager int) int:
     var l_layerManager int = p_layerManager
     return 0
 func ArtificialIntelligence__m_getId_0(this int) int:

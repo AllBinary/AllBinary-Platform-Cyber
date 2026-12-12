@@ -44,7 +44,7 @@ func ImageArrayAnimationFactory__m_getInstance_1__pI(this int, p_instanceId int)
     else:
         return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this), AnimationBehavior__s_getInstance_0())
     return 0
-func ImageArrayAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 

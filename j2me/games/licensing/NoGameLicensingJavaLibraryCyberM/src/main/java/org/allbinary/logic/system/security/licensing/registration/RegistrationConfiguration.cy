@@ -46,7 +46,7 @@ func RegistrationConfiguration__m_read_0(this int) int:
 func RegistrationConfiguration__m_write_0(this int) int:
     return 0
 func RegistrationConfiguration__m_toString_0(this int) int:
-    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str('Registration Code: ')), jr_strOf(jm_getRegistrationCode_0(this))))
+    return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str('Registration Code: ')), jm_getRegistrationCode_0(this)))
 func RegistrationConfiguration__m_setRegistrationCode_1__pS(this int, p_registrationCode int) int:
     var l_registrationCode int = p_registrationCode
     RegistrationConfiguration__uset_registrationCode(this, l_registrationCode)

@@ -43,61 +43,61 @@ func ReleaseControlledMotionGestureListener__new_1(p_signed int) int:
     if (0 != jexc):
         return 0
     return this
-func ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 1)
     ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
@@ -107,10 +107,10 @@ func ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     return 0
-func ReleaseControlledMotionGestureListener__m_released_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     while true:
         if jt(jb((0 == ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this)))):
@@ -126,13 +126,13 @@ func ReleaseControlledMotionGestureListener__m_released_1__pO(this int, p_ev int
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
-        jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str('release'), l_e)
+        jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str('release'), l_e)
         if (0 != jexc):
             return 0
     if (0 != jexc):
         return 0
     return 0
-func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this int, p_ev int) int:
+func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     if jt(jb((0 == ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this)))):
         return 0
@@ -150,7 +150,7 @@ func ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this i
     else:
         if jt(jb((not jr_ieq(ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this), l_motionGestureInput)))):
             ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, l_motionGestureInput)
-            jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev))
+            jm_add_1__hU__xMotionGestureInput(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev))
             if (0 != jexc):
                 return 0
     return 0

@@ -49,8 +49,8 @@ func PreLogUtil__s_putOE_4__pSOSO(p_specialMessage int, p_anyType int, p_functio
     var l_className int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if (0 != jexc):
         return 0
-    if jt(jb((0 != jr_classNameOf(l_anyType)))):
-        l_className = jr_newString1(jr_classNameOf(l_anyType))
+    if jt(jb((0 != jm_getName_0(jr_classObject(jclass(l_anyType)))))):
+        l_className = jr_newString1(jm_getName_0(jr_classObject(jclass(l_anyType))))
         if (0 != jexc):
             return 0
     var l_message int = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)

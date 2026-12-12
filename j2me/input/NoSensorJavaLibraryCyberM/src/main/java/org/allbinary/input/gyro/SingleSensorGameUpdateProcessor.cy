@@ -21,10 +21,10 @@ func SingleSensorGameUpdateProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SingleSensorGameUpdateProcessor__m_process_1__pO(this int, p_anyType int) int:
+func SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return 0
-func SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this int, p_anyType int) int:
+func SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return 0
 

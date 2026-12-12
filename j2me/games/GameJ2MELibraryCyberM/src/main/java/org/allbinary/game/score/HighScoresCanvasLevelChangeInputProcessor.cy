@@ -39,7 +39,7 @@ func HighScoresCanvasLevelChangeInputProcessor__new_1(p_highScoresCanvas int) in
     if (0 != jexc):
         return 0
     return this
-func HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -70,11 +70,11 @@ func HighScoresCanvasLevelChangeInputProcessor__m_update_0(this int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N79925 bool = true
+        var jfirst_N87935 bool = true
         while true:
-            if (not jfirst_N79925):
+            if (not jfirst_N87935):
                 l_index = ji((l_index + 1))
-            jfirst_N79925 = false
+            jfirst_N87935 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_anyType int = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -100,7 +100,7 @@ func HighScoresCanvasLevelChangeInputProcessor__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this int, p_graphics int) int:
+func HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):

@@ -37,22 +37,22 @@ func PathFindingThreadPool__new_3(p_poolName int, p_numThreads int, p_priority i
     if (0 != jexc):
         return 0
     return this
-func PathFindingThreadPool__m_runTaskWithPriority_1__pO(this int, p_task int) int:
+func PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this int, p_task int) int:
     var l_task int = p_task
     ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
     if (0 != jexc):
         return 0
     return 0
-func PathFindingThreadPool__m_runTask_1__pO(this int, p_task int) int:
+func PathFindingThreadPool__m_runTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
     if (0 != jexc):
         return 0
     return 0
-func PathFindingThreadPool__m_startTask_1__pO(this int, p_task int) int:
+func PathFindingThreadPool__m_startTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     return 0
-func PathFindingThreadPool__m_completedTask_1__pO(this int, p_task int) int:
+func PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     return 0
 

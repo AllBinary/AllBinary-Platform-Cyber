@@ -44,7 +44,7 @@ func LayerManagerEventHandler__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LayerManagerEventHandler__m_addListener_1__pO(this int, p_layerManagerEventListener int) int:
+func LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(this int, p_layerManagerEventListener int) int:
     var l_layerManagerEventListener int = p_layerManagerEventListener
     if jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))):
         jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
@@ -59,7 +59,7 @@ func LayerManagerEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -68,14 +68,16 @@ func LayerManagerEventHandler__m_removeListener_1__pO(this int, p_eventListenerI
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
+func LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     if true:
         var l_index int = jm_size_0(LayerManagerEventHandler__uget_list(this))
-        var jfirst_N68378 bool = true
+        var jfirst_N68796 bool = true
         while true:
-            jfirst_N68378 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68796 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68796 int = l_index
+            if (not jt(jb((jcond_N68796 >= 0)))):
                 break
             while true:
                 var l_layerManagerEventListener int = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
@@ -99,14 +101,16 @@ func LayerManagerEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) in
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this int, p_eventObject int) int:
+func LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     if true:
         var l_index int = jm_size_0(LayerManagerEventHandler__uget_list(this))
-        var jfirst_N68870 bool = true
+        var jfirst_N69288 bool = true
         while true:
-            jfirst_N68870 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N69288 = false
+            l_index = ji(l_index - 1)
+            var jcond_N69288 int = l_index
+            if (not jt(jb((jcond_N69288 >= 0)))):
                 break
             while true:
                 var l_layerManagerEventListener int = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index)
@@ -152,7 +156,7 @@ func LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this int, p_eventObject i
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_layerManagerEventListenerInterface int = (l_eventListenerInterface)

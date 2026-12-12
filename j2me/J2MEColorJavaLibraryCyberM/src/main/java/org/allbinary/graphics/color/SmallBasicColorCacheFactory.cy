@@ -47,7 +47,7 @@ func SmallBasicColorCacheFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SmallBasicColorCacheFactory__m_add_1__pO(this int, p_basicDefaultColor int) int:
+func SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this int, p_basicDefaultColor int) int:
     var l_basicDefaultColor int = p_basicDefaultColor
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)
     if (0 != jexc):
@@ -62,11 +62,11 @@ func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this int, p_colorAsInt 
     var l_basicColor int = 0
     if true:
         var l_index int = 0
-        var jfirst_N66862 bool = true
+        var jfirst_N66581 bool = true
         while true:
-            if (not jfirst_N66862):
+            if (not jfirst_N66581):
                 l_index = ji((l_index + 1))
-            jfirst_N66862 = false
+            jfirst_N66581 = false
             if (not jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this))))):
                 break
             if jt(jb(jr_ieq(jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index), l_colorAsInt))):

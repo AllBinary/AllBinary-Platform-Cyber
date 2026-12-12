@@ -22,7 +22,7 @@ func SimpleWeaponProperties__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SimpleWeaponProperties__m_set_1__pO(this int, p_simpleWeaponProperties int) int:
+func SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this int, p_simpleWeaponProperties int) int:
     var l_simpleWeaponProperties int = p_simpleWeaponProperties
     jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))
     if (0 != jexc):

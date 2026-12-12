@@ -37,17 +37,17 @@ func FontDebugBase__new_0() int:
 func FontDebugBase__s_getInstance_0() int:
     FontDebugBase__clinit()
     return FontDebugBase__sget_instanceBase()
-func FontDebugBase__m_debugMetrics_4__pODOO(this int, p_currentFont int, p_convertedTextSize int, p_displayMetrics int, p_stringBuffer int) int:
+func FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(this int, p_currentFont int, p_convertedTextSize int, p_displayMetrics int, p_stringBuffer int) int:
     var l_currentFont int = p_currentFont
     var l_convertedTextSize int = p_convertedTextSize
     var l_displayMetrics int = p_displayMetrics
     var l_stringBuffer int = p_stringBuffer
     return 0
-func FontDebugBase__m_debugDpi_2__pIO(this int, p_densityDpi int, p_stringBuffer int) int:
+func FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(this int, p_densityDpi int, p_stringBuffer int) int:
     var l_densityDpi int = p_densityDpi
     var l_stringBuffer int = p_stringBuffer
     return 0
-func FontDebugBase__m_debugDimension_4__pODIO(this int, p_currentFont int, p_convertedTextSize int, p_longestDimensionTotalPixels int, p_stringBuffer int) int:
+func FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(this int, p_currentFont int, p_convertedTextSize int, p_longestDimensionTotalPixels int, p_stringBuffer int) int:
     var l_currentFont int = p_currentFont
     var l_convertedTextSize int = p_convertedTextSize
     var l_longestDimensionTotalPixels int = p_longestDimensionTotalPixels

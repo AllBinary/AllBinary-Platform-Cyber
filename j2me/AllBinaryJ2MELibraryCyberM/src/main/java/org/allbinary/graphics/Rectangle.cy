@@ -31,7 +31,7 @@ func Rectangle__new_3(p_point int, p_width int, p_height int) int:
     return this
 func Rectangle__m_getPoint_0(this int) int:
     return Rectangle__uget_point(this)
-func Rectangle__m_setPoint_1__pO(this int, p_point int) int:
+func Rectangle__m_setPoint_1__pO__xGPoint(this int, p_point int) int:
     var l_point int = p_point
     Rectangle__uset_point(this, l_point)
     return 0

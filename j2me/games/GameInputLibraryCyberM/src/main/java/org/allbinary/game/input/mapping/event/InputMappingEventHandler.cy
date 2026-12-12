@@ -34,7 +34,7 @@ func InputMappingEventHandler__new_0() int:
 func InputMappingEventHandler__s_getInstance_0() int:
     InputMappingEventHandler__clinit()
     return InputMappingEventHandler__sget_gameKeyEventHandler()
-func InputMappingEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func InputMappingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_inputMappingEventListenerInterface int = l_eventListenerInterface

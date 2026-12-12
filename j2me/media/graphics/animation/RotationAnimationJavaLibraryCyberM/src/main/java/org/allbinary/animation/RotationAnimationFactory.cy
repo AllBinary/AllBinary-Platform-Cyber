@@ -35,11 +35,11 @@ func RotationAnimationFactory__new_2(p_totalAngle int, p_angleIncrement int) int
     return this
 func RotationAnimationFactory__m_getInstance_1__pI(this int, p_instanceId int) int:
     var l_instanceId int = p_instanceId
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
-func RotationAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
+func RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
-func RotationAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
+func RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 

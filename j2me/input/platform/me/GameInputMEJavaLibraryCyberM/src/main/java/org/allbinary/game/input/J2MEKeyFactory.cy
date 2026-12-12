@@ -45,10 +45,12 @@ func J2MEKeyFactory__m_init_0(this int) int:
         return 0
     if true:
         var l_index int = jr_alen(l_gameKeyArray)
-        var jfirst_N67387 bool = true
+        var jfirst_N67042 bool = true
         while true:
-            jfirst_N67387 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67042 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67042 int = l_index
+            if (not jt(jb((jcond_N67042 >= 0)))):
                 break
             jm_add_2__hIO(l_inputFactory, jm_getId_0(jr_aget(l_gameKeyArray, l_index)), jr_aget(l_gameKeyArray, l_index))
             if (0 != jexc):
@@ -56,40 +58,40 @@ func J2MEKeyFactory__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func J2MEKeyFactory__m_isSubmission_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isSubmission_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isDelete_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isDelete_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isBackSpace_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     return 0
-func J2MEKeyFactory__m_isUp_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isUp_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isDown_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isDown_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isLeft_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isLeft_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isRight_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isRight_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1
     return 0
-func J2MEKeyFactory__m_isEnter_1__pO(this int, p_input int) int:
+func J2MEKeyFactory__m_isEnter_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))))):
         return 1

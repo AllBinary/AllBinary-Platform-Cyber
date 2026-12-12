@@ -37,7 +37,7 @@ func PopupMenuInputProcessor__new_4(p_gameKeyEventList int, p_playerInputId int,
     if (0 != jexc):
         return 0
     return this
-func PopupMenuInputProcessor__m_init_1__pO(this int, p_rectangle int) int:
+func PopupMenuInputProcessor__m_init_1__pO__xRectangle(this int, p_rectangle int) int:
     var l_rectangle int = p_rectangle
     PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
     return 0
@@ -67,11 +67,11 @@ func PopupMenuInputProcessor__m_processInputList_0(this int) int:
         var l_gameKeyEvent int = 0
         if true:
             var l_index int = 0
-            var jfirst_N82819 bool = true
+            var jfirst_N90725 bool = true
             while true:
-                if (not jfirst_N82819):
+                if (not jfirst_N90725):
                     l_index = ji((l_index + 1))
-                jfirst_N82819 = false
+                jfirst_N90725 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -89,9 +89,15 @@ func PopupMenuInputProcessor__m_processInputList_0(this int) int:
         if (0 != jexc):
             break
         if jt(jb((jt(jb((l_size > 0))) or jt(jb((l_motionInputsIndex >= 0)))))):
-            return 1
+            var jreturn_N91043 int = 1
+            if (jexc != 0):
+                break
+            return jreturn_N91043
         else:
-            return (-1)
+            var jreturn_N91023 int = (-1)
+            if (jexc != 0):
+                break
+            return jreturn_N91023
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
@@ -118,7 +124,7 @@ func PopupMenuInputProcessor__m_processMotionInputs_0(this int) int:
     if (0 != jexc):
         return 0
     return l_lastIndex
-func PopupMenuInputProcessor__m_processMotionInput_1__pO(this int, p_motionGestureEvent int) int:
+func PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     if jt(jb((0 == l_motionGestureEvent))):
         jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str('Exception: Bug'), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)))

@@ -51,13 +51,13 @@ func HealthIncludingLifeBar__m_onHealthChange_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HealthIncludingLifeBar__m_paint_1__pO(this int, p_graphics int) int:
+func HealthIncludingLifeBar__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0)
     if (0 != jexc):
         return 0
     return 0
-func HealthIncludingLifeBar__m_paintThreed_1__pO(this int, p_graphics int) int:
+func HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
     if (0 != jexc):

@@ -34,7 +34,7 @@ func GameInitializedEventHandler__new_0() int:
 func GameInitializedEventHandler__s_getInstance_0() int:
     GameInitializedEventHandler__clinit()
     return GameInitializedEventHandler__sget_gameKeyEventHandler()
-func GameInitializedEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_gameInitializedListenerInterface int = (l_eventListenerInterface)

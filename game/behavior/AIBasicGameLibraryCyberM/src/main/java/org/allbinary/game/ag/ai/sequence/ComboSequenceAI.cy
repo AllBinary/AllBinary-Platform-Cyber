@@ -25,7 +25,7 @@ func ComboSequenceAI__new_3(p_artificialIntelligenceInterface int, p_ownerLayerI
     if (0 != jexc):
         return 0
     return this
-func ComboSequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_artificialIntelligenceInterfaceArray int = jm_getArtificialIntelligenceInterface_0(this)
     if (0 != jexc):
@@ -33,11 +33,11 @@ func ComboSequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) i
     var l_size int = jr_alen(l_artificialIntelligenceInterfaceArray)
     if true:
         var l_index int = 0
-        var jfirst_N70244 bool = true
+        var jfirst_N72271 bool = true
         while true:
-            if (not jfirst_N70244):
+            if (not jfirst_N72271):
                 l_index = ji((l_index + 1))
-            jfirst_N70244 = false
+            jfirst_N72271 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_setIndex_1__hI(this, l_index)

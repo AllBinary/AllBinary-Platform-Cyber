@@ -21,7 +21,7 @@ func DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this int, p_diveBombAI int) int:
+func DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this int, p_diveBombAI int) int:
     var l_diveBombAI int = p_diveBombAI
     return Visitor__s_getInstance_0()
 

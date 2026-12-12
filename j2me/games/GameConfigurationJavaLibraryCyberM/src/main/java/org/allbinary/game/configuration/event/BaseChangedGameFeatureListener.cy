@@ -34,31 +34,31 @@ func BaseChangedGameFeatureListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BaseChangedGameFeatureListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this int, p_gameFeatureEvent int) int:
+func BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this int, p_gameFeatureEvent int) int:
     var l_gameFeatureEvent int = p_gameFeatureEvent
     jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)))
     if (0 != jexc):
         return 0
-    jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent))
+    jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent))
     if (0 != jexc):
         return 0
     jm_setChanged_1__hZ(this, 1)
     if (0 != jexc):
         return 0
     return 0
-func BaseChangedGameFeatureListener__m_add_1__pO(this int, p_gameFeature int) int:
+func BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     if (0 != jexc):
         return 0
     return 0
-func BaseChangedGameFeatureListener__m_remove_1__pO(this int, p_gameFeature int) int:
+func BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     if (0 != jexc):
@@ -72,7 +72,7 @@ func BaseChangedGameFeatureListener__m_setChanged_1__pZ(this int, p_initialized 
         if (0 != jexc):
             return 0
     return 0
-func BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this int, p_gameFeature int) int:
+func BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     var l_isChanged int = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
     if (0 != jexc):

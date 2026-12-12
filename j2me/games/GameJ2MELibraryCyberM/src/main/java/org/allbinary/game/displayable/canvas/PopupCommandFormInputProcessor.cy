@@ -30,7 +30,7 @@ func PopupCommandFormInputProcessor__new_5(p_gameKeyEventList int, p_playerInput
 func PopupCommandFormInputProcessor__m_processInput_1__pI(this int, p_key int) int:
     var l_key int = p_key
     return CommandFormInputProcessor__m_processInput_1__hI(this, l_key)
-func PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this int, p_motionGestureEvent int) int:
+func PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if (0 != jexc):

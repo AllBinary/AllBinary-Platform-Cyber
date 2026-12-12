@@ -46,7 +46,7 @@ func Log__m_toString_0(this int) int:
     var l_className int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if (0 != jexc):
         return 0
-    var l_clazz int = jr_classNameOf(Log__uget_anyType(this))
+    var l_clazz int = jr_classObject(jclass(Log__uget_anyType(this)))
     if (0 != jexc):
         return 0
     if jt(jb((0 != jm_getName_0(l_clazz)))):

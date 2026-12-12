@@ -37,7 +37,7 @@ func EndGameInfo__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func EndGameInfo__m_update_2__pOO(this int, p_gameInfo int, p_myCanvas int) int:
+func EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this int, p_gameInfo int, p_myCanvas int) int:
     var l_gameInfo int = p_gameInfo
     var l_myCanvas int = p_myCanvas
     if jt(jm_isLastLevel_0(l_gameInfo)):

@@ -32,7 +32,7 @@ func NullPlayerGameInputComposite__new_0() int:
     return this
 func NullPlayerGameInputComposite__m_getName_0(this int) int:
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-func NullPlayerGameInputComposite__m_processInput_1__pO(this int, p_layerManager int) int:
+func NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(this int, p_layerManager int) int:
     var l_layerManager int = p_layerManager
     return 0
 func NullPlayerGameInputComposite__m_initInputProcessors_0(this int) int:

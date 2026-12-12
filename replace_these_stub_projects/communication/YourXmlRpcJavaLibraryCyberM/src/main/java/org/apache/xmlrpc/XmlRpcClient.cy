@@ -33,11 +33,11 @@ func XmlRpcClient__m_setBasicAuthentication_2__pSS(this int, p_user int, p_passw
     var l_user int = p_user
     var l_password int = p_password
     return 0
-func XmlRpcClient__m_execute_2__pSO(this int, p_method int, p_params int) int:
+func XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(this int, p_method int, p_params int) int:
     var l_method int = p_method
     var l_params int = p_params
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-func XmlRpcClient__m_executeWithCrypt_3__pSOO(this int, p_method int, p_params int, p_cryptInterface int) int:
+func XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(this int, p_method int, p_params int, p_cryptInterface int) int:
     var l_method int = p_method
     var l_params int = p_params
     var l_cryptInterface int = p_cryptInterface

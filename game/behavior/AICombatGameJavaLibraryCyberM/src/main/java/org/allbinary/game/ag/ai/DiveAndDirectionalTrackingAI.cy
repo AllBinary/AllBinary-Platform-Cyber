@@ -77,7 +77,7 @@ func DiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface int, p_artificial
     if (0 != jexc):
         return 0
     return this
-func DiveAndDirectionalTrackingAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jm_isBeyondTarget_0(this)):
         jm_init_0(this)
@@ -110,7 +110,7 @@ func DiveAndDirectionalTrackingAI__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_target_1__pO(this int, p_allBinaryLayerManager int) int:
+func DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jb((0 == jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this))))):
         return 0
@@ -308,19 +308,19 @@ func DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this int) int:
     else:
         return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this int, p_eventObject int) int:
+func DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this int, p_trackingEvent int) int:
+func DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this int, p_trackingEvent int) int:
     var l_trackingEvent int = p_trackingEvent
     jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
     if (0 != jexc):
         return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this int, p_destroyedEvent int) int:
+func DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this int, p_destroyedEvent int) int:
     var l_destroyedEvent int = p_destroyedEvent
     if jt(jb(jr_ieq(jm_getOwnerLayerInterface_0(this), jm_getLayerInterface_0(l_destroyedEvent)))):
         jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this)
@@ -330,7 +330,7 @@ func DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this int, p_destroyedEven
         if (0 != jexc):
             return 0
     return 0
-func DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this int, p_lastDirection int) int:
+func DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this int, p_lastDirection int) int:
     var l_lastDirection int = p_lastDirection
     DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection)
     var l_value int = jm_getValue_0(jm_getLastDirection_0(this))

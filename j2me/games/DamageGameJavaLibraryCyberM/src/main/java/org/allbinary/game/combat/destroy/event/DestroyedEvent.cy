@@ -37,11 +37,11 @@ func DestroyedEvent__m_getAllBinaryGameCanvas_0(this int) int:
     return DestroyedEvent__uget_allBinaryGameCanvas(this)
 func DestroyedEvent__m_getLayerInterface_0(this int) int:
     return DestroyedEvent__uget_allBinaryLayerInterface(this)
-func DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0
-func DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this int, p_allBinaryLayerInterface int) int:
+func DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this int, p_allBinaryLayerInterface int) int:
     var l_allBinaryLayerInterface int = p_allBinaryLayerInterface
     DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)
     return 0

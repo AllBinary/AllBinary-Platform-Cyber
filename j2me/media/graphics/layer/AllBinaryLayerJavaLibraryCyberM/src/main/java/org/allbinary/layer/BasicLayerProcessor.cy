@@ -38,14 +38,14 @@ func BasicLayerProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BasicLayerProcessor__m_add_1__pO(this int, p_layerInterface int) int:
+func BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))):
         jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
         if (0 != jexc):
             return 0
     return 0
-func BasicLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
+func BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
     if (0 != jexc):

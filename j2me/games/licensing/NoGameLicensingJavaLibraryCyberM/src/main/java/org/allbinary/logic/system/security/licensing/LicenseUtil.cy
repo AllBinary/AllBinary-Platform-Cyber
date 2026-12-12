@@ -40,7 +40,7 @@ func LicenseUtil__m_isRunning_0(this int) int:
 func LicenseUtil__m_setRunning_1__pZ(this int, p_running int) int:
     var l_running int = p_running
     return 0
-func LicenseUtil__m_shouldWait_1__pO(this int, p_commandListener int) int:
+func LicenseUtil__m_shouldWait_1__pO__xCommandListener(this int, p_commandListener int) int:
     var l_commandListener int = p_commandListener
     return jm_isRunning_0(this)
 

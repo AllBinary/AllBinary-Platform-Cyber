@@ -22,7 +22,7 @@ func AllBinaryLayerCircularPool__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this int, p_allbinaryLayerFactoryInterface int, p_total int) int:
+func AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(this int, p_allbinaryLayerFactoryInterface int, p_total int) int:
     var l_allbinaryLayerFactoryInterface int = p_allbinaryLayerFactoryInterface
     var l_total int = p_total
     AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))
@@ -33,11 +33,11 @@ func AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this in
         return 0
     if true:
         var l_localIndex int = 0
-        var jfirst_N66933 bool = true
+        var jfirst_N66638 bool = true
         while true:
-            if (not jfirst_N66933):
+            if (not jfirst_N66638):
                 l_localIndex = ji((l_localIndex + 1))
-            jfirst_N66933 = false
+            jfirst_N66638 = false
             if (not jt(jb((l_localIndex < l_total)))):
                 break
             jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface))

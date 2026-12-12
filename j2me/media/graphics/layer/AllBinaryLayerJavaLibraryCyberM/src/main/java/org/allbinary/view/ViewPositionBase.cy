@@ -40,7 +40,7 @@ func ViewPositionBase__m_getY2_0(this int) int:
     return jm_getY_0(this)
 func ViewPositionBase__m_getZ2_0(this int) int:
     return jm_getZ_0(this)
-func ViewPositionBase__m_setAllbinaryLayer_1__pO(this int, p_allbinaryLayer int) int:
+func ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(this int, p_allbinaryLayer int) int:
     var l_allbinaryLayer int = p_allbinaryLayer
     return 0
 

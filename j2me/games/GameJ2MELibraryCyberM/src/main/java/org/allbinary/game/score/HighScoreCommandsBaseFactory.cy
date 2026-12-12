@@ -28,15 +28,15 @@ func HighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS int) int:
     if (0 != jexc):
         return 0
     return this
-func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this int, p_command int) int:
+func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     if true:
         var l_index int = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1))
-        var jfirst_N69092 bool = true
+        var jfirst_N67636 bool = true
         while true:
-            if (not jfirst_N69092):
+            if (not jfirst_N67636):
                 l_index = ji((l_index - 1))
-            jfirst_N69092 = false
+            jfirst_N67636 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jb(jr_ieq(l_command, jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))):
@@ -44,15 +44,15 @@ func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this int, p_comman
     if (0 != jexc):
         return 0
     return 0
-func HighScoreCommandsBaseFactory__m_getIndex_1__pO(this int, p_command int) int:
+func HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     if true:
         var l_index int = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1))
-        var jfirst_N69295 bool = true
+        var jfirst_N67839 bool = true
         while true:
-            if (not jfirst_N69295):
+            if (not jfirst_N67839):
                 l_index = ji((l_index - 1))
-            jfirst_N69295 = false
+            jfirst_N67839 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jb(jr_ieq(l_command, jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))):

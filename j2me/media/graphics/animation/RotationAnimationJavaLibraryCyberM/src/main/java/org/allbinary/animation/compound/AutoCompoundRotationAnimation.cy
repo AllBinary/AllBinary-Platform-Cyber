@@ -67,12 +67,12 @@ func AutoCompoundRotationAnimation__m_nextRotation_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AutoCompoundRotationAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func AutoCompoundRotationAnimation__m_getSequence_0(this int) int:
     return PrimitiveIntUtil__s_getArrayInstance_0()
-func AutoCompoundRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -80,7 +80,7 @@ func AutoCompoundRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, 
     if (0 != jexc):
         return 0
     return 0
-func AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -125,19 +125,19 @@ func AutoCompoundRotationAnimation__m_setAnimation_1__pI(this int, p_index int) 
     if (0 != jexc):
         return 0
     return 0
-func AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(this int, p_direction int) int:
+func AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this int, p_direction int) int:
     var l_direction int = p_direction
     jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction)
     if (0 != jexc):
         return 0
     return 0
-func AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(this int, p_angle int) int:
+func AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this int, p_angle int) int:
     var l_angle int = p_angle
     jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle)
     if (0 != jexc):
         return 0
     return 0
-func AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this int, p_newAngle int) int:
+func AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this int, p_newAngle int) int:
     var l_newAngle int = p_newAngle
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))
     if (0 != jexc):
@@ -153,18 +153,20 @@ func AutoCompoundRotationAnimation__m_getAngleInfoP_0(this int) int:
     return jm_getAngleInfoP_0(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))))
 func AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0(this int) int:
     return AutoCompoundRotationAnimation__uget_animationInterfaceArray(this)
-func AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this int, p_animationInterfaceArray int) int:
+func AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0
-func AutoCompoundRotationAnimation__m_set_1__pO(this int, p_gl int) int:
+func AutoCompoundRotationAnimation__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     if true:
         var l_index int = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this))
-        var jfirst_N71643 bool = true
+        var jfirst_N71151 bool = true
         while true:
-            jfirst_N71643 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N71151 = false
+            l_index = ji(l_index - 1)
+            var jcond_N71151 int = l_index
+            if (not jt(jb((jcond_N71151 >= 0)))):
                 break
             jm_set_1__hO__xGL(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if (0 != jexc):

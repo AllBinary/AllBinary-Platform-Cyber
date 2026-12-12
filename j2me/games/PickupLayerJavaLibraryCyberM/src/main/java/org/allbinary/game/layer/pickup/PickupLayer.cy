@@ -28,7 +28,7 @@ func PickupLayer__init_7(this int, p_name int, p_remoteInfo int, p_total int, p_
     if (0 != jexc):
         return 0
     PickupLayer__initFields(this)
-    jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()))
+    jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()))
     if (0 != jexc):
         return 0
     jm_setLayerWidth_1__hI(this, 10)
@@ -48,7 +48,7 @@ func PickupLayer__new_7(p_name int, p_remoteInfo int, p_total int, p_pickedUpLay
     if (0 != jexc):
         return 0
     return this
-func PickupLayer__m_init_2__pOO(this int, p_pickedUpLayerInterfaceFactoryInterface int, p_animationInterface int) int:
+func PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this int, p_pickedUpLayerInterfaceFactoryInterface int, p_animationInterface int) int:
     var l_pickedUpLayerInterfaceFactoryInterface int = p_pickedUpLayerInterfaceFactoryInterface
     var l_animationInterface int = p_animationInterface
     PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
@@ -65,7 +65,7 @@ func PickupLayer__m_initXYZ_3__pIII(this int, p_x int, p_y int, p_z int) int:
     if (0 != jexc):
         return 0
     return 0
-func PickupLayer__m_paint_1__pO(this int, p_graphics int) int:
+func PickupLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(this)
     if (0 != jexc):
@@ -80,7 +80,7 @@ func PickupLayer__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func PickupLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
+func PickupLayer__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(this)
     if (0 != jexc):
@@ -119,7 +119,7 @@ func PickupLayer__m_damage_2__pII(this int, p_damage int, p_damageType int) int:
 func PickupLayer__m_getDamage_1__pI(this int, p_damageType int) int:
     var l_damageType int = p_damageType
     return 0
-func PickupLayer__m_set_1__pO(this int, p_gl int) int:
+func PickupLayer__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_openGLSurfaceChangedInterface int = PickupLayer__uget_animationInterface(this)
     jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)

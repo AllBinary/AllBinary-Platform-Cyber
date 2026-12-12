@@ -30,7 +30,7 @@ func ScoreComparator__new_1(p_isHighestBest int) int:
     return this
 func ScoreComparator__m_getBestScore_0(this int) int:
     return (if (jt(ScoreComparator__uget_isHighestBest(this))) Long__sget_MAX_VALUE() else 0)
-func ScoreComparator__m_compare_2__pAA(this int, p_recordOne int, p_recordTwo int) int:
+func ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this int, p_recordOne int, p_recordTwo int) int:
     var l_recordOne int = p_recordOne
     var l_recordTwo int = p_recordTwo
     var l_byteArrayInputStreamOne int = ByteArrayInputStream__new_1(l_recordOne)

@@ -54,7 +54,7 @@ func Features__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Features__m_addDefault_1__pO(this int, p_gameFeature int) int:
+func Features__m_addDefault_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     jm_add_1__hO__xFeature(this, l_gameFeature)
     if (0 != jexc):
@@ -64,7 +64,7 @@ func Features__m_addDefault_1__pO(this int, p_gameFeature int) int:
         if (0 != jexc):
             return 0
     return 0
-func Features__m_add_1__pO(this int, p_gameFeature int) int:
+func Features__m_add_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     if jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))):
         jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)))
@@ -77,7 +77,7 @@ func Features__m_add_1__pO(this int, p_gameFeature int) int:
         if (0 != jexc):
             return 0
     return 0
-func Features__m_removeDefault_1__pO(this int, p_gameFeature int) int:
+func Features__m_removeDefault_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str('removeDefault'))
     if (0 != jexc):
@@ -89,7 +89,7 @@ func Features__m_removeDefault_1__pO(this int, p_gameFeature int) int:
     if (0 != jexc):
         return 0
     return 0
-func Features__m_remove_1__pO(this int, p_gameFeature int) int:
+func Features__m_remove_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     if jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)):
         jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)))
@@ -176,13 +176,13 @@ func Features__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func Features__m_isDefault_1__pO(this int, p_gameFeature int) int:
+func Features__m_isDefault_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     return jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
-func Features__m_isFeature_1__pO(this int, p_gameFeature int) int:
+func Features__m_isFeature_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     return jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
-func Features__m_toggle_1__pO(this int, p_gameFeature int) int:
+func Features__m_toggle_1__pO__xFeature(this int, p_gameFeature int) int:
     var l_gameFeature int = p_gameFeature
     if jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature)):
         jm_remove_1__hO__xFeature(this, l_gameFeature)

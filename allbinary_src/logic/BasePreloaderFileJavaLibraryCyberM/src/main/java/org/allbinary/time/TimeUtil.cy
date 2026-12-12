@@ -42,7 +42,7 @@ func TimeUtil__new_0() int:
 func TimeUtil__s_getInstance_0() int:
     TimeUtil__clinit()
     return TimeUtil__sget_instance()
-func TimeUtil__m_setCalendar_5__pOSSSS(this int, p_calendar int, p_yearString int, p_monthString int, p_dayString int, p_hourString int) int:
+func TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this int, p_calendar int, p_yearString int, p_monthString int, p_dayString int, p_hourString int) int:
     var l_calendar int = p_calendar
     var l_yearString int = p_yearString
     var l_monthString int = p_monthString
@@ -64,7 +64,7 @@ func TimeUtil__m_setCalendar_5__pOSSSS(this int, p_calendar int, p_yearString in
     if (0 != jexc):
         return 0
     return 0
-func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this int, p_calendar int, p_yearString int, p_monthString int, p_dayString int, p_hourString int, p_minuteString int, p_secondString int) int:
+func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this int, p_calendar int, p_yearString int, p_monthString int, p_dayString int, p_hourString int, p_minuteString int, p_secondString int) int:
     var l_calendar int = p_calendar
     var l_yearString int = p_yearString
     var l_monthString int = p_monthString
@@ -94,7 +94,7 @@ func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this int, p_calendar int, p_yea
     if (0 != jexc):
         return 0
     return 0
-func TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this int, p_calendar int, p_yearsString int, p_monthsString int, p_daysString int, p_hoursString int, p_minutesString int, p_secondsString int) int:
+func TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this int, p_calendar int, p_yearsString int, p_monthsString int, p_daysString int, p_hoursString int, p_minutesString int, p_secondsString int) int:
     var l_calendar int = p_calendar
     var l_yearsString int = p_yearsString
     var l_monthsString int = p_monthsString

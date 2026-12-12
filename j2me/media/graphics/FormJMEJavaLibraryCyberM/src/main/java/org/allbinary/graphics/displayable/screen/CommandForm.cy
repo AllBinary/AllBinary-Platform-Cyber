@@ -68,7 +68,7 @@ func CommandForm__new_4(p_commandListener int, p_formTitle int, p_backgrounBasic
     if (0 != jexc):
         return 0
     return this
-func CommandForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func CommandForm__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     return 0
 func CommandForm__m_open_0(this int) int:
@@ -88,7 +88,7 @@ func CommandForm__m_update_0(this int) int:
     return 0
 func CommandForm__m_getSourceId_0(this int) int:
     return 0
-func CommandForm__m_addCommand_1__pO(this int, p_command int) int:
+func CommandForm__m_addCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
     if (0 != jexc):
@@ -103,11 +103,11 @@ func CommandForm__m_removeAllCommands_0(this int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N77903 bool = true
+        var jfirst_N76852 bool = true
         while true:
-            if (not jfirst_N77903):
+            if (not jfirst_N76852):
                 l_index = ji((l_index + 1))
-            jfirst_N77903 = false
+            jfirst_N76852 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))

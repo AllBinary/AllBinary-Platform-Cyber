@@ -53,11 +53,11 @@ func CheatGameInputProcessor__m_update_0(this int) int:
             break
         if true:
             var l_index int = 0
-            var jfirst_N83136 bool = true
+            var jfirst_N91779 bool = true
             while true:
-                if (not jfirst_N83136):
+                if (not jfirst_N91779):
                     l_index = ji((l_index + 1))
-                jfirst_N83136 = false
+                jfirst_N91779 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_anyType int = jr_aget(jgetf_objectArray(l_list), l_index)

@@ -48,7 +48,7 @@ func LayerInterfaceFactory__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerInterfaceFactory__m_getNexInstance_4__pOIII(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
+func LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
     var l_hashtable int = p_hashtable
     var l_x int = p_x
     var l_y int = p_y
@@ -66,7 +66,7 @@ func LayerInterfaceFactory__m_getNexInstance_4__pOIII(this int, p_hashtable int,
     if (0 != jexc):
         return 0
     return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
-func LayerInterfaceFactory__m_add_1__pO(this int, p_layerInterfaceFactoryInterface int) int:
+func LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this int, p_layerInterfaceFactoryInterface int) int:
     var l_layerInterfaceFactoryInterface int = p_layerInterfaceFactoryInterface
     jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if (0 != jexc):

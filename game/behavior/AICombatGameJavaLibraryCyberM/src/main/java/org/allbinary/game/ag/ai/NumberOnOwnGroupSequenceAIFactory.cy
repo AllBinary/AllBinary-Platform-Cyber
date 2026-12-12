@@ -25,7 +25,7 @@ func NumberOnOwnGroupSequenceAIFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this int, p_hashtable int, p_artificialIntelligenceInterface int, p_ownerLayerInterface int, p_gameInput int) int:
+func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this int, p_hashtable int, p_artificialIntelligenceInterface int, p_ownerLayerInterface int, p_gameInput int) int:
     var l_hashtable int = p_hashtable
     var l_artificialIntelligenceInterface int = p_artificialIntelligenceInterface
     var l_ownerLayerInterface int = p_ownerLayerInterface
@@ -38,11 +38,11 @@ func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this int, p_hasht
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N71220 bool = true
+        var jfirst_N73155 bool = true
         while true:
-            if (not jfirst_N71220):
+            if (not jfirst_N73155):
                 l_index = ji((l_index + 1))
-            jfirst_N71220 = false
+            jfirst_N73155 = false
             if (not jt(jb((l_index < jr_alen(l_integerArray))))):
                 break
             var l_integerCanBeNull int = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
@@ -92,11 +92,11 @@ func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this int, p_hasht
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N71984 bool = true
+        var jfirst_N73919 bool = true
         while true:
-            if (not jfirst_N71984):
+            if (not jfirst_N73919):
                 l_index = ji((l_index + 1))
-            jfirst_N71984 = false
+            jfirst_N73919 = false
             if (not jt(jb((l_index < jr_alen(l_numberOnSameTeam))))):
                 break
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))

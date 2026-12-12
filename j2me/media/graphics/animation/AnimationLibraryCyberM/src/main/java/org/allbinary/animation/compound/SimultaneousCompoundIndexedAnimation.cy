@@ -31,10 +31,12 @@ func SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(this int, p_frameInd
     var l_indexedAnimation int = 0
     if true:
         var l_index int = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this))
-        var jfirst_N68138 bool = true
+        var jfirst_N67662 bool = true
         while true:
-            jfirst_N68138 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67662 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67662 int = l_index
+            if (not jt(jb((jcond_N67662 >= 0)))):
                 break
             l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index)
             if (0 != jexc):
@@ -59,10 +61,12 @@ func SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this int) int:
     var l_indexedAnimation int = 0
     if true:
         var l_index int = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this))
-        var jfirst_N68625 bool = true
+        var jfirst_N68149 bool = true
         while true:
-            jfirst_N68625 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68149 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68149 int = l_index
+            if (not jt(jb((jcond_N68149 >= 0)))):
                 break
             l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index)
             if (0 != jexc):
@@ -73,7 +77,7 @@ func SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func SimultaneousCompoundIndexedAnimation__m_getSequence_0(this int) int:
@@ -81,10 +85,12 @@ func SimultaneousCompoundIndexedAnimation__m_getSequence_0(this int) int:
 func SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this int) int:
     if true:
         var l_index int = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this))
-        var jfirst_N68929 bool = true
+        var jfirst_N68453 bool = true
         while true:
-            jfirst_N68929 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68453 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68453 int = l_index
+            if (not jt(jb((jcond_N68453 >= 0)))):
                 break
             jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index))
             if (0 != jexc):
@@ -92,18 +98,18 @@ func SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
     var l_size int = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this))
     if true:
         var l_index int = 0
-        var jfirst_N69127 bool = true
+        var jfirst_N68651 bool = true
         while true:
-            if (not jfirst_N69127):
+            if (not jfirst_N68651):
                 l_index = ji((l_index + 1))
-            jfirst_N69127 = false
+            jfirst_N68651 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
@@ -112,7 +118,7 @@ func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this int, p_graphic
     if (0 != jexc):
         return 0
     return 0
-func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -120,11 +126,11 @@ func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this int, p
     var l_size int = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this))
     if true:
         var l_index int = 0
-        var jfirst_N69408 bool = true
+        var jfirst_N68932 bool = true
         while true:
-            if (not jfirst_N69408):
+            if (not jfirst_N68932):
                 l_index = ji((l_index + 1))
-            jfirst_N69408 = false
+            jfirst_N68932 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
@@ -135,7 +141,7 @@ func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this int, p
     return 0
 func SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this int) int:
     return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)
-func SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this int, p_animationInterfaceArray int) int:
+func SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0

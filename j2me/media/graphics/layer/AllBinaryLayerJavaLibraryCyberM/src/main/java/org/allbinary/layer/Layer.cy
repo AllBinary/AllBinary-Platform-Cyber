@@ -89,7 +89,7 @@ func Layer__m_setVisible_1__pZ(this int, p_visible int) int:
     return 0
 func Layer__m_isVisible_0(this int) int:
     return Layer__uget_visible(this)
-func Layer__m_paint_1__pO(this int, p_graphics int) int:
+func Layer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_commonStrings int = CommonStrings__s_getInstance_0()
     if (0 != jexc):
@@ -117,7 +117,7 @@ func Layer__m_setLayerHeight_1__pI(this int, p_height int) int:
             return 0
     Layer__uset_height(this, l_height)
     return 0
-func Layer__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
+func Layer__m_toStringAppend_1__pO__xStringMaker(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     return 0
 

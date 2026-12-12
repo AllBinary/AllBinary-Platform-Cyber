@@ -36,15 +36,15 @@ func SpriteIndexedAnimation__new_4(p_sprite int, p_image int, p_basicColorArray 
     return this
 func SpriteIndexedAnimation__m_getAnimationSize_0(this int) int:
     return jm_getSize_0(this)
-func SpriteIndexedAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     if true:
         var l_index int = 0
-        var jfirst_N73762 bool = true
+        var jfirst_N71597 bool = true
         while true:
-            if (not jfirst_N73762):
+            if (not jfirst_N71597):
                 l_index = ji((l_index + 1))
-            jfirst_N73762 = false
+            jfirst_N71597 = false
             if (not jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))):
                 break
             if jt(jb(jr_ieq(l_basicColor, jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index)))):
@@ -61,7 +61,7 @@ func SpriteIndexedAnimation__m_getBasicColorP_0(this int) int:
     else:
         return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     return 0
-func SpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
+func SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_frame int = p_frame
     var l_x int = p_x
@@ -76,7 +76,7 @@ func SpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics int, p_f
     if (0 != jexc):
         return 0
     return 0
-func SpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -87,7 +87,7 @@ func SpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int
     if (0 != jexc):
         return 0
     return 0
-func SpriteIndexedAnimation__m_paint_1__pO(this int, p_graphics int) int:
+func SpriteIndexedAnimation__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
     if (0 != jexc):
@@ -121,7 +121,7 @@ func SpriteIndexedAnimation__m_isLastFrame_0(this int) int:
     return 0
 func SpriteIndexedAnimation__m_getLastFrame_0(this int) int:
     return jm_getSize_0(this)
-func SpriteIndexedAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func SpriteIndexedAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func SpriteIndexedAnimation__m_getSequence_0(this int) int:

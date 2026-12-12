@@ -30,7 +30,7 @@ func PlatformBitmapBaseFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func PlatformBitmapBaseFactory__m_createBitmap_1__pO(this int, p_image int) int:
+func PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()
 

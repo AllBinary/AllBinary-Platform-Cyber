@@ -37,7 +37,7 @@ func UpDownVectorAI__new_2(p_ownerLayerInterface int, p_gameInput int) int:
     if (0 != jexc):
         return 0
     return this
-func UpDownVectorAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_y int = ji((jm_getHeight_0(jm_getOwnerLayerInterface_0(this)) * 270))
     if (0 != jexc):

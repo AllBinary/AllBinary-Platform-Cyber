@@ -29,7 +29,7 @@ func OnDemandLoader__new_3(p_onDemandResourcesFactory int, p_gameLayerPlacementI
     if (0 != jexc):
         return 0
     return this
-func OnDemandLoader__m_init_3__pOIS(this int, p_imageCache int, p_level int, p_loadingString int) int:
+func OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this int, p_imageCache int, p_level int, p_loadingString int) int:
     var l_imageCache int = p_imageCache
     var l_level int = p_level
     var l_loadingString int = p_loadingString
@@ -50,7 +50,7 @@ func OnDemandLoader__m_init_3__pOIS(this int, p_imageCache int, p_level int, p_l
         if (0 != jexc):
             return 0
     return 0
-func OnDemandLoader__m_initAll_2__pOS(this int, p_imageCache int, p_loadingString int) int:
+func OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this int, p_imageCache int, p_loadingString int) int:
     var l_imageCache int = p_imageCache
     var l_loadingString int = p_loadingString
     var l_index int = 0
@@ -58,12 +58,14 @@ func OnDemandLoader__m_initAll_2__pOS(this int, p_imageCache int, p_loadingStrin
     var l_onDemandResources int = 0
     if true:
         var l_onDemandIndex int = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-        var jfirst_N70714 bool = true
+        var jfirst_N70597 bool = true
         while true:
-            jfirst_N70714 = false
-            if (not jt(jb((jr_predec(*l_onDemandIndex) >= 0)))):
+            jfirst_N70597 = false
+            l_onDemandIndex = ji(l_onDemandIndex - 1)
+            var jcond_N70597 int = l_onDemandIndex
+            if (not jt(jb((jcond_N70597 >= 0)))):
                 break
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
             if (0 != jexc):
                 break
             if jt(jb((not jr_ieq(l_onDemandResources, OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))):
@@ -73,7 +75,7 @@ func OnDemandLoader__m_initAll_2__pOS(this int, p_imageCache int, p_loadingStrin
     if (0 != jexc):
         return 0
     return 0
-func OnDemandLoader__m_initLevel_4__pOOIS(this int, p_layerPlacementInterfaceBasicArrayListFactoryInterface int, p_imageCache int, p_level int, p_loadingString int) int:
+func OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this int, p_layerPlacementInterfaceBasicArrayListFactoryInterface int, p_imageCache int, p_level int, p_loadingString int) int:
     var l_layerPlacementInterfaceBasicArrayListFactoryInterface int = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     var l_imageCache int = p_imageCache
     var l_level int = p_level
@@ -92,12 +94,14 @@ func OnDemandLoader__m_initLevel_4__pOOIS(this int, p_layerPlacementInterfaceBas
     var l_onDemandResources int = 0
     if true:
         var l_onDemandIndex int = jr_alen(l_onDemandArray)
-        var jfirst_N71338 bool = true
+        var jfirst_N71221 bool = true
         while true:
-            jfirst_N71338 = false
-            if (not jt(jb((jr_predec(*l_onDemandIndex) >= 0)))):
+            jfirst_N71221 = false
+            l_onDemandIndex = ji(l_onDemandIndex - 1)
+            var jcond_N71221 int = l_onDemandIndex
+            if (not jt(jb((jcond_N71221 >= 0)))):
                 break
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
             if (0 != jexc):
                 break
             if jt(jb((not jr_ieq(l_onDemandResources, OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))):

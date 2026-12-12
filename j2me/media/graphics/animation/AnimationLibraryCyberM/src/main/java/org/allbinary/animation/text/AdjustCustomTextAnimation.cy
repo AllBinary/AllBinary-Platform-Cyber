@@ -42,7 +42,7 @@ func AdjustCustomTextAnimation__m_setDy_1__pI(this int, p_dy int) int:
     var l_dy int = p_dy
     AdjustCustomTextAnimation__uset_dy(this, l_dy)
     return 0
-func AdjustCustomTextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

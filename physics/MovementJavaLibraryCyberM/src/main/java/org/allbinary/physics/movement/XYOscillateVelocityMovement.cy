@@ -28,7 +28,7 @@ func XYOscillateVelocityMovement__new_3(p_speedBasicDecimal int, p_oscillateMin 
     if (0 != jexc):
         return 0
     return this
-func XYOscillateVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+func XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if (0 != jexc):

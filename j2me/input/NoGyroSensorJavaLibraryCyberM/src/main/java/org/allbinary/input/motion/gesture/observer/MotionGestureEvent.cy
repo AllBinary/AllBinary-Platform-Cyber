@@ -62,19 +62,19 @@ func MotionGestureEvent__new_3(p_source int, p_id int, p_motionGesture int) int:
     return this
 func MotionGestureEvent__m_getMotionGesture_0(this int) int:
     return MotionGestureEvent__uget_motionGesture(this)
-func MotionGestureEvent__m_setMotionGesture_1__pO(this int, p_motionGesture int) int:
+func MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this int, p_motionGesture int) int:
     var l_motionGesture int = p_motionGesture
     MotionGestureEvent__uset_motionGesture(this, l_motionGesture)
     return 0
 func MotionGestureEvent__m_getPreviousPoint_0(this int) int:
     return MotionGestureEvent__uget_previousPoint(this)
-func MotionGestureEvent__m_setPreviousPoint_1__pO(this int, p_previousPoint int) int:
+func MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this int, p_previousPoint int) int:
     var l_previousPoint int = p_previousPoint
     MotionGestureEvent__uset_previousPoint(this, l_previousPoint)
     return 0
 func MotionGestureEvent__m_getCurrentPoint_0(this int) int:
     return MotionGestureEvent__uget_currentPoint(this)
-func MotionGestureEvent__m_setCurrentPoint_1__pO(this int, p_currentPoint int) int:
+func MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this int, p_currentPoint int) int:
     var l_currentPoint int = p_currentPoint
     MotionGestureEvent__uset_currentPoint(this, l_currentPoint)
     return 0

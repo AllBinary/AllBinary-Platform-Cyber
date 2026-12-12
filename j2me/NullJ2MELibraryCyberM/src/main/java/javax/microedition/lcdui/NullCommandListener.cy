@@ -30,7 +30,7 @@ func NullCommandListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullCommandListener__m_commandAction_2__pOO(this int, p_c int, p_d int) int:
+func NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this int, p_c int, p_d int) int:
     var l_c int = p_c
     var l_d int = p_d
     return 0

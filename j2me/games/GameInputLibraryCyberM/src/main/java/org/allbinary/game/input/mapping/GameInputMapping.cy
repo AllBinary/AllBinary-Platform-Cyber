@@ -37,7 +37,7 @@ func GameInputMapping__new_2(p_name int, p_gameKey int) int:
     if (0 != jexc):
         return 0
     return this
-func GameInputMapping__m_setGameKey_1__pO(this int, p_gameKey int) int:
+func GameInputMapping__m_setGameKey_1__pO__xGameKey(this int, p_gameKey int) int:
     var l_gameKey int = p_gameKey
     GameInputMapping__uset_gameKey(this, l_gameKey)
     return 0

@@ -38,7 +38,7 @@ func NullDisplayable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullDisplayable__m_paint_1__pO(this int, p_graphics int) int:
+func NullDisplayable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this))
     if (0 != jexc):

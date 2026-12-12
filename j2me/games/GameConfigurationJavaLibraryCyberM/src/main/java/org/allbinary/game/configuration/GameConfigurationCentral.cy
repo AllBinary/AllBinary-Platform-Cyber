@@ -93,7 +93,7 @@ func GameConfigurationCentral__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func GameConfigurationCentral__m_load_1__pO(this int, p_abeClientInformation int) int:
+func GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_commonStrings int = CommonStrings__s_getInstance_0()
     if (0 != jexc):
@@ -124,7 +124,7 @@ func GameConfigurationCentral__m_load_1__pO(this int, p_abeClientInformation int
             var l_value int = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             if (0 != jexc):
                 break
-            jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
+            jm_setValue_1__hU__xInteger(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
             if (0 != jexc):
                 break
         else:

@@ -30,7 +30,7 @@ func NullEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     return 0
 

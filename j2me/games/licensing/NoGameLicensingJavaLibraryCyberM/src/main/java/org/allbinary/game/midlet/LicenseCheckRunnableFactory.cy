@@ -21,7 +21,7 @@ func LicenseCheckRunnableFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LicenseCheckRunnableFactory__m_getInstance_1__pO(this int, p_specialDemoGameMidlet int) int:
+func LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this int, p_specialDemoGameMidlet int) int:
     var l_specialDemoGameMidlet int = p_specialDemoGameMidlet
     return NullABRunnable__s_getInstance_0()
 

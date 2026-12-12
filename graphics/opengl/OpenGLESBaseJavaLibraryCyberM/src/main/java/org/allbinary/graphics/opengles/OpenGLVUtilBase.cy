@@ -21,19 +21,19 @@ func OpenGLVUtilBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this int, p_gl int, p_target int, p_pname int, p_param int) int:
+func OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_target int, p_pname int, p_param int) int:
     var l_gl int = p_gl
     var l_target int = p_target
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this int, p_gl int, p_target int, p_pname int, p_param int) int:
+func OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_target int, p_pname int, p_param int) int:
     var l_gl int = p_gl
     var l_target int = p_target
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this int, p_gl int, p_textureId int, p_target int, p_generateMipMap int) int:
+func OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this int, p_gl int, p_textureId int, p_target int, p_generateMipMap int) int:
     var l_gl int = p_gl
     var l_textureId int = p_textureId
     var l_target int = p_target

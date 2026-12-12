@@ -25,7 +25,7 @@ func MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSelectionFo
     if (0 != jexc):
         return 0
     return this
-func MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
     if (0 != jexc):

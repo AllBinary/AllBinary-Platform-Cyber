@@ -40,7 +40,7 @@ func GameFeatureFormUtil__new_0() int:
 func GameFeatureFormUtil__s_getInstance_0() int:
     GameFeatureFormUtil__clinit()
     return GameFeatureFormUtil__sget_instance()
-func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this int, p_hashtable int, p_name int, p_option int) int:
+func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this int, p_hashtable int, p_name int, p_option int) int:
     var l_hashtable int = p_hashtable
     var l_name int = p_name
     var l_option int = p_option
@@ -63,11 +63,11 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this int, p_hashtable int, p_
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N81046 bool = true
+        var jfirst_N82693 bool = true
         while true:
-            if (not jfirst_N81046):
+            if (not jfirst_N82693):
                 l_index = ji((l_index + 1))
-            jfirst_N81046 = false
+            jfirst_N82693 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_gameFeature int = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -89,7 +89,7 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this int, p_hashtable int, p_
     if (0 != jexc):
         return 0
     return l_choiceGroup
-func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this int, p_form int, p_hashtable int, p_option int) int:
+func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this int, p_form int, p_hashtable int, p_option int) int:
     var l_form int = p_form
     var l_hashtable int = p_hashtable
     var l_option int = p_option
@@ -107,11 +107,11 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this int, p_form int, p_hasht
     var l_name int = 0
     if true:
         var l_index int = 0
-        var jfirst_N81863 bool = true
+        var jfirst_N83510 bool = true
         while true:
-            if (not jfirst_N81863):
+            if (not jfirst_N83510):
                 l_index = ji((l_index + 1))
-            jfirst_N81863 = false
+            jfirst_N83510 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_name = jr_aget(l_objectArray, l_index)
@@ -129,18 +129,18 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this int, p_form int, p_hasht
     if (0 != jexc):
         return 0
     return 0
-func GameFeatureFormUtil__m_setDefault_1__pO(this int, p_form int) int:
+func GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this int, p_form int) int:
     var l_form int = p_form
     var l_size int = jm_size_0(l_form)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N82353 bool = true
+        var jfirst_N84000 bool = true
         while true:
-            if (not jfirst_N82353):
+            if (not jfirst_N84000):
                 l_index = ji((l_index + 1))
-            jfirst_N82353 = false
+            jfirst_N84000 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_item int = jm_get_1__hI(l_form, l_index)

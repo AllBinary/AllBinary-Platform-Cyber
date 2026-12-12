@@ -35,10 +35,10 @@ func MirrorMotionGestureEventUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this int, p_motionGestureEvent int, p_halfWidth int) int:
+func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this int, p_motionGestureEvent int, p_halfWidth int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     var l_halfWidth int = p_halfWidth
-    var l_event int = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))
+    var l_event int = jm_getInstance_1__hU__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))
     if (0 != jexc):
         return 0
     var l_previousNewX int = jm_getNewX_2__hII(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth)

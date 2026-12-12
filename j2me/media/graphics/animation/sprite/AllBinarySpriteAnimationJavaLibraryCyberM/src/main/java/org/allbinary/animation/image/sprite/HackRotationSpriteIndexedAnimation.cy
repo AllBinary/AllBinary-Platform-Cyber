@@ -31,7 +31,7 @@ func HackRotationSpriteIndexedAnimation__new_4(p_sprite int, p_image int, p_angl
     return this
 func HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(this int) int:
     return jm_getSize_0(this)
-func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_g int, p_frame int, p_x int, p_y int) int:
+func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this int, p_g int, p_frame int, p_x int, p_y int) int:
     var l_g int = p_g
     var l_frame int = p_frame
     var l_x int = p_x
@@ -43,7 +43,7 @@ func HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_g int
     if (0 != jexc):
         return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_x int, p_y int) int:
+func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_g int, p_x int, p_y int) int:
     var l_g int = p_g
     var l_x int = p_x
     var l_y int = p_y
@@ -54,7 +54,7 @@ func HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_
     if (0 != jexc):
         return 0
     return 0
-func HackRotationSpriteIndexedAnimation__m_paint_1__pO(this int, p_g int) int:
+func HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this int, p_g int) int:
     var l_g int = p_g
     jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
     if (0 != jexc):
@@ -80,7 +80,7 @@ func HackRotationSpriteIndexedAnimation__m_setFrame_1__pI(this int, p_frame int)
     return 0
 func HackRotationSpriteIndexedAnimation__m_getFrame_0(this int) int:
     return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this))
-func HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func HackRotationSpriteIndexedAnimation__m_getSequence_0(this int) int:

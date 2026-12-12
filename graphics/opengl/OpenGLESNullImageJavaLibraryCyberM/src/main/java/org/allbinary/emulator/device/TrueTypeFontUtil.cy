@@ -50,7 +50,7 @@ func TrueTypeFontUtil__m_getCellSize_1__pI(this int, p_cellSize int) int:
     if (0 != jexc):
         return 0
     return 0
-func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this int, p_filename int, p_fontSize int, p_cellSize int, p_basicColor int) int:
+func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this int, p_filename int, p_fontSize int, p_cellSize int, p_basicColor int) int:
     var l_filename int = p_filename
     var l_fontSize int = p_fontSize
     var l_cellSize int = p_cellSize
@@ -61,7 +61,7 @@ func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this int, p_filename int, p_font
     return 0
 func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this int) int:
     return 0
-func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this int, p_gl int, p_filename int, p_cellSize int, p_basicColor int) int:
+func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this int, p_gl int, p_filename int, p_cellSize int, p_basicColor int) int:
     var l_gl int = p_gl
     var l_filename int = p_filename
     var l_cellSize int = p_cellSize

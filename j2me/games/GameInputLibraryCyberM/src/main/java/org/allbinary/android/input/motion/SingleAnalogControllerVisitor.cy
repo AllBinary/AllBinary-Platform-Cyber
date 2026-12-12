@@ -25,7 +25,7 @@ func SingleAnalogControllerVisitor__new_1(p_playerInputId int) int:
     if (0 != jexc):
         return 0
     return this
-func SingleAnalogControllerVisitor__m_process_2__pOO(this int, p_allbinaryLayerManager int, p_analogLocationInputProcessor int) int:
+func SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this int, p_allbinaryLayerManager int, p_analogLocationInputProcessor int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_analogLocationInputProcessor int = p_analogLocationInputProcessor
     var l_analogLocationInput int = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))

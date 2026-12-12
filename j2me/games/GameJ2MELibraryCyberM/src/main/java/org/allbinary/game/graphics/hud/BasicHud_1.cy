@@ -72,7 +72,7 @@ func BasicHud_1__new_4(p_location int, p_direction int, p_bufferZone int, p_basi
     if (0 != jexc):
         return 0
     return this
-func BasicHud_1__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func BasicHud_1__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         BasicHud_1__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud_1__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud_1__uget_displayInfo(this)), BasicHud_1__uget_updateMaxWidth(this), BasicHud_1__uget_updateMaxHeight(this)))
@@ -144,13 +144,13 @@ func BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII(this int, p_width int, p_he
         l_y = l_maxWidth
         l_anchor = 0
     return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor)
-func BasicHud_1__m_onEvent_1__pO(this int, p_eventObject int) int:
+func BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     BasicHud_1__uset_myFontProcessor(this, BasicHud_1__uget_updateMyFontProcessor(this))
     return 0
@@ -182,7 +182,7 @@ func BasicHud_1__m_setX_1__pI(this int, p_x int) int:
     var l_x int = p_x
     BasicHud_1__uset_x(this, l_x)
     return 0
-func BasicHud_1__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func BasicHud_1__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     BasicHud_1__uset_basicColor(this, l_basicColor)
     return 0
@@ -194,7 +194,7 @@ func BasicHud_1__m_setY_1__pI(this int, p_y int) int:
     return 0
 func BasicHud_1__m_getY_0(this int) int:
     return BasicHud_1__uget_y(this)
-func BasicHud_1__m_paintSSO_4__pOSSI(this int, p_graphics int, p_string int, p_string2 int, p_offset int) int:
+func BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int(this int, p_graphics int, p_string int, p_string2 int, p_offset int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
     var l_string2 int = p_string2
@@ -212,7 +212,7 @@ func BasicHud_1__m_paintSSO_4__pOSSI(this int, p_graphics int, p_string int, p_s
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_paintSSOO_5__pOSSII(this int, p_graphics int, p_string int, p_string2 int, p_offset int, p_offset2 int) int:
+func BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(this int, p_graphics int, p_string int, p_string2 int, p_offset int, p_offset2 int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
     var l_string2 int = p_string2
@@ -231,7 +231,7 @@ func BasicHud_1__m_paintSSOO_5__pOSSII(this int, p_graphics int, p_string int, p
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_paintDXY_9__pOAIIAIIII(this int, p_graphics int, p_charArray int, p_offset int, p_len int, p_charArray2 int, p_offset2 int, p_len2 int, p_xOffset int, p_xOffset2 int) int:
+func BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this int, p_graphics int, p_charArray int, p_offset int, p_len int, p_charArray2 int, p_offset2 int, p_len2 int, p_xOffset int, p_xOffset2 int) int:
     var l_graphics int = p_graphics
     var l_charArray int = p_charArray
     var l_offset int = p_offset
@@ -250,14 +250,14 @@ func BasicHud_1__m_paintDXY_9__pOAIIAIIII(this int, p_graphics int, p_charArray 
     var l_y int = jm_getY_0(this)
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud_1__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud_1__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud_1__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud_1__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_paintDX_8__pOAIIAIII(this int, p_graphics int, p_charArray int, p_offset int, p_len int, p_charArray2 int, p_offset2 int, p_len2 int, p_xOffset int) int:
+func BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(this int, p_graphics int, p_charArray int, p_offset int, p_len int, p_charArray2 int, p_offset2 int, p_len2 int, p_xOffset int) int:
     var l_graphics int = p_graphics
     var l_charArray int = p_charArray
     var l_offset int = p_offset
@@ -275,14 +275,14 @@ func BasicHud_1__m_paintDX_8__pOAIIAIII(this int, p_graphics int, p_charArray in
     var l_y int = jm_getY_0(this)
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud_1__uget_x(this), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud_1__uget_x(this), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud_1__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud_1__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_paintOffsetAndLength_4__pOAII(this int, p_graphics int, p_charArray int, p_offset int, p_len int) int:
+func BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(this int, p_graphics int, p_charArray int, p_offset int, p_len int) int:
     var l_graphics int = p_graphics
     var l_charArray int = p_charArray
     var l_offset int = p_offset
@@ -296,11 +296,11 @@ func BasicHud_1__m_paintOffsetAndLength_4__pOAII(this int, p_graphics int, p_cha
     var l_y int = jm_getY_0(this)
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud_1__uget_x(this), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud_1__uget_x(this), l_y, jm_getAnchor_0(BasicHud_1__uget_hudGraphicsPosition(this)))
     if (0 != jexc):
         return 0
     return 0
-func BasicHud_1__m_paintString_2__pOS(this int, p_graphics int, p_string int) int:
+func BasicHud_1__m_paintString_2__pOS__xGraphics_String(this int, p_graphics int, p_string int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
     jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics)

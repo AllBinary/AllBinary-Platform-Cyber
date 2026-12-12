@@ -44,7 +44,7 @@ func CombatGameCanvas__m_CombatGameCanvas_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CombatGameCanvas__m_initApp_1__pO(this int, p_abeClientInformation int) int:
+func CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_CombatGameCanvas_init_0(this)
     if (0 != jexc):
@@ -91,10 +91,12 @@ func CombatGameCanvas__m_processPlayingGame_0(this int) int:
         return 0
     if true:
         var l_index int = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        var jfirst_N84425 bool = true
+        var jfirst_N92419 bool = true
         while true:
-            jfirst_N84425 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N92419 = false
+            l_index = ji(l_index - 1)
+            var jcond_N92419 int = l_index
+            if (not jt(jb((jcond_N92419 >= 0)))):
                 break
             jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this))
             if (0 != jexc):
@@ -108,10 +110,12 @@ func CombatGameCanvas__m_cleanupGame_0(this int) int:
         return 0
     if true:
         var l_index int = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        var jfirst_N84620 bool = true
+        var jfirst_N92614 bool = true
         while true:
-            jfirst_N84620 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N92614 = false
+            l_index = ji(l_index - 1)
+            var jcond_N92614 int = l_index
+            if (not jt(jb((jcond_N92614 >= 0)))):
                 break
             jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)))
             if (0 != jexc):

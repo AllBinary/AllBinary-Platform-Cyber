@@ -40,7 +40,7 @@ func PlayerQueue__new_1(p_max int) int:
     if (0 != jexc):
         return 0
     return this
-func PlayerQueue__m_add_1__pO(this int, p_sound int) int:
+func PlayerQueue__m_add_1__pO__xSound(this int, p_sound int) int:
     var l_sound int = p_sound
     while true:
         if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))):
@@ -78,7 +78,10 @@ func PlayerQueue__m_process_0(this int) int:
             if (0 != jexc):
                 break
             l_played = 1
-        return l_played
+        var jreturn_N68574 int = l_played
+        if (jexc != 0):
+            break
+        return jreturn_N68574
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

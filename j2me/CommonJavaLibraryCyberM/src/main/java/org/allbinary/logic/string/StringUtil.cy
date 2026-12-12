@@ -67,11 +67,11 @@ func StringUtil__m_count_2__pSC(this int, p_string int, p_aChar int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66891 bool = true
+        var jfirst_N67266 bool = true
         while true:
-            if (not jfirst_N66891):
+            if (not jfirst_N67266):
                 l_index = ji((l_index + 1))
-            jfirst_N66891 = false
+            jfirst_N67266 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             if jt(jb(jr_ieq(jm_charAt_1__hI(l_string, l_index), l_aChar))):
@@ -79,7 +79,7 @@ func StringUtil__m_count_2__pSC(this int, p_string int, p_aChar int) int:
     if (0 != jexc):
         return 0
     return l_count
-func StringUtil__m_toString_1__pO(this int, p_anyType int) int:
+func StringUtil__m_toString_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     if jt(jb((0 != l_anyType))):
         return jm_toString_0(l_anyType)

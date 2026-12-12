@@ -51,11 +51,11 @@ func StringValidationUtil__m_isNumber_1__pS(this int, p_value int) int:
     var l_numberOfDecimalPoints int = 0
     if true:
         var l_index int = 0
-        var jfirst_N66526 bool = true
+        var jfirst_N66988 bool = true
         while true:
-            if (not jfirst_N66526):
+            if (not jfirst_N66988):
                 l_index = ji((l_index + 1))
-            jfirst_N66526 = false
+            jfirst_N66988 = false
             if (not jt(jb((l_index < jm_length_0(l_value))))):
                 break
             var l_digit int = jm_charAt_1__hI(l_value, l_index)

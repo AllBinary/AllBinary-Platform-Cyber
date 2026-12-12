@@ -56,7 +56,7 @@ func HighScoreUtil__new_7(p_highScoresFactoryInterface int, p_highScoresHelper i
     if (0 != jexc):
         return 0
     return this
-func HighScoreUtil__m_setHighScoresArray_1__pA(this int, p_highScoresArray int) int:
+func HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this int, p_highScoresArray int) int:
     var l_highScoresArray int = p_highScoresArray
     HighScoreUtil__uset_highScoresArray(this, l_highScoresArray)
     HighScoreUtil__uset_firstTime(this, 0)
@@ -90,11 +90,11 @@ func HighScoreUtil__m_saveHighScore_0(this int) int:
     var l_highScoresAsString int = 0
     if true:
         var l_index int = 0
-        var jfirst_N80081 bool = true
+        var jfirst_N87094 bool = true
         while true:
-            if (not jfirst_N80081):
+            if (not jfirst_N87094):
                 l_index = ji((l_index + 1))
-            jfirst_N80081 = false
+            jfirst_N87094 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index)
@@ -115,7 +115,7 @@ func HighScoreUtil__m_saveHighScore_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HighScoreUtil__m_submit_1__pO(this int, p_myCanvas int) int:
+func HighScoreUtil__m_submit_1__pO__xMyCanvas(this int, p_myCanvas int) int:
     var l_myCanvas int = p_myCanvas
     var l_commandListener int = jm_getCustomCommandListener_0(l_myCanvas)
     if (0 != jexc):

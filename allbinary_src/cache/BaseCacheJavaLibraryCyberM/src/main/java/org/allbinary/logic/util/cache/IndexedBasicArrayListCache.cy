@@ -50,11 +50,11 @@ func IndexedBasicArrayListCache__m_init_1__pI(this int, p_size int) int:
             return 0
         if true:
             var l_index int = ji((l_size - 1))
-            var jfirst_N67157 bool = true
+            var jfirst_N66844 bool = true
             while true:
-                if (not jfirst_N67157):
+                if (not jfirst_N66844):
                     l_index = ji((l_index - 1))
-                jfirst_N67157 = false
+                jfirst_N66844 = false
                 if (not jt(jb((l_index >= IndexedBasicArrayListCache__uget_size(this))))):
                     break
                 jm_addDefault_0(this)
@@ -69,19 +69,19 @@ func IndexedBasicArrayListCache__m_getAt_1__pI(this int, p_index int) int:
     return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(this)), l_index)
 func IndexedBasicArrayListCache__m_addDefault_0(this int) int:
     return 0
-func IndexedBasicArrayListCache__m_addObject_1__pO(this int, p_anyType int) int:
+func IndexedBasicArrayListCache__m_addObject_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
     if (0 != jexc):
         return 0
     return 0
-func IndexedBasicArrayListCache__m_add_1__pO(this int, p_cacheableInterface int) int:
+func IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this int, p_cacheableInterface int) int:
     var l_cacheableInterface int = p_cacheableInterface
     jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
     if (0 != jexc):
         return 0
     return 0
-func IndexedBasicArrayListCache__m_addArray_1__pA(this int, p_cacheableInterfaces int) int:
+func IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this int, p_cacheableInterfaces int) int:
     var l_cacheableInterfaces int = p_cacheableInterfaces
     jthrow(Exception__new_1(jr_str('No Imple')))
     if (0 != jexc):

@@ -38,7 +38,7 @@ func ViewPositionEventHandler__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ViewPositionEventHandler__m_addListener_1__pO(this int, p_layerInterface int) int:
+func ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))):
         jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface)
@@ -53,7 +53,7 @@ func ViewPositionEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func ViewPositionEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -62,14 +62,16 @@ func ViewPositionEventHandler__m_removeListener_1__pO(this int, p_eventListenerI
     if (0 != jexc):
         return 0
     return 0
-func ViewPositionEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
+func ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     if true:
         var l_index int = jm_size_0(ViewPositionEventHandler__uget_list(this))
-        var jfirst_N69686 bool = true
+        var jfirst_N71869 bool = true
         while true:
-            jfirst_N69686 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N71869 = false
+            l_index = ji(l_index - 1)
+            var jcond_N71869 int = l_index
+            if (not jt(jb((jcond_N71869 >= 0)))):
                 break
             while true:
                 var l_layerInterface int = jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index)
@@ -93,7 +95,7 @@ func ViewPositionEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) in
     if (0 != jexc):
         return 0
     return 0
-func ViewPositionEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_viewPositionEventListenerInterface int = (l_eventListenerInterface)

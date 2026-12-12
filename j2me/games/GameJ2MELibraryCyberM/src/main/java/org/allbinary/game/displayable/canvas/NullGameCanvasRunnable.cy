@@ -53,30 +53,30 @@ func NullGameCanvasRunnable__m_processGameOver_0(this int) int:
     return 0
 func NullGameCanvasRunnable__m_isGameOver_0(this int) int:
     return 0
-func NullGameCanvasRunnable__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     return 0
 func NullGameCanvasRunnable__m_getCurrentStateHashtable_0(this int) int:
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 func NullGameCanvasRunnable__m_getLoadStateHashtable_0(this int) int:
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
-func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this int, p_hashtable int) int:
+func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     return 0
 func NullGameCanvasRunnable__m_getType_0(this int) int:
     return (-1)
-func NullGameCanvasRunnable__m_setGameState_1__pO(this int, p_gameState int) int:
+func NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this int, p_gameState int) int:
     var l_gameState int = p_gameState
     return 0
 func NullGameCanvasRunnable__m_getGameState_0(this int) int:
     return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
-func NullGameCanvasRunnable__m_itemStateChanged_1__pO(this int, p_item int) int:
+func NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this int, p_item int) int:
     var l_item int = p_item
     return 0
-func NullGameCanvasRunnable__m_paint_1__pO(this int, p_graphics int) int:
+func NullGameCanvasRunnable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func NullGameCanvasRunnable__m_paintThreed_1__pO(this int, p_graphics int) int:
+func NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func NullGameCanvasRunnable__m_isRunning_0(this int) int:
@@ -84,7 +84,7 @@ func NullGameCanvasRunnable__m_isRunning_0(this int) int:
 func NullGameCanvasRunnable__m_setRunning_1__pZ(this int, p_isRunning int) int:
     var l_isRunning int = p_isRunning
     return 0
-func NullGameCanvasRunnable__m_setThread_1__pO(this int, p_thread int) int:
+func NullGameCanvasRunnable__m_setThread_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     return 0
 func NullGameCanvasRunnable__m_run_0(this int) int:

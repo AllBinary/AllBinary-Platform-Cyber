@@ -23,7 +23,7 @@ func OverScanColorFillPaintable__new_1(p_basicColor int) int:
     if (0 != jexc):
         return 0
     return this
-func OverScanColorFillPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func OverScanColorFillPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this))
     if (0 != jexc):

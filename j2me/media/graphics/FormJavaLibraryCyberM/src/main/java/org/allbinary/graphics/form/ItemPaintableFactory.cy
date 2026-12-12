@@ -33,7 +33,7 @@ func ItemPaintableFactory__new_0() int:
 func ItemPaintableFactory__s_getInstance_0() int:
     ItemPaintableFactory__clinit()
     return ItemPaintableFactory__sget_instance()
-func ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this int, p_paintableForm int) int:
+func ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this int, p_paintableForm int) int:
     var l_paintableForm int = p_paintableForm
     return ItemPaintableFactory__sget_instance()
 

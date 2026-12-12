@@ -25,7 +25,7 @@ func ThirdPartyStore__new_1(p_name int) int:
     if (0 != jexc):
         return 0
     return this
-func ThirdPartyStore__m_authorize_1__pO(this int, p_clientInformationInterface int) int:
+func ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this int, p_clientInformationInterface int) int:
     var l_clientInformationInterface int = p_clientInformationInterface
     return 0
 func ThirdPartyStore__m_isAuthorized_0(this int) int:

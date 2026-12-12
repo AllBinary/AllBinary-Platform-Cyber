@@ -21,7 +21,7 @@ func ArtificialIntelligenceFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ArtificialIntelligenceFactory__m_getInstance_1__pO(this int, p_anyType int) int:
+func ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jthrow(RuntimeException__new_0())
     if (0 != jexc):

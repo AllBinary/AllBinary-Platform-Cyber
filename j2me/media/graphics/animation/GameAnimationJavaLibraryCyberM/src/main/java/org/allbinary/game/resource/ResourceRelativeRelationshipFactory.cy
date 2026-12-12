@@ -42,7 +42,7 @@ func ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_
     if jt(jb((0 == l_listCanBeNull))):
         return jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))
     return l_listCanBeNull
-func ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this int, p_resource int, p_hardPoint int) int:
+func ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this int, p_resource int, p_hardPoint int) int:
     var l_resource int = p_resource
     var l_hardPoint int = p_hardPoint
     var l_list int = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource)

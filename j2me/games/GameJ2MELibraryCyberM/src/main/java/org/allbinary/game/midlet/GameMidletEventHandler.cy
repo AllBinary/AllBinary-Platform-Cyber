@@ -34,7 +34,7 @@ func GameMidletEventHandler__new_0() int:
 func GameMidletEventHandler__s_getInstance_0() int:
     GameMidletEventHandler__clinit()
     return GameMidletEventHandler__sget_gameKeyEventHandler()
-func GameMidletEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_gameMidletEventListener int = l_eventListenerInterface

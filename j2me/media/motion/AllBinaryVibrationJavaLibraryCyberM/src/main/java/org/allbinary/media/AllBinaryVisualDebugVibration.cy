@@ -37,7 +37,7 @@ func AllBinaryVisualDebugVibration__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -55,7 +55,7 @@ func AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this int, p_duration int, 
     var l_volume int = p_volume
     jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration)
     return 0
-func AllBinaryVisualDebugVibration__m_paint_1__pO(this int, p_graphics int) int:
+func AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))):
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())

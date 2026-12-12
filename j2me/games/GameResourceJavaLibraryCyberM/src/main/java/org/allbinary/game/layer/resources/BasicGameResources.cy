@@ -41,7 +41,7 @@ func BasicGameResources__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BasicGameResources__m_init_2__pSA(this int, p_ROOT int, p_SIZE int) int:
+func BasicGameResources__m_init_2__pSA__xString_StringA(this int, p_ROOT int, p_SIZE int) int:
     var l_ROOT int = p_ROOT
     var l_SIZE int = p_SIZE
     while true:

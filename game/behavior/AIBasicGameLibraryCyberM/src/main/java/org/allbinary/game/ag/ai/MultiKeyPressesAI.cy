@@ -35,7 +35,7 @@ func MultiKeyPressesAI__new_3(p_hashtable int, p_ownerLayerInterface int, p_game
     if (0 != jexc):
         return 0
     return this
-func MultiKeyPressesAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     return 0
 func MultiKeyPressesAI__m_update_0(this int) int:
@@ -47,11 +47,11 @@ func MultiKeyPressesAI__m_update_0(this int) int:
     if jt(jm_isOn_0(this)):
         if true:
             var l_index int = 0
-            var jfirst_N71785 bool = true
+            var jfirst_N74170 bool = true
             while true:
-                if (not jfirst_N71785):
+                if (not jfirst_N74170):
                     l_index = ji((l_index + 1))
-                jfirst_N71785 = false
+                jfirst_N74170 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_key int = jm_intValue_0(jr_aget(l_keys, l_index))
@@ -66,11 +66,11 @@ func MultiKeyPressesAI__m_update_0(this int) int:
     else:
         if true:
             var l_index int = 0
-            var jfirst_N71564 bool = true
+            var jfirst_N73949 bool = true
             while true:
-                if (not jfirst_N71564):
+                if (not jfirst_N73949):
                     l_index = ji((l_index + 1))
-                jfirst_N71564 = false
+                jfirst_N73949 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_key int = jm_intValue_0(jr_aget(l_keys, l_index))

@@ -62,7 +62,7 @@ func BasicWeaponPart__new_5(p_animationInterface int, p_sourceLayerInterface int
     if (0 != jexc):
         return 0
     return this
-func BasicWeaponPart__m_init_4__pOOOO(this int, p_sourceLayerInterface int, p_weaponProperties int, p_scoreableInterface int, p_relativeRelationship int) int:
+func BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this int, p_sourceLayerInterface int, p_weaponProperties int, p_scoreableInterface int, p_relativeRelationship int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_weaponProperties int = p_weaponProperties
     var l_scoreableInterface int = p_scoreableInterface
@@ -76,7 +76,7 @@ func BasicWeaponPart__m_init_4__pOOOO(this int, p_sourceLayerInterface int, p_we
     BasicWeaponPart__uset_scoreableInterface(this, l_scoreableInterface)
     BasicWeaponPart__uset_relativeRelationship(this, l_relativeRelationship)
     return 0
-func BasicWeaponPart__m_process_3__pOII(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int) int:
+func BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -84,7 +84,7 @@ func BasicWeaponPart__m_process_3__pOII(this int, p_allbinaryLayerManager int, p
     if (0 != jexc):
         return 0
     return 0
-func BasicWeaponPart__m_processScore_5__pOIIOO(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreableInterface int) int:
+func BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreableInterface int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -96,17 +96,17 @@ func BasicWeaponPart__m_processScore_5__pOIIOO(this int, p_allbinaryLayerManager
     return 0
 func BasicWeaponPart__m_getOwnerLayerInterface_0(this int) int:
     return BasicWeaponPart__uget_ownerLayerInterface(this)
-func BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this int, p_ownerLayerInterface int) int:
+func BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this int, p_ownerLayerInterface int) int:
     var l_ownerLayerInterface int = p_ownerLayerInterface
     BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
     return 0
 func BasicWeaponPart__m_getAnimationInterface_0(this int) int:
     return BasicWeaponPart__uget_animationInterface(this)
-func BasicWeaponPart__m_setAnimationInterface_1__pO(this int, p_animationInterface int) int:
+func BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
     return 0
-func BasicWeaponPart__m_paint_1__pO(this int, p_graphics int) int:
+func BasicWeaponPart__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this))
     if (0 != jexc):
@@ -121,12 +121,12 @@ func BasicWeaponPart__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicWeaponPart__m_paintThreed_1__pO(this int, p_graphics int) int:
+func BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func BasicWeaponPart__m_getWeaponProperties_0(this int) int:
     return BasicWeaponPart__uget_weaponProperties(this)
-func BasicWeaponPart__m_setWeaponProperties_1__pO(this int, p_weaponProperties int) int:
+func BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this int, p_weaponProperties int) int:
     var l_weaponProperties int = p_weaponProperties
     BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)
     return 0

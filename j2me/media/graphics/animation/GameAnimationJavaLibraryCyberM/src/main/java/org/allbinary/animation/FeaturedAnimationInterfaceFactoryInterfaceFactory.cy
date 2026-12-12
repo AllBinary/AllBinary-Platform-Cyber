@@ -55,11 +55,11 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69182 bool = true
+        var jfirst_N69825 bool = true
         while true:
-            if (not jfirst_N69182):
+            if (not jfirst_N69825):
                 l_index = ji((l_index + 1))
-            jfirst_N69182 = false
+            jfirst_N69825 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_featureInterface int = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -98,11 +98,11 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
     var l_animationInterfaceFactoryInterface int = 0
     if true:
         var l_index int = 0
-        var jfirst_N70174 bool = true
+        var jfirst_N70817 bool = true
         while true:
-            if (not jfirst_N70174):
+            if (not jfirst_N70817):
                 l_index = ji((l_index + 1))
-            jfirst_N70174 = false
+            jfirst_N70817 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -148,11 +148,11 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N71419 bool = true
+            var jfirst_N72062 bool = true
             while true:
-                if (not jfirst_N71419):
+                if (not jfirst_N72062):
                     l_index = ji((l_index + 1))
-                jfirst_N71419 = false
+                jfirst_N72062 = false
                 if (not jt(jb((l_index < l_size2)))):
                     break
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index)))
@@ -171,11 +171,11 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N71660 bool = true
+            var jfirst_N72303 bool = true
             while true:
-                if (not jfirst_N71660):
+                if (not jfirst_N72303):
                     l_index = ji((l_index + 1))
-                jfirst_N71660 = false
+                jfirst_N72303 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
@@ -208,11 +208,11 @@ func FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInter
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N70538 bool = true
+            var jfirst_N71181 bool = true
             while true:
-                if (not jfirst_N70538):
+                if (not jfirst_N71181):
                     l_index = ji((l_index + 1))
-                jfirst_N70538 = false
+                jfirst_N71181 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_featureInterface = jr_aget(jgetf_objectArray(l_list), l_index)

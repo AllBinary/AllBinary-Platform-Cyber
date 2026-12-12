@@ -45,7 +45,7 @@ func TextNotificationUtil__s_getInstance_0() int:
     return TextNotificationUtil__sget_instance()
 func TextNotificationUtil__m_fireError_1__pS(this int, p_message int) int:
     var l_message int = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_fire_1__hS(this, l_message)
@@ -54,7 +54,7 @@ func TextNotificationUtil__m_fireError_1__pS(this int, p_message int) int:
     return 0
 func TextNotificationUtil__m_fireNew_1__pS(this int, p_message int) int:
     var l_message int = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_fire_1__hS(this, l_message)
@@ -63,7 +63,7 @@ func TextNotificationUtil__m_fireNew_1__pS(this int, p_message int) int:
     return 0
 func TextNotificationUtil__m_fireSuccess_1__pS(this int, p_message int) int:
     var l_message int = p_message
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_fire_1__hS(this, l_message)

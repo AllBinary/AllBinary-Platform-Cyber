@@ -39,13 +39,13 @@ func PlayerComposite__new_2(p_player int, p_repeatTime int) int:
     if (0 != jexc):
         return 0
     return this
-func PlayerComposite__m_addPlayerListener_1__pO(this int, p_playerListener int) int:
+func PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(this int, p_playerListener int) int:
     var l_playerListener int = p_playerListener
     jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     if (0 != jexc):
         return 0
     return 0
-func PlayerComposite__m_removePlayerListener_1__pO(this int, p_playerListener int) int:
+func PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(this int, p_playerListener int) int:
     var l_playerListener int = p_playerListener
     jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
     if (0 != jexc):
@@ -108,7 +108,10 @@ func PlayerComposite__m_setLoopCount_1__pI(this int, p_count int) int:
 func PlayerComposite__m_setMediaTime_1__pL(this int, p_now int) int:
     var l_now int = p_now
     while true:
-        return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now)
+        var jreturn_N79735 int = jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now)
+        if (jexc != 0):
+            break
+        return jreturn_N79735
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

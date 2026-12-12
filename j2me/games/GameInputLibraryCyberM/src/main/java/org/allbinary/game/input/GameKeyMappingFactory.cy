@@ -120,7 +120,7 @@ func GameKeyMappingFactory__new_0() int:
 func GameKeyMappingFactory__m_getGameKey_1__pI(this int, p_key int) int:
     var l_key int = p_key
     return jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this), l_key)
-func GameKeyMappingFactory__m_setGameKey_1__pO(this int, p_gameKey int) int:
+func GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this int, p_gameKey int) int:
     var l_gameKey int = p_gameKey
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey)
     if (0 != jexc):

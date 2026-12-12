@@ -26,7 +26,7 @@ func ImageArrayAnimation__init_2(this int, p_imageArray int, p_animationBehavior
     if (0 != jexc):
         return 0
     ImageArrayAnimation__initFields(this)
-    jm_setImageArray_1__hA(this, l_imageArray)
+    jm_setImageArray_1__hA__xImageA(this, l_imageArray)
     if (0 != jexc):
         return 0
     return 0
@@ -59,7 +59,7 @@ func ImageArrayAnimation__m_getFrame_0(this int) int:
     return jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))
 func ImageArrayAnimation__m_getSize_0(this int) int:
     return ImageArrayAnimation__uget_totalFrames(this)
-func ImageArrayAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func ImageArrayAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func ImageArrayAnimation__m_getSequence_0(this int) int:
@@ -69,7 +69,7 @@ func ImageArrayAnimation__m_getImage_1__pI(this int, p_index int) int:
     return jr_aget(ImageArrayAnimation__uget_imageArray(this), l_index)
 func ImageArrayAnimation__m_getImageArray_0(this int) int:
     return ImageArrayAnimation__uget_imageArray(this)
-func ImageArrayAnimation__m_setImageArray_1__pA(this int, p_imageArray int) int:
+func ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this int, p_imageArray int) int:
     var l_imageArray int = p_imageArray
     ImageArrayAnimation__uset_imageArray(this, l_imageArray)
     ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -77,7 +77,7 @@ func ImageArrayAnimation__m_setImageArray_1__pA(this int, p_imageArray int) int:
     if (0 != jexc):
         return 0
     return 0
-func ImageArrayAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

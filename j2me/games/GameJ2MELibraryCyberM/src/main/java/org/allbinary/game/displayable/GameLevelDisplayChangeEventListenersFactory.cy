@@ -37,7 +37,7 @@ func GameLevelDisplayChangeEventListenersFactory__new_0() int:
 func GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() int:
     GameLevelDisplayChangeEventListenersFactory__clinit()
     return GameLevelDisplayChangeEventListenersFactory__sget_instance()
-func GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this int, p_displayChangeEventListener int) int:
+func GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(this int, p_displayChangeEventListener int) int:
     var l_displayChangeEventListener int = p_displayChangeEventListener
     jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
     if (0 != jexc):
@@ -53,10 +53,12 @@ func GameLevelDisplayChangeEventListenersFactory__m_clear_0(this int) int:
     var l_displayChangeEventListener int = 0
     if true:
         var l_index int = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this))
-        var jfirst_N67390 bool = true
+        var jfirst_N67040 bool = true
         while true:
-            jfirst_N67390 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67040 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67040 int = l_index
+            if (not jt(jb((jcond_N67040 >= 0)))):
                 break
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index)
             if (0 != jexc):

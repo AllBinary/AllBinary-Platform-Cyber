@@ -33,11 +33,11 @@ func VectorUtil__new_0() int:
 func VectorUtil__s_getInstance_0() int:
     VectorUtil__clinit()
     return VectorUtil__sget_instance()
-func VectorUtil__m_getSize_1__pO(this int, p_anyType int) int:
+func VectorUtil__m_getSize_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     var l_vector int = l_anyType
     return jm_size_0(l_vector)
-func VectorUtil__m_elementAt_2__pOI(this int, p_anyType int, p_index int) int:
+func VectorUtil__m_elementAt_2__pOI__xAny_int(this int, p_anyType int, p_index int) int:
     var l_anyType int = p_anyType
     var l_index int = p_index
     var l_vector int = l_anyType

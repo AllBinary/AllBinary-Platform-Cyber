@@ -47,11 +47,11 @@ func BasicUserRoles__m_getRole_1__pS(this int, p_role int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66691 bool = true
+        var jfirst_N67202 bool = true
         while true:
-            if (not jfirst_N66691):
+            if (not jfirst_N67202):
                 l_index = ji((l_index + 1))
-            jfirst_N66691 = false
+            jfirst_N67202 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_userRole int = jm_get_1__hI(l_roleVector, l_index)

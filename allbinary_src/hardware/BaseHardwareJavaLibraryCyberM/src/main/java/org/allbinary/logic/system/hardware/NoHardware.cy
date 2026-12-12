@@ -38,10 +38,10 @@ func NoHardware__m_getComponent_1__pI(this int, p_index int) int:
     return NoHardwareComponent__s_getInstance_0()
 func NoHardware__m_toString_0(this int) int:
     return jr_str('No Hardware')
-func NoHardware__m_compareTo_1__pO(this int, p_hardwareInterface int) int:
+func NoHardware__m_compareTo_1__pO__xHardwareInterface(this int, p_hardwareInterface int) int:
     var l_hardwareInterface int = p_hardwareInterface
     return 1
-func NoHardware__m_difference_1__pO(this int, p_hardwareInterface int) int:
+func NoHardware__m_difference_1__pO__xHardwareInterface(this int, p_hardwareInterface int) int:
     var l_hardwareInterface int = p_hardwareInterface
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 

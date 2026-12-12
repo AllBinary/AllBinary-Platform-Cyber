@@ -37,13 +37,13 @@ func SWTJOGLProcessor__new_0() int:
 func SWTJOGLProcessor__s_getInstance_0() int:
     SWTJOGLProcessor__clinit()
     return SWTJOGLProcessor__sget_instance()
-func SWTJOGLProcessor__m_init_2__pOO(this int, p_display int, p_comp int) int:
+func SWTJOGLProcessor__m_init_2__pOO__xAny_Any(this int, p_display int, p_comp int) int:
     var l_display int = p_display
     var l_comp int = p_comp
     return 0
 func SWTJOGLProcessor__m_isHolderCreated_0(this int) int:
     return jgetf_isCreated(SWTJOGLProcessor__uget_glHolder(this))
-func SWTJOGLProcessor__m_setRenderer_1__pO(this int, p_renderer int) int:
+func SWTJOGLProcessor__m_setRenderer_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     return 0
 func SWTJOGLProcessor__m_isJOGL_0(this int) int:
@@ -52,7 +52,7 @@ func SWTJOGLProcessor__m_createSurface_0(this int) int:
     return 0
 func SWTJOGLProcessor__m_onSurfaceCreated_0(this int) int:
     return 0
-func SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(this int, p_event int) int:
+func SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(this int, p_event int) int:
     var l_event int = p_event
     return 0
 func SWTJOGLProcessor__m_onSurfaceChanged_0(this int) int:
@@ -63,7 +63,7 @@ func SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII(this int, p_width int, p_heig
     return 0
 func SWTJOGLProcessor__m_addListener_0(this int) int:
     return 0
-func SWTJOGLProcessor__m_addListeners_1__pO(this int, p_midlet int) int:
+func SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(this int, p_midlet int) int:
     var l_midlet int = p_midlet
     return 0
 func SWTJOGLProcessor__m_run_0(this int) int:
@@ -75,17 +75,17 @@ func SWTJOGLProcessor__m_setCustom_3__pIID(this int, p_width int, p_height int, 
     var l_height int = p_height
     var l_ratio int = p_ratio
     return 0
-func SWTJOGLProcessor__m_setRatioProcessor_1__pO(this int, p_ratioProcessor int) int:
+func SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(this int, p_ratioProcessor int) int:
     var l_ratioProcessor int = p_ratioProcessor
     return 0
-func SWTJOGLProcessor__m_charWidth_2__pOC(this int, p_font int, p_ch int) int:
+func SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(this int, p_font int, p_ch int) int:
     var l_font int = p_font
     var l_ch int = p_ch
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func SWTJOGLProcessor__m_charsWidth_4__pOAII(this int, p_font int, p_ch int, p_offset int, p_length int) int:
+func SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(this int, p_font int, p_ch int, p_offset int, p_length int) int:
     var l_font int = p_font
     var l_ch int = p_ch
     var l_offset int = p_offset
@@ -94,14 +94,14 @@ func SWTJOGLProcessor__m_charsWidth_4__pOAII(this int, p_font int, p_ch int, p_o
     if (0 != jexc):
         return 0
     return 0
-func SWTJOGLProcessor__m_stringWidth_2__pOS(this int, p_font int, p_str int) int:
+func SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(this int, p_font int, p_str int) int:
     var l_font int = p_font
     var l_str int = p_str
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func SWTJOGLProcessor__m_substringWidth_4__pOSII(this int, p_font int, p_str int, p_offset int, p_len int) int:
+func SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(this int, p_font int, p_str int, p_offset int, p_len int) int:
     var l_font int = p_font
     var l_str int = p_str
     var l_offset int = p_offset
@@ -127,7 +127,7 @@ func SWTJOGLProcessor_1__new_1(p_jouter int) int:
     if (0 != jexc):
         return 0
     return this
-func SWTJOGLProcessor_1__m_run_1__pO(this int, p_renderer int) int:
+func SWTJOGLProcessor_1__m_run_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     return 0
 

@@ -21,7 +21,7 @@ func OpenGLImageUtilBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLImageUtilBase__m_paint_3__pOOI(this int, p_alphaBitmap int, p_originalBitmap int, p_index int) int:
+func OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this int, p_alphaBitmap int, p_originalBitmap int, p_index int) int:
     var l_alphaBitmap int = p_alphaBitmap
     var l_originalBitmap int = p_originalBitmap
     var l_index int = p_index
@@ -29,7 +29,7 @@ func OpenGLImageUtilBase__m_paint_3__pOOI(this int, p_alphaBitmap int, p_origina
     if (0 != jexc):
         return 0
     return 0
-func OpenGLImageUtilBase__m_paint_4__pOOIO(this int, p_colorBitmap int, p_originalBitmap int, p_alpha int, p_basicColor int) int:
+func OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this int, p_colorBitmap int, p_originalBitmap int, p_alpha int, p_basicColor int) int:
     var l_colorBitmap int = p_colorBitmap
     var l_originalBitmap int = p_originalBitmap
     var l_alpha int = p_alpha
@@ -44,7 +44,7 @@ func OpenGLImageUtilBase__m_createImage_1__pS(this int, p_name int) int:
     if (0 != jexc):
         return 0
     return 0
-func OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this int, p_inputStream int) int:
+func OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this int, p_inputStream int) int:
     var l_inputStream int = p_inputStream
     jthrow(RuntimeException__new_0())
     if (0 != jexc):

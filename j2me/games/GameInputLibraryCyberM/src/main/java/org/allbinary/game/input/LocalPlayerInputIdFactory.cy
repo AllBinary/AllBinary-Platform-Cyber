@@ -47,11 +47,11 @@ func LocalPlayerInputIdFactory__init_0(this int) int:
     LocalPlayerInputIdFactory__initFields(this)
     if true:
         var l_index int = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1))
-        var jfirst_N67697 bool = true
+        var jfirst_N66741 bool = true
         while true:
-            if (not jfirst_N67697):
+            if (not jfirst_N66741):
                 l_index = ji((l_index - 1))
-            jfirst_N67697 = false
+            jfirst_N66741 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, (-1))
@@ -85,11 +85,11 @@ func LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this int, p_deviceId 
     else:
         if true:
             l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
-            var jfirst_N68032 bool = true
+            var jfirst_N67076 bool = true
             while true:
-                if (not jfirst_N68032):
+                if (not jfirst_N67076):
                     l_index = ji((l_index - 1))
-                jfirst_N68032 = false
+                jfirst_N67076 = false
                 if (not jt(jb((l_index >= 0)))):
                     break
                 if jt(jb(jr_ieq(jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index), l_deviceId))):
@@ -120,11 +120,11 @@ func LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this int) int:
     var l_total int = 0
     if true:
         var l_index int = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
-        var jfirst_N68841 bool = true
+        var jfirst_N67885 bool = true
         while true:
-            if (not jfirst_N68841):
+            if (not jfirst_N67885):
                 l_index = ji((l_index - 1))
-            jfirst_N68841 = false
+            jfirst_N67885 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jb((1 == jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index)))):

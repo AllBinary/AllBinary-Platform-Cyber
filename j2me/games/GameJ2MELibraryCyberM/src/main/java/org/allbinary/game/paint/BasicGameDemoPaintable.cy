@@ -22,7 +22,7 @@ func BasicGameDemoPaintable__init_3(this int, p_mainDemoStatePaintable int, p_ow
         return 0
     BasicGameDemoPaintable__initFields(this)
     BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable)
-    jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0())
+    jm_setCurrentStatePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
     BasicGameDemoPaintable__uset_ownershipPaintable(this, l_ownershipPaintable)
@@ -50,7 +50,7 @@ func BasicGameDemoPaintable__m_setState_1__pI(this int, p_state int) int:
         if (0 != jexc):
             return 0
     return 0
-func BasicGameDemoPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func BasicGameDemoPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics)
     if (0 != jexc):
@@ -58,7 +58,7 @@ func BasicGameDemoPaintable__m_paint_1__pO(this int, p_graphics int) int:
     return 0
 func BasicGameDemoPaintable__m_getHelpPaintableInterface_0(this int) int:
     return BasicGameDemoPaintable__uget_helpPaintableInterface(this)
-func BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this int, p_currentStatePaintable int) int:
+func BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(this int, p_currentStatePaintable int) int:
     var l_currentStatePaintable int = p_currentStatePaintable
     BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable)
     return 0

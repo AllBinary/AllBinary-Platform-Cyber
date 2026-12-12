@@ -58,7 +58,7 @@ func BasicVelocityProperties__m_getVelocityYBasicDecimalP_0(this int) int:
     return BasicVelocityProperties__uget_velocityYBasicDecimal(this)
 func BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(this int) int:
     return BasicVelocityProperties__uget_velocityZBasicDecimal(this)
-func BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this int, p_magnitudeBasicDecimal int, p_direction int, p_otherDirection int) int:
+func BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this int, p_magnitudeBasicDecimal int, p_direction int, p_otherDirection int) int:
     var l_magnitudeBasicDecimal int = p_magnitudeBasicDecimal
     var l_direction int = p_direction
     var l_otherDirection int = p_otherDirection
@@ -72,7 +72,7 @@ func BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(th
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this int, p_magnitude int, p_direction int, p_otherDirection int) int:
+func BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this int, p_magnitude int, p_direction int, p_otherDirection int) int:
     var l_magnitude int = p_magnitude
     var l_direction int = p_direction
     var l_otherDirection int = p_otherDirection
@@ -86,7 +86,7 @@ func BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this int, p_mag
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this int, p_magnitudeBasicDecimal int, p_direction int, p_otherDirection int) int:
+func BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this int, p_magnitudeBasicDecimal int, p_direction int, p_otherDirection int) int:
     var l_magnitudeBasicDecimal int = p_magnitudeBasicDecimal
     var l_direction int = p_direction
     var l_otherDirection int = p_otherDirection
@@ -100,7 +100,7 @@ func BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(th
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this int, p_magnitude int, p_direction int, p_otherDirection int) int:
+func BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this int, p_magnitude int, p_direction int, p_otherDirection int) int:
     var l_magnitude int = p_magnitude
     var l_direction int = p_direction
     var l_otherDirection int = p_otherDirection
@@ -114,7 +114,7 @@ func BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this int, p_mag
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this int, p_magnitudeBasicDecimal int, p_angle int, p_otherAngle int) int:
+func BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this int, p_magnitudeBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_magnitudeBasicDecimal int = p_magnitudeBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -125,7 +125,7 @@ func BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this int, p_ma
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this int, p_magnitudeBasicDecimal int, p_angle int, p_otherAngle int) int:
+func BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this int, p_magnitudeBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_magnitudeBasicDecimal int = p_magnitudeBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -136,7 +136,7 @@ func BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this int, p_ma
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_setVelocity_3__pLOO(this int, p_magnitude int, p_angle int, p_otherAngle int) int:
+func BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(this int, p_magnitude int, p_angle int, p_otherAngle int) int:
     var l_magnitude int = p_magnitude
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -144,7 +144,7 @@ func BasicVelocityProperties__m_setVelocity_3__pLOO(this int, p_magnitude int, p
     if (0 != jexc):
         return 0
     return 0
-func BasicVelocityProperties__m_addVelocity_3__pLOO(this int, p_magnitude int, p_angle int, p_otherAngle int) int:
+func BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(this int, p_magnitude int, p_angle int, p_otherAngle int) int:
     var l_magnitude int = p_magnitude
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle

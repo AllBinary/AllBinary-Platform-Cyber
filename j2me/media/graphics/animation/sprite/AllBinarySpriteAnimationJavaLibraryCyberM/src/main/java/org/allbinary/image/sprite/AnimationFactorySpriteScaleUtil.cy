@@ -49,7 +49,7 @@ func AnimationFactorySpriteScaleUtil__new_0() int:
 func AnimationFactorySpriteScaleUtil__s_getInstance_0() int:
     AnimationFactorySpriteScaleUtil__clinit()
     return AnimationFactorySpriteScaleUtil__sget_instance()
-func AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this int, p_image int, p_width int, p_height int, p_scaleWidth int, p_scaleHeight int) int:
+func AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this int, p_image int, p_width int, p_height int, p_scaleWidth int, p_scaleHeight int) int:
     var l_image int = p_image
     var l_width int = p_width
     var l_height int = p_height

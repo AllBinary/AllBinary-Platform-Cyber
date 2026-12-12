@@ -42,7 +42,7 @@ func GameAdStateFactory__s_getInstance_0() int:
     return GameAdStateFactory__sget_instance()
 func GameAdStateFactory__m_getCurrentInstance_0(this int) int:
     return GameAdStateFactory__uget_gameAdState(this)
-func GameAdStateFactory__m_getInstanceForApp_1__pO(this int, p_softwareInformation int) int:
+func GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this int, p_softwareInformation int) int:
     var l_softwareInformation int = p_softwareInformation
     GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))
     if (0 != jexc):

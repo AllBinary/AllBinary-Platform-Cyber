@@ -34,7 +34,7 @@ func StupidTimer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func StupidTimer__m_visitBool_1__pO(this int, p_visitorInterface int) int:
+func StupidTimer__m_visitBool_1__pO__xVisitor(this int, p_visitorInterface int) int:
     var l_visitorInterface int = p_visitorInterface
     var l_result int = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)))
     if (0 != jexc):
@@ -43,7 +43,7 @@ func StupidTimer__m_visitBool_1__pO(this int, p_visitorInterface int) int:
     if (0 != jexc):
         return 0
     return l_result2
-func StupidTimer__m_visit_2__pOO(this int, p_visitorInterface int, p_timeDelayHelper int) int:
+func StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this int, p_visitorInterface int, p_timeDelayHelper int) int:
     var l_visitorInterface int = p_visitorInterface
     var l_timeDelayHelper int = p_timeDelayHelper
     var l_tookTooLong int = 0

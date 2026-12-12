@@ -105,16 +105,16 @@ func AllBinaryLayer__m_setVisible_1__pZ(this int, p_visible int) int:
     return 0
 func AllBinaryLayer__m_isVisible_0(this int) int:
     return Layer__m_isVisible_0(this)
-func AllBinaryLayer__m_paint_1__pO(this int, p_graphics int) int:
+func AllBinaryLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     Layer__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryLayer__m_onChangeEvent_1__pO(this int, p_layerManagerEvent int) int:
+func AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     return 0
-func AllBinaryLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
+func AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func AllBinaryLayer__m_getX2_0(this int) int:
@@ -141,7 +141,7 @@ func AllBinaryLayer__m_getHalfDepth_0(this int) int:
     return jidiv(ji(jm_getDepth_0(this)), 2)
 func AllBinaryLayer__m_getViewPosition_0(this int) int:
     return AllBinaryLayer__uget_viewPosition(this)
-func AllBinaryLayer__m_setViewPosition_1__pO(this int, p_viewPosition int) int:
+func AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this int, p_viewPosition int) int:
     var l_viewPosition int = p_viewPosition
     AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
     return 0
@@ -161,7 +161,7 @@ func AllBinaryLayer__m_getType_0(this int) int:
     return (-1)
 func AllBinaryLayer__m_getMultiPlayerType_0(this int) int:
     return (-1)
-func AllBinaryLayer__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
+func AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     var l_commonSeps int = CommonSeps__s_getInstance_0()
     if (0 != jexc):
@@ -178,7 +178,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
     jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps))
     if (0 != jexc):
         return 0
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+    jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
     if (0 != jexc):
         return 0
     jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this))

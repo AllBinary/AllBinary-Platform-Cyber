@@ -33,7 +33,7 @@ func NotificationUtil__new_0() int:
 func NotificationUtil__s_getInstance_0() int:
     NotificationUtil__clinit()
     return NotificationUtil__sget_SINGLETON()
-func NotificationUtil__m_notify_3__pOSS(this int, p_command int, p_resource int, p_message int) int:
+func NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this int, p_command int, p_resource int, p_message int) int:
     var l_command int = p_command
     var l_resource int = p_resource
     var l_message int = p_message

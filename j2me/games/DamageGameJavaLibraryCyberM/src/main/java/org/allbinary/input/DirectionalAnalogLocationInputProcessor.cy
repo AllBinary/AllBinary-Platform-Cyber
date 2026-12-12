@@ -80,7 +80,7 @@ func DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray int) i
     if (0 != jexc):
         return 0
     return this
-func DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this int, p_allbinaryLayerManager int, p_analogLocationInput int) int:
+func DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this int, p_allbinaryLayerManager int, p_analogLocationInput int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_analogLocationInput int = p_analogLocationInput
     while true:

@@ -73,7 +73,7 @@ func LayerManagerLogging__new_0() int:
 func LayerManagerLogging__s_getInstance_0() int:
     LayerManagerLogging__clinit()
     return LayerManagerLogging__sget_instance()
-func LayerManagerLogging__m_append_1__pO(this int, p_layerInterface int) int:
+func LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
     if (0 != jexc):
@@ -82,7 +82,7 @@ func LayerManagerLogging__m_append_1__pO(this int, p_layerInterface int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerLogging__m_appendAt_2__pOI(this int, p_layerInterface int, p_index int) int:
+func LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(this int, p_layerInterface int, p_index int) int:
     var l_layerInterface int = p_layerInterface
     var l_index int = p_index
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
@@ -92,7 +92,7 @@ func LayerManagerLogging__m_appendAt_2__pOI(this int, p_layerInterface int, p_in
     if (0 != jexc):
         return 0
     return 0
-func LayerManagerLogging__m_remove_1__pO(this int, p_layerInterface int) int:
+func LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if jt(jb((0 == l_layerInterface))):
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
@@ -109,7 +109,7 @@ func LayerManagerLogging__m_remove_1__pO(this int, p_layerInterface int) int:
         if (0 != jexc):
             return 0
     return 0
-func LayerManagerLogging__m_removeResult_3__pOOZ(this int, p_layerManager int, p_layerInterface int, p_result int) int:
+func LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this int, p_layerManager int, p_layerInterface int, p_result int) int:
     var l_layerManager int = p_layerManager
     var l_layerInterface int = p_layerInterface
     var l_result int = p_result
@@ -137,7 +137,7 @@ func LayerManagerLogging__m_removeResult_3__pOOZ(this int, p_layerManager int, p
             return 0
         LayerManagerLogging__sset_removeFailed(1)
     return 0
-func LayerManagerLogging__m_log_1__pO(this int, p_layerManager int) int:
+func LayerManagerLogging__m_log_1__pO__xLayerManager(this int, p_layerManager int) int:
     var l_layerManager int = p_layerManager
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
     if (0 != jexc):
@@ -157,11 +157,11 @@ func LayerManagerLogging__m_log_1__pO(this int, p_layerManager int) int:
     var l_allBinaryLayer int = 0
     if true:
         var l_index int = 0
-        var jfirst_N72931 bool = true
+        var jfirst_N75714 bool = true
         while true:
-            if (not jfirst_N72931):
+            if (not jfirst_N75714):
                 l_index = ji((l_index + 1))
-            jfirst_N72931 = false
+            jfirst_N75714 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index))

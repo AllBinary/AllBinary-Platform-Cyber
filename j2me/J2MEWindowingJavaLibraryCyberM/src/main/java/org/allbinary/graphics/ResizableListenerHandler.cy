@@ -33,7 +33,7 @@ func ResizableListenerHandler__new_0() int:
 func ResizableListenerHandler__s_getInstance_0() int:
     ResizableListenerHandler__clinit()
     return ResizableListenerHandler__sget_instance()
-func ResizableListenerHandler__m_setListener_1__pO(this int, p_resizableListenerInterface int) int:
+func ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this int, p_resizableListenerInterface int) int:
     var l_resizableListenerInterface int = p_resizableListenerInterface
     return 0
 func ResizableListenerHandler__m_fire_1__pZ(this int, p_isFullScreen int) int:

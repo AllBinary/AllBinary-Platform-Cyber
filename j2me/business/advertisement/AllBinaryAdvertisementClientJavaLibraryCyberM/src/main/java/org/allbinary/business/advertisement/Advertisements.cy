@@ -31,7 +31,7 @@ func Advertisements__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Advertisements__m_addPage_1__pO(this int, p_advertisementProcessorInterface int) int:
+func Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this int, p_advertisementProcessorInterface int) int:
     var l_advertisementProcessorInterface int = p_advertisementProcessorInterface
     if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))):
         jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
@@ -72,10 +72,12 @@ func Advertisements__m_processRandomPage_0(this int) int:
 func Advertisements__m_stopAllPage_0(this int) int:
     if true:
         var l_index int = jm_size_0(Advertisements__uget_pageList(this))
-        var jfirst_N67521 bool = true
+        var jfirst_N67133 bool = true
         while true:
-            jfirst_N67521 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67133 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67133 int = l_index
+            if (not jt(jb((jcond_N67133 >= 0)))):
                 break
             var l_advertisementProcessorInterface int = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index)
             if (0 != jexc):
@@ -86,7 +88,7 @@ func Advertisements__m_stopAllPage_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func Advertisements__m_addBanner_1__pO(this int, p_advertisementProcessorInterface int) int:
+func Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this int, p_advertisementProcessorInterface int) int:
     var l_advertisementProcessorInterface int = p_advertisementProcessorInterface
     if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))):
         jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)
@@ -96,10 +98,12 @@ func Advertisements__m_addBanner_1__pO(this int, p_advertisementProcessorInterfa
 func Advertisements__m_startAll_0(this int) int:
     if true:
         var l_index int = jm_size_0(Advertisements__uget_bannerList(this))
-        var jfirst_N67835 bool = true
+        var jfirst_N67447 bool = true
         while true:
-            jfirst_N67835 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67447 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67447 int = l_index
+            if (not jt(jb((jcond_N67447 >= 0)))):
                 break
             var l_advertisementProcessorInterface int = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index)
             if (0 != jexc):
@@ -113,10 +117,12 @@ func Advertisements__m_startAll_0(this int) int:
 func Advertisements__m_stopAllBanner_0(this int) int:
     if true:
         var l_index int = jm_size_0(Advertisements__uget_bannerList(this))
-        var jfirst_N68024 bool = true
+        var jfirst_N67636 bool = true
         while true:
-            jfirst_N68024 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67636 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67636 int = l_index
+            if (not jt(jb((jcond_N67636 >= 0)))):
                 break
             var l_advertisementProcessorInterface int = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index)
             if (0 != jexc):

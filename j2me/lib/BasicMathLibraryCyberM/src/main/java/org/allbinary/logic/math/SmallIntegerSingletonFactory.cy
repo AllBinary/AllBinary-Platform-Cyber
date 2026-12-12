@@ -92,11 +92,11 @@ func SmallIntegerSingletonFactory__m_initWithRange_2__pII(this int, p_value int,
     var l_negativeValue int = p_negativeValue
     if true:
         var l_index int = ji((l_value - 1))
-        var jfirst_N68466 bool = true
+        var jfirst_N68631 bool = true
         while true:
-            if (not jfirst_N68466):
+            if (not jfirst_N68631):
                 l_index = ji((l_index - 1))
-            jfirst_N68466 = false
+            jfirst_N68631 = false
             if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))))):
                 break
             jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))), Integer__new_1(l_index))
@@ -106,11 +106,11 @@ func SmallIntegerSingletonFactory__m_initWithRange_2__pII(this int, p_value int,
         return 0
     if true:
         var l_index int = ji((l_negativeValue - 1))
-        var jfirst_N68627 bool = true
+        var jfirst_N68792 bool = true
         while true:
-            if (not jfirst_N68627):
+            if (not jfirst_N68792):
                 l_index = ji((l_index - 1))
-            jfirst_N68627 = false
+            jfirst_N68792 = false
             if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
                 break
             jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))))
@@ -128,11 +128,11 @@ func SmallIntegerSingletonFactory__m_init_0(this int) int:
     if jt(jb((jt(jb((SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))) or jt(jb((SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))))):
         if true:
             var l_index int = ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1))
-            var jfirst_N69052 bool = true
+            var jfirst_N69217 bool = true
             while true:
-                if (not jfirst_N69052):
+                if (not jfirst_N69217):
                     l_index = ji((l_index - 1))
-                jfirst_N69052 = false
+                jfirst_N69217 = false
                 if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))))):
                     break
                 jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))), Integer__new_1(l_index))
@@ -142,11 +142,11 @@ func SmallIntegerSingletonFactory__m_init_0(this int) int:
             return 0
         if true:
             var l_index int = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1))
-            var jfirst_N69216 bool = true
+            var jfirst_N69381 bool = true
             while true:
-                if (not jfirst_N69216):
+                if (not jfirst_N69381):
                     l_index = ji((l_index - 1))
-                jfirst_N69216 = false
+                jfirst_N69381 = false
                 if (not jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))))):
                     break
                 jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji((0 - l_index))))

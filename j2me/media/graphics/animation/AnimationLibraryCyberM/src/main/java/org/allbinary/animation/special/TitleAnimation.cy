@@ -86,7 +86,7 @@ func TitleAnimation__m_isComplete_0(this int) int:
     else:
         return 1
     return 0
-func TitleAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func TitleAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func TitleAnimation__m_getSequence_0(this int) int:
@@ -99,11 +99,11 @@ func TitleAnimation__m_setFrame_1__pI(this int, p_frame int) int:
     var l_frame int = p_frame
     if true:
         var l_index int = 0
-        var jfirst_N71363 bool = true
+        var jfirst_N71349 bool = true
         while true:
-            if (not jfirst_N71363):
+            if (not jfirst_N71349):
                 l_index = ji((l_index + 1))
-            jfirst_N71363 = false
+            jfirst_N71349 = false
             if (not jt(jb((l_index < TitleAnimation__uget_sizeP(this))))):
                 break
             jm_setFrame_1__hI(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame)
@@ -131,11 +131,11 @@ func TitleAnimation__m_reset_0(this int) int:
 func TitleAnimation__m_previousFrame_0(this int) int:
     if true:
         var l_index int = 0
-        var jfirst_N71755 bool = true
+        var jfirst_N71741 bool = true
         while true:
-            if (not jfirst_N71755):
+            if (not jfirst_N71741):
                 l_index = ji((l_index + 1))
-            jfirst_N71755 = false
+            jfirst_N71741 = false
             if (not jt(jb((l_index < TitleAnimation__uget_sizeP(this))))):
                 break
             jm_previousFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index))
@@ -144,7 +144,7 @@ func TitleAnimation__m_previousFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func TitleAnimation__m_paintFrameXY_4__pOIII(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
+func TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_frame int = p_frame
     var l_x int = p_x
@@ -156,7 +156,7 @@ func TitleAnimation__m_paintFrameXY_4__pOIII(this int, p_graphics int, p_frame i
     if (0 != jexc):
         return 0
     return 0
-func TitleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_ax int, p_ay int) int:
+func TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_ax int, p_ay int) int:
     var l_graphics int = p_graphics
     var l_ax int = p_ax
     var l_ay int = p_ay
@@ -169,11 +169,11 @@ func TitleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_ax int, p_ay 
     var l_deltaY int = 0
     if true:
         var l_index int = 0
-        var jfirst_N72338 bool = true
+        var jfirst_N72324 bool = true
         while true:
-            if (not jfirst_N72338):
+            if (not jfirst_N72324):
                 l_index = ji((l_index + 1))
-            jfirst_N72338 = false
+            jfirst_N72324 = false
             if (not jt(jb((l_index < TitleAnimation__uget_sizeP(this))))):
                 break
             l_deltaX = ji((jr_aget(TitleAnimation__uget_dxArray(this), l_index) + l_x))

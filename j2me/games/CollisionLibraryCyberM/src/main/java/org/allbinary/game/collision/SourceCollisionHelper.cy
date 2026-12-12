@@ -23,7 +23,7 @@ func SourceCollisionHelper__new_1(p_layerInterface int) int:
     if (0 != jexc):
         return 0
     return this
-func SourceCollisionHelper__m_isCollidable_1__pO(this int, p_layerInterface int) int:
+func SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if jt(jb((not jr_ieq(SourceCollisionHelper__uget_sourceLayerInterface(this), l_layerInterface)))):
         return 1

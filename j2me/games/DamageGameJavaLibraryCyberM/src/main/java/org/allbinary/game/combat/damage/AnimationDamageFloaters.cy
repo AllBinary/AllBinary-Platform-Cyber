@@ -25,14 +25,14 @@ func AnimationDamageFloaters__init_4(this int, p_layerInterface int, p_animation
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     if true:
         var l_index int = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1))
-        var jfirst_N71420 bool = true
+        var jfirst_N72870 bool = true
         while true:
-            if (not jfirst_N71420):
+            if (not jfirst_N72870):
                 l_index = ji((l_index - 1))
-            jfirst_N71420 = false
+            jfirst_N72870 = false
             if (not jt(jb((l_index >= 0)))):
                 break
-            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)))
+            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -63,7 +63,7 @@ func AnimationDamageFloaters__m_add_1__pI(this int, p_damage int) int:
     if (0 != jexc):
         return 0
     return 0
-func AnimationDamageFloaters__m_paint_1__pO(this int, p_graphics int) int:
+func AnimationDamageFloaters__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         var l_viewPosition int = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
@@ -77,11 +77,11 @@ func AnimationDamageFloaters__m_paint_1__pO(this int, p_graphics int) int:
             break
         if true:
             var l_index int = 0
-            var jfirst_N72148 bool = true
+            var jfirst_N73598 bool = true
             while true:
-                if (not jfirst_N72148):
+                if (not jfirst_N73598):
                     l_index = ji((l_index + 1))
-                jfirst_N72148 = false
+                jfirst_N73598 = false
                 if (not jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))))):
                     break
                 var l_animationInterface int = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)

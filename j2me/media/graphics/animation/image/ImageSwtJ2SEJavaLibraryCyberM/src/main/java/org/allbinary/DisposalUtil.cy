@@ -37,7 +37,7 @@ func DisposalUtil__new_0() int:
 func DisposalUtil__s_getInstance_0() int:
     DisposalUtil__clinit()
     return DisposalUtil__sget_instance()
-func DisposalUtil__m_disposeImage_1__pO(this int, p_image int) int:
+func DisposalUtil__m_disposeImage_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     if jt(jb((0 == l_image))):
         return 0
@@ -49,7 +49,7 @@ func DisposalUtil__m_disposeImage_1__pO(this int, p_image int) int:
     else:
         pass
     return 0
-func DisposalUtil__m_disposeResource_1__pO(this int, p_resource int) int:
+func DisposalUtil__m_disposeResource_1__pO__xResource(this int, p_resource int) int:
     var l_resource int = p_resource
     if jt(jnot(jm_isDisposed_0(l_resource))):
         jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)))

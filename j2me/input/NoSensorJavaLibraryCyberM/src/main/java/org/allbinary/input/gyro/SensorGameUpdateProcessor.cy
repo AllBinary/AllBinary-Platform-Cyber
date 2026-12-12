@@ -25,16 +25,16 @@ func SensorGameUpdateProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SensorGameUpdateProcessor__m_setInputSensor_1__pO(this int, p_inputSensor int) int:
+func SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this int, p_inputSensor int) int:
     var l_inputSensor int = p_inputSensor
     SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor)
     return 0
 func SensorGameUpdateProcessor__m_getInputSensor_0(this int) int:
     return SensorGameUpdateProcessor__uget_inputSensor(this)
-func SensorGameUpdateProcessor__m_process_1__pO(this int, p_anyType int) int:
+func SensorGameUpdateProcessor__m_process_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return 0
-func SensorGameUpdateProcessor__m_sendNotifications_1__pO(this int, p_anyType int) int:
+func SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return 0
 func SensorGameUpdateProcessor__m_isAnySensor_0(this int) int:
@@ -44,7 +44,7 @@ func SensorGameUpdateProcessor__m_isAnySensor_0(this int) int:
         return 1
     return 0
 func SensorGameUpdateProcessor__m_setNoSensors_0(this int) int:
-    jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0())
+    jm_setInputSensor_1__hU__xNoAllBinarySensor(this, NoAllBinarySensor__s_getInstance_0())
     if (0 != jexc):
         return 0
     return 0

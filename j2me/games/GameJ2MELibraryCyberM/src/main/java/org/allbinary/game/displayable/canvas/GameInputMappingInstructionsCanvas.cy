@@ -59,7 +59,7 @@ func GameInputMappingInstructionsCanvas__init_2(this int, p_commandListener int,
     jm_putF_3__hSOS(GameInputMappingInstructionsCanvas__uget_logUtil(this), jgetf_START(GameInputMappingInstructionsCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameInputMappingInstructionsCanvas__uget_commonStrings(this)))
     if (0 != jexc):
         return 0
-    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
     if (0 != jexc):
         return 0
     return 0
@@ -70,7 +70,7 @@ func GameInputMappingInstructionsCanvas__new_2(p_commandListener int, p_allBinar
     if (0 != jexc):
         return 0
     return this
-func GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -82,7 +82,7 @@ func GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this int, p_cmdLis
     if (0 != jexc):
         return 0
     return 0
-func GameInputMappingInstructionsCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):

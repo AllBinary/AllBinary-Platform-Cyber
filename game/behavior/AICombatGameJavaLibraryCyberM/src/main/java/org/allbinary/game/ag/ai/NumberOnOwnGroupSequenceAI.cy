@@ -28,7 +28,7 @@ func NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam int, p_artificialIntel
     if (0 != jexc):
         return 0
     return this
-func NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_layerInterface int = jm_getOwnerLayerInterface_0(this)
     if (0 != jexc):

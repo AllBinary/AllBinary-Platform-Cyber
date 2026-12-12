@@ -30,7 +30,7 @@ func FillAnimation__new_4(p_pixelBuffer int, p_width int, p_height int, p_animat
     if (0 != jexc):
         return 0
     return this
-func FillAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func FillAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     var l_changed int = 0
     if jt(jb((jt(jb((0 == jm_getBasicColorP_0(this)))) or jt(jb((not jr_ieq(jm_intValue_0(jm_getBasicColorP_0(this)), jm_intValue_0(l_basicColor)))))))):
@@ -43,7 +43,7 @@ func FillAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
         if (0 != jexc):
             return 0
     return 0
-func FillAnimation__m_changeBasicColor_1__pO(this int, p_basicColor int) int:
+func FillAnimation__m_changeBasicColor_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     var l_changed int = 0
     if jt(jb((jt(jb((0 == jm_getChangeBasicColor_0(this)))) or jt(jb((not jr_ieq(jm_intValue_0(jm_getChangeBasicColor_0(this)), jm_intValue_0(l_basicColor)))))))):
@@ -79,9 +79,9 @@ func FillAnimation__m_setMaxScale_2__pDD(this int, p_maxScaleX int, p_maxScaleY 
     return 0
 func FillAnimation__m_updateModifiers_0(this int) int:
     return 0
-func FillAnimation__m_paint_1__pO(this int, p_g int) int:
+func FillAnimation__m_paint_1__pO__xGraphics(this int, p_g int) int:
     var l_g int = p_g
-    jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1)
+    jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1)
     if (0 != jexc):
         return 0
     return 0

@@ -33,7 +33,7 @@ func ImageCompleteUtil__new_0() int:
 func ImageCompleteUtil__s_getInstance_0() int:
     ImageCompleteUtil__clinit()
     return ImageCompleteUtil__sget_instance()
-func ImageCompleteUtil__m_waitForImage_2__pOS(this int, p_image int, p_name int) int:
+func ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this int, p_image int, p_name int) int:
     var l_image int = p_image
     var l_name int = p_name
     return 0

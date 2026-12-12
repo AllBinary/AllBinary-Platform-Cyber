@@ -33,7 +33,7 @@ func LocationPaintable__new_0() int:
 func LocationPaintable__s_getInstance_0() int:
     LocationPaintable__clinit()
     return LocationPaintable__sget_instance()
-func LocationPaintable__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

@@ -66,11 +66,11 @@ func FeaturedResourceFactory__m_init_1__pI(this int, p_level int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N68986 bool = true
+        var jfirst_N68961 bool = true
         while true:
-            if (not jfirst_N68986):
+            if (not jfirst_N68961):
                 l_index = ji((l_index + 1))
-            jfirst_N68986 = false
+            jfirst_N68961 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_featureInterface int = jr_aget(jgetf_objectArray(FeaturedResourceFactory__uget_list(this)), l_index)
@@ -152,7 +152,7 @@ func FeaturedResourceFactory__m_clear_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func FeaturedResourceFactory__m_add_1__pO(this int, p_featureInterface int) int:
+func FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(this int, p_featureInterface int) int:
     var l_featureInterface int = p_featureInterface
     jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
     if (0 != jexc):

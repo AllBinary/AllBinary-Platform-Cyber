@@ -36,7 +36,7 @@ func TempExplosionWeaponLayer__new_6(p_name int, p_movement int, p_animationInte
     if (0 != jexc):
         return 0
     return this
-func TempExplosionWeaponLayer__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
+func TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))):
         jm_collide_2__hOO(jm_getCollidableInferface_0(this), this, this)

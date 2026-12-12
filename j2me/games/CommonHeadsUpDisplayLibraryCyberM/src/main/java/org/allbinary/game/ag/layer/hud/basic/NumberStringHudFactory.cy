@@ -43,7 +43,10 @@ func NumberStringHudFactory__s_getInstance_0() int:
     return NumberStringHudFactory__sget_instance()
 func NumberStringHudFactory__m_createHud_0(this int) int:
     while true:
-        return NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()))
+        var jreturn_N68341 int = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()))
+        if (jexc != 0):
+            break
+        return jreturn_N68341
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

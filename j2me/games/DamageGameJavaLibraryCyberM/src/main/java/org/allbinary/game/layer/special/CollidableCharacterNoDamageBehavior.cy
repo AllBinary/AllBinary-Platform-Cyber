@@ -23,7 +23,7 @@ func CollidableCharacterNoDamageBehavior__new_1(p_collidable int) int:
     if (0 != jexc):
         return 0
     return this
-func CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_collisionTypeFactory int = CollisionTypeFactory__s_getInstance_0()
@@ -40,7 +40,7 @@ func CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this int, p_ownerLaye
     else:
         pass
     return 0
-func CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this)

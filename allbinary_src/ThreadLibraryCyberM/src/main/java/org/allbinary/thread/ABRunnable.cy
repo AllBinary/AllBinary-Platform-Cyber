@@ -25,7 +25,7 @@ func ABRunnable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ABRunnable__m_setThread_1__pO(this int, p_thread int) int:
+func ABRunnable__m_setThread_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     return 0
 func ABRunnable__m_isRunning_0(this int) int:

@@ -34,13 +34,13 @@ func NoMenuInputProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     return 0
 

@@ -43,7 +43,10 @@ func NullGameCanvas__initFields(this int) int:
 func NullGameCanvas__s_createNull_0() int:
     NullGameCanvas__clinit()
     while true:
-        return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0())
+        var jreturn_N91262 int = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0())
+        if (jexc != 0):
+            break
+        return jreturn_N91262
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -111,7 +114,7 @@ func NullGameCanvas__m_unPause_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func NullGameCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func NullGameCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -123,7 +126,7 @@ func NullGameCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
 func NullGameCanvas__m_buildGameInit_1__pZ(this int, p_isProgress int) int:
     var l_isProgress int = p_isProgress
     return 0
-func NullGameCanvas__m_draw_1__pO(this int, p_graphics int) int:
+func NullGameCanvas__m_draw_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func NullGameCanvas__m_run_0(this int) int:

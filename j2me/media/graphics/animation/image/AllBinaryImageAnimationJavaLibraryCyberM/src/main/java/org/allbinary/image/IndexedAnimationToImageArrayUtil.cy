@@ -34,11 +34,11 @@ func IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width int, p_heig
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N71234 bool = true
+        var jfirst_N69558 bool = true
         while true:
-            if (not jfirst_N71234):
+            if (not jfirst_N69558):
                 l_index = ji((l_index + 1))
-            jfirst_N71234 = false
+            jfirst_N69558 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)

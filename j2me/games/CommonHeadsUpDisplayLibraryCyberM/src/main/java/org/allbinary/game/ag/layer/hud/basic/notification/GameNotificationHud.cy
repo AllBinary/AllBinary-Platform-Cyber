@@ -42,24 +42,24 @@ func GameNotificationHud__new_4(p_location int, p_direction int, p_bufferZone in
     if (0 != jexc):
         return 0
     return this
-func GameNotificationHud__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func GameNotificationHud__m_onGameNotificationEvent_1__pO(this int, p_gameNotificationEvent int) int:
+func GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this int, p_gameNotificationEvent int) int:
     var l_gameNotificationEvent int = p_gameNotificationEvent
     if jt(jb((not jr_ieq(GameNotificationHud__uget_lastGameNotificationEvent(this), l_gameNotificationEvent)))):
         GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
         jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this))
         if (0 != jexc):
             return 0
-    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
+    jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
     if (0 != jexc):
         return 0
     return 0
-func GameNotificationHud__m_add_4__pSOOO(this int, p_string int, p_seconds int, p_basicColor int, p_permanent int) int:
+func GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this int, p_string int, p_seconds int, p_basicColor int, p_permanent int) int:
     var l_string int = p_string
     var l_seconds int = p_seconds
     var l_basicColor int = p_basicColor
@@ -67,7 +67,7 @@ func GameNotificationHud__m_add_4__pSOOO(this int, p_string int, p_seconds int, 
     return 0
 func GameNotificationHud__m_processTick_0(this int) int:
     return 0
-func GameNotificationHud__m_paint_1__pO(this int, p_graphics int) int:
+func GameNotificationHud__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func GameNotificationHud__m_clear_0(this int) int:

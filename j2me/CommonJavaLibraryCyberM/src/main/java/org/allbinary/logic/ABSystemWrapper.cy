@@ -33,7 +33,7 @@ func ABSystemWrapper__new_0() int:
 func ABSystemWrapper__s_getInstance_0() int:
     ABSystemWrapper__clinit()
     return ABSystemWrapper__sget_instance()
-func ABSystemWrapper__m_arraycopy_5__pOIOII(this int, p_src int, p_srcPos int, p_dest int, p_destPos int, p_length int) int:
+func ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this int, p_src int, p_srcPos int, p_dest int, p_destPos int, p_length int) int:
     var l_src int = p_src
     var l_srcPos int = p_srcPos
     var l_dest int = p_dest

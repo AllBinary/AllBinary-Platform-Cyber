@@ -78,7 +78,7 @@ func TouchScreenFactory__m_setMultiTouchDistinct_1__pZ(this int, p_multiTouchDis
     return 0
 func TouchScreenFactory__m_isMultiTouchDistinct_0(this int) int:
     return TouchScreenFactory__uget_multiTouchDistinct(this)
-func TouchScreenFactory__m_setTouchScreenType_1__pO(this int, p_touchScreenType int) int:
+func TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this int, p_touchScreenType int) int:
     var l_touchScreenType int = p_touchScreenType
     TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)
     return 0

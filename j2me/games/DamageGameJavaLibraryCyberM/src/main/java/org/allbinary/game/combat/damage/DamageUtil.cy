@@ -41,14 +41,14 @@ func DamageUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func DamageUtil__m_process_2__pOO(this int, p_damageableInterface int, p_damageableInterface2 int) int:
+func DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(this int, p_damageableInterface int, p_damageableInterface2 int) int:
     var l_damageableInterface int = p_damageableInterface
     var l_damageableInterface2 int = p_damageableInterface2
     jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
     if (0 != jexc):
         return 0
     return 0
-func DamageUtil__m_debugDamage_2__pOO(this int, p_collidableInterfaceCompositeInterface1 int, p_collidableInterfaceCompositeInterface int) int:
+func DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_collidableInterfaceCompositeInterface1 int, p_collidableInterfaceCompositeInterface int) int:
     var l_collidableInterfaceCompositeInterface1 int = p_collidableInterfaceCompositeInterface1
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_collidableDestroyableDamageableLayer int = l_collidableInterfaceCompositeInterface

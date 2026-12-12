@@ -66,7 +66,7 @@ func BufferedGameCanvasPaintHelper__m_process_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func BufferedGameCanvasPaintHelper__m_paint_1__pO(this int, p_graphics int) int:
+func BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
     if (0 != jexc):

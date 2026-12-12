@@ -60,7 +60,10 @@ func SolarisOperatingSystemFactory__m_getOperatingSystemInstance_0(this int) int
                 jthrow(Exception__new_1(jr_concat(jr_str('Specific Solaris OS Not Supported: '), l_osName)))
                 if (0 != jexc):
                     break
-        return l_operatingSystemInterface
+        var jreturn_N68369 int = l_operatingSystemInterface
+        if (jexc != 0):
+            break
+        return jreturn_N68369
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

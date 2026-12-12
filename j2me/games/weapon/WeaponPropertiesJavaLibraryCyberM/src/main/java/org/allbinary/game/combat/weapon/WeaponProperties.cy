@@ -131,7 +131,7 @@ func WeaponProperties__m_getTargetingTime_0(this int) int:
     return WeaponProperties__uget_targetingTime(this)
 func WeaponProperties__m_getSpeed_0(this int) int:
     return WeaponProperties__uget_speed(this)
-func WeaponProperties__m_setSpeed_1__pO(this int, p_speed int) int:
+func WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(this int, p_speed int) int:
     var l_speed int = p_speed
     WeaponProperties__uset_speed(this, l_speed)
     return 0

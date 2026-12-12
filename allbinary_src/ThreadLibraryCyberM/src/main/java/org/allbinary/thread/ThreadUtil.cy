@@ -40,14 +40,14 @@ func ThreadUtil__new_0() int:
 func ThreadUtil__s_getInstance_0() int:
     ThreadUtil__clinit()
     return ThreadUtil__sget_instance()
-func ThreadUtil__m_isRunning_1__pO(this int, p_thread int) int:
+func ThreadUtil__m_isRunning_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     if jt(jb((jt(jb((0 != l_thread))) and jt(jm_isAlive_0(l_thread))))):
         return 1
     else:
         return 0
     return 0
-func ThreadUtil__m_join_1__pO(this int, p_thread int) int:
+func ThreadUtil__m_join_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     if jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)):
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str('Waiting for Thread To Join/End'), this, ThreadUtil__uget_JOIN(this))

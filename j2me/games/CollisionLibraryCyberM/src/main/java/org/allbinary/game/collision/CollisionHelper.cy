@@ -25,12 +25,12 @@ func CollisionHelper__new_1(p_sourceLayerInterface int) int:
     if (0 != jexc):
         return 0
     return this
-func CollisionHelper__m_isCollidable_1__pO(this int, p_layerInterface int) int:
+func CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     return 1
 func CollisionHelper__m_getOwnerLayerInterface_0(this int) int:
     return CollisionHelper__uget_sourceLayerInterface(this)
-func CollisionHelper__m_setOwnerLayerInterface_1__pO(this int, p_sourceLayerInterface int) int:
+func CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0

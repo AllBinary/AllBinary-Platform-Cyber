@@ -33,7 +33,7 @@ func KeyValueDrawCharArray__new_2(p_label int, p_x int) int:
     if (0 != jexc):
         return 0
     return this
-func KeyValueDrawCharArray__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_labelWidth int = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this))))
     if (0 != jexc):
@@ -43,7 +43,7 @@ func KeyValueDrawCharArray__m_updateMeasurement_1__pO(this int, p_graphics int) 
     if (0 != jexc):
         return 0
     return 0
-func KeyValueDrawCharArray__m_paint_2__pOI(this int, p_graphics int, p_y int) int:
+func KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this int, p_graphics int, p_y int) int:
     var l_graphics int = p_graphics
     var l_y int = p_y
     jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
@@ -56,7 +56,7 @@ func KeyValueDrawCharArray__m_paint_2__pOI(this int, p_graphics int, p_y int) in
     if (0 != jexc):
         return 0
     return 0
-func KeyValueDrawCharArray__m_update_2__pAI(this int, p_value int, p_len int) int:
+func KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this int, p_value int, p_len int) int:
     var l_value int = p_value
     var l_len int = p_len
     KeyValueDrawCharArray__uset_value(this, l_value)

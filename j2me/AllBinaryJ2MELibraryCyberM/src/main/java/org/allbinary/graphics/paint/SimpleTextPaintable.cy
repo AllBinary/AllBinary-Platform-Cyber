@@ -45,7 +45,7 @@ func SimpleTextPaintable__new_2(p_text int, p_basicColor int) int:
     if (0 != jexc):
         return 0
     return this
-func SimpleTextPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -60,7 +60,7 @@ func SimpleTextPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) in
     if (0 != jexc):
         return 0
     return 0
-func SimpleTextPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func SimpleTextPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -75,7 +75,7 @@ func SimpleTextPaintable__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func SimpleTextPaintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     SimpleTextPaintable__uset_basicColor(this, l_basicColor)
     return 0

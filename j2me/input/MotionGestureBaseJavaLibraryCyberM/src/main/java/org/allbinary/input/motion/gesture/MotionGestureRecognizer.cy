@@ -75,7 +75,7 @@ func MotionGestureRecognizer__new_1(p_id int) int:
     if (0 != jexc):
         return 0
     return this
-func MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this int, p_current int, p_deviceId int, p_button int) int:
+func MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(this int, p_current int, p_deviceId int, p_button int) int:
     var l_current int = p_current
     var l_deviceId int = p_deviceId
     var l_button int = p_button
@@ -94,7 +94,7 @@ func MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this int, p_cu
     if (0 != jexc):
         return 0
     return 1
-func MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this int, p_current int, p_deviceId int, p_button int) int:
+func MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(this int, p_current int, p_deviceId int, p_button int) int:
     var l_current int = p_current
     var l_deviceId int = p_deviceId
     var l_button int = p_button
@@ -111,7 +111,7 @@ func MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this int, p_c
     if (0 != jexc):
         return 0
     return 1
-func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this int, p_current int, p_deviceId int, p_buttonMask int) int:
+func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(this int, p_current int, p_deviceId int, p_buttonMask int) int:
     var l_current int = p_current
     var l_deviceId int = p_deviceId
     var l_buttonMask int = p_buttonMask
@@ -128,13 +128,13 @@ func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this int, p_cu
     var l_minimumMotionGesture int = jm_getMinimumMotionGesture_0(MotionGestureConfigurationFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
-    if jt(jb((jt(jb((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture))) and jt(jb((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)))))):
+    if jt(jb((jt(jb((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture)))))) and jt(jb((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))))))):
         MotionGestureRecognizer__uset_intermediate(this, l_current)
         return 0
     var l_gradient int = jm_getGradient_0(MotionGestureRecognizer__uget_line(this))
     if (0 != jexc):
         return 0
-    var l_absGradient int = jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)))
+    var l_absGradient int = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient))
     if (0 != jexc):
         return 0
     var l_conf int = MotionGestureConfigurationFactory__s_getInstance_0()
@@ -190,7 +190,7 @@ func MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this int, p_cu
     if (0 != jexc):
         return 0
     return 0
-func MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this int, p_current int, p_deviceId int, p_button int) int:
+func MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(this int, p_current int, p_deviceId int, p_button int) int:
     var l_current int = p_current
     var l_deviceId int = p_deviceId
     var l_button int = p_button
@@ -207,7 +207,7 @@ func MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this int, p_curr
     if (0 != jexc):
         return 0
     return 1
-func MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this int, p_current int, p_deviceId int, p_button int) int:
+func MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(this int, p_current int, p_deviceId int, p_button int) int:
     var l_current int = p_current
     var l_deviceId int = p_deviceId
     var l_button int = p_button

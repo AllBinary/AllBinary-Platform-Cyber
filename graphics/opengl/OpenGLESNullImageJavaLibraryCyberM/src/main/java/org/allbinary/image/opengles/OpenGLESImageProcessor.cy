@@ -33,21 +33,21 @@ func OpenGLESImageProcessor__new_0() int:
 func OpenGLESImageProcessor__s_getInstance_0() int:
     OpenGLESImageProcessor__clinit()
     return OpenGLESImageProcessor__sget_instance()
-func OpenGLESImageProcessor__m_translate_3__pODD(this int, p_gl int, p_translateX int, p_translateY int) int:
+func OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(this int, p_gl int, p_translateX int, p_translateY int) int:
     var l_gl int = p_gl
     var l_translateX int = p_translateX
     var l_translateY int = p_translateY
     return 0
-func OpenGLESImageProcessor__m_rotate_2__pOD(this int, p_gl int, p_angle int) int:
+func OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(this int, p_gl int, p_angle int) int:
     var l_gl int = p_gl
     var l_angle int = p_angle
     return 0
-func OpenGLESImageProcessor__m_scale_3__pODD(this int, p_gl int, p_scaleX int, p_scaleY int) int:
+func OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(this int, p_gl int, p_scaleX int, p_scaleY int) int:
     var l_gl int = p_gl
     var l_scaleX int = p_scaleX
     var l_scaleY int = p_scaleY
     return 0
-func OpenGLESImageProcessor__m_colorMask_5__pODDDD(this int, p_gl int, p_red int, p_green int, p_blue int, p_alpha int) int:
+func OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this int, p_gl int, p_red int, p_green int, p_blue int, p_alpha int) int:
     var l_gl int = p_gl
     var l_red int = p_red
     var l_green int = p_green

@@ -34,7 +34,7 @@ func SWTRunnableProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SWTRunnableProcessor__m_process_1__pO(this int, p_display int) int:
+func SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this int, p_display int) int:
     var l_display int = p_display
     jm_run_0(SWTRunnableProcessor__uget_runnable(this))
     if (0 != jexc):

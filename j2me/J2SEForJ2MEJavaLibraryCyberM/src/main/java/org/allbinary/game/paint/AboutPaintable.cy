@@ -53,7 +53,7 @@ func AboutPaintable__new_2(p_info int, p_developers int) int:
     if (0 != jexc):
         return 0
     return this
-func AboutPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -67,11 +67,11 @@ func AboutPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_infoSize int = jr_alen(AboutPaintable__uget_info(this))
     if true:
         var l_index int = 0
-        var jfirst_N70383 bool = true
+        var jfirst_N70327 bool = true
         while true:
-            if (not jfirst_N70383):
+            if (not jfirst_N70327):
                 l_index = ji((l_index + 1))
-            jfirst_N70383 = false
+            jfirst_N70327 = false
             if (not jt(jb((l_index < l_infoSize)))):
                 break
             jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1)))
@@ -82,11 +82,11 @@ func AboutPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     var l_size int = jr_alen(AboutPaintable__uget_developers(this))
     if true:
         var l_index int = 0
-        var jfirst_N70593 bool = true
+        var jfirst_N70537 bool = true
         while true:
-            if (not jfirst_N70593):
+            if (not jfirst_N70537):
                 l_index = ji((l_index + 1))
-            jfirst_N70593 = false
+            jfirst_N70537 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)))
@@ -100,7 +100,7 @@ func AboutPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     return 0
 func AboutPaintable__m_getPaintableArrayInstance_0(this int) int:
     return AboutPaintable__uget_paintableArray(this)
-func AboutPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func AboutPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -114,11 +114,11 @@ func AboutPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_infoSize int = jr_alen(AboutPaintable__uget_info(this))
     if true:
         var l_index int = 0
-        var jfirst_N71124 bool = true
+        var jfirst_N71068 bool = true
         while true:
-            if (not jfirst_N71124):
+            if (not jfirst_N71068):
                 l_index = ji((l_index + 1))
-            jfirst_N71124 = false
+            jfirst_N71068 = false
             if (not jt(jb((l_index < l_infoSize)))):
                 break
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index))), ji(((ji((4 + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this))
@@ -129,11 +129,11 @@ func AboutPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_size int = jr_alen(AboutPaintable__uget_developers(this))
     if true:
         var l_index int = 0
-        var jfirst_N71377 bool = true
+        var jfirst_N71321 bool = true
         while true:
-            if (not jfirst_N71377):
+            if (not jfirst_N71321):
                 l_index = ji((l_index + 1))
-            jfirst_N71377 = false
+            jfirst_N71321 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index))), ji(((ji((ji((5 + l_infoSize)) + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this))

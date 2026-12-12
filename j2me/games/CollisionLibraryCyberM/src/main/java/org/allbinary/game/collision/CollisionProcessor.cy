@@ -21,7 +21,7 @@ func CollisionProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func CollisionProcessor__m_isCollision_2__pOO(this int, p_myLayer int, p_myLayer2 int) int:
+func CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this int, p_myLayer int, p_myLayer2 int) int:
     var l_myLayer int = p_myLayer
     var l_myLayer2 int = p_myLayer2
     return 0

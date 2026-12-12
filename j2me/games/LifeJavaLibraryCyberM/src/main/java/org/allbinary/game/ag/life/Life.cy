@@ -22,7 +22,10 @@ func Life__initFields(this int) int:
 func Life__s_createLife_0() int:
     Life__clinit()
     while true:
-        return Life__new_2(jr_i16(0), jr_i16(0))
+        var jreturn_N65883 int = Life__new_2(jr_i16(0), jr_i16(0))
+        if (jexc != 0):
+            break
+        return jreturn_N65883
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

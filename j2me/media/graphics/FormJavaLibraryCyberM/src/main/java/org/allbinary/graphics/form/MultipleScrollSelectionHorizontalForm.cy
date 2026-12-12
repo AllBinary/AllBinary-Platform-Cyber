@@ -69,7 +69,7 @@ func MultipleScrollSelectionHorizontalForm__new_6(p_title int, p_items int, p_fo
     if (0 != jexc):
         return 0
     return this
-func MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this int, p_graphics int) int:
+func MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this))
     if (0 != jexc):
@@ -78,7 +78,7 @@ func MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this int, p_graphic
     if (0 != jexc):
         return 0
     return 0
-func MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this int, p_rectangle int, p_formType int) int:
+func MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(this int, p_rectangle int, p_formType int) int:
     var l_rectangle int = p_rectangle
     var l_formType int = p_formType
     ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
@@ -102,7 +102,7 @@ func MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this int, p_rectangle 
         if (0 != jexc):
             return 0
     return 0
-func MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -114,7 +114,7 @@ func MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this int, 
     if (0 != jexc):
         return 0
     return 0
-func MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+func MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item
@@ -128,7 +128,7 @@ func MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this int
         return 0
     l_dx = l_dx2
     return l_dx
-func MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+func MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item
@@ -143,7 +143,7 @@ func MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this int, 
     return l_dx
 func MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this int) int:
     return jm_getSelectedIndex_0(this)
-func MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this int, p_graphics int) int:
+func MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
@@ -166,11 +166,11 @@ func MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this int, p_graphics i
         var l_item int = 0
         if true:
             var l_index int = l_start
-            var jfirst_N77537 bool = true
+            var jfirst_N80415 bool = true
             while true:
-                if (not jfirst_N77537):
+                if (not jfirst_N80415):
                     l_index = ji((l_index + 1))
-                jfirst_N77537 = false
+                jfirst_N80415 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_item = jm_get_1__hI(this, l_index)

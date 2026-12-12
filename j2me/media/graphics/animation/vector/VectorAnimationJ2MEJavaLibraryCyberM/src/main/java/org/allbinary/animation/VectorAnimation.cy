@@ -27,11 +27,11 @@ func VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2 int, p_ba
     var l_size int = jr_alen(l_currentPoints2)
     if true:
         var l_index int = 0
-        var jfirst_N69151 bool = true
+        var jfirst_N68418 bool = true
         while true:
-            if (not jfirst_N69151):
+            if (not jfirst_N68418):
                 l_index = ji((l_index + 1))
-            jfirst_N69151 = false
+            jfirst_N68418 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0))
@@ -51,7 +51,7 @@ func VectorAnimation__init_3(this int, p_currentPoints int, p_basicColor int, p_
     if (0 != jexc):
         return 0
     VectorAnimation__initFields(this)
-    jm_setPoints_1__hA(this, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
@@ -65,7 +65,7 @@ func VectorAnimation__new_3(p_currentPoints int, p_basicColor int, p_animationBe
     if (0 != jexc):
         return 0
     return this
-func VectorAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     var l_changed int = 0
     if jt(jb((jt(jb((0 == jm_getBasicColorP_0(this)))) or jt(jb((not jr_ieq(jm_intValue_0(jm_getBasicColorP_0(this)), jm_intValue_0(l_basicColor)))))))):
@@ -78,7 +78,7 @@ func VectorAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
         if (0 != jexc):
             return 0
     return 0
-func VectorAnimation__m_changeBasicColor_1__pO(this int, p_basicColor int) int:
+func VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     var l_changed int = 0
     if jt(jb((jt(jb((0 == jm_getChangeBasicColor_0(this)))) or jt(jb((not jr_ieq(jm_intValue_0(jm_getChangeBasicColor_0(this)), jm_intValue_0(l_basicColor)))))))):
@@ -118,7 +118,7 @@ func VectorAnimation__m_getAnimationSize_0(this int) int:
     return jm_getSize_0(this)
 func VectorAnimation__m_getSize_0(this int) int:
     return jr_alen(VectorAnimation__uget_currentPoints(this))
-func VectorAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func VectorAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func VectorAnimation__m_getSequence_0(this int) int:
@@ -133,7 +133,7 @@ func VectorAnimation__m_previousFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func VectorAnimation__m_paintVectors_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -147,7 +147,11 @@ func VectorAnimation__m_paintVectors_3__pOII(this int, p_graphics int, p_x int, 
             break
         var l_size int = jr_alen(l_currentPointsFrame)
         var l_index int = ji((l_size - 2))
-        while jt(jb((jr_predec(*l_index) >= 0))):
+        while true:
+            l_index = ji(l_index - 1)
+            var jcond_N70616 int = l_index
+            if (not jt(jb((jcond_N70616 >= 0)))):
+                break
             l_nextPoint = jr_aget(l_currentPointsFrame, l_index)
             if (0 != jexc):
                 break
@@ -178,7 +182,7 @@ func VectorAnimation__m_paintVectors_3__pOII(this int, p_graphics int, p_x int, 
     if (0 != jexc):
         return 0
     return 0
-func VectorAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -200,7 +204,7 @@ func VectorAnimation__m_setFrame_1__pI(this int, p_index int) int:
 func VectorAnimation__m_getPoints_1__pI(this int, p_frame int) int:
     var l_frame int = p_frame
     return jr_aget(VectorAnimation__uget_currentPoints(this), l_frame)
-func VectorAnimation__m_setPoints_1__pA(this int, p_currentPoints int) int:
+func VectorAnimation__m_setPoints_1__pA__xintAAA(this int, p_currentPoints int) int:
     var l_currentPoints int = p_currentPoints
     VectorAnimation__uset_currentPoints(this, l_currentPoints)
     VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)))

@@ -37,7 +37,7 @@ func ImageCreationUtil__new_0() int:
 func ImageCreationUtil__m_createImageWH_2__pII(this int, p_width int, p_height int) int:
     var l_width int = p_width
     var l_height int = p_height
-    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height)
+    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jclass(this))), l_width, l_height)
     if (0 != jexc):
         return 0
     return l_image
@@ -46,7 +46,7 @@ func ImageCreationUtil__m_createImage_4__pIIDD(this int, p_width int, p_height i
     var l_height int = p_height
     var l_maxScaleX int = p_maxScaleX
     var l_maxScaleY int = p_maxScaleY
-    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) + 1)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) + 1)))
+    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jclass(this))), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) + 1)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) + 1)))
     if (0 != jexc):
         return 0
     return l_image

@@ -33,11 +33,11 @@ func AnimationFrameToImageUtil__new_0() int:
 func AnimationFrameToImageUtil__s_getInstance_0() int:
     AnimationFrameToImageUtil__clinit()
     return AnimationFrameToImageUtil__sget_instance()
-func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this int, p_width int, p_height int, p_animationInterface int) int:
+func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this int, p_width int, p_height int, p_animationInterface int) int:
     var l_width int = p_width
     var l_height int = p_height
     var l_animationInterface int = p_animationInterface
-    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)))
+    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jclass(AnimationFrameToImageUtil__sget_instance()))), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)))
     if (0 != jexc):
         return 0
     var l_graphics int = jm_getGraphics_0(l_image)
@@ -55,11 +55,11 @@ func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this int, p_width
     if (0 != jexc):
         return 0
     return l_image
-func AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this int, p_width int, p_height int, p_animationInterface int) int:
+func AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this int, p_width int, p_height int, p_animationInterface int) int:
     var l_width int = p_width
     var l_height int = p_height
     var l_animationInterface int = p_animationInterface
-    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height)
+    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jclass(AnimationFrameToImageUtil__sget_instance()))), l_width, l_height)
     if (0 != jexc):
         return 0
     var l_graphics int = jm_getGraphics_0(l_image)

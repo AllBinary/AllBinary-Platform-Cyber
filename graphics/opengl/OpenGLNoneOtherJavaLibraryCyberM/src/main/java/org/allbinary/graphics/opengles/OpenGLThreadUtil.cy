@@ -33,7 +33,7 @@ func OpenGLThreadUtil__new_0() int:
 func OpenGLThreadUtil__s_getInstance_0() int:
     OpenGLThreadUtil__clinit()
     return OpenGLThreadUtil__sget_instance()
-func OpenGLThreadUtil__m_set_1__pO(this int, p_glSurfaceView int) int:
+func OpenGLThreadUtil__m_set_1__pO__xAny(this int, p_glSurfaceView int) int:
     var l_glSurfaceView int = p_glSurfaceView
     return 0
 func OpenGLThreadUtil__m_onPause_0(this int) int:

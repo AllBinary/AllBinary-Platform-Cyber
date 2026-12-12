@@ -28,12 +28,12 @@ func PreciseConstantVelocityMovement__new_2(p_basicDecimal int, p_velocityProper
     if (0 != jexc):
         return 0
     return this
-func PreciseConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
+func PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_speedBasicDecimal int = p_speedBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
     return 0
-func PreciseConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+func PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     var l_mathUtil int = MathUtil__s_getInstance_0()
     if (0 != jexc):

@@ -45,7 +45,7 @@ func CanvasDrawLineString__new_2(p_x int, p_y int) int:
     if (0 != jexc):
         return 0
     return this
-func CanvasDrawLineString__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -57,7 +57,7 @@ func CanvasDrawLineString__m_updateMeasurement_1__pO(this int, p_graphics int) i
     if (0 != jexc):
         return 0
     return 0
-func CanvasDrawLineString__m_paint_3__pOSI(this int, p_graphics int, p_string int, p_line int) int:
+func CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(this int, p_graphics int, p_string int, p_line int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
     var l_line int = p_line

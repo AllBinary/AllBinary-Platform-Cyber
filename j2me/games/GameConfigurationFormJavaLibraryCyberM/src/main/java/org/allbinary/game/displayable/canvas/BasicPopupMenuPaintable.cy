@@ -58,7 +58,7 @@ func BasicPopupMenuPaintable__new_3(p_rectangle int, p_backgroundBasicColor int,
     if (0 != jexc):
         return 0
     return this
-func BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -108,7 +108,7 @@ func BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this int, p_graphics int
     if (0 != jexc):
         return 0
     return 0
-func BasicPopupMenuPaintable__m_init_1__pO(this int, p_rectangle int) int:
+func BasicPopupMenuPaintable__m_init_1__pO__xRectangle(this int, p_rectangle int) int:
     var l_rectangle int = p_rectangle
     BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle)
     var l_width int = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this))
@@ -128,7 +128,7 @@ func BasicPopupMenuPaintable__m_init_1__pO(this int, p_rectangle int) int:
         if (0 != jexc):
             return 0
     return 0
-func BasicPopupMenuPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):

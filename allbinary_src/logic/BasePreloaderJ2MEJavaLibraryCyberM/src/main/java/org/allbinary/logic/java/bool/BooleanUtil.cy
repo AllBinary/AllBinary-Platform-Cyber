@@ -71,7 +71,7 @@ func BooleanUtil__m_isStringBoolean_1__pS(this int, p_booleanString int) int:
     if jt(jb((jt(jb((0 == jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory))))) or jt(jb((0 == jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)))))))):
         return 1
     return 0
-func BooleanUtil__m_toStringFromBooleanArray_1__pA(this int, p_booleanArray int) int:
+func BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this int, p_booleanArray int) int:
     var l_booleanArray int = p_booleanArray
     var l_stringMaker int = StringMaker__new_0()
     if (0 != jexc):
@@ -79,11 +79,11 @@ func BooleanUtil__m_toStringFromBooleanArray_1__pA(this int, p_booleanArray int)
     var l_size int = jr_alen(l_booleanArray)
     if true:
         var l_index int = 0
-        var jfirst_N67537 bool = true
+        var jfirst_N68009 bool = true
         while true:
-            if (not jfirst_N67537):
+            if (not jfirst_N68009):
                 l_index = ji((l_index + 1))
-            jfirst_N67537 = false
+            jfirst_N68009 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index))

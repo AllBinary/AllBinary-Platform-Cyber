@@ -27,7 +27,7 @@ func AutoCompoundRotationAnimationInterfaceFactory__new_2(p_basicAnimationInterf
 func AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this int, p_size int) int:
     var l_size int = p_size
     return jr_newArray(l_size)
-func AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this int, p_animationInterfaceArray int) int:
+func AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 

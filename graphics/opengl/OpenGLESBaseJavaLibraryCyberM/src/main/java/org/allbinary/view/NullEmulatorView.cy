@@ -30,13 +30,13 @@ func NullEmulatorView__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullEmulatorView__m_setMidlet_1__pO(this int, p_midlet int) int:
+func NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this int, p_midlet int) int:
     var l_midlet int = p_midlet
     return 0
-func NullEmulatorView__m_onEmulatorInitComplete_1__pO(this int, p_midletActivity int) int:
+func NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this int, p_midletActivity int) int:
     var l_midletActivity int = p_midletActivity
     return 0
-func NullEmulatorView__m_onSetDisplayable_1__pO(this int, p_displayable int) int:
+func NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this int, p_displayable int) int:
     var l_displayable int = p_displayable
     return 0
 

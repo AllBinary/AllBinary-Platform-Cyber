@@ -30,7 +30,7 @@ func AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this int, 
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
 func AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0(this int) int:
     return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this)
-func AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 

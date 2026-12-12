@@ -37,7 +37,7 @@ func OpenGLESGraphicsCompositeFactory__new_0() int:
 func OpenGLESGraphicsCompositeFactory__s_getInstance_0() int:
     OpenGLESGraphicsCompositeFactory__clinit()
     return OpenGLESGraphicsCompositeFactory__sget_instance()
-func OpenGLESGraphicsCompositeFactory__m_set_1__pO(this int, p_openGLESGraphicsFactory int) int:
+func OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this int, p_openGLESGraphicsFactory int) int:
     var l_openGLESGraphicsFactory int = p_openGLESGraphicsFactory
     OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)
     return 0

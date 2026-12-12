@@ -36,7 +36,7 @@ func GameInitializedEvent__m_setLevel_1__pI(this int, p_level int) int:
     return 0
 func GameInitializedEvent__m_getLevel_0(this int) int:
     return GameInitializedEvent__uget_level(this)
-func GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this int, p_resourceLoadingLevel int) int:
+func GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(this int, p_resourceLoadingLevel int) int:
     var l_resourceLoadingLevel int = p_resourceLoadingLevel
     GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel)
     GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)))

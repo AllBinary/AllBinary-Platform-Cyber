@@ -37,13 +37,13 @@ func ThreadFactoryUtil__new_0() int:
 func ThreadFactoryUtil__s_getInstance_0() int:
     ThreadFactoryUtil__clinit()
     return ThreadFactoryUtil__sget_instance()
-func ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this int, p_runnable int) int:
+func ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable))
-func ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this int, p_runnable int) int:
+func ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable))
-func ThreadFactoryUtil__m_getInstanceType_2__pOI(this int, p_runnable int, p_type int) int:
+func ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(this int, p_runnable int, p_type int) int:
     var l_runnable int = p_runnable
     var l_type int = p_type
     var l_commonStrings int = CommonStrings__s_getInstance_0()
@@ -80,7 +80,7 @@ func ThreadFactoryUtil__m_getInstanceType_2__pOI(this int, p_runnable int, p_typ
     if (0 != jexc):
         return 0
     return l_thread
-func ThreadFactoryUtil__m_start_1__pO(this int, p_thread int) int:
+func ThreadFactoryUtil__m_start_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     jm_start_0(l_thread)
     if (0 != jexc):

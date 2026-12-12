@@ -30,7 +30,7 @@ func InputPersistance__new_1(p_name int) int:
     if (0 != jexc):
         return 0
     return this
-func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int:
+func InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
     while true:
@@ -157,7 +157,7 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
                 jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
                 if (0 != jexc):
                     break
-                jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+                jm_add_1__hU__xInteger(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
                 if (0 != jexc):
                     break
             else:
@@ -172,7 +172,7 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N72849 int = jexc
+        var jsave_N73291 int = jexc
         jexc = 0
         if jt(jb((0 != l_recordStore))):
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -182,11 +182,11 @@ func InputPersistance__m_loadAll_1__pO(this int, p_abeClientInformation int) int
             if (0 != jexc):
                 return 0
         if (0 == jexc):
-            jexc = jsave_N72849
+            jexc = jsave_N73291
     if (0 != jexc):
         return 0
     return 0
-func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_hashtable int) int:
+func InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this int, p_abeClientInformation int, p_hashtable int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_hashtable int = p_hashtable
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -222,11 +222,11 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
         var l_size int = jr_alen(l_inputObjectArray)
         if true:
             var l_index int = 0
-            var jfirst_N76155 bool = true
+            var jfirst_N76597 bool = true
             while true:
-                if (not jfirst_N76155):
+                if (not jfirst_N76597):
                     l_index = ji((l_index + 1))
-                jfirst_N76155 = false
+                jfirst_N76597 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_gameActionInput = jr_aget(l_inputObjectArray, l_index)
@@ -237,11 +237,11 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
                     break
                 if true:
                     var l_index2 int = 0
-                    var jfirst_N76292 bool = true
+                    var jfirst_N76734 bool = true
                     while true:
-                        if (not jfirst_N76292):
+                        if (not jfirst_N76734):
                             l_index2 = ji((l_index2 + 1))
-                        jfirst_N76292 = false
+                        jfirst_N76734 = false
                         if (not jt(jb((l_index2 < jm_size_0(l_list))))):
                             break
                         var l_gameActionInputIdAsString int = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)))
@@ -269,7 +269,7 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
         l_savedGameBytes = jm_toByteArray_0(l_byteArrayOutputStream)
         if (0 != jexc):
             break
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
         if (0 != jexc):
             break
         break
@@ -280,7 +280,7 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N75367 int = jexc
+        var jsave_N75809 int = jexc
         jexc = 0
         if jt(jb((0 != l_recordStore))):
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -290,7 +290,7 @@ func InputPersistance__m_save_2__pOO(this int, p_abeClientInformation int, p_has
             if (0 != jexc):
                 return 0
         if (0 == jexc):
-            jexc = jsave_N75367
+            jexc = jsave_N75809
     if (0 != jexc):
         return 0
     return 0

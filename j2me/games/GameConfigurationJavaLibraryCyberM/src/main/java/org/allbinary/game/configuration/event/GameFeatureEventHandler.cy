@@ -34,7 +34,7 @@ func GameFeatureEventHandler__new_0() int:
 func GameFeatureEventHandler__s_getInstance_0() int:
     GameFeatureEventHandler__clinit()
     return GameFeatureEventHandler__sget_gameKeyEventHandler()
-func GameFeatureEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func GameFeatureEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_gameFeatureListenerInterface int = (l_eventListenerInterface)

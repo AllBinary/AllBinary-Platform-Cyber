@@ -33,7 +33,7 @@ func ColorFillPaintableFactory__new_0() int:
 func ColorFillPaintableFactory__s_getInstance_0() int:
     ColorFillPaintableFactory__clinit()
     return ColorFillPaintableFactory__sget_instance()
-func ColorFillPaintableFactory__m_getInstance_2__pOZ(this int, p_basicColor int, p_forThreedCanvas int) int:
+func ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this int, p_basicColor int, p_forThreedCanvas int) int:
     var l_basicColor int = p_basicColor
     var l_forThreedCanvas int = p_forThreedCanvas
     var l_operatingSystem int = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())

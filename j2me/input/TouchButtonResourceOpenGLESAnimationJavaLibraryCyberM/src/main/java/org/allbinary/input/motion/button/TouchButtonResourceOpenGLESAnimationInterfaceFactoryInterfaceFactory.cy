@@ -24,7 +24,7 @@ func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0
     return this
 func TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this int, p_level int) int:
     var l_level int = p_level
-    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
     if (0 != jexc):
         return 0
     return 0

@@ -40,7 +40,7 @@ func RandomRotationFactory__new_0() int:
 func RandomRotationFactory__s_getInstance_0() int:
     RandomRotationFactory__clinit()
     return RandomRotationFactory__sget_instance()
-func RandomRotationFactory__m_getInstanceList_2__pOI(this int, p_vector int, p_howMuch int) int:
+func RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this int, p_vector int, p_howMuch int) int:
     var l_vector int = p_vector
     var l_howMuch int = p_howMuch
     var l_graphicsPipe int = BasicGraphicsPipeline__new_1(l_vector)
@@ -49,7 +49,7 @@ func RandomRotationFactory__m_getInstanceList_2__pOI(this int, p_vector int, p_h
     jm_createMatrix_0(l_graphicsPipe)
     if (0 != jexc):
         return 0
-    jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)))
+    jm_rotateToAngle_1__hU__xAngle(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)))
     if (0 != jexc):
         return 0
     return jm_getMatrix_0(l_graphicsPipe)

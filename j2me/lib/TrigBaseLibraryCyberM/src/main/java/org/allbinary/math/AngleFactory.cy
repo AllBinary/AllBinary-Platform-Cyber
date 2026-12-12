@@ -60,11 +60,11 @@ func AngleFactory__init_0(this int) int:
         return 0
     if true:
         var l_index int = 1
-        var jfirst_N68529 bool = true
+        var jfirst_N68522 bool = true
         while true:
-            if (not jfirst_N68529):
+            if (not jfirst_N68522):
                 l_index = ji((l_index + 1))
-            jfirst_N68529 = false
+            jfirst_N68522 = false
             if (not jt(jb((l_index < 90)))):
                 break
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
@@ -80,11 +80,11 @@ func AngleFactory__init_0(this int) int:
         return 0
     if true:
         var l_index int = 91
-        var jfirst_N68764 bool = true
+        var jfirst_N68757 bool = true
         while true:
-            if (not jfirst_N68764):
+            if (not jfirst_N68757):
                 l_index = ji((l_index + 1))
-            jfirst_N68764 = false
+            jfirst_N68757 = false
             if (not jt(jb((l_index < 180)))):
                 break
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
@@ -100,11 +100,11 @@ func AngleFactory__init_0(this int) int:
         return 0
     if true:
         var l_index int = 181
-        var jfirst_N68999 bool = true
+        var jfirst_N68992 bool = true
         while true:
-            if (not jfirst_N68999):
+            if (not jfirst_N68992):
                 l_index = ji((l_index + 1))
-            jfirst_N68999 = false
+            jfirst_N68992 = false
             if (not jt(jb((l_index < 270)))):
                 break
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
@@ -120,11 +120,11 @@ func AngleFactory__init_0(this int) int:
         return 0
     if true:
         var l_index int = 271
-        var jfirst_N69234 bool = true
+        var jfirst_N69227 bool = true
         while true:
-            if (not jfirst_N69234):
+            if (not jfirst_N69227):
                 l_index = ji((l_index + 1))
-            jfirst_N69234 = false
+            jfirst_N69227 = false
             if (not jt(jb((l_index < l_total)))):
                 break
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)))
@@ -173,11 +173,11 @@ func AngleFactory__s_main_1__pA(p_args int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N70150 bool = true
+        var jfirst_N70143 bool = true
         while true:
-            if (not jfirst_N70150):
+            if (not jfirst_N70143):
                 l_index = ji((l_index + 1))
-            jfirst_N70150 = false
+            jfirst_N70143 = false
             if (not jt(jb((l_index < 360)))):
                 break
             jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))

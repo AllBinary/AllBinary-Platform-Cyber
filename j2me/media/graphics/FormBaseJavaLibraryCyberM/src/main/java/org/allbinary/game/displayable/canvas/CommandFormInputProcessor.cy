@@ -58,7 +58,7 @@ func CommandFormInputProcessor__new_4(p_gameKeyEventList int, p_playerInputId in
 func CommandFormInputProcessor__m_processInput_1__pI(this int, p_key int) int:
     var l_key int = p_key
     if jt(jb((jt(jb((jt(jb((jt(jb(jr_ieq(l_key, Canvas__sget_LEFT()))) or jt(jb(jr_ieq(l_key, Canvas__sget_RIGHT())))))) or jt(jb(jr_ieq(l_key, Canvas__sget_UP())))))) or jt(jb(jr_ieq(l_key, Canvas__sget_DOWN())))))):
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         if (0 != jexc):
             return 0
         jm_processInputKey_1__hI(CommandFormInputProcessor__uget_form(this), l_key)
@@ -66,7 +66,7 @@ func CommandFormInputProcessor__m_processInput_1__pI(this int, p_key int) int:
             return 0
         return 1
     else jt(jb(jr_ieq(l_key, Canvas__sget_FIRE()))):
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         if (0 != jexc):
             return 0
         return jm_processCommand_0(this)
@@ -113,11 +113,11 @@ func CommandFormInputProcessor__m_processInputList_0(this int) int:
         var l_gameKeyEvent int = 0
         if true:
             var l_index int = 0
-            var jfirst_N83522 bool = true
+            var jfirst_N91295 bool = true
             while true:
-                if (not jfirst_N83522):
+                if (not jfirst_N91295):
                     l_index = ji((l_index + 1))
-                jfirst_N83522 = false
+                jfirst_N91295 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -135,9 +135,15 @@ func CommandFormInputProcessor__m_processInputList_0(this int) int:
         if (0 != jexc):
             break
         if jt(jb((jt(jb((l_size > 0))) or jt(jb((l_motionInputsIndex >= 0)))))):
-            return 1
+            var jreturn_N91633 int = 1
+            if (jexc != 0):
+                break
+            return jreturn_N91633
         else:
-            return (-1)
+            var jreturn_N91613 int = (-1)
+            if (jexc != 0):
+                break
+            return jreturn_N91613
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
@@ -164,7 +170,7 @@ func CommandFormInputProcessor__m_processMotionInputs_0(this int) int:
     if (0 != jexc):
         return 0
     return l_lastIndex
-func CommandFormInputProcessor__m_processMotionInput_1__pO(this int, p_motionGestureEvent int) int:
+func CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     var l_touchMotionGestureFactory int = TouchMotionGestureFactory__s_getInstance_0()
     if (0 != jexc):
@@ -181,7 +187,7 @@ func CommandFormInputProcessor__m_processMotionInput_1__pO(this int, p_motionGes
             if (0 != jexc):
                 return 0
             if jt(jb((not jr_ieq(l_index, (-1))))):
-                jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
                 if (0 != jexc):
                     return 0
                 if jt(jb(jr_ieq(l_index, jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this))))):

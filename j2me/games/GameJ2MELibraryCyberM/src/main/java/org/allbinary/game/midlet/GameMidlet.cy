@@ -100,7 +100,7 @@ func GameMidlet__init_1(this int, p_clientInformationFactory int) int:
     jm_init_1__hO(l_progressCanvas, this)
     if (0 != jexc):
         return 0
-    jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0())
+    jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_clear_0(GamePersistanceSingleton__s_getInstance_0())
@@ -311,7 +311,7 @@ func GameMidlet__m_startApp_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable int) int:
+func GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(this int, p_command int, p_displayable int) int:
     var l_command int = p_command
     var l_displayable int = p_displayable
     while true:
@@ -655,7 +655,7 @@ func GameMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable i
                 var l_keyValuePersistance int = GamePersistanceSingleton__s_getInstance_0()
                 if (0 != jexc):
                     break
-                jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance, l_index))
+                jm_setStartStateHashtable_1__hU__xABHashtable(this, jm_get_1__hI(l_keyValuePersistance, l_index))
                 if (0 != jexc):
                     break
                 var l_menuListener int = jm_getLoadGameForm_0(this)
@@ -785,7 +785,7 @@ func GameMidlet__m_updateFullScreen_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func GameMidlet__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
@@ -869,7 +869,7 @@ func GameMidlet__m_stopGameCanvasRunnableInterface_0(this int) int:
     return 0
 func GameMidlet__m_getGameCanvasRunnableInterface_0(this int) int:
     return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this)
-func GameMidlet__m_setGameCanvasRunnableInterface_1__pO(this int, p_gameCanvasRunnableInterface int) int:
+func GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(this int, p_gameCanvasRunnableInterface int) int:
     var l_gameCanvasRunnableInterface int = p_gameCanvasRunnableInterface
     GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface)
     return 0
@@ -919,7 +919,7 @@ func GameMidlet__m_getCurrentStateHashtable_0(this int) int:
         if (0 != jexc):
             return 0
     return l_hashtable
-func GameMidlet__m_setLoadGameForm_1__pO(this int, p_loadGameForm int) int:
+func GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(this int, p_loadGameForm int) int:
     var l_loadGameForm int = p_loadGameForm
     GameMidlet__uset_loadGameForm(this, l_loadGameForm)
     return 0

@@ -47,7 +47,7 @@ func MotionGestureConfiguration__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this int, p_list int, p_commandAction int) int:
+func MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this int, p_list int, p_commandAction int) int:
     var l_list int = p_list
     var l_commandAction int = p_commandAction
     jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
@@ -93,7 +93,7 @@ func MotionGestureConfiguration__m_setButton_1__pS(this int, p_button int) int:
     return 0
 func MotionGestureConfiguration__m_getColor_0(this int) int:
     return MotionGestureConfiguration__uget_color(this)
-func MotionGestureConfiguration__m_setColor_1__pO(this int, p_color int) int:
+func MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this int, p_color int) int:
     var l_color int = p_color
     MotionGestureConfiguration__uset_color(this, l_color)
     return 0

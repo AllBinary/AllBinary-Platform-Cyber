@@ -38,7 +38,7 @@ func ReleaseTouchInputToGameKeyEventAction__init_0(this int) int:
         jm_setGameKey_1__hO(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this))
         if (0 != jexc):
             break
-        jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)))
+        jm_setGameKeyEvent_1__hU__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)))
         if (0 != jexc):
             break
         break

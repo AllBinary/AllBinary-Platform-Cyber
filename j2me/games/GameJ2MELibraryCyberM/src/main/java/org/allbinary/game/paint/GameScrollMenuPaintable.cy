@@ -38,10 +38,10 @@ func GameScrollMenuPaintable__m_setState_1__pI(this int, p_state int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameScrollMenuPaintable__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     return 0
-func GameScrollMenuPaintable__m_setColor_1__pO(this int, p_basicColor int) int:
+func GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     var l_mainGameDemoStatePaintable int = jm_getMainDemoStatePaintable_0(this)
     if (0 != jexc):
@@ -62,11 +62,11 @@ func GameScrollMenuPaintable__m_setColor_1__pO(this int, p_basicColor int) int:
     var l_stringComponent int = 0
     if true:
         var l_index int = ji((jm_size_0(l_scrollSelectionForm) - 1))
-        var jfirst_N74560 bool = true
+        var jfirst_N77439 bool = true
         while true:
-            if (not jfirst_N74560):
+            if (not jfirst_N77439):
                 l_index = ji((l_index - 1))
-            jfirst_N74560 = false
+            jfirst_N77439 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)

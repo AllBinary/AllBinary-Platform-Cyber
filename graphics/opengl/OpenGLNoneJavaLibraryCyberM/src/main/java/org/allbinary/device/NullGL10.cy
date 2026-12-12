@@ -75,13 +75,13 @@ func NullGL10__m_glColorMask_4__pZZZZ(this int, p_red int, p_green int, p_blue i
     var l_blue int = p_blue
     var l_alpha int = p_alpha
     return 0
-func NullGL10__m_glColorPointer_4__pIIIO(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
+func NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
     var l_size int = p_size
     var l_type int = p_type
     var l_stride int = p_stride
     var l_pointer int = p_pointer
     return 0
-func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this int, p_target int, p_level int, p_internalformat int, p_width int, p_height int, p_border int, p_imageSize int, p_data int) int:
+func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this int, p_target int, p_level int, p_internalformat int, p_width int, p_height int, p_border int, p_imageSize int, p_data int) int:
     var l_target int = p_target
     var l_level int = p_level
     var l_internalformat int = p_internalformat
@@ -91,7 +91,7 @@ func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this int, p_target int, p_l
     var l_imageSize int = p_imageSize
     var l_data int = p_data
     return 0
-func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this int, p_target int, p_level int, p_xoffset int, p_yoffset int, p_width int, p_height int, p_format int, p_imageSize int, p_data int) int:
+func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this int, p_target int, p_level int, p_xoffset int, p_yoffset int, p_width int, p_height int, p_format int, p_imageSize int, p_data int) int:
     var l_target int = p_target
     var l_level int = p_level
     var l_xoffset int = p_xoffset
@@ -125,12 +125,12 @@ func NullGL10__m_glCopyTexSubImage2D_8__pIIIIIIII(this int, p_target int, p_leve
 func NullGL10__m_glCullFace_1__pI(this int, p_mode int) int:
     var l_mode int = p_mode
     return 0
-func NullGL10__m_glDeleteTextures_3__pIAI(this int, p_n int, p_textures int, p_offset int) int:
+func NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this int, p_n int, p_textures int, p_offset int) int:
     var l_n int = p_n
     var l_textures int = p_textures
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glDeleteTextures_2__pIO(this int, p_n int, p_textures int) int:
+func NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this int, p_n int, p_textures int) int:
     var l_n int = p_n
     var l_textures int = p_textures
     return 0
@@ -155,7 +155,7 @@ func NullGL10__m_glDrawArrays_3__pIII(this int, p_mode int, p_first int, p_count
     var l_first int = p_first
     var l_count int = p_count
     return 0
-func NullGL10__m_glDrawElements_4__pIIIO(this int, p_mode int, p_count int, p_type int, p_indices int) int:
+func NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this int, p_mode int, p_count int, p_type int, p_indices int) int:
     var l_mode int = p_mode
     var l_count int = p_count
     var l_type int = p_type
@@ -175,12 +175,12 @@ func NullGL10__m_glFogf_2__pID(this int, p_pname int, p_param int) int:
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glFogfv_3__pIAI(this int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(this int, p_pname int, p_params int, p_offset int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glFogfv_2__pIO(this int, p_pname int, p_params int) int:
+func NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this int, p_pname int, p_params int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     return 0
@@ -195,23 +195,23 @@ func NullGL10__m_glFrustumf_6__pDDDDDD(this int, p_left int, p_right int, p_bott
     var l_zNear int = p_zNear
     var l_zFar int = p_zFar
     return 0
-func NullGL10__m_glGenTextures_3__pIAI(this int, p_n int, p_textures int, p_offset int) int:
+func NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(this int, p_n int, p_textures int, p_offset int) int:
     var l_n int = p_n
     var l_textures int = p_textures
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glGenTextures_2__pIO(this int, p_n int, p_textures int) int:
+func NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this int, p_n int, p_textures int) int:
     var l_n int = p_n
     var l_textures int = p_textures
     return 0
 func NullGL10__m_glGetError_0(this int) int:
     return 0
-func NullGL10__m_glGetIntegerv_3__pIAI(this int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this int, p_pname int, p_params int, p_offset int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glGetIntegerv_2__pIO(this int, p_pname int, p_params int) int:
+func NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this int, p_pname int, p_params int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     return 0
@@ -226,12 +226,12 @@ func NullGL10__m_glLightModelf_2__pID(this int, p_pname int, p_param int) int:
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glLightModelfv_3__pIAI(this int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this int, p_pname int, p_params int, p_offset int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glLightModelfv_2__pIO(this int, p_pname int, p_params int) int:
+func NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this int, p_pname int, p_params int) int:
     var l_pname int = p_pname
     var l_params int = p_params
     return 0
@@ -240,13 +240,13 @@ func NullGL10__m_glLightf_3__pIID(this int, p_light int, p_pname int, p_param in
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glLightfv_4__pIIAI(this int, p_light int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this int, p_light int, p_pname int, p_params int, p_offset int) int:
     var l_light int = p_light
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glLightfv_3__pIIO(this int, p_light int, p_pname int, p_params int) int:
+func NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this int, p_light int, p_pname int, p_params int) int:
     var l_light int = p_light
     var l_pname int = p_pname
     var l_params int = p_params
@@ -256,11 +256,11 @@ func NullGL10__m_glLineWidth_1__pD(this int, p_width int) int:
     return 0
 func NullGL10__m_glLoadIdentity_0(this int) int:
     return 0
-func NullGL10__m_glLoadMatrixf_2__pAI(this int, p_m int, p_offset int) int:
+func NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this int, p_m int, p_offset int) int:
     var l_m int = p_m
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glLoadMatrixf_1__pO(this int, p_m int) int:
+func NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this int, p_m int) int:
     var l_m int = p_m
     return 0
 func NullGL10__m_glLogicOp_1__pI(this int, p_opcode int) int:
@@ -271,13 +271,13 @@ func NullGL10__m_glMaterialf_3__pIID(this int, p_face int, p_pname int, p_param 
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glMaterialfv_4__pIIAI(this int, p_face int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this int, p_face int, p_pname int, p_params int, p_offset int) int:
     var l_face int = p_face
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glMaterialfv_3__pIIO(this int, p_face int, p_pname int, p_params int) int:
+func NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this int, p_face int, p_pname int, p_params int) int:
     var l_face int = p_face
     var l_pname int = p_pname
     var l_params int = p_params
@@ -285,11 +285,11 @@ func NullGL10__m_glMaterialfv_3__pIIO(this int, p_face int, p_pname int, p_param
 func NullGL10__m_glMatrixMode_1__pI(this int, p_mode int) int:
     var l_mode int = p_mode
     return 0
-func NullGL10__m_glMultMatrixf_2__pAI(this int, p_m int, p_offset int) int:
+func NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this int, p_m int, p_offset int) int:
     var l_m int = p_m
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glMultMatrixf_1__pO(this int, p_m int) int:
+func NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this int, p_m int) int:
     var l_m int = p_m
     return 0
 func NullGL10__m_glMultiTexCoord4f_5__pIDDDD(this int, p_target int, p_s int, p_t int, p_r int, p_q int) int:
@@ -304,7 +304,7 @@ func NullGL10__m_glNormal3f_3__pDDD(this int, p_nx int, p_ny int, p_nz int) int:
     var l_ny int = p_ny
     var l_nz int = p_nz
     return 0
-func NullGL10__m_glNormalPointer_3__pIIO(this int, p_type int, p_stride int, p_pointer int) int:
+func NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this int, p_type int, p_stride int, p_pointer int) int:
     var l_type int = p_type
     var l_stride int = p_stride
     var l_pointer int = p_pointer
@@ -332,7 +332,7 @@ func NullGL10__m_glPopMatrix_0(this int) int:
     return 0
 func NullGL10__m_glPushMatrix_0(this int) int:
     return 0
-func NullGL10__m_glReadPixels_7__pIIIIIIO(this int, p_x int, p_y int, p_width int, p_height int, p_format int, p_type int, p_pixels int) int:
+func NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this int, p_x int, p_y int, p_width int, p_height int, p_format int, p_type int, p_pixels int) int:
     var l_x int = p_x
     var l_y int = p_y
     var l_width int = p_width
@@ -389,7 +389,7 @@ func NullGL10__m_glStencilOp_3__pIII(this int, p_fail int, p_zfail int, p_zpass 
     var l_zfail int = p_zfail
     var l_zpass int = p_zpass
     return 0
-func NullGL10__m_glTexCoordPointer_4__pIIIO(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
+func NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
     var l_size int = p_size
     var l_type int = p_type
     var l_stride int = p_stride
@@ -400,18 +400,18 @@ func NullGL10__m_glTexEnvf_3__pIID(this int, p_target int, p_pname int, p_param 
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glTexEnvfv_4__pIIAI(this int, p_target int, p_pname int, p_params int, p_offset int) int:
+func NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this int, p_target int, p_pname int, p_params int, p_offset int) int:
     var l_target int = p_target
     var l_pname int = p_pname
     var l_params int = p_params
     var l_offset int = p_offset
     return 0
-func NullGL10__m_glTexEnvfv_3__pIIO(this int, p_target int, p_pname int, p_params int) int:
+func NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this int, p_target int, p_pname int, p_params int) int:
     var l_target int = p_target
     var l_pname int = p_pname
     var l_params int = p_params
     return 0
-func NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this int, p_target int, p_level int, p_internalformat int, p_width int, p_height int, p_border int, p_format int, p_type int, p_pixels int) int:
+func NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this int, p_target int, p_level int, p_internalformat int, p_width int, p_height int, p_border int, p_format int, p_type int, p_pixels int) int:
     var l_target int = p_target
     var l_level int = p_level
     var l_internalformat int = p_internalformat
@@ -432,7 +432,7 @@ func NullGL10__m_glTexParameteri_3__pIII(this int, p_target int, p_pname int, p_
     var l_pname int = p_pname
     var l_param int = p_param
     return 0
-func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this int, p_target int, p_level int, p_xoffset int, p_yoffset int, p_width int, p_height int, p_format int, p_type int, p_pixels int) int:
+func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this int, p_target int, p_level int, p_xoffset int, p_yoffset int, p_width int, p_height int, p_format int, p_type int, p_pixels int) int:
     var l_target int = p_target
     var l_level int = p_level
     var l_xoffset int = p_xoffset
@@ -448,7 +448,7 @@ func NullGL10__m_glTranslatef_3__pDDD(this int, p_x int, p_y int, p_z int) int:
     var l_y int = p_y
     var l_z int = p_z
     return 0
-func NullGL10__m_glVertexPointer_4__pIIIO(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
+func NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this int, p_size int, p_type int, p_stride int, p_pointer int) int:
     var l_size int = p_size
     var l_type int = p_type
     var l_stride int = p_stride

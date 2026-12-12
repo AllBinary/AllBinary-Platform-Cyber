@@ -34,7 +34,7 @@ func TouchButtonsPaintable__new_1(p_basicColor int) int:
     if (0 != jexc):
         return 0
     return this
-func TouchButtonsPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func TouchButtonsPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_list int = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
     if (0 != jexc):
@@ -45,10 +45,12 @@ func TouchButtonsPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_touchButton int = 0
     if true:
         var l_index int = jm_size_0(l_list)
-        var jfirst_N68955 bool = true
+        var jfirst_N68530 bool = true
         while true:
-            jfirst_N68955 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68530 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68530 int = l_index
+            if (not jt(jb((jcond_N68530 >= 0)))):
                 break
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
@@ -60,10 +62,12 @@ func TouchButtonsPaintable__m_paint_1__pO(this int, p_graphics int) int:
         return 0
     if true:
         var l_index int = jm_size_0(l_list)
-        var jfirst_N69114 bool = true
+        var jfirst_N68689 bool = true
         while true:
-            jfirst_N69114 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68689 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68689 int = l_index
+            if (not jt(jb((jcond_N68689 >= 0)))):
                 break
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):

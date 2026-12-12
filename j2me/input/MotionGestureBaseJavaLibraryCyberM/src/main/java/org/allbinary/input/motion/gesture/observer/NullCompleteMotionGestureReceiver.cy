@@ -32,7 +32,7 @@ func NullCompleteMotionGestureReceiver__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this int, p_list int) int:
+func NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     return 0
 

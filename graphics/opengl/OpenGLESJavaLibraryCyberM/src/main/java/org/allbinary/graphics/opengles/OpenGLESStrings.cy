@@ -21,21 +21,13 @@ func OpenGLESStrings__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLESStrings__m_set_1__pO(this int, p_gl int) int:
+func OpenGLESStrings__m_set_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_initFont_3__pOII(this int, p_gl int, p_width int, p_height int) int:
-    var l_gl int = p_gl
-    var l_width int = p_width
-    var l_height int = p_height
-    jthrow(RuntimeException__new_0())
-    if (0 != jexc):
-        return 0
-    return 0
-func OpenGLESStrings__m_update_3__pOII(this int, p_gl int, p_width int, p_height int) int:
+func OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(this int, p_gl int, p_width int, p_height int) int:
     var l_gl int = p_gl
     var l_width int = p_width
     var l_height int = p_height
@@ -43,7 +35,15 @@ func OpenGLESStrings__m_update_3__pOII(this int, p_gl int, p_width int, p_height
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_drawChar_6__pOOCIII(this int, p_gl int, p_graphics int, p_character int, p_x int, p_y int, p_anchor int) int:
+func OpenGLESStrings__m_update_3__pOII__xGL10_int_int(this int, p_gl int, p_width int, p_height int) int:
+    var l_gl int = p_gl
+    var l_width int = p_width
+    var l_height int = p_height
+    jthrow(RuntimeException__new_0())
+    if (0 != jexc):
+        return 0
+    return 0
+func OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(this int, p_gl int, p_graphics int, p_character int, p_x int, p_y int, p_anchor int) int:
     var l_gl int = p_gl
     var l_graphics int = p_graphics
     var l_character int = p_character
@@ -54,7 +54,7 @@ func OpenGLESStrings__m_drawChar_6__pOOCIII(this int, p_gl int, p_graphics int, 
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_drawChars_8__pOOAIIIII(this int, p_gl int, p_graphics int, p_data int, p_offset int, p_length int, p_x int, p_y int, p_anchor int) int:
+func OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(this int, p_gl int, p_graphics int, p_data int, p_offset int, p_length int, p_x int, p_y int, p_anchor int) int:
     var l_gl int = p_gl
     var l_graphics int = p_graphics
     var l_data int = p_data
@@ -67,7 +67,7 @@ func OpenGLESStrings__m_drawChars_8__pOOAIIIII(this int, p_gl int, p_graphics in
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_drawString_6__pOOSIII(this int, p_gl int, p_graphics int, p_string int, p_x int, p_y int, p_anchor int) int:
+func OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(this int, p_gl int, p_graphics int, p_string int, p_x int, p_y int, p_anchor int) int:
     var l_gl int = p_gl
     var l_graphics int = p_graphics
     var l_string int = p_string
@@ -78,7 +78,7 @@ func OpenGLESStrings__m_drawString_6__pOOSIII(this int, p_gl int, p_graphics int
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this int, p_gl int, p_graphics int, p_string int, p_offset int, p_len int, p_x int, p_y int, p_anchor int) int:
+func OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(this int, p_gl int, p_graphics int, p_string int, p_offset int, p_len int, p_x int, p_y int, p_anchor int) int:
     var l_gl int = p_gl
     var l_graphics int = p_graphics
     var l_string int = p_string
@@ -97,7 +97,7 @@ func OpenGLESStrings__m_charWidth_1__pC(this int, p_ch int) int:
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESStrings__m_charsWidth_3__pAII(this int, p_ch int, p_offset int, p_length int) int:
+func OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(this int, p_ch int, p_offset int, p_length int) int:
     var l_ch int = p_ch
     var l_offset int = p_offset
     var l_length int = p_length

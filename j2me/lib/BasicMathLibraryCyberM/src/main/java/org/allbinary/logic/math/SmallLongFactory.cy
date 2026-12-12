@@ -48,11 +48,11 @@ func SmallLongFactory__m_initWithRange_2__pII(this int, p_value int, p_negativeV
     var l_negativeValue int = p_negativeValue
     if true:
         var l_index int = ji((l_value - 1))
-        var jfirst_N66454 bool = true
+        var jfirst_N67308 bool = true
         while true:
-            if (not jfirst_N66454):
+            if (not jfirst_N67308):
                 l_index = ji((l_index - 1))
-            jfirst_N66454 = false
+            jfirst_N67308 = false
             if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))):
                 break
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
@@ -62,11 +62,11 @@ func SmallLongFactory__m_initWithRange_2__pII(this int, p_value int, p_negativeV
         return 0
     if true:
         var l_index int = ji((l_negativeValue - 1))
-        var jfirst_N66615 bool = true
+        var jfirst_N67469 bool = true
         while true:
-            if (not jfirst_N66615):
+            if (not jfirst_N67469):
                 l_index = ji((l_index - 1))
-            jfirst_N66615 = false
+            jfirst_N67469 = false
             if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))):
                 break
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0 - l_index))))
@@ -85,11 +85,11 @@ func SmallLongFactory__m_init_0(this int) int:
         if jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) or jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))))):
             if true:
                 var l_index int = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1))
-                var jfirst_N67075 bool = true
+                var jfirst_N67929 bool = true
                 while true:
-                    if (not jfirst_N67075):
+                    if (not jfirst_N67929):
                         l_index = ji((l_index - 1))
-                    jfirst_N67075 = false
+                    jfirst_N67929 = false
                     if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))):
                         break
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
@@ -99,11 +99,11 @@ func SmallLongFactory__m_init_0(this int) int:
                 return 0
             if true:
                 var l_index int = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1))
-                var jfirst_N67239 bool = true
+                var jfirst_N68093 bool = true
                 while true:
-                    if (not jfirst_N67239):
+                    if (not jfirst_N68093):
                         l_index = ji((l_index - 1))
-                    jfirst_N67239 = false
+                    jfirst_N68093 = false
                     if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))):
                         break
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0 - l_index))))

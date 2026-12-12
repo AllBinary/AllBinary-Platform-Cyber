@@ -60,7 +60,7 @@ func HighScoreNamePersistanceSingleton__m_clear_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this int, p_abeClientInformation int, p_gameInfo int) int:
+func HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(this int, p_abeClientInformation int, p_gameInfo int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_gameInfo int = p_gameInfo
     var l_size int = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this))
@@ -68,11 +68,11 @@ func HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this int, p_abeClient
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N72793 bool = true
+        var jfirst_N71998 bool = true
         while true:
-            if (not jfirst_N72793):
+            if (not jfirst_N71998):
                 l_index = ji((l_index + 1))
-            jfirst_N72793 = false
+            jfirst_N71998 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_integer int = jr_aget(jgetf_objectArray(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)), l_index)
@@ -87,10 +87,10 @@ func HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this int, p_abeClient
     if (0 != jexc):
         return 0
     return 0
-func HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this int, p_abeClientInformation int) int:
+func HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
-func HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this int, p_abeClientInformation int, p_gameInfo int, p_deleteId int) int:
+func HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(this int, p_abeClientInformation int, p_gameInfo int, p_deleteId int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_gameInfo int = p_gameInfo
     var l_deleteId int = p_deleteId
@@ -113,7 +113,7 @@ func HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this int, p_abeClientIn
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N73241 int = jexc
+        var jsave_N72446 int = jexc
         jexc = 0
         if jt(jb((0 != l_recordStore))):
             PreLogUtil__s_put_3__hSOS(jr_str('Closing RecordStore'), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
@@ -123,13 +123,13 @@ func HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this int, p_abeClientIn
             if (0 != jexc):
                 return 0
         if (0 == jexc):
-            jexc = jsave_N73241
+            jexc = jsave_N72446
     if (0 != jexc):
         return 0
     return 0
 func HighScoreNamePersistanceSingleton__m_getIds_0(this int) int:
     return HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)
-func HighScoreNamePersistanceSingleton__m_load_2__pOO(this int, p_abeClientInformation int, p_gameInfo int) int:
+func HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(this int, p_abeClientInformation int, p_gameInfo int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_gameInfo int = p_gameInfo
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -170,7 +170,7 @@ func HighScoreNamePersistanceSingleton__m_load_2__pOO(this int, p_abeClientInfor
                         break
                 if (0 != jexc):
                     break
-                jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+                jm_add_1__hU__xInteger(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
                 if (0 != jexc):
                     break
             if (0 != jexc):
@@ -186,7 +186,7 @@ func HighScoreNamePersistanceSingleton__m_load_2__pOO(this int, p_abeClientInfor
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N73788 int = jexc
+        var jsave_N72993 int = jexc
         jexc = 0
         while true:
             if jt(jb((0 != l_recordStore))):
@@ -206,11 +206,11 @@ func HighScoreNamePersistanceSingleton__m_load_2__pOO(this int, p_abeClientInfor
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N73788
+            jexc = jsave_N72993
     if (0 != jexc):
         return 0
     return HighScoreNamePersistanceSingleton__uget_name(this)
-func HighScoreNamePersistanceSingleton__m_save_3__pOOS(this int, p_abeClientInformation int, p_gameInfo int, p_name int) int:
+func HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(this int, p_abeClientInformation int, p_gameInfo int, p_name int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_gameInfo int = p_gameInfo
     var l_name int = p_name
@@ -234,7 +234,7 @@ func HighScoreNamePersistanceSingleton__m_save_3__pOOS(this int, p_abeClientInfo
         var l_savedGameBytes int = jm_toByteArray_0(l_byteArrayOutputStream)
         if (0 != jexc):
             break
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
         if (0 != jexc):
             break
         HighScoreNamePersistanceSingleton__uset_name(this, l_name)
@@ -246,7 +246,7 @@ func HighScoreNamePersistanceSingleton__m_save_3__pOOS(this int, p_abeClientInfo
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N75197 int = jexc
+        var jsave_N74402 int = jexc
         jexc = 0
         while true:
             if jt(jb((0 != l_recordStore))):
@@ -266,7 +266,7 @@ func HighScoreNamePersistanceSingleton__m_save_3__pOOS(this int, p_abeClientInfo
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N75197
+            jexc = jsave_N74402
     if (0 != jexc):
         return 0
     return 0

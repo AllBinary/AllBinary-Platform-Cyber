@@ -24,7 +24,7 @@ func ScrollOverAllowOutsideAtEndAI__new_2(p_ownerLayerInterface int, p_gameInput
     if (0 != jexc):
         return 0
     return this
-func ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_ownerLayerInterface int = jm_getOwnerLayerInterface_0(this)
     if (0 != jexc):

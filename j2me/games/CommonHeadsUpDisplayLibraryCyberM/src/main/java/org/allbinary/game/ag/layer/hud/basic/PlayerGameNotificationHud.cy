@@ -78,7 +78,7 @@ func PlayerGameNotificationHud__new_4(p_location int, p_direction int, p_bufferZ
     if (0 != jexc):
         return 0
     return this
-func PlayerGameNotificationHud__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
@@ -125,7 +125,7 @@ func PlayerGameNotificationHud__m_getPoint_2__pII(this int, p_x int, p_y int) in
     if (0 != jexc):
         return 0
     return PlayerGameNotificationHud__uget_point(this)
-func PlayerGameNotificationHud__m_add_4__pSOOO(this int, p_string int, p_seconds int, p_basicColor int, p_permanent int) int:
+func PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this int, p_string int, p_seconds int, p_basicColor int, p_permanent int) int:
     var l_string int = p_string
     var l_seconds int = p_seconds
     var l_basicColor int = p_basicColor
@@ -239,7 +239,7 @@ func PlayerGameNotificationHud__m_clear_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameNotificationHud__m_paint_1__pO(this int, p_graphics int) int:
+func PlayerGameNotificationHud__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):

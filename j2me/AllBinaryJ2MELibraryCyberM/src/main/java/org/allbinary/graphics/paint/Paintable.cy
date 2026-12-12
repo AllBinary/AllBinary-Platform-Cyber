@@ -21,13 +21,13 @@ func Paintable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Paintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func Paintable__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     return 0
-func Paintable__m_paint_1__pO(this int, p_graphics int) int:
+func Paintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func Paintable__m_paintThreed_1__pO(this int, p_graphics int) int:
+func Paintable__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

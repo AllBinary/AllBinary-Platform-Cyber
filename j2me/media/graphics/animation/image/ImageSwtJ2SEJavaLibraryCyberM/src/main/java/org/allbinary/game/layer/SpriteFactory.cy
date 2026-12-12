@@ -37,7 +37,7 @@ func SpriteFactory__new_0() int:
 func SpriteFactory__s_getInstance_0() int:
     SpriteFactory__clinit()
     return SpriteFactory__sget_instance()
-func SpriteFactory__m_createSprite_3__pOII(this int, p_image int, p_frameWidth int, p_frameHeight int) int:
+func SpriteFactory__m_createSprite_3__pOII__xImage_int_int(this int, p_image int, p_frameWidth int, p_frameHeight int) int:
     var l_image int = p_image
     var l_frameWidth int = p_frameWidth
     var l_frameHeight int = p_frameHeight

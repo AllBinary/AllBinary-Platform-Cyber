@@ -33,16 +33,16 @@ func BasicMenuInputProcessor__new_3(p_gameKeyEventList int, p_playerInputId int,
     if (0 != jexc):
         return 0
     return this
-func BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
     if (0 != jexc):
         return 0
     return 0
-func BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     return 0
-func BasicMenuInputProcessor__m_setCanvas_1__pO(this int, p_canvas int) int:
+func BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     BasicMenuInputProcessor__uset_canvas(this, l_canvas)
     return 0

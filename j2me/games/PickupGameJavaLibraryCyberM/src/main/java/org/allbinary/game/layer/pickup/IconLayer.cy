@@ -36,13 +36,13 @@ func IconLayer__new_3(p_animationInterface int, p_width int, p_height int) int:
     if (0 != jexc):
         return 0
     return this
-func IconLayer__m_paint_1__pO(this int, p_graphics int) int:
+func IconLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
     if (0 != jexc):
         return 0
     return 0
-func IconLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
+func IconLayer__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
     if (0 != jexc):

@@ -40,7 +40,7 @@ func DrawStringUtil__new_0() int:
 func DrawStringUtil__s_getInstance_0() int:
     DrawStringUtil__clinit()
     return DrawStringUtil__sget_instance()
-func DrawStringUtil__m_drawCenterString_6__pOSIIII(this int, p_graphics int, p_string int, p_offset int, p_length int, p_x int, p_y int) int:
+func DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this int, p_graphics int, p_string int, p_offset int, p_length int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_string int = p_string
     var l_offset int = p_offset
@@ -64,7 +64,7 @@ func DrawStringUtil__m_drawCenterString_6__pOSIIII(this int, p_graphics int, p_s
     if (0 != jexc):
         return 0
     return 0
-func DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this int, p_graphics int, p_stringArray int, p_maxWidth int, p_charHeight int, p_x int, p_y int) int:
+func DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this int, p_graphics int, p_stringArray int, p_maxWidth int, p_charHeight int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_stringArray int = p_stringArray
     var l_maxWidth int = p_maxWidth
@@ -74,11 +74,11 @@ func DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this int, p_graphics int, p_
     var l_extraLines int = 0
     if true:
         var l_index int = 0
-        var jfirst_N69122 bool = true
+        var jfirst_N69076 bool = true
         while true:
-            if (not jfirst_N69122):
+            if (not jfirst_N69076):
                 l_index = ji((l_index + 1))
-            jfirst_N69122 = false
+            jfirst_N69076 = false
             if (not jt(jb((l_index < jr_alen(l_stringArray))))):
                 break
             var l_string int = jr_aget(l_stringArray, l_index)

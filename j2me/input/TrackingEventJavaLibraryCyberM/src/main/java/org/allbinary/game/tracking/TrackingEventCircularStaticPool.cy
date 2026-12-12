@@ -42,7 +42,7 @@ func TrackingEventCircularStaticPool__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func TrackingEventCircularStaticPool__m_getNextInstance_1__pO(this int, p_layerInterface int) int:
+func TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     var l_trackingEvent int = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this))
     if (0 != jexc):

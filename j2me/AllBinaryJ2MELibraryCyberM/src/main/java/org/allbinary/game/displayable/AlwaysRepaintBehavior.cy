@@ -37,7 +37,7 @@ func AlwaysRepaintBehavior__new_0() int:
 func AlwaysRepaintBehavior__s_getInstance_0() int:
     AlwaysRepaintBehavior__clinit()
     return AlwaysRepaintBehavior__sget_instanceC()
-func AlwaysRepaintBehavior__m_repaint_1__pO(this int, p_canvas int) int:
+func AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     var l_features int = Features__s_getInstance_0()
     if (0 != jexc):
@@ -57,7 +57,7 @@ func AlwaysRepaintBehavior__m_repaint_1__pO(this int, p_canvas int) int:
         if (0 != jexc):
             return 0
     return 0
-func AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(this int, p_canvas int) int:
+func AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     return 0
 

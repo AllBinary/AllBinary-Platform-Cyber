@@ -33,13 +33,13 @@ func EnumerationUtil__new_0() int:
 func EnumerationUtil__s_getInstance_0() int:
     EnumerationUtil__clinit()
     return EnumerationUtil__sget_instance()
-func EnumerationUtil__m_hasMoreElements_1__pO(this int, p_enumeration int) int:
+func EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this int, p_enumeration int) int:
     var l_enumeration int = p_enumeration
     return jm_hasMoreElements_0(l_enumeration)
-func EnumerationUtil__m_nextElement_1__pO(this int, p_enumeration int) int:
+func EnumerationUtil__m_nextElement_1__pO__xEnumeration(this int, p_enumeration int) int:
     var l_enumeration int = p_enumeration
     return jm_nextElement_0(l_enumeration)
-func EnumerationUtil__m_getAsArray_1__pO(this int, p_enumeration int) int:
+func EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this int, p_enumeration int) int:
     var l_enumeration int = p_enumeration
     var l_basicArrayList int = BasicArrayListD__new_0()
     if (0 != jexc):

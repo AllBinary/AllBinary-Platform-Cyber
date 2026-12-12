@@ -35,7 +35,7 @@ func NullAllBinaryGameCanvas__m_getLayerManager_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func NullAllBinaryGameCanvas__m_addCommand_1__pO(this int, p_cmd int) int:
+func NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this int, p_cmd int) int:
     var l_cmd int = p_cmd
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
@@ -51,13 +51,13 @@ func NullAllBinaryGameCanvas__m_getWidth_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func NullAllBinaryGameCanvas__m_removeCommand_1__pO(this int, p_cmd int) int:
+func NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this int, p_cmd int) int:
     var l_cmd int = p_cmd
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this int, p_l int) int:
+func NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this int, p_l int) int:
     var l_l int = p_l
     jthrow(RuntimeException__new_0())
     if (0 != jexc):

@@ -52,7 +52,7 @@ func TimeHudWidget__new_5(p_location int, p_direction int, p_bufferZone int, p_b
     if (0 != jexc):
         return 0
     return this
-func TimeHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -85,7 +85,7 @@ func TimeHudWidget__m_set_0(this int) int:
     return 0
 func TimeHudWidget__m_getTimer_0(this int) int:
     return TimeHudWidget__uget_timer(this)
-func TimeHudWidget__m_paint_1__pO(this int, p_graphics int) int:
+func TimeHudWidget__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this))
     if (0 != jexc):

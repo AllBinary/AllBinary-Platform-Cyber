@@ -35,7 +35,7 @@ func PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface int, p_width 
     var l_paintableInterface int = p_paintableInterface
     var l_width int = p_width
     var l_height int = p_height
-    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height)
+    var l_image int = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jclass(PaintableToImageUtil__sget_instance()))), l_width, l_height)
     if (0 != jexc):
         return 0
     var l_graphics int = jm_getGraphics_0(l_image)

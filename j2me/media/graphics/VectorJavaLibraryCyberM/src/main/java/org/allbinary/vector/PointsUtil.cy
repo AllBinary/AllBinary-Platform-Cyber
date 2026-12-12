@@ -33,7 +33,7 @@ func PointsUtil__new_0() int:
 func PointsUtil__s_getInstance_0() int:
     PointsUtil__clinit()
     return PointsUtil__sget_instance()
-func PointsUtil__m_adjustXY_3__pAII(this int, p_points int, p_x int, p_y int) int:
+func PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this int, p_points int, p_x int, p_y int) int:
     var l_points int = p_points
     var l_x int = p_x
     var l_y int = p_y
@@ -43,11 +43,11 @@ func PointsUtil__m_adjustXY_3__pAII(this int, p_points int, p_x int, p_y int) in
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66026 bool = true
+        var jfirst_N65863 bool = true
         while true:
-            if (not jfirst_N66026):
+            if (not jfirst_N65863):
                 l_index = ji((l_index + 1))
-            jfirst_N66026 = false
+            jfirst_N65863 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_size2 int = jr_alen(jr_aget(l_points, l_index))
@@ -58,11 +58,11 @@ func PointsUtil__m_adjustXY_3__pAII(this int, p_points int, p_x int, p_y int) in
                 break
             if true:
                 var l_index2 int = 0
-                var jfirst_N66152 bool = true
+                var jfirst_N65989 bool = true
                 while true:
-                    if (not jfirst_N66152):
+                    if (not jfirst_N65989):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N66152 = false
+                    jfirst_N65989 = false
                     if (not jt(jb((l_index2 < l_size2)))):
                         break
                     if jt(jb((1000 != jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0)))):
@@ -84,11 +84,11 @@ func PointsUtil__m_adjustXY_3__pAII(this int, p_points int, p_x int, p_y int) in
     if (0 != jexc):
         return 0
     return l_newPoints
-func PointsUtil__m_adjust_2__pAI(this int, p_points int, p_both int) int:
+func PointsUtil__m_adjust_2__pAI__xintAA_int(this int, p_points int, p_both int) int:
     var l_points int = p_points
     var l_both int = p_both
-    return jm_adjust_3__hAII(this, l_points, l_both, l_both)
-func PointsUtil__m_adjust_3__pAII(this int, p_points int, p_x int, p_y int) int:
+    return jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both)
+func PointsUtil__m_adjust_3__pAII__xintAA_int_int(this int, p_points int, p_x int, p_y int) int:
     var l_points int = p_points
     var l_x int = p_x
     var l_y int = p_y
@@ -97,11 +97,11 @@ func PointsUtil__m_adjust_3__pAII(this int, p_points int, p_x int, p_y int) int:
         return 0
     if true:
         var l_index2 int = 0
-        var jfirst_N67001 bool = true
+        var jfirst_N66838 bool = true
         while true:
-            if (not jfirst_N67001):
+            if (not jfirst_N66838):
                 l_index2 = ji((l_index2 + 1))
-            jfirst_N67001 = false
+            jfirst_N66838 = false
             if (not jt(jb((l_index2 < jr_alen(l_points))))):
                 break
             if jt(jb((1000 != jr_aget(jr_aget(l_points, l_index2), 0)))):

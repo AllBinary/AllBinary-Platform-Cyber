@@ -48,7 +48,7 @@ func StringMaker__m_appendchar_1__pC(this int, p_c int) int:
     if (0 != jexc):
         return 0
     return this
-func StringMaker__m_appendCharArray_3__pAII(this int, p_charArray int, p_start int, p_end int) int:
+func StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this int, p_charArray int, p_start int, p_end int) int:
     var l_charArray int = p_charArray
     var l_start int = p_start
     var l_end int = p_end
@@ -57,11 +57,11 @@ func StringMaker__m_appendCharArray_3__pAII(this int, p_charArray int, p_start i
         return 0
     if true:
         var l_index int = l_start
-        var jfirst_N67312 bool = true
+        var jfirst_N68467 bool = true
         while true:
-            if (not jfirst_N67312):
+            if (not jfirst_N68467):
                 l_index = ji((l_index + 1))
-            jfirst_N67312 = false
+            jfirst_N68467 = false
             if (not jt(jb((l_index < l_end)))):
                 break
             jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) + 1))) - 1)), jr_aget(l_charArray, l_index))

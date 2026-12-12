@@ -45,7 +45,7 @@ func VectorInfo__m_setHeight_1__pI(this int, p_height int) int:
     return 0
 func VectorInfo__m_getPoints_0(this int) int:
     return VectorInfo__uget_points(this)
-func VectorInfo__m_setPoints_1__pA(this int, p_points int) int:
+func VectorInfo__m_setPoints_1__pA__xintAA(this int, p_points int) int:
     var l_points int = p_points
     VectorInfo__uset_points(this, l_points)
     return 0

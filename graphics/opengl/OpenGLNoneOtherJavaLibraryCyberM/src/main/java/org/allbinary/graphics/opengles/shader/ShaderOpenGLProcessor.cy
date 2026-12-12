@@ -22,19 +22,19 @@ func ShaderOpenGLProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ShaderOpenGLProcessor__m_process0_1__pO(this int, p_gl int) int:
+func ShaderOpenGLProcessor__m_process0_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
-func ShaderOpenGLProcessor__m_process1_1__pO(this int, p_gl int) int:
+func ShaderOpenGLProcessor__m_process1_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
-func ShaderOpenGLProcessor__m_process_1__pO(this int, p_gl int) int:
+func ShaderOpenGLProcessor__m_process_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
-func ShaderOpenGLProcessor__m_process2_1__pO(this int, p_gl int) int:
+func ShaderOpenGLProcessor__m_process2_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
-func ShaderOpenGLProcessor__m_process3_1__pO(this int, p_gl int) int:
+func ShaderOpenGLProcessor__m_process3_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 

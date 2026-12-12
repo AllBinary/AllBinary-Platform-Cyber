@@ -49,10 +49,10 @@ func GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this int) int:
     return GameKeyCompleteMotionGestureInputEvent__uget_SOURCE_ID(this)
 func GameKeyCompleteMotionGestureInputEvent__m_update_0(this int) int:
     while true:
-        jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))))
+        jm_setGameKey_1__hU__xGameKey(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))))
         if (0 != jexc):
             break
-        jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)))
+        jm_setGameKeyEvent_1__hU__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)))
         if (0 != jexc):
             break
         break
@@ -68,13 +68,13 @@ func GameKeyCompleteMotionGestureInputEvent__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
     return 0
 func GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this int) int:
     return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this)
-func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this int, p_gameKey int) int:
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this int, p_gameKey int) int:
     var l_gameKey int = p_gameKey
     GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)
     return 0

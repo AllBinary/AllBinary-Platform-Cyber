@@ -43,7 +43,7 @@ func WebCommandProcessor__new_0() int:
 func WebCommandProcessor__s_getInstance_0() int:
     WebCommandProcessor__clinit()
     return WebCommandProcessor__sget_instance()
-func WebCommandProcessor__m_process_3__pOOO(this int, p_midletCommandListener int, p_command int, p_canvas int) int:
+func WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this int, p_midletCommandListener int, p_command int, p_canvas int) int:
     var l_midletCommandListener int = p_midletCommandListener
     var l_command int = p_command
     var l_canvas int = p_canvas

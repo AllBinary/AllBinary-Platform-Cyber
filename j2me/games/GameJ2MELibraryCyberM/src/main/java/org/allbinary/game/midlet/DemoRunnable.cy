@@ -42,7 +42,7 @@ func DemoRunnable__m_run_0(this int) int:
         jm_commandAction_2__hUU(DemoRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0())
         if (0 != jexc):
             break
-        jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this)))
+        jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this)))
         if (0 != jexc):
             break
         jm_demoSetup_0(DemoRunnable__uget_demoGameMidlet(this))

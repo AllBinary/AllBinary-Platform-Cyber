@@ -25,7 +25,7 @@ func MultipleScrollSelectionFormHorizontalPaintable__new_1(p_multipleScrollSelec
     if (0 != jexc):
         return 0
     return this
-func MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+func MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item

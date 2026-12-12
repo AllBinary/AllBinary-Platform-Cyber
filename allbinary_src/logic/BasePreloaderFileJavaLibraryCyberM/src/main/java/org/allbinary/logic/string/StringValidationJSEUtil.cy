@@ -30,11 +30,11 @@ func StringValidationJSEUtil__s_isBlank_1__pS(p_string int) int:
         return 0
     if true:
         var l_i int = 0
-        var jfirst_N66168 bool = true
+        var jfirst_N67437 bool = true
         while true:
-            if (not jfirst_N66168):
+            if (not jfirst_N67437):
                 l_i = ji((l_i + 1))
-            jfirst_N66168 = false
+            jfirst_N67437 = false
             if (not jt(jb((l_i < l_len)))):
                 break
             var l_c int = jm_charAt_1__hI(l_string, l_i)

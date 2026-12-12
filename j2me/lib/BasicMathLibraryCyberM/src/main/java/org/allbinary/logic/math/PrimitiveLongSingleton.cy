@@ -54,11 +54,11 @@ func PrimitiveLongSingleton__m_getNumberFromChar_1__pC(this int, p_numberAsChar 
     var l_size int = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this))
     if true:
         var l_index int = 0
-        var jfirst_N66717 bool = true
+        var jfirst_N66499 bool = true
         while true:
-            if (not jfirst_N66717):
+            if (not jfirst_N66499):
                 l_index = ji((l_index + 1))
-            jfirst_N66717 = false
+            jfirst_N66499 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             if jt(jb(jr_ieq(jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index), l_numberAsChar))):

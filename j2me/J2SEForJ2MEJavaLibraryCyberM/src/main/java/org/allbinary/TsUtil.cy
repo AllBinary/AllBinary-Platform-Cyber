@@ -39,10 +39,10 @@ func TsUtil__m_longBitsToDouble_1__pL(this int, p_bits int) int:
 func TsUtil__m_intBitsToFloat_1__pI(this int, p_bits int) int:
     var l_bits int = p_bits
     return Float__s_intBitsToFloat_1__hI(l_bits)
-func TsUtil__m_hashCode_1__pO(this int, p_anyType int) int:
+func TsUtil__m_hashCode_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return jm_hashCode_0(l_anyType)
-func TsUtil__m_waitFor_2__pOL(this int, p_any int, p_timeoutMillis int) int:
+func TsUtil__m_waitFor_2__pOL__xAny_long(this int, p_any int, p_timeoutMillis int) int:
     var l_any int = p_any
     var l_timeoutMillis int = p_timeoutMillis
     var l_anyType int = l_any
@@ -50,7 +50,7 @@ func TsUtil__m_waitFor_2__pOL(this int, p_any int, p_timeoutMillis int) int:
     if (0 != jexc):
         return 0
     return 0
-func TsUtil__m_getRecord_2__pOI(this int, p_anyType int, p_recordId int) int:
+func TsUtil__m_getRecord_2__pOI__xAny_int(this int, p_anyType int, p_recordId int) int:
     var l_anyType int = p_anyType
     var l_recordId int = p_recordId
     var l_recordStore int = l_anyType
@@ -59,7 +59,7 @@ func TsUtil__m_getRecord_2__pOI(this int, p_anyType int, p_recordId int) int:
         l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId))
         if (0 != jexc):
             return 0
-        jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+        jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
         if (0 != jexc):
             return 0
     return (if (jt(jb((jr_alen(l_data) < 1)))) jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) else l_data)
@@ -71,13 +71,13 @@ func TsUtil__m_equalIgnoreCase_2__pSS(this int, p_a int, p_b int) int:
     var l_a int = p_a
     var l_b int = p_b
     return jm_equalsIgnoreCase_1__hS(l_a, l_b)
-func TsUtil__m_equalsNotstring_2__pOO(this int, p_anyType int, p_object2 int) int:
+func TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this int, p_anyType int, p_object2 int) int:
     var l_anyType int = p_anyType
     var l_object2 int = p_object2
     return jm_equals_1__hO__xAny(l_anyType, l_object2)
-func TsUtil__m_getClassClassLoader_1__pO(this int, p_anyType int) int:
+func TsUtil__m_getClassClassLoader_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
-    return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+    return jm_getClassLoader_0(jr_classObject(jclass(l_anyType)))
 func TsUtil__m_toNumberFromChar_1__pC(this int, p_value int) int:
     var l_value int = p_value
     return l_value
@@ -87,7 +87,7 @@ func TsUtil__m_toNumber_1__pI(this int, p_value int) int:
 func TsUtil__m_getByteArray_1__pS(this int, p_string int) int:
     var l_string int = p_string
     return jm_getBytes_0(l_string)
-func TsUtil__m_isItemListener_1__pO(this int, p_owner int) int:
+func TsUtil__m_isItemListener_1__pO__xDisplayable(this int, p_owner int) int:
     var l_owner int = p_owner
     if jt(jb(jisa(jclass(l_owner), jcid_Form))):
         return 1

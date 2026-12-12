@@ -21,7 +21,7 @@ func DemoSetup__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func DemoSetup__m_init_1__pO(this int, p_gameMidlet int) int:
+func DemoSetup__m_init_1__pO__xGameMidlet(this int, p_gameMidlet int) int:
     var l_gameMidlet int = p_gameMidlet
     return 0
 

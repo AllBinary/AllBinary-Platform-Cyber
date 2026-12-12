@@ -27,7 +27,7 @@ func SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2(p_basicAnimatio
 func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this int, p_size int) int:
     var l_size int = p_size
     return jr_newArray(l_size)
-func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this int, p_animationArray int) int:
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this int, p_animationArray int) int:
     var l_animationArray int = p_animationArray
     return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 

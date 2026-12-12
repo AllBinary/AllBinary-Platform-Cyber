@@ -76,7 +76,7 @@ func CustomTextAnimationFactory__m_getInstance_1__pI(this int, p_instanceId int)
     if (0 != jexc):
         return 0
     return l_customTextAnimation
-func CustomTextAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 func CustomTextAnimationFactory__m_getWidth_0(this int) int:

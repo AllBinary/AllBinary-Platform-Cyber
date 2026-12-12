@@ -30,11 +30,11 @@ func KeyPressesAI__init_3(this int, p_hashtable int, p_ownerLayerInterface int, 
     var l_size int = jr_alen(l_objectArray)
     if true:
         var l_index int = 0
-        var jfirst_N71134 bool = true
+        var jfirst_N73519 bool = true
         while true:
-            if (not jfirst_N71134):
+            if (not jfirst_N73519):
                 l_index = ji((l_index + 1))
-            jfirst_N71134 = false
+            jfirst_N73519 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
@@ -50,16 +50,16 @@ func KeyPressesAI__new_3(p_hashtable int, p_ownerLayerInterface int, p_gameInput
     if (0 != jexc):
         return 0
     return this
-func KeyPressesAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(KeyPressesAI__uget_on(this)):
         if true:
             var l_index int = 0
-            var jfirst_N71417 bool = true
+            var jfirst_N73802 bool = true
             while true:
-                if (not jfirst_N71417):
+                if (not jfirst_N73802):
                     l_index = ji((l_index + 1))
-                jfirst_N71417 = false
+                jfirst_N73802 = false
                 if (not jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this)))))):
                     break
                 BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)))

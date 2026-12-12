@@ -39,7 +39,7 @@ func OnDemandResources__m_waitFor_0(this int) int:
     return 0
 func OnDemandResources__m_init_0(this int) int:
     return 0
-func OnDemandResources__m_initAt_5__pOOISI(this int, p_imageCache int, p_resourceAnimationInterfaceFactoryInterfaceFactory int, p_portion int, p_loadingString int, p_index int) int:
+func OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(this int, p_imageCache int, p_resourceAnimationInterfaceFactoryInterfaceFactory int, p_portion int, p_loadingString int, p_index int) int:
     var l_imageCache int = p_imageCache
     var l_resourceAnimationInterfaceFactoryInterfaceFactory int = p_resourceAnimationInterfaceFactoryInterfaceFactory
     var l_portion int = p_portion

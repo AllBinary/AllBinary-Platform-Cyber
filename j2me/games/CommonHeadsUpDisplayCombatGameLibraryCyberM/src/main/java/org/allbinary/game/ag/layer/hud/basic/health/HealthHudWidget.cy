@@ -67,11 +67,11 @@ func HealthHudWidget__m_update_0(this int) int:
     if jt(jb((0 != HealthHudWidget__uget_xArray(this)))):
         if true:
             var l_index int = 0
-            var jfirst_N70183 bool = true
+            var jfirst_N69707 bool = true
             while true:
-                if (not jfirst_N70183):
+                if (not jfirst_N69707):
                     l_index = ji((l_index + 1))
-                jfirst_N70183 = false
+                jfirst_N69707 = false
                 if (not jt(jb((l_index < jr_alen(HealthHudWidget__uget_xArray(this)))))):
                     break
                 jr_aset(HealthHudWidget__uget_xArray(this), l_index, ji((jm_getX_0(this) + (ji((l_index * 16))))))
@@ -103,18 +103,18 @@ func HealthHudWidget__m_onHealthChange_0(this int) int:
         else:
             HealthHudWidget__uset_timeDelayHelper(this, HealthHudWidget__uget_fastBeatTimeDelayHelper(this))
     return 0
-func HealthHudWidget__m_paint_1__pO(this int, p_graphics int) int:
+func HealthHudWidget__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N71174 bool = true
+        var jfirst_N70698 bool = true
         while true:
-            if (not jfirst_N71174):
+            if (not jfirst_N70698):
                 l_index = ji((l_index + 1))
-            jfirst_N71174 = false
+            jfirst_N70698 = false
             if (not jt(jb((l_index < HealthHudWidget__uget_max(this))))):
                 break
             if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))):
@@ -124,7 +124,7 @@ func HealthHudWidget__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func HealthHudWidget__m_paintThreed_1__pO(this int, p_graphics int) int:
+func HealthHudWidget__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

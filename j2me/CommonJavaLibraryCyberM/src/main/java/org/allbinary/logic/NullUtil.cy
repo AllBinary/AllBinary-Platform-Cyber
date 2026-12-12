@@ -21,7 +21,7 @@ func NullUtil__initFields(this int) int:
     NullUtil__uset_NULL_OBJECT(this, Object__new_0())
     if (0 != jexc):
         return 0
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)))
+    NullUtil__uset_NULL_CLASS(this, jr_classObject(jclass(NullUtil__uget_NULL_OBJECT(this))))
     if (0 != jexc):
         return 0
     NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArray(0))

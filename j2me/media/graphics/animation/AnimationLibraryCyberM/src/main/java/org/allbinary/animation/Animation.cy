@@ -38,7 +38,7 @@ func Animation__m_setAlpha_1__pI(this int, p_alpha int) int:
     return 0
 func Animation__m_nextFrame_0(this int) int:
     return 0
-func Animation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func Animation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -46,7 +46,7 @@ func Animation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) in
     if (0 != jexc):
         return 0
     return 0
-func Animation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -56,19 +56,19 @@ func Animation__m_isThreed_0(this int) int:
     return 0
 func Animation__m_getBasicColorP_0(this int) int:
     return Animation__uget_basicColor(this)
-func Animation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func Animation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     Animation__uset_basicColor(this, l_basicColor)
     Animation__uset_colorP(this, jm_intValue_0(Animation__uget_basicColor(this)))
     if (0 != jexc):
         return 0
     return 0
-func Animation__m_setBackgroundBasicColorP_1__pO(this int, p_basicColor int) int:
+func Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     return 0
 func Animation__m_getChangeBasicColor_0(this int) int:
     return Animation__uget_changeBasicColorP(this)
-func Animation__m_changeBasicColor_1__pO(this int, p_basicColor int) int:
+func Animation__m_changeBasicColor_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     Animation__uset_changeBasicColorP(this, l_basicColor)
     Animation__uset_changeColorP(this, jm_intValue_0(Animation__uget_changeBasicColorP(this)))
@@ -87,7 +87,7 @@ func Animation__m_setMaxScale_2__pDD(this int, p_maxScaleX int, p_maxScaleY int)
     var l_maxScaleX int = p_maxScaleX
     var l_maxScaleY int = p_maxScaleY
     return 0
-func Animation__m_set_1__pO(this int, p_gl int) int:
+func Animation__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 func Animation__m_setDx_1__pI(this int, p_dx int) int:

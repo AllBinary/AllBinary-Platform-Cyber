@@ -24,7 +24,7 @@ func UniformTextureOpenGLProcessor__new_2(p_shaderComposite int, p_handleIndex i
     if (0 != jexc):
         return 0
     return this
-func UniformTextureOpenGLProcessor__m_process_3__pOOI(this int, p_gl int, p_unused int, p_index int) int:
+func UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this int, p_gl int, p_unused int, p_index int) int:
     var l_gl int = p_gl
     var l_unused int = p_unused
     var l_index int = p_index

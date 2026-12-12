@@ -79,10 +79,10 @@ func MyCanvas__m_sizeChanged_2__pII(this int, p_w int, p_h int) int:
     return 0
 func MyCanvas__m_getCommandStack_0(this int) int:
     return MyCanvas__uget_commandStack(this)
-func MyCanvas__m_isCommand_1__pO(this int, p_command int) int:
+func MyCanvas__m_isCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
-func MyCanvas__m_addCommand_1__pO(this int, p_command int) int:
+func MyCanvas__m_addCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))):
         jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
@@ -92,7 +92,7 @@ func MyCanvas__m_addCommand_1__pO(this int, p_command int) int:
         if (0 != jexc):
             return 0
     return 0
-func MyCanvas__m_removeCommand_1__pO(this int, p_command int) int:
+func MyCanvas__m_removeCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     if (0 != jexc):
@@ -107,11 +107,11 @@ func MyCanvas__m_removeAllCommands_0(this int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N80596 bool = true
+        var jfirst_N87247 bool = true
         while true:
-            if (not jfirst_N80596):
+            if (not jfirst_N87247):
                 l_index = ji((l_index + 1))
-            jfirst_N80596 = false
+            jfirst_N87247 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
@@ -120,7 +120,7 @@ func MyCanvas__m_removeAllCommands_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func MyCanvas__m_setCommandListener_1__pO(this int, p_l int) int:
+func MyCanvas__m_setCommandListener_1__pO__xCommandListener(this int, p_l int) int:
     var l_l int = p_l
     Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
     if (0 != jexc):
@@ -169,13 +169,13 @@ func MyCanvas__m_process_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func MyCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func MyCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func MyCanvas__m_draw_1__pO(this int, p_graphics int) int:
+func MyCanvas__m_draw_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func MyCanvas__m_hasChild_1__pO(this int, p_displayable int) int:
+func MyCanvas__m_hasChild_1__pO__xMyCanvas(this int, p_displayable int) int:
     var l_displayable int = p_displayable
     return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable))
 func MyCanvas__m_destroy_0(this int) int:
@@ -220,7 +220,7 @@ func MyCanvas__m_pointerReleased_2__pII(this int, p_x int, p_y int) int:
     if (0 != jexc):
         return 0
     return 0
-func MyCanvas__m_nextSong_3__pOII(this int, p_nextSongSound int, p_leftVolume int, p_rightVolume int) int:
+func MyCanvas__m_nextSong_3__pOII__xSound_int_int(this int, p_nextSongSound int, p_leftVolume int, p_rightVolume int) int:
     var l_nextSongSound int = p_nextSongSound
     var l_leftVolume int = p_leftVolume
     var l_rightVolume int = p_rightVolume

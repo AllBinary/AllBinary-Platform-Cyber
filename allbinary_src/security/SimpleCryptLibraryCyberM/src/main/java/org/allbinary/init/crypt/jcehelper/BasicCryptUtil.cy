@@ -43,7 +43,7 @@ func BasicCryptUtil__new_0() int:
 func BasicCryptUtil__s_getInstance_0() int:
     BasicCryptUtil__clinit()
     return BasicCryptUtil__sget_instance()
-func BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this int, p_inputStream int, p_cryptInterface int) int:
+func BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this int, p_inputStream int, p_cryptInterface int) int:
     var l_inputStream int = p_inputStream
     var l_cryptInterface int = p_cryptInterface
     var l_buffer int = ByteArrayOutputStream__new_0()
@@ -61,7 +61,7 @@ func BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this int, p_inputStream in
             break
     if (0 != jexc):
         return 0
-    var l_decrypted int = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer))
+    var l_decrypted int = jm_decrypt_1__hU__xbyteA(l_cryptInterface, jm_toByteArray_0(l_buffer))
     if (0 != jexc):
         return 0
     var l_decryptedString int = jr_newString1(l_decrypted)

@@ -23,7 +23,7 @@ func Special3GameInputProcessor__new_1(p_collidableDestroyableDamageableLayer in
     if (0 != jexc):
         return 0
     return this
-func Special3GameInputProcessor__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func Special3GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent)

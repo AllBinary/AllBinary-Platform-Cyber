@@ -32,11 +32,11 @@ func DatabaseEncoder__s_encode_1__pA(p_value int) int:
             break
         if true:
             var l_index int = 0
-            var jfirst_N67942 bool = true
+            var jfirst_N68798 bool = true
             while true:
-                if (not jfirst_N67942):
+                if (not jfirst_N68798):
                     l_index = ji((l_index + 1))
-                jfirst_N67942 = false
+                jfirst_N68798 = false
                 if (not jt(jb((l_index < jr_alen(l_array))))):
                     break
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
@@ -48,7 +48,10 @@ func DatabaseEncoder__s_encode_1__pA(p_value int) int:
                         break
         if (0 != jexc):
             break
-        return jm_toString_0(l_stringBuffer)
+        var jreturn_N69042 int = jm_toString_0(l_stringBuffer)
+        if (jexc != 0):
+            break
+        return jreturn_N69042
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -81,11 +84,11 @@ func DatabaseEncoder__s_decode_1__pS(p_value int) int:
         var l_byteOfData int = 0
         if true:
             var l_index int = 0
-            var jfirst_N68725 bool = true
+            var jfirst_N69581 bool = true
             while true:
-                if (not jfirst_N68725):
+                if (not jfirst_N69581):
                     l_index = ji((l_index + 1))
-                jfirst_N68725 = false
+                jfirst_N69581 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index)
@@ -96,7 +99,10 @@ func DatabaseEncoder__s_decode_1__pS(p_value int) int:
                     break
         if (0 != jexc):
             break
-        return l_decode
+        var jreturn_N69768 int = l_decode
+        if (jexc != 0):
+            break
+        return jreturn_N69768
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

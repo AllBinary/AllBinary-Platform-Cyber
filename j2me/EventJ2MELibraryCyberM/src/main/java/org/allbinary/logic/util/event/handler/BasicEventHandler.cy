@@ -40,7 +40,7 @@ func BasicEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
+func BasicEventHandler__m_addListeners_1__pO__xBasicArrayList(this int, p_vector int) int:
     var l_vector int = p_vector
     var l_eventListenerInterface int = 0
     var l_size int = jm_size_0(l_vector)
@@ -48,11 +48,11 @@ func BasicEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N68515 bool = true
+        var jfirst_N68336 bool = true
         while true:
-            if (not jfirst_N68515):
+            if (not jfirst_N68336):
                 l_index = ji((l_index + 1))
-            jfirst_N68515 = false
+            jfirst_N68336 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
@@ -64,7 +64,7 @@ func BasicEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_removeListeners_1__pO(this int, p_vector int) int:
+func BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList(this int, p_vector int) int:
     var l_vector int = p_vector
     var l_eventListenerInterface int = 0
     var l_size int = jm_size_0(l_vector)
@@ -72,11 +72,11 @@ func BasicEventHandler__m_removeListeners_1__pO(this int, p_vector int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N68815 bool = true
+        var jfirst_N68636 bool = true
         while true:
-            if (not jfirst_N68815):
+            if (not jfirst_N68636):
                 l_index = ji((l_index + 1))
-            jfirst_N68815 = false
+            jfirst_N68636 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
@@ -88,33 +88,33 @@ func BasicEventHandler__m_removeListeners_1__pO(this int, p_vector int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_addListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))):
         jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
-func BasicEventHandler__m_addListenerInterface_1__pO(this int, p_eventListenerInterface int) int:
+func BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))):
         jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
-func BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
+func BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = 0
     var l_index int = 0
@@ -139,7 +139,7 @@ func BasicEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)

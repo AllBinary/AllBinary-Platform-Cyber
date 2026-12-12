@@ -26,10 +26,10 @@ func GameAdState__new_1(p_adConfiguration int) int:
     if (0 != jexc):
         return 0
     return this
-func GameAdState__m_onVirtualKeyboardEvent_1__pO(this int, p_virtualKeyboardEvent int) int:
+func GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this int, p_virtualKeyboardEvent int) int:
     var l_virtualKeyboardEvent int = p_virtualKeyboardEvent
     return 0
-func GameAdState__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if (0 != jexc):

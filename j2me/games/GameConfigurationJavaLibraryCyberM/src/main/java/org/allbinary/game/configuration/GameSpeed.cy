@@ -34,12 +34,12 @@ func GameSpeed__m_getSpeed_0(this int) int:
     var l_speedGameConfiguration int = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0())
     if (0 != jexc):
         return 0
-    return (ji((ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))) + 1)))
+    return (ji((jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1)))
 func GameSpeed__m_getDelay_0(this int) int:
     var l_speedGameConfiguration int = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0())
     if (0 != jexc):
         return 0
-    return ji((19 * (ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))))))
+    return ji((19 * (jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))))))
 func GameSpeed__s_getInstance_0() int:
     GameSpeed__clinit()
     return GameSpeed__sget_instance()

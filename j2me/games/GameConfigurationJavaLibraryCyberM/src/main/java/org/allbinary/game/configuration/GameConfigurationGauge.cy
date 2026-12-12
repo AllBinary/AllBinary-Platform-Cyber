@@ -11,7 +11,7 @@ func GameConfigurationGauge__initFields(this int) int:
     return 0
 func GameConfigurationGauge__init_1(this int, p_gameConfiguration int) int:
     var l_gameConfiguration int = p_gameConfiguration
-    Gauge__init_4(this, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), ji((jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))), ji((jm_intValue_0(jm_getValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
+    Gauge__init_4(this, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), jlsub(jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))), jlsub(jm_intValue_0(jm_getValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))
     if (0 != jexc):
         return 0
     GameConfigurationGauge__initFields(this)

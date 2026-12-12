@@ -94,7 +94,7 @@ func InputMappingHelpPaintable__new_3(p_gameInputMappingArray int, p_backgroundB
     if (0 != jexc):
         return 0
     return this
-func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -135,11 +135,11 @@ func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this int, p_graphics i
     var l_size2 int = 0
     if true:
         var l_index int = 0
-        var jfirst_N73813 bool = true
+        var jfirst_N73163 bool = true
         while true:
-            if (not jfirst_N73813):
+            if (not jfirst_N73163):
                 l_index = ji((l_index + 1))
-            jfirst_N73813 = false
+            jfirst_N73163 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
@@ -180,11 +180,11 @@ func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this int, p_graphics i
                 break
             if true:
                 var l_index2 int = 0
-                var jfirst_N74608 bool = true
+                var jfirst_N73958 bool = true
                 while true:
-                    if (not jfirst_N74608):
+                    if (not jfirst_N73958):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N74608 = false
+                    jfirst_N73958 = false
                     if (not jt(jb((l_index2 < l_size2)))):
                         break
                     l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
@@ -223,7 +223,7 @@ func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this int, p_graphics i
     if (0 != jexc):
         return 0
     return 0
-func InputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey int, p_selectedInput int) int:
+func InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this int, p_selectedGameKey int, p_selectedInput int) int:
     var l_selectedGameKey int = p_selectedGameKey
     var l_selectedInput int = p_selectedInput
     var l_stringMaker int = StringMaker__new_0()
@@ -253,11 +253,11 @@ func InputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey int,
     var l_list int = 0
     if true:
         var l_index int = 0
-        var jfirst_N76295 bool = true
+        var jfirst_N75645 bool = true
         while true:
-            if (not jfirst_N76295):
+            if (not jfirst_N75645):
                 l_index = ji((l_index + 1))
-            jfirst_N76295 = false
+            jfirst_N75645 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -277,11 +277,11 @@ func InputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey int,
                 break
             if true:
                 var l_index2 int = 0
-                var jfirst_N76523 bool = true
+                var jfirst_N75873 bool = true
                 while true:
-                    if (not jfirst_N76523):
+                    if (not jfirst_N75873):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N76523 = false
+                    jfirst_N75873 = false
                     if (not jt(jb((l_index2 < l_size2)))):
                         break
                     jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this))
@@ -327,12 +327,12 @@ func InputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey int,
     InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
     InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
     InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
     if (0 != jexc):
         return 0
     InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this))
     return 0
-func InputMappingHelpPaintable__m_get_1__pO(this int, p_keyList int) int:
+func InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this int, p_keyList int) int:
     var l_keyList int = p_keyList
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
@@ -343,11 +343,11 @@ func InputMappingHelpPaintable__m_get_1__pO(this int, p_keyList int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N77712 bool = true
+        var jfirst_N77062 bool = true
         while true:
-            if (not jfirst_N77712):
+            if (not jfirst_N77062):
                 l_index = ji((l_index + 1))
-            jfirst_N77712 = false
+            jfirst_N77062 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
@@ -373,7 +373,7 @@ func InputMappingHelpPaintable__m_get_1__pO(this int, p_keyList int) int:
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)
-func InputMappingHelpPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -399,11 +399,11 @@ func InputMappingHelpPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_beginWidth int = 0
     if true:
         var l_index int = 0
-        var jfirst_N78746 bool = true
+        var jfirst_N78096 bool = true
         while true:
-            if (not jfirst_N78746):
+            if (not jfirst_N78096):
                 l_index = ji((l_index + 1))
-            jfirst_N78746 = false
+            jfirst_N78096 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_y = ji(((ji((l_index + 3))) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this))))
@@ -431,11 +431,11 @@ func InputMappingHelpPaintable__m_paint_1__pO(this int, p_graphics int) int:
                 break
             if true:
                 var l_index2 int = 0
-                var jfirst_N79208 bool = true
+                var jfirst_N78558 bool = true
                 while true:
-                    if (not jfirst_N79208):
+                    if (not jfirst_N78558):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N79208 = false
+                    jfirst_N78558 = false
                     if (not jt(jb((l_index2 < l_size2)))):
                         break
                     l_input = jr_aget(jgetf_objectArray(l_list), l_index2)

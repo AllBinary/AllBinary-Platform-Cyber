@@ -60,7 +60,7 @@ func GameKeyEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this int, p_eventListenerInterface int, p_playerInputId int) int:
+func GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this int, p_eventListenerInterface int, p_playerInputId int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_playerInputId int = p_playerInputId
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
@@ -76,7 +76,7 @@ func GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this int, p_eventListene
     if (0 != jexc):
         return 0
     return 0
-func GameKeyEventHandler__m_addListener_1__pO(this int, p_eventListenerInterface int) int:
+func GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
     if (0 != jexc):
@@ -91,7 +91,7 @@ func GameKeyEventHandler__m_addListener_1__pO(this int, p_eventListenerInterface
     if (0 != jexc):
         return 0
     return 0
-func GameKeyEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_REMOVE_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
     if (0 != jexc):

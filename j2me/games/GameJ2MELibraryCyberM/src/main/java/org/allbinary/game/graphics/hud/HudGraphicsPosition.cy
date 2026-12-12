@@ -51,7 +51,7 @@ func HudGraphicsPosition__m_setAnchor_1__pI(this int, p_anchor int) int:
     return 0
 func HudGraphicsPosition__m_getPoint_0(this int) int:
     return HudGraphicsPosition__uget_point(this)
-func HudGraphicsPosition__m_setPoint_1__pO(this int, p_point int) int:
+func HudGraphicsPosition__m_setPoint_1__pO__xGPoint(this int, p_point int) int:
     var l_point int = p_point
     HudGraphicsPosition__uset_point(this, l_point)
     return 0

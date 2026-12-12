@@ -22,7 +22,7 @@ func SingleLayerLayerProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SingleLayerLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
+func SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_layerManager int = jm_getLayerManager_0(this)
     if (0 != jexc):

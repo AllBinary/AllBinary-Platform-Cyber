@@ -25,14 +25,16 @@ func PaintableLayerComposite__new_1(p_paintableArray int) int:
     if (0 != jexc):
         return 0
     return this
-func PaintableLayerComposite__m_paint_1__pO(this int, p_graphics int) int:
+func PaintableLayerComposite__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if true:
         var l_index int = jr_alen(PaintableLayerComposite__uget_paintableArray(this))
-        var jfirst_N67620 bool = true
+        var jfirst_N66746 bool = true
         while true:
-            jfirst_N67620 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N66746 = false
+            l_index = ji(l_index - 1)
+            var jcond_N66746 int = l_index
+            if (not jt(jb((jcond_N66746 >= 0)))):
                 break
             jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
             if (0 != jexc):
@@ -40,15 +42,17 @@ func PaintableLayerComposite__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func PaintableLayerComposite__m_paintThreed_1__pO(this int, p_graphics int) int:
+func PaintableLayerComposite__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_paintableInterface int = 0
     if true:
         var l_index int = jr_alen(PaintableLayerComposite__uget_paintableArray(this))
-        var jfirst_N67830 bool = true
+        var jfirst_N66956 bool = true
         while true:
-            jfirst_N67830 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N66956 = false
+            l_index = ji(l_index - 1)
+            var jcond_N66956 int = l_index
+            if (not jt(jb((jcond_N66956 >= 0)))):
                 break
             l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index)
             if (0 != jexc):

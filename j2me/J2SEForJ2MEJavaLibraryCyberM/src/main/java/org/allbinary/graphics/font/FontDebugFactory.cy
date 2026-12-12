@@ -33,7 +33,7 @@ func FontDebugFactory__new_0() int:
 func FontDebugFactory__s_getInstance_0() int:
     FontDebugFactory__clinit()
     return FontDebugFactory__sget_instance()
-func FontDebugFactory__m_setFont_2__pOO(this int, p_font int, p_graphics int) int:
+func FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this int, p_font int, p_graphics int) int:
     var l_font int = p_font
     var l_graphics int = p_graphics
     jm_setFont_1__hO__xFont(l_graphics, l_font)

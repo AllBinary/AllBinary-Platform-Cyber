@@ -44,7 +44,7 @@ func KeySpecFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func KeySpecFactory__m_getInstance_2__pSA(this int, p_algorithm int, p_keyData int) int:
+func KeySpecFactory__m_getInstance_2__pSA__xString_byteA(this int, p_algorithm int, p_keyData int) int:
     var l_algorithm int = p_algorithm
     var l_keyData int = p_keyData
     while true:
@@ -52,9 +52,15 @@ func KeySpecFactory__m_getInstance_2__pSA(this int, p_algorithm int, p_keyData i
         if (0 != jexc):
             break
         if jt(jb((0 == jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this))))):
-            return DESKeySpec__new_1(l_keyData)
+            var jreturn_N67661 int = DESKeySpec__new_1(l_keyData)
+            if (jexc != 0):
+                break
+            return jreturn_N67661
         else jt(jb((0 == jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this))))):
-            return DESedeKeySpec__new_1(l_keyData)
+            var jreturn_N67626 int = DESedeKeySpec__new_1(l_keyData)
+            if (jexc != 0):
+                break
+            return jreturn_N67626
         else:
             jthrow(RuntimeException__new_0())
             if (0 != jexc):

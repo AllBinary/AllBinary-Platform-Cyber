@@ -22,7 +22,7 @@ func AllBinaryOrientationSensor__initFields(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryOrientationSensor__m_setListener_1__pO(this int, p_completeMotionGestureInputEventListenerInterface int) int:
+func AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this int, p_completeMotionGestureInputEventListenerInterface int) int:
     var l_completeMotionGestureInputEventListenerInterface int = p_completeMotionGestureInputEventListenerInterface
     AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
     return 0

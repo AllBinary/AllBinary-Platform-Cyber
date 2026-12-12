@@ -30,7 +30,7 @@ func NullAIFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullAIFactory__m_getInstance_3__pOOO(this int, p_hashtable int, p_ownerLayerInterface int, p_gameInput int) int:
+func NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this int, p_hashtable int, p_ownerLayerInterface int, p_gameInput int) int:
     var l_hashtable int = p_hashtable
     var l_ownerLayerInterface int = p_ownerLayerInterface
     var l_gameInput int = p_gameInput

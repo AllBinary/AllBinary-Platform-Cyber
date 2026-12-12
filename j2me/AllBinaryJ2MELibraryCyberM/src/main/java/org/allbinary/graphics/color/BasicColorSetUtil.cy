@@ -34,14 +34,14 @@ func BasicColorSetUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BasicColorSetUtil__m_setBasicColorP_2__pOO(this int, p_graphics int, p_basicColor int) int:
+func BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this int, p_graphics int, p_basicColor int) int:
     var l_graphics int = p_graphics
     var l_basicColor int = p_basicColor
     jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
     if (0 != jexc):
         return 0
     return 0
-func BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this int, p_graphics int, p_basicColor int, p_value int) int:
+func BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this int, p_graphics int, p_basicColor int, p_value int) int:
     var l_graphics int = p_graphics
     var l_basicColor int = p_basicColor
     var l_value int = p_value

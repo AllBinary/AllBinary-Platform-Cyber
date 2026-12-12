@@ -64,8 +64,8 @@ func AbFileSystem__m_readAsString_1__pS(this int, p_fileName int) int:
     var l_bytes int = jr_newArray(1000000)
     if (0 != jexc):
         return 0
-    return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
-func AbFileSystem__m_readAsString_2__pSA(this int, p_fileName int, p_bytes int) int:
+    return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
+func AbFileSystem__m_readAsString_2__pSA__xString_byteA(this int, p_fileName int, p_bytes int) int:
     var l_fileName int = p_fileName
     var l_bytes int = p_bytes
     var l_closeable int = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -76,11 +76,14 @@ func AbFileSystem__m_readAsString_2__pSA(this int, p_fileName int, p_bytes int) 
         if (0 != jexc):
             break
         l_closeable = l_idFile
-        var l_size int = jm_read_1__hA(l_idFile, l_bytes)
+        var l_size int = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         if (0 != jexc):
             break
         if jt(jb((l_size > 0))):
-            return jr_newString3(l_bytes, 0, l_size)
+            var jreturn_N70228 int = jr_newString3(l_bytes, 0, l_size)
+            if (jexc != 0):
+                break
+            return jreturn_N70228
         break
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
@@ -89,17 +92,17 @@ func AbFileSystem__m_readAsString_2__pSA(this int, p_fileName int, p_bytes int) 
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N70581 int = jexc
+        var jsave_N70023 int = jexc
         jexc = 0
         jm_close_1__hO__xAny(this, l_closeable)
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N70581
+            jexc = jsave_N70023
     if (0 != jexc):
         return 0
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-func AbFileSystem__m_close_1__pO(this int, p_closeable int) int:
+func AbFileSystem__m_close_1__pO__xAny(this int, p_closeable int) int:
     var l_closeable int = p_closeable
     while true:
         if jt(jb((0 != l_closeable))):
@@ -107,7 +110,10 @@ func AbFileSystem__m_close_1__pO(this int, p_closeable int) int:
             jm_close_0(l_inputStream)
             if (0 != jexc):
                 break
-        return 1
+        var jreturn_N70595 int = 1
+        if (jexc != 0):
+            break
+        return jreturn_N70595
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

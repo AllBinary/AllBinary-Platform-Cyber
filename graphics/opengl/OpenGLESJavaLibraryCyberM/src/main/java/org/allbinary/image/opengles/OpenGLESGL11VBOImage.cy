@@ -12,19 +12,19 @@ func OpenGLESGL11VBOImage__initFields(this int) int:
     OpenGLESGL11VBOImage__uset_glUtil(this, GLUtil__s_getInstance_0())
     if (0 != jexc):
         return 0
-    OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     OpenGLESGL11VBOImage__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0)}))
     if (0 != jexc):
         return 0
-    OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     OpenGLESGL11VBOImage__uset_regionTextureRectangleFloatArray(this, jr_newArray(8))
     if (0 != jexc):
         return 0
-    OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     return 0
@@ -39,10 +39,10 @@ func OpenGLESGL11VBOImage__init_3(this int, p_image int, p_bitmapFactory int, p_
     jm_initVertices_0(this)
     if (0 != jexc):
         return 0
-    jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)))
+    jm_put_1__hU__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)))
     if (0 != jexc):
         return 0
-    jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)))
+    jm_put_1__hU__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)))
     if (0 != jexc):
         return 0
     return 0
@@ -82,7 +82,7 @@ func OpenGLESGL11VBOImage__m_initVertices_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL11VBOImage__m_set_1__pO(this int, p_gl int) int:
+func OpenGLESGL11VBOImage__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_gl10 int = l_gl
     if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)):
@@ -96,7 +96,7 @@ func OpenGLESGL11VBOImage__m_set_1__pO(this int, p_gl int) int:
         if (0 != jexc):
             return 0
     return 0
-func OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_viewHeight int = p_viewHeight
     var l_x_src int = p_x_src
@@ -191,7 +191,7 @@ func OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_view
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL11VBOImage__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_x int = p_x
     var l_y int = p_y

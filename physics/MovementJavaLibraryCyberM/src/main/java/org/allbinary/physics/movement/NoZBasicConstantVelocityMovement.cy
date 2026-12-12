@@ -35,7 +35,7 @@ func NoZBasicConstantVelocityMovement__new_2(p_basicDecimal int, p_velocityPrope
     if (0 != jexc):
         return 0
     return this
-func NoZBasicConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
+func NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_speedBasicDecimal int = p_speedBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -43,11 +43,11 @@ func NoZBasicConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDeci
     var l_angleFactory int = AngleFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
     if (0 != jexc):
         return 0
     return 0
-func NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this int, p_layer int, p_radius int, p_angle int, p_otherAngle int) int:
+func NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this int, p_layer int, p_radius int, p_angle int, p_otherAngle int) int:
     var l_layer int = p_layer
     var l_radius int = p_radius
     var l_angle int = p_angle
@@ -65,7 +65,7 @@ func NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this int, p_
     if (0 != jexc):
         return 0
     return 0
-func NoZBasicConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+func NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0)
     if (0 != jexc):
@@ -80,11 +80,11 @@ func NoZBasicConstantVelocityMovement__m_stop_0(this int) int:
     return 0
 func NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(this int) int:
     return NoZBasicConstantVelocityMovement__uget_velocityProperties(this)
-func NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this int, p_velocityProperties int) int:
+func NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this int, p_velocityProperties int) int:
     var l_velocityProperties int = p_velocityProperties
     NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0
-func NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this int, p_speedBasicDecimal int) int:
+func NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this int, p_speedBasicDecimal int) int:
     var l_speedBasicDecimal int = p_speedBasicDecimal
     NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
     return 0

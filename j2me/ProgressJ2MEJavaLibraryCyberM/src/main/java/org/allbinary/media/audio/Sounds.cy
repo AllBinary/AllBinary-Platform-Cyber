@@ -60,11 +60,11 @@ func Sounds__m_init_0(this int) int:
         return 0
     if true:
         var l_i int = 0
-        var jfirst_N82500 bool = true
+        var jfirst_N87397 bool = true
         while true:
-            if (not jfirst_N82500):
+            if (not jfirst_N87397):
                 l_i = ji((l_i + 1))
-            jfirst_N82500 = false
+            jfirst_N87397 = false
             if (not jt(jb((l_i < jr_alen(l_soundInterfaceArray))))):
                 break
             var l_soundInterface int = jr_aget(l_soundInterfaceArray, l_i)
@@ -89,7 +89,7 @@ func Sounds__m_init_0(this int) int:
                 jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)))
                 if (0 != jexc):
                     break
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jclass(l_soundInterface))))
                 if (0 != jexc):
                     break
                 jm_putF_3__hSOS(Sounds__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
@@ -123,11 +123,11 @@ func Sounds__m_stopAll_0(this int) int:
     var l_player int = 0
     if true:
         var l_index int = 0
-        var jfirst_N83457 bool = true
+        var jfirst_N88354 bool = true
         while true:
-            if (not jfirst_N83457):
+            if (not jfirst_N88354):
                 l_index = ji((l_index + 1))
-            jfirst_N83457 = false
+            jfirst_N88354 = false
             if (not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))):
                 break
             if jt(jb((0 != jr_aget(l_soundInterfaceArray, l_index)))):
@@ -157,11 +157,11 @@ func Sounds__m_closeAll_0(this int) int:
     var l_player int = 0
     if true:
         var l_index int = 0
-        var jfirst_N83962 bool = true
+        var jfirst_N88859 bool = true
         while true:
-            if (not jfirst_N83962):
+            if (not jfirst_N88859):
                 l_index = ji((l_index + 1))
-            jfirst_N83962 = false
+            jfirst_N88859 = false
             if (not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))):
                 break
             if jt(jb((0 != jr_aget(l_soundInterfaceArray, l_index)))):

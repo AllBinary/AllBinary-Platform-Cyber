@@ -32,11 +32,11 @@ func GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66597 bool = true
+        var jfirst_N66252 bool = true
         while true:
-            if (not jfirst_N66597):
+            if (not jfirst_N66252):
                 l_index = ji((l_index + 1))
-            jfirst_N66597 = false
+            jfirst_N66252 = false
             if (not jt(jb((l_index < l_total)))):
                 break
             var l_inputProcessorCanBeNull int = jr_aget(l_inputProcessorArray, l_index)

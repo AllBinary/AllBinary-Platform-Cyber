@@ -40,7 +40,7 @@ func GravityUtil__new_0() int:
 func GravityUtil__s_getInstance_0() int:
     GravityUtil__clinit()
     return GravityUtil__sget_instance()
-func GravityUtil__m_process_2__pOI(this int, p_velocityProperties int, p_customGravity int) int:
+func GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this int, p_velocityProperties int, p_customGravity int) int:
     var l_velocityProperties int = p_velocityProperties
     var l_customGravity int = p_customGravity
     jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)

@@ -54,7 +54,7 @@ func GameOptionsForm__new_4(p_commandListener int, p_title int, p_backgrounBasic
     if (0 != jexc):
         return 0
     return this
-func GameOptionsForm__m_closeClientInformation_1__pO(this int, p_abeClientInformation int) int:
+func GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     CommandForm__m_close_0(this)
     if (0 != jexc):
@@ -95,11 +95,11 @@ func GameOptionsForm__m_addTextFields_0(this int) int:
     var l_textField int = 0
     if true:
         var l_index int = 0
-        var jfirst_N82791 bool = true
+        var jfirst_N83255 bool = true
         while true:
-            if (not jfirst_N82791):
+            if (not jfirst_N83255):
                 l_index = ji((l_index + 1))
-            jfirst_N82791 = false
+            jfirst_N83255 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
@@ -133,11 +133,11 @@ func GameOptionsForm__m_addConfiguration_0(this int) int:
     var l_gauge int = 0
     if true:
         var l_index int = 0
-        var jfirst_N83429 bool = true
+        var jfirst_N83893 bool = true
         while true:
-            if (not jfirst_N83429):
+            if (not jfirst_N83893):
                 l_index = ji((l_index + 1))
-            jfirst_N83429 = false
+            jfirst_N83893 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -164,7 +164,7 @@ func GameOptionsForm__m_addConfiguration_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameOptionsForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func GameOptionsForm__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     var l_gameCommandsFactory int = GameCommandsFactory__s_getInstance_0()
     if (0 != jexc):
@@ -182,7 +182,7 @@ func GameOptionsForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
+func GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_size int = jm_size_0(this)
     if (0 != jexc):
@@ -190,11 +190,11 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
     var l_item int = 0
     if true:
         var l_index int = 0
-        var jfirst_N84170 bool = true
+        var jfirst_N84634 bool = true
         while true:
-            if (not jfirst_N84170):
+            if (not jfirst_N84634):
                 l_index = ji((l_index + 1))
-            jfirst_N84170 = false
+            jfirst_N84634 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_item = jm_get_1__hI(this, l_index)
@@ -243,11 +243,11 @@ func GameOptionsForm__m_save_1__pO(this int, p_abeClientInformation int) int:
     var l_integer int = 0
     if true:
         var l_index int = 0
-        var jfirst_N84947 bool = true
+        var jfirst_N85411 bool = true
         while true:
-            if (not jfirst_N84947):
+            if (not jfirst_N85411):
                 l_index = ji((l_index + 1))
-            jfirst_N84947 = false
+            jfirst_N85411 = false
             if (not jt(jb((l_index < l_size2)))):
                 break
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index)

@@ -48,7 +48,7 @@ func LevelHudWidget__new_3(p_maxlevel int, p_location int, p_direction int) int:
     if (0 != jexc):
         return 0
     return this
-func LevelHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -98,13 +98,13 @@ func LevelHudWidget__m_isComplete_0(this int) int:
     else:
         return 1
     return 0
-func LevelHudWidget__m_paint_1__pO(this int, p_graphics int) int:
+func LevelHudWidget__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this))
     if (0 != jexc):
         return 0
     return 0
-func LevelHudWidget__m_paintThreed_1__pO(this int, p_graphics int) int:
+func LevelHudWidget__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

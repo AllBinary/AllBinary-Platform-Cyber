@@ -34,7 +34,7 @@ func AllBinaryCollisionManager__new_0() int:
 func AllBinaryCollisionManager__s_getInstance_0() int:
     AllBinaryCollisionManager__clinit()
     return AllBinaryCollisionManager__sget_allBinaryCollisionManager()
-func AllBinaryCollisionManager__m_process_3__pOOI(this int, p_layerManager int, p_collidableInterfaceCompositeInterface int, p_startIndex int) int:
+func AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this int, p_layerManager int, p_collidableInterfaceCompositeInterface int, p_startIndex int) int:
     var l_layerManager int = p_layerManager
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_startIndex int = p_startIndex
@@ -43,11 +43,11 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this int, p_layerManager int, 
         return 0
     if true:
         var l_index int = ji((l_startIndex + 1))
-        var jfirst_N69963 bool = true
+        var jfirst_N71981 bool = true
         while true:
-            if (not jfirst_N69963):
+            if (not jfirst_N71981):
                 l_index = ji((l_index + 1))
-            jfirst_N69963 = false
+            jfirst_N71981 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_collidableInterfaceCompositeInterface2 int = jm_getLayerAt_1__hI(l_layerManager, l_index)
@@ -59,7 +59,7 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this int, p_layerManager int, 
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryCollisionManager__m_collide_3__pOOO(this int, p_layerManager int, p_collidableInterfaceCompositeInterface int, p_collidableInterfaceCompositeInterface2 int) int:
+func AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this int, p_layerManager int, p_collidableInterfaceCompositeInterface int, p_collidableInterfaceCompositeInterface2 int) int:
     var l_layerManager int = p_layerManager
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_collidableInterfaceCompositeInterface2 int = p_collidableInterfaceCompositeInterface2

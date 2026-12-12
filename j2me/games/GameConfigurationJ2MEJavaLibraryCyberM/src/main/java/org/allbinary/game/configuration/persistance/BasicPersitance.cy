@@ -43,24 +43,24 @@ func BasicPersitance__new_1(p_recordId int) int:
     if (0 != jexc):
         return 0
     return this
-func BasicPersitance__m_deleteRecoreStore_1__pO(this int, p_abeClientInformation int) int:
+func BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
     if (0 != jexc):
         return 0
     return 0
-func BasicPersitance__m_deleteAll_1__pO(this int, p_abeClientInformation int) int:
+func BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_size int = jm_size_0(BasicPersitance__uget_idList(this))
     if (0 != jexc):
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69509 bool = true
+        var jfirst_N69950 bool = true
         while true:
-            if (not jfirst_N69509):
+            if (not jfirst_N69950):
                 l_index = ji((l_index + 1))
-            jfirst_N69509 = false
+            jfirst_N69950 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_integer int = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index)
@@ -75,7 +75,7 @@ func BasicPersitance__m_deleteAll_1__pO(this int, p_abeClientInformation int) in
     if (0 != jexc):
         return 0
     return 0
-func BasicPersitance__m_delete_2__pOI(this int, p_abeClientInformation int, p_deleteId int) int:
+func BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this int, p_abeClientInformation int, p_deleteId int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_deleteId int = p_deleteId
     var l_recordStore int = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -97,7 +97,7 @@ func BasicPersitance__m_delete_2__pOI(this int, p_abeClientInformation int, p_de
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N69820 int = jexc
+        var jsave_N70261 int = jexc
         jexc = 0
         if jt(jb((0 != l_recordStore))):
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
@@ -107,11 +107,11 @@ func BasicPersitance__m_delete_2__pOI(this int, p_abeClientInformation int, p_de
             if (0 != jexc):
                 return 0
         if (0 == jexc):
-            jexc = jsave_N69820
+            jexc = jsave_N70261
     if (0 != jexc):
         return 0
     return 0
-func BasicPersitance__m_getRecordId_1__pO(this int, p_abeClientInformation int) int:
+func BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
 func BasicPersitance__m_getList_0(this int) int:

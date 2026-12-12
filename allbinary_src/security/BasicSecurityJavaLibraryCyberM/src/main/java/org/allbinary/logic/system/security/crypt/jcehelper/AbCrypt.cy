@@ -53,7 +53,7 @@ func AbCrypt__m_init_1__pS(this int, p_keyAsString int) int:
         var l_key int = jm_getByteArray_1__hS(AbCrypt__uget_tsUtil(this), l_keyAsString)
         if (0 != jexc):
             break
-        var l_keySpec int = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
+        var l_keySpec int = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
         if (0 != jexc):
             break
         var l_keyFactory int = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this))
@@ -78,10 +78,13 @@ func AbCrypt__m_init_1__pS(this int, p_keyAsString int) int:
     if (0 != jexc):
         return 0
     return 0
-func AbCrypt__m_encrypt_1__pA(this int, p_array int) int:
+func AbCrypt__m_encrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     while true:
-        return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+        var jreturn_N70216 int = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+        if (jexc != 0):
+            break
+        return jreturn_N70216
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -92,10 +95,13 @@ func AbCrypt__m_encrypt_1__pA(this int, p_array int) int:
     if (0 != jexc):
         return 0
     return 0
-func AbCrypt__m_decrypt_1__pA(this int, p_array int) int:
+func AbCrypt__m_decrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     while true:
-        return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+        var jreturn_N70440 int = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+        if (jexc != 0):
+            break
+        return jreturn_N70440
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

@@ -71,7 +71,7 @@ func Tokenizer__m_getInsideSep_1__pS(this int, p_string int) int:
     if (0 != jexc):
         return 0
     return l_tokenList
-func Tokenizer__m_getTokensFromString_2__pSO(this int, p_string int, p_tokenVector int) int:
+func Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this int, p_string int, p_tokenVector int) int:
     var l_string int = p_string
     var l_tokenVector int = p_tokenVector
     var l_index int = 0
@@ -95,7 +95,7 @@ func Tokenizer__m_getTokensFromString_2__pSO(this int, p_string int, p_tokenVect
     if (0 != jexc):
         return 0
     return l_tokenVector
-func Tokenizer__m_getTokens_1__pO(this int, p_stringVector int) int:
+func Tokenizer__m_getTokens_1__pO__xBasicArrayList(this int, p_stringVector int) int:
     var l_stringVector int = p_stringVector
     var l_tokenHashtable int = jm_createHashtable_0(StdUtil__s_getInstance_0())
     if (0 != jexc):
@@ -109,11 +109,11 @@ func Tokenizer__m_getTokens_1__pO(this int, p_stringVector int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69647 bool = true
+        var jfirst_N71099 bool = true
         while true:
-            if (not jfirst_N69647):
+            if (not jfirst_N71099):
                 l_index = ji((l_index + 1))
-            jfirst_N69647 = false
+            jfirst_N71099 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)

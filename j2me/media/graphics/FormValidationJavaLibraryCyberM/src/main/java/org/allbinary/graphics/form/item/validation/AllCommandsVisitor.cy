@@ -22,7 +22,7 @@ func AllCommandsVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllCommandsVisitor__m_visit_1__pO(this int, p_anyType int) int:
+func AllCommandsVisitor__m_visit_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return jgetf_TRUE(BooleanFactory__s_getInstance_0())
 

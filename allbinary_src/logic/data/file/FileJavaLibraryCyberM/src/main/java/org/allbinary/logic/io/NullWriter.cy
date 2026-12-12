@@ -33,7 +33,7 @@ func NullWriter__new_0() int:
 func NullWriter__m_write_1__pI(this int, p_c int) int:
     var l_c int = p_c
     return 0
-func NullWriter__m_write_3__pAII(this int, p_cbuf int, p_off int, p_len int) int:
+func NullWriter__m_write_3__pAII__xcharA_int_int(this int, p_cbuf int, p_off int, p_len int) int:
     var l_cbuf int = p_cbuf
     var l_off int = p_off
     var l_len int = p_len

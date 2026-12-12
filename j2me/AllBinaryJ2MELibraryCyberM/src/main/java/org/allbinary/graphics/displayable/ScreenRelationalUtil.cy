@@ -33,7 +33,7 @@ func ScreenRelationalUtil__new_0() int:
 func ScreenRelationalUtil__s_getInstance_0() int:
     ScreenRelationalUtil__clinit()
     return ScreenRelationalUtil__sget_instance()
-func ScreenRelationalUtil__m_getScaleImage_1__pO(this int, p_image int) int:
+func ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
 func ScreenRelationalUtil__m_getScaleWH_2__pII(this int, p_aWidth int, p_aHeight int) int:

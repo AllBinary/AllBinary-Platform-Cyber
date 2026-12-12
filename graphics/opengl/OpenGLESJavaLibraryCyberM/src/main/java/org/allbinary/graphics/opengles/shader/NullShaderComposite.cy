@@ -62,7 +62,7 @@ func NullShaderComposite_1__new_9(p_jouter int, a1 int, a2 int, a3 int, a4 int, 
     if (0 != jexc):
         return 0
     return this
-func NullShaderComposite_1__m_init_1__pO(this int, p_gl int) int:
+func NullShaderComposite_1__m_init_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 

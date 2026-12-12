@@ -38,7 +38,7 @@ func AdjustedImageBaseRotationAnimation__m_init_2__pII(this int, p_dx int, p_dy 
     AdjustedImageBaseRotationAnimation__uset_dx(this, l_dx)
     AdjustedImageBaseRotationAnimation__uset_dy(this, l_dy)
     return 0
-func AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

@@ -40,7 +40,7 @@ func DisplayPointScalar__m_processX_1__pI(this int, p_value int) int:
 func DisplayPointScalar__m_processY_1__pI(this int, p_value int) int:
     var l_value int = p_value
     return l_value
-func DisplayPointScalar__m_process_1__pO(this int, p_point int) int:
+func DisplayPointScalar__m_process_1__pO__xGPoint(this int, p_point int) int:
     var l_point int = p_point
     return l_point
 

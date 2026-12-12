@@ -25,11 +25,11 @@ func OpenGLObject3dProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLObject3dProcessor__m_process_2__pOO(this int, p_gl int, p_object3d int) int:
+func OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this int, p_gl int, p_object3d int) int:
     var l_gl int = p_gl
     var l_object3d int = p_object3d
     return 0
-func OpenGLObject3dProcessor__m_process_3__pOOI(this int, p_gl int, p_object3d int, p_index int) int:
+func OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this int, p_gl int, p_object3d int, p_index int) int:
     var l_gl int = p_gl
     var l_object3d int = p_object3d
     var l_index int = p_index

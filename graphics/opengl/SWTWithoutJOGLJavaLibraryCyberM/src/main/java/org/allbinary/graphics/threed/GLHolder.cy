@@ -26,15 +26,15 @@ func GLHolder__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func GLHolder__m_runOnSurfaceCreated_1__pO(this int, p_renderer int) int:
+func GLHolder__m_runOnSurfaceCreated_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     return 0
-func GLHolder__m_runOnSurfaceChanged_3__pOII(this int, p_renderer int, p_width int, p_height int) int:
+func GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this int, p_renderer int, p_width int, p_height int) int:
     var l_renderer int = p_renderer
     var l_width int = p_width
     var l_height int = p_height
     return 0
-func GLHolder__m_run_1__pO(this int, p_renderer int) int:
+func GLHolder__m_run_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     return 0
 

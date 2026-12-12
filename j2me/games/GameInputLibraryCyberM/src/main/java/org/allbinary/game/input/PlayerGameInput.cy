@@ -30,7 +30,7 @@ func PlayerGameInput__new_3(p_gameKeyEventList int, p_removalGameKeyEventList in
     if (0 != jexc):
         return 0
     return this
-func PlayerGameInput__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
@@ -39,13 +39,13 @@ func PlayerGameInput__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) 
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameInput__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameInput__m_onDownKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
@@ -54,22 +54,22 @@ func PlayerGameInput__m_onDownKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameInput__m_onDownKey_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onDownKey_1__pO__xInteger(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)))
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameInput__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
         return 0
     return 0
-func PlayerGameInput__m_onUpKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func PlayerGameInput__m_onEvent_1__pO(this int, p_eventObject int) int:
+func PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):

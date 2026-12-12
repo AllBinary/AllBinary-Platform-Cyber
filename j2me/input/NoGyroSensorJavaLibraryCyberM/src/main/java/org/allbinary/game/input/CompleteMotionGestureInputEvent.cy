@@ -59,7 +59,7 @@ func CompleteMotionGestureInputEvent__m_setName_1__pS(this int, p_name int) int:
     return 0
 func CompleteMotionGestureInputEvent__m_getName_0(this int) int:
     return CompleteMotionGestureInputEvent__uget_name(this)
-func CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this int, p_motionGestureInput int) int:
+func CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this int, p_motionGestureInput int) int:
     var l_motionGestureInput int = p_motionGestureInput
     CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)
     return 0

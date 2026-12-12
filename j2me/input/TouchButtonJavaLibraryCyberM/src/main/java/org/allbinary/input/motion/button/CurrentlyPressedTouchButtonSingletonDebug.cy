@@ -61,7 +61,7 @@ func CurrentlyPressedTouchButtonSingletonDebug__new_0() int:
 func CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() int:
     CurrentlyPressedTouchButtonSingletonDebug__clinit()
     return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC()
-func CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this int, p_append int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(this int, p_append int, p_touchButtonInput int) int:
     var l_append int = p_append
     var l_touchButtonInput int = p_touchButtonInput
     var l_stringBuffer int = StringMaker__new_0()
@@ -107,31 +107,31 @@ func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(this int)
     if (0 != jexc):
         return 0
     return 0
-func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
     if (0 != jexc):
         return 0
     return 0
-func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
     if (0 != jexc):
         return 0
     return 0
-func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
     if (0 != jexc):
         return 0
     return 0
-func CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
     if (0 != jexc):
         return 0
     return 0
-func CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
     if (0 != jexc):
@@ -149,7 +149,7 @@ func CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(this int, p_ind
     if (0 != jexc):
         return 0
     return l_touchButtonInput
-func CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     var l_isRemoved int = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput)
     if (0 != jexc):
@@ -161,7 +161,7 @@ func CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this int, p_touch
     if (0 != jexc):
         return 0
     return l_isRemoved
-func CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this int, p_touchButtonInput int) int:
+func CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput)
     if (0 != jexc):

@@ -105,24 +105,24 @@ func AbFile__m_deleteOnExit_0(this int) int:
     return 0
 func AbFile__m_list_0(this int) int:
     return jm_list_0(AbFile__uget_file(this))
-func AbFile__m_listWithFilter_1__pO(this int, p_filter int) int:
+func AbFile__m_listWithFilter_1__pO__xFilenameFilter(this int, p_filter int) int:
     var l_filter int = p_filter
     return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
 func AbFile__m_listFiles_0(this int) int:
     return jm_listFiles_0(AbFile__uget_file(this))
-func AbFile__m_listFilesFileNameFilter_1__pO(this int, p_filter int) int:
+func AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this int, p_filter int) int:
     var l_filter int = p_filter
     return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
-func AbFile__m_listFilesFileFilter_1__pO(this int, p_filter int) int:
+func AbFile__m_listFilesFileFilter_1__pO__xFileFilter(this int, p_filter int) int:
     var l_filter int = p_filter
     return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
 func AbFile__m_mkdir_0(this int) int:
     return jm_mkdir_0(AbFile__uget_file(this))
 func AbFile__m_mkdirs_0(this int) int:
     return jm_mkdirs_0(AbFile__uget_file(this))
-func AbFile__m_renameTo_1__pO(this int, p_dest int) int:
+func AbFile__m_renameTo_1__pO__xAbFile(this int, p_dest int) int:
     var l_dest int = p_dest
-    return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest))
+    return jm_renameTo_1__hO__xFile(AbFile__uget_file(this), jm_getFile_0(l_dest))
 func AbFile__m_setLastModified_1__pL(this int, p_time int) int:
     var l_time int = p_time
     return jm_setLastModified_1__hL(AbFile__uget_file(this), l_time)
@@ -157,10 +157,10 @@ func AbFile__m_getFreeSpace_0(this int) int:
     return jm_getFreeSpace_0(AbFile__uget_file(this))
 func AbFile__m_getUsableSpace_0(this int) int:
     return jm_getUsableSpace_0(AbFile__uget_file(this))
-func AbFile__m_compareTo_1__pO(this int, p_pathname int) int:
+func AbFile__m_compareTo_1__pO__xFile(this int, p_pathname int) int:
     var l_pathname int = p_pathname
     return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
-func AbFile__m_equals_1__pO(this int, p_obj int) int:
+func AbFile__m_equals_1__pO__xAny(this int, p_obj int) int:
     var l_obj int = p_obj
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)
 func AbFile__m_hashCode_0(this int) int:

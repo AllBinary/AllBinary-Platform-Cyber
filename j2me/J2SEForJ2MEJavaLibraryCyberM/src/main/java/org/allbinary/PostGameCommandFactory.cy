@@ -33,7 +33,7 @@ func PostGameCommandFactory__new_0() int:
 func PostGameCommandFactory__s_getInstance_0() int:
     PostGameCommandFactory__clinit()
     return PostGameCommandFactory__sget_instance()
-func PostGameCommandFactory__m_addCommands_1__pO(this int, p_canvas int) int:
+func PostGameCommandFactory__m_addCommands_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
     if (0 != jexc):

@@ -46,7 +46,7 @@ func CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this int, p_insta
     if (0 != jexc):
         return 0
     return CustomTextBoxIndexedAnimation__new_1(l_customTextBox)
-func CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     var l_fontSize int = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this))
     CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)

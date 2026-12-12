@@ -43,16 +43,16 @@ func BasicArrayListUtil__new_0() int:
 func BasicArrayListUtil__s_getInstance_0() int:
     BasicArrayListUtil__clinit()
     return BasicArrayListUtil__sget_instance()
-func BasicArrayListUtil__m_getRandom_1__pO(this int, p_list int) int:
+func BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_i_random int = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
     if (0 != jexc):
         return 0
     return jr_aget(jgetf_objectArray(l_list), l_i_random)
-func BasicArrayListUtil__m_getRandomIndex_1__pO(this int, p_list int) int:
+func BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list))
-func BasicArrayListUtil__m_reverse_1__pO(this int, p_list int) int:
+func BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_lastMinusOneIndex int = ji((jm_size_0(l_list) - 2))
     if (0 != jexc):
@@ -62,18 +62,18 @@ func BasicArrayListUtil__m_reverse_1__pO(this int, p_list int) int:
     var l_secondSwapIndex int = 0
     if true:
         var l_index int = 0
-        var jfirst_N68114 bool = true
+        var jfirst_N68332 bool = true
         while true:
-            if (not jfirst_N68114):
+            if (not jfirst_N68332):
                 l_index = ji((l_index + 1))
-            jfirst_N68114 = false
+            jfirst_N68332 = false
             if (not jt(jb((l_index <= l_size)))):
                 break
             l_secondSwapIndex = ji((l_lastMinusOneIndex - l_index))
             l_temp = jm_removeAt_1__hI(l_list, l_index)
             if (0 != jexc):
                 break
-            jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
+            jm_addAt_2__hIU__xint_Any(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
             if (0 != jexc):
                 break
             jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp)
@@ -82,7 +82,7 @@ func BasicArrayListUtil__m_reverse_1__pO(this int, p_list int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicArrayListUtil__m_log_1__pO(this int, p_list int) int:
+func BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_S_LABEL int = jr_str(' s: ')
     var l_size int = jm_size_0(l_list)
@@ -99,11 +99,11 @@ func BasicArrayListUtil__m_log_1__pO(this int, p_list int) int:
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N68640 bool = true
+        var jfirst_N68858 bool = true
         while true:
-            if (not jfirst_N68640):
+            if (not jfirst_N68858):
                 l_index = ji((l_index - 1))
-            jfirst_N68640 = false
+            jfirst_N68858 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_usedList int = jr_aget(jgetf_objectArray(l_list), l_index)

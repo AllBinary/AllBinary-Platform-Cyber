@@ -33,7 +33,7 @@ func ItemIndexPaintable__new_0() int:
 func ItemIndexPaintable__s_getInstance_0() int:
     ItemIndexPaintable__clinit()
     return ItemIndexPaintable__sget_instance()
-func ItemIndexPaintable__m_paint_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item

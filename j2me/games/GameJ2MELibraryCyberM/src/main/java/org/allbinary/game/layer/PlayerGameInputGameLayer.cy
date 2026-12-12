@@ -37,10 +37,10 @@ func PlayerGameInputGameLayer__m_getPlayerGameInput_0(this int) int:
     return PlayerGameInputGameLayer__uget_playerGameInput(this)
 func PlayerGameInputGameLayer__m_initInputProcessors_0(this int) int:
     return 0
-func PlayerGameInputGameLayer__m_processInput_1__pO(this int, p_myManager int) int:
+func PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this int, p_myManager int) int:
     var l_myManager int = p_myManager
     return 0
-func PlayerGameInputGameLayer__m_paint_1__pO(this int, p_graphics int) int:
+func PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

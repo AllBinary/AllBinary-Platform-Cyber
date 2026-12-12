@@ -33,7 +33,7 @@ func OpenGLESImageDraw__new_0() int:
 func OpenGLESImageDraw__s_getInstance_0() int:
     OpenGLESImageDraw__clinit()
     return OpenGLESImageDraw__sget_instance()
-func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
+func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_viewHeight int = p_viewHeight
     var l_x_src int = p_x_src
@@ -44,7 +44,7 @@ func OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHei
     var l_y int = p_y
     var l_z int = p_z
     return 0
-func OpenGLESImageDraw__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_z int) int:
+func OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_x int = p_x
     var l_y int = p_y

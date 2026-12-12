@@ -51,11 +51,11 @@ func GroupLayerManagerListener__m_clear_0(this int) int:
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N71357 bool = true
+        var jfirst_N82659 bool = true
         while true:
-            if (not jfirst_N71357):
+            if (not jfirst_N82659):
                 l_index = ji((l_index - 1))
-            jfirst_N71357 = false
+            jfirst_N82659 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)
@@ -67,19 +67,19 @@ func GroupLayerManagerListener__m_clear_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(this int, p_groupInterfaceCompositeInterface int) int:
+func GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface(this int, p_groupInterfaceCompositeInterface int) int:
     var l_groupInterfaceCompositeInterface int = p_groupInterfaceCompositeInterface
     var l_groupInterfaceArray int = jm_getGroupInterface_0(l_groupInterfaceCompositeInterface)
     if (0 != jexc):
         return 0
     return jm_getGroupSize_1__hO(this, jr_aget(l_groupInterfaceArray, 0))
-func GroupLayerManagerListener__m_getGroupSize_1__pO(this int, p_groupInterface int) int:
+func GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup(this int, p_groupInterface int) int:
     var l_groupInterface int = p_groupInterface
     var l_id int = jm_getGroupId_0(l_groupInterface)
     if (0 != jexc):
         return 0
     return jm_getGroupSizeById_1__hI(this, l_id)
-func GroupLayerManagerListener__m_getList_1__pO(this int, p_groupInterface int) int:
+func GroupLayerManagerListener__m_getList_1__pO__xGroup(this int, p_groupInterface int) int:
     var l_groupInterface int = p_groupInterface
     var l_id int = jm_getGroupId_0(l_groupInterface)
     if (0 != jexc):
@@ -100,7 +100,7 @@ func GroupLayerManagerListener__m_getGroupSizeById_1__pI(this int, p_groupId int
     if (0 != jexc):
         return 0
     return l_size
-func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this int, p_groupInterface int) int:
+func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this int, p_groupInterface int) int:
     var l_groupInterface int = p_groupInterface
     var l_id int = jm_getGroupId_0(l_groupInterface)
     if (0 != jexc):
@@ -110,11 +110,11 @@ func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this int, p_group
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N72390 bool = true
+        var jfirst_N83692 bool = true
         while true:
-            if (not jfirst_N72390):
+            if (not jfirst_N83692):
                 l_index = ji((l_index - 1))
-            jfirst_N72390 = false
+            jfirst_N83692 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jb((not jr_ieq(l_id, l_index)))):
@@ -129,7 +129,7 @@ func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this int, p_group
     if (0 != jexc):
         return 0
     return 1
-func GroupLayerManagerListener__m_isIdInList_2__pIO(this int, p_id int, p_excludeGroupList int) int:
+func GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this int, p_id int, p_excludeGroupList int) int:
     var l_id int = p_id
     var l_excludeGroupList int = p_excludeGroupList
     var l_size int = jm_size_0(l_excludeGroupList)
@@ -140,11 +140,11 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this int, p_id int, p_exclud
     var l_groupId int = 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N72862 bool = true
+        var jfirst_N84164 bool = true
         while true:
-            if (not jfirst_N72862):
+            if (not jfirst_N84164):
                 l_index = ji((l_index - 1))
-            jfirst_N72862 = false
+            jfirst_N84164 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_groupInterfaceArray = jr_aget(jgetf_objectArray(l_excludeGroupList), l_index)
@@ -153,11 +153,11 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this int, p_id int, p_exclud
             var l_size2 int = jr_alen(l_groupInterfaceArray)
             if true:
                 var l_index2 int = 0
-                var jfirst_N72978 bool = true
+                var jfirst_N84280 bool = true
                 while true:
-                    if (not jfirst_N72978):
+                    if (not jfirst_N84280):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N72978 = false
+                    jfirst_N84280 = false
                     if (not jt(jb((l_index2 < l_size2)))):
                         break
                     l_groupInterface = jr_aget(l_groupInterfaceArray, l_index2)
@@ -173,7 +173,7 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this int, p_id int, p_exclud
     if (0 != jexc):
         return 0
     return 0
-func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this int, p_excludeGroupList int, p_maxSize int) int:
+func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(this int, p_excludeGroupList int, p_maxSize int) int:
     var l_excludeGroupList int = p_excludeGroupList
     var l_maxSize int = p_maxSize
     var l_size int = jm_size_0(GroupLayerManagerListener__uget_list(this))
@@ -181,11 +181,11 @@ func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this int, p_e
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N73379 bool = true
+        var jfirst_N84681 bool = true
         while true:
-            if (not jfirst_N73379):
+            if (not jfirst_N84681):
                 l_index = ji((l_index - 1))
-            jfirst_N73379 = false
+            jfirst_N84681 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList))):
@@ -206,13 +206,13 @@ func GroupLayerManagerListener__m_init_1__pI(this int, p_total int) int:
     if (0 != jexc):
         return 0
     return 0
-func GroupLayerManagerListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this int, p_layerManagerEvent int) int:
+func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     var l_layerInterface int = jm_getLayerInterface_0(l_layerManagerEvent)
     if (0 != jexc):
@@ -225,11 +225,11 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this int, p_la
     var l_groupList int = 0
     if true:
         var l_index int = 0
-        var jfirst_N74131 bool = true
+        var jfirst_N85433 bool = true
         while true:
-            if (not jfirst_N74131):
+            if (not jfirst_N85433):
                 l_index = ji((l_index + 1))
-            jfirst_N74131 = false
+            jfirst_N85433 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
@@ -251,7 +251,7 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this int, p_la
     if (0 != jexc):
         return 0
     return 0
-func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this int, p_layerManagerEvent int) int:
+func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     var l_layerInterface int = jm_getLayerInterface_0(l_layerManagerEvent)
     if (0 != jexc):
@@ -264,11 +264,11 @@ func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this int, p_la
     var l_groupList int = 0
     if true:
         var l_index int = 0
-        var jfirst_N74796 bool = true
+        var jfirst_N86098 bool = true
         while true:
-            if (not jfirst_N74796):
+            if (not jfirst_N86098):
                 l_index = ji((l_index + 1))
-            jfirst_N74796 = false
+            jfirst_N86098 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
@@ -299,11 +299,11 @@ func GroupLayerManagerListener__m_log_0(this int) int:
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N75334 bool = true
+        var jfirst_N86636 bool = true
         while true:
-            if (not jfirst_N75334):
+            if (not jfirst_N86636):
                 l_index = ji((l_index - 1))
-            jfirst_N75334 = false
+            jfirst_N86636 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_groupList int = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)

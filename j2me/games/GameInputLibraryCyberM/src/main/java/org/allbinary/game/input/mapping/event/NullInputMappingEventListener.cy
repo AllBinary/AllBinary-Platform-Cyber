@@ -30,10 +30,10 @@ func NullInputMappingEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this int, p_inputMappingEvent int) int:
+func NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this int, p_inputMappingEvent int) int:
     var l_inputMappingEvent int = p_inputMappingEvent
     return 0
-func NullInputMappingEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     return 0
 

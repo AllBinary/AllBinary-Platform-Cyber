@@ -74,7 +74,7 @@ func LogFormatUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LogFormatUtil__m_get_4__pSSSO(this int, p_className int, p_functionName int, p_specialMessage int, p_exception int) int:
+func LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this int, p_className int, p_functionName int, p_specialMessage int, p_exception int) int:
     var l_className int = p_className
     var l_functionName int = p_functionName
     var l_specialMessage int = p_specialMessage
@@ -82,7 +82,7 @@ func LogFormatUtil__m_get_4__pSSSO(this int, p_className int, p_functionName int
     var l_stringBuffer int = jm_getF_2__hSS(this, l_className, l_functionName)
     if (0 != jexc):
         return 0
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+    jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
@@ -137,7 +137,7 @@ func LogFormatUtil__m_getF_2__pSS(this int, p_className int, p_functionName int)
     if (0 != jexc):
         return 0
     return l_stringBuffer
-func LogFormatUtil__m_getO_1__pO(this int, p_exception int) int:
+func LogFormatUtil__m_getO_1__pO__xAny(this int, p_exception int) int:
     var l_exception int = p_exception
     if jt(jb((not jr_ieq(l_exception, jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))):
         var l_stringBuffer int = StringMaker__new_0()

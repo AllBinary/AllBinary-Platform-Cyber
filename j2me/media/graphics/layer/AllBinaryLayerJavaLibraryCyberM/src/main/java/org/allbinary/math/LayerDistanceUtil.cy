@@ -37,7 +37,7 @@ func LayerDistanceUtil__new_0() int:
 func LayerDistanceUtil__s_getInstance_0() int:
     LayerDistanceUtil__clinit()
     return LayerDistanceUtil__sget_instance()
-func LayerDistanceUtil__m_getDistance_2__pOO(this int, p_layerInterface int, p_layerInterface2 int) int:
+func LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this int, p_layerInterface int, p_layerInterface2 int) int:
     var l_layerInterface int = p_layerInterface
     var l_layerInterface2 int = p_layerInterface2
     var l_dx int = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
@@ -47,7 +47,7 @@ func LayerDistanceUtil__m_getDistance_2__pOO(this int, p_layerInterface int, p_l
     if (0 != jexc):
         return 0
     return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))))
-func LayerDistanceUtil__m_getDistance3D_2__pOO(this int, p_layerInterface int, p_layerInterface2 int) int:
+func LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this int, p_layerInterface int, p_layerInterface2 int) int:
     var l_layerInterface int = p_layerInterface
     var l_layerInterface2 int = p_layerInterface2
     var l_dx int = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
@@ -60,7 +60,7 @@ func LayerDistanceUtil__m_getDistance3D_2__pOO(this int, p_layerInterface int, p
     if (0 != jexc):
         return 0
     return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz))))))
-func LayerDistanceUtil__m_getDistanceAt_2__pOO(this int, p_layerInterface int, p_point int) int:
+func LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this int, p_layerInterface int, p_point int) int:
     var l_layerInterface int = p_layerInterface
     var l_point int = p_point
     var l_dx int = ji((jm_getXP_0(l_layerInterface) - jm_getX_0(l_point)))

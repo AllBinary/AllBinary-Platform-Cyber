@@ -55,11 +55,11 @@ func InputFactory__init_0(this int) int:
     var l_size int = jr_alen(InputFactory__uget_inputIntegerArray(this))
     if true:
         var l_index int = 0
-        var jfirst_N68488 bool = true
+        var jfirst_N68016 bool = true
         while true:
-            if (not jfirst_N68488):
+            if (not jfirst_N68016):
                 l_index = ji((l_index + 1))
-            jfirst_N68488 = false
+            jfirst_N68016 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this))
@@ -75,7 +75,7 @@ func InputFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func InputFactory__m_add_2__pIO(this int, p_id int, p_input int) int:
+func InputFactory__m_add_2__pIO__xint_Input(this int, p_id int, p_input int) int:
     var l_id int = p_id
     var l_input int = p_input
     jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input)

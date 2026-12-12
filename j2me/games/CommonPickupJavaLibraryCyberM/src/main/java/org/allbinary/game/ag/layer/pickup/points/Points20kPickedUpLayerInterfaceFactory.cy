@@ -46,7 +46,7 @@ func Points20kPickedUpLayerInterfaceFactory__m_getTotal_0(this int) int:
 func Points20kPickedUpLayerInterfaceFactory__s_getInstance_0() int:
     Points20kPickedUpLayerInterfaceFactory__clinit()
     return Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
-func Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(this int, p_sourceLayerInterface int) int:
+func Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if (0 != jexc):

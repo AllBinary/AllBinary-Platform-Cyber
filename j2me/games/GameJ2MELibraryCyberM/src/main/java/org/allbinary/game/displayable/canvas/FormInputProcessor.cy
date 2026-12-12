@@ -72,7 +72,7 @@ func FormInputProcessor__m_keyPressedByDevice_2__pII(this int, p_keyCode int, p_
     if (0 != jexc):
         return 0
     return 0
-func FormInputProcessor__m_keyReleasedByDevice_3__pOII(this int, p_canvas int, p_keyCode int, p_deviceId int) int:
+func FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this int, p_canvas int, p_keyCode int, p_deviceId int) int:
     var l_canvas int = p_canvas
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId

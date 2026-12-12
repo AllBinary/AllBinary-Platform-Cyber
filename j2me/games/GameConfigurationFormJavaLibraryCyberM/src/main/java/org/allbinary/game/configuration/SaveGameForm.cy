@@ -64,7 +64,7 @@ func SaveGameForm__new_4(p_commandListener int, p_title int, p_backgrounBasicCol
     if (0 != jexc):
         return 0
     return this
-func SaveGameForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func SaveGameForm__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     var l_gameCommandsFactory int = GameCommandsFactory__s_getInstance_0()
     if (0 != jexc):

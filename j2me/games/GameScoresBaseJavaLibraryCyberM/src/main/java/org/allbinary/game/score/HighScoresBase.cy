@@ -26,14 +26,14 @@ func HighScoresBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HighScoresBase__m_fetchHighScores_2__pOO(this int, p_gameInfo int, p_highScoresResultsListener int) int:
+func HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this int, p_gameInfo int, p_highScoresResultsListener int) int:
     var l_gameInfo int = p_gameInfo
     var l_highScoresResultsListener int = p_highScoresResultsListener
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this int, p_gameInfo int, p_highScoresResultsListener int, p_preload int) int:
+func HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this int, p_gameInfo int, p_highScoresResultsListener int, p_preload int) int:
     var l_gameInfo int = p_gameInfo
     var l_highScoresResultsListener int = p_highScoresResultsListener
     var l_preload int = p_preload

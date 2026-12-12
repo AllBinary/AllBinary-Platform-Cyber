@@ -32,7 +32,7 @@ func AbeClientInformation__new_4(p_name int, p_version int, p_specialName int, p
     return this
 func AbeClientInformation__m_init_0(this int) int:
     while true:
-        jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
+        jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
         if (0 != jexc):
             break
         var l_licenseInitInfo int = jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
@@ -41,7 +41,7 @@ func AbeClientInformation__m_init_0(this int) int:
         jm_setLicenseId_1__hS(this, jm_getLicenseId_0(l_licenseInitInfo))
         if (0 != jexc):
             break
-        jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo))
+        jm_setLicenseServers_1__hU__xBasicArrayList(this, jm_getServerList_0(l_licenseInitInfo))
         if (0 != jexc):
             break
         var l_stringValidationUtil int = StringValidationUtil__s_getInstance_0()

@@ -57,7 +57,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -66,7 +66,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -75,7 +75,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -84,7 +84,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -93,7 +93,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_LEFT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -102,7 +102,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_RIGHT(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -111,7 +111,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_DOWN(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -120,7 +120,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_UP(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         l_list = BasicArrayListD__new_0()
@@ -129,7 +129,7 @@ func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this int) int:
         jm_add_1__hU(l_list, jgetf_RELEASED(l_touchMotionGestureFactory))
         if (0 != jexc):
             break
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0())
         if (0 != jexc):
             break
         break

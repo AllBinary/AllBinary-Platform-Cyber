@@ -25,7 +25,7 @@ func LockableFormPaintableFactory__new_1(p_lockedIndex int) int:
     if (0 != jexc):
         return 0
     return this
-func LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this int, p_paintableForm int) int:
+func LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this int, p_paintableForm int) int:
     var l_paintableForm int = p_paintableForm
     return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this))
 

@@ -61,12 +61,12 @@ func IndexedAnimation__m_isLastFrame_0(this int) int:
     else:
         return 0
     return 0
-func IndexedAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func IndexedAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func IndexedAnimation__m_getSequence_0(this int) int:
     return PrimitiveIntUtil__s_getArrayInstance_0()
-func IndexedAnimation__m_setState_1__pO(this int, p_indexedAnimation int) int:
+func IndexedAnimation__m_setState_1__pO__xIndexedAnimation(this int, p_indexedAnimation int) int:
     var l_indexedAnimation int = p_indexedAnimation
     jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation))
     if (0 != jexc):

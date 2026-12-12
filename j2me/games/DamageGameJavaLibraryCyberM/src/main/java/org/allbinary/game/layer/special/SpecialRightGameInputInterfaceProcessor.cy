@@ -23,7 +23,7 @@ func SpecialRightGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamag
     if (0 != jexc):
         return 0
     return this
-func SpecialRightGameInputInterfaceProcessor__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func SpecialRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_right_0(SpecialRightGameInputInterfaceProcessor__uget_specialGameInputInterface(this))

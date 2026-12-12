@@ -21,7 +21,7 @@ func NumberLayersSequenceAIFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(this int, p_numberOfEnemiesLeft int, p_artificialIntelligenceInterface int, p_ownerLayerInterface int, p_gameInput int) int:
+func NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this int, p_numberOfEnemiesLeft int, p_artificialIntelligenceInterface int, p_ownerLayerInterface int, p_gameInput int) int:
     var l_numberOfEnemiesLeft int = p_numberOfEnemiesLeft
     var l_artificialIntelligenceInterface int = p_artificialIntelligenceInterface
     var l_ownerLayerInterface int = p_ownerLayerInterface

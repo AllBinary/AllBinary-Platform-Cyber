@@ -58,13 +58,13 @@ func ImageSegmentAnimation__m_getFrame_0(this int) int:
     return jm_getIndex_0(ImageSegmentAnimation__uget_circularIndexUtil(this))
 func ImageSegmentAnimation__m_getSize_0(this int) int:
     return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this))
-func ImageSegmentAnimation__m_setSequence_1__pA(this int, p_sequenceArray int) int:
+func ImageSegmentAnimation__m_setSequence_1__pA__xintA(this int, p_sequenceArray int) int:
     var l_sequenceArray int = p_sequenceArray
     ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray)
     return 0
 func ImageSegmentAnimation__m_getSequence_0(this int) int:
     return ImageSegmentAnimation__uget_sequenceArray(this)
-func ImageSegmentAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

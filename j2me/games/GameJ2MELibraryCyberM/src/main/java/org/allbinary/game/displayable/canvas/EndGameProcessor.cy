@@ -49,14 +49,14 @@ func EndGameProcessor__m_process_0(this int) int:
                     jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
                     if (0 != jexc):
                         return 0
-                    jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)))
+                    jm_setHighScoresPaintable_1__hU__xHighScoresPaintable(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)))
                     if (0 != jexc):
                         return 0
             else jt(jb(jr_ieq(jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))))):
                 jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
                 if (0 != jexc):
                     return 0
-                jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0())
+                jm_setHighScoresPaintable_1__hU__xPaintable(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0())
                 if (0 != jexc):
                     return 0
     return 0

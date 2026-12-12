@@ -28,12 +28,12 @@ func DelayedConstantVelocityMovement__new_2(p_basicDecimal int, p_velocityProper
     if (0 != jexc):
         return 0
     return this
-func DelayedConstantVelocityMovement__m_init_3__pOII(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
+func DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_speedBasicDecimal int = p_speedBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
     return 0
-func DelayedConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+func DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))):
         BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)

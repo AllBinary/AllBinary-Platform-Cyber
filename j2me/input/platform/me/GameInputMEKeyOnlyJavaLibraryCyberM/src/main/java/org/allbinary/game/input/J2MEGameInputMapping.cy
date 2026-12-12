@@ -22,7 +22,7 @@ func J2MEGameInputMapping__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func J2MEGameInputMapping__m_init_1__pO(this int, p_abeClientInformation int) int:
+func J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)))
     if (0 != jexc):
@@ -41,14 +41,14 @@ func J2MEGameInputMapping__m_init_1__pO(this int, p_abeClientInformation int) in
         if (0 != jexc):
             return 0
     return 0
-func J2MEGameInputMapping__m_isDelete_1__pO(this int, p_input int) int:
+func J2MEGameInputMapping__m_isDelete_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, jgetf_GAME_D(GameKeyFactory__s_getInstance_0())))):
         return 1
     else:
         return 0
     return 0
-func J2MEGameInputMapping__m_isSystemInput_1__pO(this int, p_input int) int:
+func J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     return 0
 

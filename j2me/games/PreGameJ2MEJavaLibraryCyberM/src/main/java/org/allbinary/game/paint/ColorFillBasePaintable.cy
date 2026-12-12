@@ -30,7 +30,7 @@ func ColorFillBasePaintable__new_1(p_basicColor int) int:
     if (0 != jexc):
         return 0
     return this
-func ColorFillBasePaintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     ColorFillBasePaintable__uset_basicColor(this, l_basicColor)
     jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)))
@@ -45,7 +45,7 @@ func ColorFillBasePaintable__m_setColor_1__pI(this int, p_color int) int:
     var l_color int = p_color
     ColorFillBasePaintable__uset_colorP(this, l_color)
     return 0
-func ColorFillBasePaintable__m_paint_1__pO(this int, p_graphics int) int:
+func ColorFillBasePaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

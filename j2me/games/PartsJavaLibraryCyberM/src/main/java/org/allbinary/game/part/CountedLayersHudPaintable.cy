@@ -48,7 +48,7 @@ func CountedLayersHudPaintable__new_5(p_partInterfaceArray int, p_dropSize int, 
     if (0 != jexc):
         return 0
     return this
-func CountedLayersHudPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -67,7 +67,7 @@ func CountedLayersHudPaintable__m_updateMeasurement_1__pO(this int, p_graphics i
     if (0 != jexc):
         return 0
     return 0
-func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -85,11 +85,11 @@ func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_charArray int = 0
     if true:
         var l_index int = CountedLayersHudPaintable__uget_startIndex(this)
-        var jfirst_N73070 bool = true
+        var jfirst_N75550 bool = true
         while true:
-            if (not jfirst_N73070):
+            if (not jfirst_N75550):
                 l_index = ji((l_index + 1))
-            jfirst_N73070 = false
+            jfirst_N75550 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index)
@@ -118,7 +118,7 @@ func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
                 l_charArray = jm_getTotalString_0(l_countedLayerInterfaceFactory)
                 if (0 != jexc):
                     break
-                jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
+                jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
                 if (0 != jexc):
                     break
                 l_count = ji((l_count + 1))
@@ -132,7 +132,7 @@ func CountedLayersHudPaintable__m_paint_1__pO(this int, p_graphics int) int:
         if (0 != jexc):
             return 0
     return 0
-func CountedLayersHudPaintable__m_paintThreed_1__pO(this int, p_graphics int) int:
+func CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

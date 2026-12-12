@@ -47,10 +47,13 @@ func BasicCrypt__new_1(p_keyAsString int) int:
     if (0 != jexc):
         return 0
     return this
-func BasicCrypt__m_encrypt_1__pA(this int, p_array int) int:
+func BasicCrypt__m_encrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     while true:
-        return jm_mutilate_1__hA(this, l_array)
+        var jreturn_N67730 int = jm_mutilate_1__hA__xbyteA(this, l_array)
+        if (jexc != 0):
+            break
+        return jreturn_N67730
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -61,10 +64,13 @@ func BasicCrypt__m_encrypt_1__pA(this int, p_array int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicCrypt__m_decrypt_1__pA(this int, p_array int) int:
+func BasicCrypt__m_decrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     while true:
-        return jm_mutilate_1__hA(this, l_array)
+        var jreturn_N67946 int = jm_mutilate_1__hA__xbyteA(this, l_array)
+        if (jexc != 0):
+            break
+        return jreturn_N67946
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -75,22 +81,22 @@ func BasicCrypt__m_decrypt_1__pA(this int, p_array int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicCrypt__m_mutilate_1__pA(this int, p_array int) int:
+func BasicCrypt__m_mutilate_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     var l_value int = 0
     if true:
         var l_index int = 0
-        var jfirst_N67760 bool = true
+        var jfirst_N68177 bool = true
         while true:
-            if (not jfirst_N67760):
+            if (not jfirst_N68177):
                 l_index = ji((l_index + 1))
-            jfirst_N67760 = false
+            jfirst_N68177 = false
             if (not jt(jb((l_index < jr_alen(BasicCrypt__uget_key(this)))))):
                 break
             l_value = jr_aget(BasicCrypt__uget_key(this), l_index)
             if (0 != jexc):
                 break
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value)
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value)
             if (0 != jexc):
                 break
     if (0 != jexc):

@@ -44,7 +44,7 @@ func BasicHighScoresFactory__new_2(p_abeClientInformation int, p_softwareInforma
     if (0 != jexc):
         return 0
     return this
-func BasicHighScoresFactory__m_fetchHighScores_2__pOO(this int, p_gameInfo int, p_highScoresResultsListener int) int:
+func BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this int, p_gameInfo int, p_highScoresResultsListener int) int:
     var l_gameInfo int = p_gameInfo
     var l_highScoresResultsListener int = p_highScoresResultsListener
     jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str('Getting Local HighScores'), this, BasicHighScoresFactory__uget_FETCH(this))
@@ -54,7 +54,7 @@ func BasicHighScoresFactory__m_fetchHighScores_2__pOO(this int, p_gameInfo int, 
     if (0 != jexc):
         return 0
     return 0
-func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this int, p_gameInfo int, p_highScoresResultsListener int, p_preload int) int:
+func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this int, p_gameInfo int, p_highScoresResultsListener int, p_preload int) int:
     var l_gameInfo int = p_gameInfo
     var l_highScoresResultsListener int = p_highScoresResultsListener
     var l_preload int = p_preload

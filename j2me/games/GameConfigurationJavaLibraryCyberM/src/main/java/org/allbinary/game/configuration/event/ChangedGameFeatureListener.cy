@@ -33,7 +33,7 @@ func ChangedGameFeatureListener__new_0() int:
 func ChangedGameFeatureListener__s_getInstance_0() int:
     ChangedGameFeatureListener__clinit()
     return ChangedGameFeatureListener__sget_gameFeatureListener()
-func ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this int, p_gameConfiguration int) int:
+func ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(this int, p_gameConfiguration int) int:
     var l_gameConfiguration int = p_gameConfiguration
     return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
 

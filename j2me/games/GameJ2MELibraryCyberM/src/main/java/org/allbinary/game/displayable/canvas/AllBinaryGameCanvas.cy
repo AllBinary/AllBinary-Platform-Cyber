@@ -284,7 +284,7 @@ func AllBinaryGameCanvas__new_5(p_commandListener int, p_gameLayerManager int, p
     if (0 != jexc):
         return 0
     return this
-func AllBinaryGameCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         var l_font int = jm_getFont_0(l_graphics)
@@ -340,13 +340,13 @@ func AllBinaryGameCanvas__m_setCurrentThread_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func AllBinaryGameCanvas__m_onEvent_1__pO(this int, p_eventObject int) int:
+func AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     while true:
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
@@ -366,7 +366,7 @@ func AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this int, p_displayChange
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this int, p_displayChangeEvent int) int:
+func AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     var l_formType int = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
     if (0 != jexc):
@@ -378,7 +378,7 @@ func AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this int, p_displayChangeE
     if (0 != jexc):
         return 0
     if jt(jb((not jr_ieq(AllBinaryGameCanvas__uget_currentTouchInputFactory(this), NoButtonsTouchInputFactory__s_getInstance_0())))):
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
+        jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
         if (0 != jexc):
             return 0
     AllBinaryGameCanvas__uset_myFontProcessor(this, AllBinaryGameCanvas__uget_updateMyFontProcessor(this))
@@ -449,7 +449,7 @@ func AllBinaryGameCanvas__m_initMenu2_0(this int) int:
     var l_rectangle int = jm_createFormRectangle_0(AllBinaryGameCanvas__uget_formUtil(this))
     if (0 != jexc):
         return 0
-    jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+    jm_setMenuForm_1__hU__xScrollSelectionForm(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
     if (0 != jexc):
         return 0
     var l_scrollSelectionForm int = jm_getMenuForm_0(this)
@@ -511,14 +511,14 @@ func AllBinaryGameCanvas__m_updateMenu2_0(this int) int:
     var l_size int = jr_alen(l_items)
     if true:
         var l_index int = 0
-        var jfirst_N112445 bool = true
+        var jfirst_N116571 bool = true
         while true:
-            if (not jfirst_N112445):
+            if (not jfirst_N116571):
                 l_index = ji((l_index + 1))
-            jfirst_N112445 = false
+            jfirst_N116571 = false
             if (not jt(jb((l_index < l_size)))):
                 break
-            jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
+            jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index))
             if (0 != jexc):
                 break
     if (0 != jexc):
@@ -543,7 +543,7 @@ func AllBinaryGameCanvas__m_pause_0(this int) int:
     RunnableCanvas__m_pause_0(this)
     if (0 != jexc):
         return 0
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if (0 != jexc):
         return 0
     jm_gc_0(AllBinaryGameCanvas__uget_tsUtil(this))
@@ -563,7 +563,7 @@ func AllBinaryGameCanvas__m_unPause_0(this int) int:
     RunnableCanvas__m_unPause_0(this)
     if (0 != jexc):
         return 0
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if (0 != jexc):
         return 0
     jm_unPause_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
@@ -582,7 +582,7 @@ func AllBinaryGameCanvas__m_popupMenu_0(this int) int:
         return 0
     return 0
 func AllBinaryGameCanvas__m_popupMenu2_0(this int) int:
-    jm_add_1__hU(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
+    jm_add_1__hU__xSound(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_setMenuPaintable_1__hO(this, jm_getFormPaintable_0(this))
@@ -613,7 +613,7 @@ func AllBinaryGameCanvas__m_toggleMenu_0(this int) int:
         if (0 != jexc):
             return 0
     else jt(jb(jr_ieq(jm_getMenuPaintable_0(this), jm_getFormPaintable_0(this)))):
-        jm_add_1__hU(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
         if (0 != jexc):
             return 0
         jm_unPause_0(this)
@@ -662,7 +662,7 @@ func AllBinaryGameCanvas__m_close_0(this int) int:
         return 0
     return 0
 func AllBinaryGameCanvas__m_processorInit_0(this int) int:
-    jm_setMainStateProcessor_1__hU(this, Processor__s_getInstance_0())
+    jm_setMainStateProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_setProcessGameProcessorInit_0(this)
@@ -679,7 +679,7 @@ func AllBinaryGameCanvas__m_initSpecialPaint_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_init_2__pOZ(this int, p_gameLayerManager int, p_buffered int) int:
+func AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(this int, p_gameLayerManager int, p_buffered int) int:
     var l_gameLayerManager int = p_gameLayerManager
     var l_buffered int = p_buffered
     jm_setStartTimeTNT_0(AllBinaryGameCanvas__uget_gameStateTimeHelper(this))
@@ -700,7 +700,7 @@ func AllBinaryGameCanvas__m_init_2__pOZ(this int, p_gameLayerManager int, p_buff
         jthrow(Exception__new_1(jr_str('Buffering is disabled')))
         if (0 != jexc):
             return 0
-    jm_setGameInputProcessor_1__hU(this, Processor__s_getInstance_0())
+    jm_setGameInputProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
     if (0 != jexc):
         return 0
     var l_features int = Features__s_getInstance_0()
@@ -722,7 +722,7 @@ func AllBinaryGameCanvas__m_init_2__pOZ(this int, p_gameLayerManager int, p_buff
     AllBinaryGameCanvas__uset_realEndGameProcessor(this, EndGameProcessor__new_1(this))
     if (0 != jexc):
         return 0
-    jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0())
+    jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
     if (0 != jexc):
         return 0
     AllBinaryGameCanvas__uset_realStartIntermissionProcessor(this, StartIntermissionProcessor__new_1(this))
@@ -734,10 +734,10 @@ func AllBinaryGameCanvas__m_init_2__pOZ(this int, p_gameLayerManager int, p_buff
     jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this, EndGamePaintable__new_1(this))
     if (0 != jexc):
         return 0
-    jm_setEndGamePaintable_1__hU(this, NullPaintable__s_getInstance_0())
+    jm_setEndGamePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
-    jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+    jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_setListener_1__hO(jm_getStartIntermissionInterface_0(this), this)
@@ -757,7 +757,7 @@ func AllBinaryGameCanvas__m_notifyIntermission_1__pZ(this int, p_enable int) int
         if (0 != jexc):
             return 0
     else:
-        jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if (0 != jexc):
             return 0
     return 0
@@ -766,7 +766,7 @@ func AllBinaryGameCanvas__m_mediaInit_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_initConfigurable_1__pO(this int, p_abeClientInformation int) int:
+func AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_progressCanvas int = ProgressCanvasFactory__s_getInstance_0()
     if (0 != jexc):
@@ -816,7 +816,7 @@ func AllBinaryGameCanvas__m_initConfigurable_1__pO(this int, p_abeClientInformat
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_initApp_1__pO(this int, p_abeClientInformation int) int:
+func AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_initConfigurable_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if (0 != jexc):
@@ -857,14 +857,14 @@ func AllBinaryGameCanvas__m_initTouch_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(this int, p_nextTouchInput int) int:
+func AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(this int, p_nextTouchInput int) int:
     var l_nextTouchInput int = p_nextTouchInput
     if jt(jb((not jr_ieq(l_nextTouchInput, AllBinaryGameCanvas__uget_currentTouchInputFactory(this))))):
         AllBinaryGameCanvas__uset_currentTouchInputFactory(this, l_nextTouchInput)
         PreLogUtil__s_put_3__hSOS(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(this)))
         if (0 != jexc):
             return 0
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
+        jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
         if (0 != jexc):
             return 0
     return 0
@@ -879,19 +879,19 @@ func AllBinaryGameCanvas__m_updateTouch2_0(this int) int:
         return 0
     if jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))):
         if jt(jb((1 == ji((jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) - jm_getStartLevel_0(this)))))):
-            jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+            jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
             if (0 != jexc):
                 return 0
     return 0
 func AllBinaryGameCanvas__m_postInitTouch_0(this int) int:
-    jm_setTouchButtonsPaintable_1__hU(this, TouchButtonsPaintableFactory__s_getInstance_1__hU(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+    jm_setTouchButtonsPaintable_1__hU__xPaintable(this, TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
     if (0 != jexc):
         return 0
     jm_updateScreenButtonPaintable_0(this)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -942,7 +942,7 @@ func AllBinaryGameCanvas__m_addCommands_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func AllBinaryGameCanvas__m_itemStateChanged_1__pO(this int, p_item int) int:
+func AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(this int, p_item int) int:
     var l_item int = p_item
     while true:
         var l_itemLabel int = jm_getLabel_0(l_item)
@@ -1006,17 +1006,17 @@ func AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0(this int) int:
         if (0 != jexc):
             return 0
     else jt(jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))):
-        jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if (0 != jexc):
             return 0
     else:
-        jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if (0 != jexc):
             return 0
     return 0
 func AllBinaryGameCanvas__m_getLayerManager_0(this int) int:
     return AllBinaryGameCanvas__uget_gameLayerManager(this)
-func AllBinaryGameCanvas__m_setLayerManager_1__pO(this int, p_layerManager int) int:
+func AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(this int, p_layerManager int) int:
     var l_layerManager int = p_layerManager
     AllBinaryGameCanvas__uset_gameLayerManager(this, l_layerManager)
     return 0
@@ -1049,7 +1049,7 @@ func AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ(this int, p_highScoreSub
     var l_highScoreSubmitted int = p_highScoreSubmitted
     AllBinaryGameCanvas__uset_highScoreSubmitted(this, l_highScoreSubmitted)
     if jt(l_highScoreSubmitted):
-        jm_setSelectedHighScores_1__hU(AllBinaryGameCanvas__uget_highScoresHelper(this), NullHighScoresSingletonFactory__s_getInstance_0())
+        jm_setSelectedHighScores_1__hU__xHighScores(AllBinaryGameCanvas__uget_highScoresHelper(this), NullHighScoresSingletonFactory__s_getInstance_0())
         if (0 != jexc):
             return 0
     jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str('isHighScoreSubmitted: ')), l_highScoreSubmitted)), this, jr_str('setHighScoreSubmitted'))
@@ -1058,7 +1058,7 @@ func AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ(this int, p_highScoreSub
     return 0
 func AllBinaryGameCanvas__m_getGameState_0(this int) int:
     return AllBinaryGameCanvas__uget_gameState(this)
-func AllBinaryGameCanvas__m_setGameState_1__pO(this int, p_gameState int) int:
+func AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(this int, p_gameState int) int:
     var l_gameState int = p_gameState
     jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
     if (0 != jexc):
@@ -1111,11 +1111,11 @@ func AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        var jfirst_N121286 bool = true
+        var jfirst_N125412 bool = true
         while true:
-            if (not jfirst_N121286):
+            if (not jfirst_N125412):
                 l_index = ji((l_index - 1))
-            jfirst_N121286 = false
+            jfirst_N125412 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_playerGameInput int = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1130,7 +1130,7 @@ func AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(this int, p_playerGameInput int) int:
+func AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(this int, p_playerGameInput int) int:
     var l_playerGameInput int = p_playerGameInput
     jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
     if (0 != jexc):
@@ -1147,7 +1147,7 @@ func AllBinaryGameCanvas__m_updateEndGameProcessor2_0(this int) int:
         if (0 != jexc):
             return 0
     else:
-        jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0())
+        jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
         if (0 != jexc):
             return 0
     return 0
@@ -1174,7 +1174,7 @@ func AllBinaryGameCanvas__m_cleanupGame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(this int, p_resourceLoadingLevel int) int:
+func AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(this int, p_resourceLoadingLevel int) int:
     var l_resourceLoadingLevel int = p_resourceLoadingLevel
     var l_gameInitializedEvent int = jgetf_EVENT(GameInitializationUtil__s_getInstance_0())
     if (0 != jexc):
@@ -1229,7 +1229,7 @@ func AllBinaryGameCanvas__m_buildGame_1__pI(this int, p_portion int) int:
     jm_fetchHighScores_2__hUO(AllBinaryGameCanvas__uget_highScoresFactoryInterface(this), jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), AllBinaryGameCanvas__uget_highScoresHelper(this))
     if (0 != jexc):
         return 0
-    jm_setHighScoresPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+    jm_setHighScoresPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_addNormalPortion_2__hIS(l_progressCanvas, l_portion, jr_str('Finishing.'))
@@ -1282,7 +1282,7 @@ func AllBinaryGameCanvas__m_buildGame_1__pI(this int, p_portion int) int:
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str('No GameCanvasStartListener'), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if (0 != jexc):
             return 0
-    jm_setBasicColorP_1__hU(AllBinaryGameCanvas__uget_colorFillPaintable(this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
+    jm_setBasicColorP_1__hU__xBasicColor(AllBinaryGameCanvas__uget_colorFillPaintable(this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
     if (0 != jexc):
         return 0
     jm_buildGame_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
@@ -1296,11 +1296,11 @@ func AllBinaryGameCanvas__m_buildGame2_0(this int) int:
     var l_playerGameInput int = 0
     if true:
         var l_index int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        var jfirst_N123882 bool = true
+        var jfirst_N128008 bool = true
         while true:
-            if (not jfirst_N123882):
+            if (not jfirst_N128008):
                 l_index = ji((l_index - 1))
-            jfirst_N123882 = false
+            jfirst_N128008 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1318,13 +1318,13 @@ func AllBinaryGameCanvas__m_buildGame2_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_addKeyInputListener_1__pO(this int, p_playerGameInput int) int:
+func AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(this int, p_playerGameInput int) int:
     var l_playerGameInput int = p_playerGameInput
     jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(this int, p_gameCanvasStartListener int) int:
+func AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(this int, p_gameCanvasStartListener int) int:
     var l_gameCanvasStartListener int = p_gameCanvasStartListener
     AllBinaryGameCanvas__uset_gameCanvasStartListener(this, l_gameCanvasStartListener)
     return 0
@@ -1354,7 +1354,7 @@ func AllBinaryGameCanvas__m_getLoadStateHashtable_0(this int) int:
     if (0 != jexc):
         return 0
     return AllBinaryGameCanvas__uget_hashtable(this)
-func AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(this int, p_hashtable int) int:
+func AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str('setLoadStateHashtable'))
     if (0 != jexc):
@@ -1375,31 +1375,31 @@ func AllBinaryGameCanvas__m_getCurrentStateHashtable_0(this int) int:
     if (0 != jexc):
         return 0
     return l_hashtable
-func AllBinaryGameCanvas__m_paintGameOver_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_draw_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_draw_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
-    jm_setBasicColorP_2__hOU(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
+    jm_setBasicColorP_2__hOU__xGraphics_BasicColor(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
     if (0 != jexc):
         return 0
     jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_gameSpecificPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_clear_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_clear_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -1417,12 +1417,12 @@ func AllBinaryGameCanvas__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_paintThreed_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(this int) int:
     return 0
-func AllBinaryGameCanvas__m_nonBotPaint_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
     if (0 != jexc):
@@ -1437,7 +1437,7 @@ func AllBinaryGameCanvas__m_nonBotPaint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_paintIntermission_1__pO(this int, p_graphics int) int:
+func AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func AllBinaryGameCanvas__m_keyPressed_1__pI(this int, p_keyCode int) int:
@@ -1774,7 +1774,7 @@ func AllBinaryGameCanvas__m_createHighScore_1__pL(this int, p_score int) int:
     if (0 != jexc):
         return 0
     return HighScore__new_4(0, jr_str('NONE'), GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0), l_score)
-func AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this int, p_abeClientInformation int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
+func AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this int, p_abeClientInformation int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_name int = p_name
     var l_score int = p_score
@@ -1784,7 +1784,7 @@ func AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this int, p_abeClientInformat
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this int, p_abeClientInformation int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
+func AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this int, p_abeClientInformation int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_name int = p_name
     var l_score int = p_score
@@ -1815,7 +1815,7 @@ func AllBinaryGameCanvas__m_isInitialized_0(this int) int:
     return AllBinaryGameCanvas__uget_initialized(this)
 func AllBinaryGameCanvas__m_getSourceId_0(this int) int:
     return AllBinaryGameCanvas__sget_id()
-func AllBinaryGameCanvas__m_setProgressPaintable_1__pO(this int, p_paintable int) int:
+func AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(this int, p_paintable int) int:
     var l_paintable int = p_paintable
     AllBinaryGameCanvas__uset_progressPaintable(this, l_paintable)
     return 0
@@ -1823,19 +1823,19 @@ func AllBinaryGameCanvas__m_getStartIntermissionInterface_0(this int) int:
     return AllBinaryGameCanvas__uget_startIntermissionInterface(this)
 func AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0(this int) int:
     return AllBinaryGameCanvas__uget_endLevelIntermissionInterface(this)
-func AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(this int, p_paintable int) int:
+func AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(this int, p_paintable int) int:
     var l_paintable int = p_paintable
     AllBinaryGameCanvas__uset_touchPaintable(this, l_paintable)
     return 0
 func AllBinaryGameCanvas__m_getTouchPaintableP_0(this int) int:
     return AllBinaryGameCanvas__uget_touchPaintable(this)
-func AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(this int, p_endGamePaintable int) int:
+func AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(this int, p_endGamePaintable int) int:
     var l_endGamePaintable int = p_endGamePaintable
     AllBinaryGameCanvas__uset_endGamePaintable(this, l_endGamePaintable)
     return 0
 func AllBinaryGameCanvas__m_getEndGamePaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_endGamePaintable(this)
-func AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(this int, p_intermissionPaintable int) int:
+func AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(this int, p_intermissionPaintable int) int:
     var l_intermissionPaintable int = p_intermissionPaintable
     AllBinaryGameCanvas__uset_intermissionPaintable(this, l_intermissionPaintable)
     return 0
@@ -1843,7 +1843,7 @@ func AllBinaryGameCanvas__m_getIntermissionPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_intermissionPaintable(this)
 func AllBinaryGameCanvas__m_getEndGameInfoP_0(this int) int:
     return AllBinaryGameCanvas__uget_endGameInfo(this)
-func AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(this int, p_highScoresPaintable int) int:
+func AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(this int, p_highScoresPaintable int) int:
     var l_highScoresPaintable int = p_highScoresPaintable
     AllBinaryGameCanvas__uset_highScoresPaintable(this, l_highScoresPaintable)
     return 0
@@ -1855,11 +1855,11 @@ func AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this int) int:
     var l_playerGameInput int = 0
     if true:
         var l_index int = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        var jfirst_N133281 bool = true
+        var jfirst_N137407 bool = true
         while true:
-            if (not jfirst_N133281):
+            if (not jfirst_N137407):
                 l_index = ji((l_index - 1))
-            jfirst_N133281 = false
+            jfirst_N137407 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1874,13 +1874,13 @@ func AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(this int, p_playerGameInput int) int:
+func AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(this int, p_playerGameInput int) int:
     var l_playerGameInput int = p_playerGameInput
     jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(this int, p_menuInputProcessor int) int:
+func AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this int, p_menuInputProcessor int) int:
     var l_menuInputProcessor int = p_menuInputProcessor
     AllBinaryGameCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0
@@ -1888,7 +1888,7 @@ func AllBinaryGameCanvas__m_getMenuInputProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_menuInputProcessor(this)
 func AllBinaryGameCanvas__m_getMenuForm_0(this int) int:
     return AllBinaryGameCanvas__uget_menuForm(this)
-func AllBinaryGameCanvas__m_setMenuForm_1__pO(this int, p_menuForm int) int:
+func AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this int, p_menuForm int) int:
     var l_menuForm int = p_menuForm
     AllBinaryGameCanvas__uset_menuForm(this, l_menuForm)
     return 0
@@ -1898,61 +1898,61 @@ func AllBinaryGameCanvas__m_setStartLevel_1__pI(this int, p_startLevel int) int:
     var l_startLevel int = p_startLevel
     AllBinaryGameCanvas__uset_startLevel(this, l_startLevel)
     return 0
-func AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(this int, p_touchButtonsPaintable int) int:
+func AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(this int, p_touchButtonsPaintable int) int:
     var l_touchButtonsPaintable int = p_touchButtonsPaintable
     AllBinaryGameCanvas__uset_touchButtonsPaintable(this, l_touchButtonsPaintable)
     return 0
 func AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_touchButtonsPaintable(this)
-func AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(this int, p_gameInputProcessor int) int:
+func AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(this int, p_gameInputProcessor int) int:
     var l_gameInputProcessor int = p_gameInputProcessor
     AllBinaryGameCanvas__uset_gameInputProcessor(this, l_gameInputProcessor)
     return 0
 func AllBinaryGameCanvas__m_getGameInputProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_gameInputProcessor(this)
-func AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(this int, p_endGameProcessor int) int:
+func AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(this int, p_endGameProcessor int) int:
     var l_endGameProcessor int = p_endGameProcessor
     AllBinaryGameCanvas__uset_endGameProcessor(this, l_endGameProcessor)
     return 0
 func AllBinaryGameCanvas__m_getEndGameProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_endGameProcessor(this)
-func AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(this int, p_endGameStatePaintable int) int:
+func AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(this int, p_endGameStatePaintable int) int:
     var l_endGameStatePaintable int = p_endGameStatePaintable
     AllBinaryGameCanvas__uset_endGameStatePaintable(this, l_endGameStatePaintable)
     return 0
 func AllBinaryGameCanvas__m_getEndGameStatePaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_endGameStatePaintable(this)
-func AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(this int, p_nonBotPaintable int) int:
+func AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(this int, p_nonBotPaintable int) int:
     var l_nonBotPaintable int = p_nonBotPaintable
     AllBinaryGameCanvas__uset_nonBotPaintable(this, l_nonBotPaintable)
     return 0
 func AllBinaryGameCanvas__m_getNonBotPaintableP_0(this int) int:
     return AllBinaryGameCanvas__uget_nonBotPaintable(this)
-func AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(this int, p_startIntermissionPaintable int) int:
+func AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(this int, p_startIntermissionPaintable int) int:
     var l_startIntermissionPaintable int = p_startIntermissionPaintable
     AllBinaryGameCanvas__uset_startIntermissionPaintable(this, l_startIntermissionPaintable)
     return 0
 func AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_startIntermissionPaintable(this)
-func AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(this int, p_mainStateProcessor int) int:
+func AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(this int, p_mainStateProcessor int) int:
     var l_mainStateProcessor int = p_mainStateProcessor
     AllBinaryGameCanvas__uset_mainStateProcessor(this, l_mainStateProcessor)
     return 0
 func AllBinaryGameCanvas__m_getMainStateProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_mainStateProcessor(this)
-func AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(this int, p_processGameProcessor int) int:
+func AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(this int, p_processGameProcessor int) int:
     var l_processGameProcessor int = p_processGameProcessor
     AllBinaryGameCanvas__uset_processGameProcessor(this, l_processGameProcessor)
     return 0
 func AllBinaryGameCanvas__m_getProcessGameProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_processGameProcessor(this)
-func AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(this int, p_openMenuPaintable int) int:
+func AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(this int, p_openMenuPaintable int) int:
     var l_openMenuPaintable int = p_openMenuPaintable
     AllBinaryGameCanvas__uset_openMenuPaintable(this, l_openMenuPaintable)
     return 0
 func AllBinaryGameCanvas__m_getOpenMenuPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_openMenuPaintable(this)
-func AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(this int, p_popupMenuInputProcessor int) int:
+func AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this int, p_popupMenuInputProcessor int) int:
     var l_popupMenuInputProcessor int = p_popupMenuInputProcessor
     AllBinaryGameCanvas__uset_popupMenuInputProcessor(this, l_popupMenuInputProcessor)
     return 0
@@ -1964,25 +1964,25 @@ func AllBinaryGameCanvas__m_getRawGameInputProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_rawGameInputProcessor(this)
 func AllBinaryGameCanvas__m_getRawInputProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_rawInputProcessor(this)
-func AllBinaryGameCanvas__m_setInputProcessor_1__pO(this int, p_inputProcessor int) int:
+func AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(this int, p_inputProcessor int) int:
     var l_inputProcessor int = p_inputProcessor
     AllBinaryGameCanvas__uset_inputProcessor(this, l_inputProcessor)
     return 0
 func AllBinaryGameCanvas__m_getInputProcessor_0(this int) int:
     return AllBinaryGameCanvas__uget_inputProcessor(this)
-func AllBinaryGameCanvas__m_setMenuPaintable_1__pO(this int, p_menuPaintable int) int:
+func AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(this int, p_menuPaintable int) int:
     var l_menuPaintable int = p_menuPaintable
     AllBinaryGameCanvas__uset_menuPaintable(this, l_menuPaintable)
     return 0
 func AllBinaryGameCanvas__m_getMenuPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_menuPaintable(this)
-func AllBinaryGameCanvas__m_setFormPaintable_1__pO(this int, p_formPaintable int) int:
+func AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(this int, p_formPaintable int) int:
     var l_formPaintable int = p_formPaintable
     AllBinaryGameCanvas__uset_formPaintable(this, l_formPaintable)
     return 0
 func AllBinaryGameCanvas__m_getFormPaintable_0(this int) int:
     return AllBinaryGameCanvas__uget_formPaintable(this)
-func AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(this int, p_gameSpecificPaintable int) int:
+func AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(this int, p_gameSpecificPaintable int) int:
     var l_gameSpecificPaintable int = p_gameSpecificPaintable
     AllBinaryGameCanvas__uset_gameSpecificPaintable(this, l_gameSpecificPaintable)
     return 0

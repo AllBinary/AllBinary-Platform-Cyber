@@ -61,7 +61,7 @@ func GroupFactory__m_getNextGroupByName_1__pS(this int, p_name int) int:
     if (0 != jexc):
         return 0
     return l_group
-func GroupFactory__m_init_2__pIA(this int, p_groups int, p_nameArray int) int:
+func GroupFactory__m_init_2__pIA__xshort_StringA(this int, p_groups int, p_nameArray int) int:
     var l_groups int = p_groups
     var l_nameArray int = p_nameArray
     var l_stringMaker int = StringMaker__new_0()

@@ -33,7 +33,7 @@ func OpenGLGLUUtils__new_0() int:
 func OpenGLGLUUtils__s_getInstance_0() int:
     OpenGLGLUUtils__clinit()
     return OpenGLGLUUtils__sget_instance()
-func OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this int, p_bmp int, p_flip int) int:
+func OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this int, p_bmp int, p_flip int) int:
     var l_bmp int = p_bmp
     var l_flip int = p_flip
     jthrow(RuntimeException__new_0())

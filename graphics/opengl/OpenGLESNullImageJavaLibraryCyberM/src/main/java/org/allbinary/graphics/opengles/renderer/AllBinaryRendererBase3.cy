@@ -25,7 +25,7 @@ func AllBinaryRendererBase3__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllBinaryRendererBase3__m_update_1__pO(this int, p_gl int) int:
+func AllBinaryRendererBase3__m_update_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     while jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0))):
         var l_openGLESImage int = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0)
@@ -38,7 +38,7 @@ func AllBinaryRendererBase3__m_update_1__pO(this int, p_gl int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryRendererBase3__m_add_1__pO(this int, p_image int) int:
+func AllBinaryRendererBase3__m_add_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
     if (0 != jexc):

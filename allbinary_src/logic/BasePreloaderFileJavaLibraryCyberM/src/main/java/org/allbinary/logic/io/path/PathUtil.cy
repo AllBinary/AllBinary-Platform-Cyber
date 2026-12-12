@@ -41,16 +41,16 @@ func PathUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func PathUtil__m_getExtensionWithAbFilePath_1__pO(this int, p_abFilePath int) int:
+func PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this int, p_abFilePath int) int:
     var l_abFilePath int = p_abFilePath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath))
-func PathUtil__m_getExtensionWithAbPath_1__pO(this int, p_abPath int) int:
+func PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this int, p_abPath int) int:
     var l_abPath int = p_abPath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath))
-func PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this int, p_abFilePath int) int:
+func PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this int, p_abFilePath int) int:
     var l_abFilePath int = p_abFilePath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
-func PathUtil__m_getWithoutExtensionWithAbPath_1__pO(this int, p_abPath int) int:
+func PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this int, p_abPath int) int:
     var l_abPath int = p_abPath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
 func PathUtil__m_getWithoutExtension_1__pS(this int, p_filePath int) int:

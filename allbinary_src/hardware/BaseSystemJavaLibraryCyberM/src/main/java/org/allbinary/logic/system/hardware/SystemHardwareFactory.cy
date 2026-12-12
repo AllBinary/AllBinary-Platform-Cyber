@@ -44,7 +44,7 @@ func SystemHardwareFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SystemHardwareFactory__m_getInstance_1__pO(this int, p_operatingSystemInterface int) int:
+func SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this int, p_operatingSystemInterface int) int:
     var l_operatingSystemInterface int = p_operatingSystemInterface
     while true:
         if jt(jb(jr_ieq(SystemHardwareFactory__uget_hardwareInterface(this), NoHardware__s_getInstance_0()))):

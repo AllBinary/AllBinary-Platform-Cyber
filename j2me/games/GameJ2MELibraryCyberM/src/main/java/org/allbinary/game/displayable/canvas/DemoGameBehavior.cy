@@ -39,34 +39,34 @@ func DemoGameBehavior__s_getInstance_0() int:
     return DemoGameBehavior__sget_instance()
 func DemoGameBehavior__m_init_0(this int) int:
     return 0
-func DemoGameBehavior__m_pause_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_unPause_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_updateTouch_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
-    jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+    jm_setTouchPaintableP_1__hU__xPaintable(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
     return 0
-func DemoGameBehavior__m_setGameState_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_updateEndGameProcessor_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_buildGame_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func DemoGameBehavior__m_run_1__pO(this int, p_allBinaryGameCanvas int) int:
+func DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     var l_commonStrings int = CommonStrings__s_getInstance_0()
     if (0 != jexc):
@@ -75,7 +75,7 @@ func DemoGameBehavior__m_run_1__pO(this int, p_allBinaryGameCanvas int) int:
     if (0 != jexc):
         return 0
     return 0
-func DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this int, p_abeClientInformation int, p_allBinaryGameCanvas int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
+func DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(this int, p_abeClientInformation int, p_allBinaryGameCanvas int, p_name int, p_score int, p_autoSubmit int, p_isLast int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     var l_name int = p_name

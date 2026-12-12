@@ -35,7 +35,7 @@ func OpenGLESGL11ExtImage__new_3(p_image int, p_bitmapFactory int, p_textureFact
     if (0 != jexc):
         return 0
     return this
-func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     while true:
         jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str('onResize'))
@@ -54,7 +54,7 @@ func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this int, p_displayChang
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL11ExtImage__m_set_1__pO(this int, p_gl int) int:
+func OpenGLESGL11ExtImage__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
     if (0 != jexc):
@@ -74,7 +74,7 @@ func OpenGLESGL11ExtImage__m_set_1__pO(this int, p_gl int) int:
         if (0 != jexc):
             return 0
     return 0
-func OpenGLESGL11ExtImage__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_x int = p_x
     var l_y int = p_y

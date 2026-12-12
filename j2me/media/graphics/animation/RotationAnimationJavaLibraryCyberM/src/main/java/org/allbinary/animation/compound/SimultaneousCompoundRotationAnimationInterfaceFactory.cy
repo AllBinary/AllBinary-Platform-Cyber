@@ -31,7 +31,7 @@ func SimultaneousCompoundRotationAnimationInterfaceFactory__new_2(p_basicAnimati
 func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this int, p_size int) int:
     var l_size int = p_size
     return jr_newArray(l_size)
-func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this int, p_animationInterfaceArray int) int:
+func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 

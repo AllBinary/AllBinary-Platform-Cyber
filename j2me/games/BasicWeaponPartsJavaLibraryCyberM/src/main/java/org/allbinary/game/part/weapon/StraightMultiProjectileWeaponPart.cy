@@ -40,7 +40,7 @@ func StraightMultiProjectileWeaponPart__new_7(p_animationInterface int, p_source
     if (0 != jexc):
         return 0
     return this
-func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreableInterface int) int:
+func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this int, p_allbinaryLayerManager int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreableInterface int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -68,11 +68,11 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this int, p_all
     var l_next int = ji((0 - l_halfWidth))
     if true:
         var l_index int = 0
-        var jfirst_N74354 bool = true
+        var jfirst_N75883 bool = true
         while true:
-            if (not jfirst_N74354):
+            if (not jfirst_N75883):
                 l_index = ji((l_index + 1))
-            jfirst_N74354 = false
+            jfirst_N75883 = false
             if (not jt(jb((l_index < StraightMultiProjectileWeaponPart__uget_total(this))))):
                 break
             l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)))
@@ -86,7 +86,7 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this int, p_all
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
             if (0 != jexc):
                 break
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (0 != jexc):
                 break
             l_next = ji((l_next + l_increment))

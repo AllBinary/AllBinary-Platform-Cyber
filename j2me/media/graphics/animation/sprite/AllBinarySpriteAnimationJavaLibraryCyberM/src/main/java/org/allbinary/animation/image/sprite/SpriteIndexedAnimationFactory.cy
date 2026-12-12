@@ -85,7 +85,7 @@ func SpriteIndexedAnimationFactory__m_getInstance_1__pI(this int, p_instanceId i
     else:
         return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), SpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(SpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)))
     return 0
-func SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+func SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     return jm_getInstance_1__hI(this, 0)
 

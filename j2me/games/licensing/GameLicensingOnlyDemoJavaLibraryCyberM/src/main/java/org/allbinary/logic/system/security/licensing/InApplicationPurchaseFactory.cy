@@ -34,35 +34,35 @@ func InApplicationPurchaseFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func InApplicationPurchaseFactory__m_init_2__pOO(this int, p_anyType int, p_stateObject int) int:
+func InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(this int, p_anyType int, p_stateObject int) int:
     var l_anyType int = p_anyType
     var l_stateObject int = p_stateObject
     return 0
-func InApplicationPurchaseFactory__m_onCreate_2__pOO(this int, p_anyType int, p_stateObject int) int:
+func InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(this int, p_anyType int, p_stateObject int) int:
     var l_anyType int = p_anyType
     var l_stateObject int = p_stateObject
     return 0
 func InApplicationPurchaseFactory__m_onStart_0(this int) int:
     return 0
-func InApplicationPurchaseFactory__m_onResult_3__pIIO(this int, p_requestCode int, p_resultCode int, p_data int) int:
+func InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(this int, p_requestCode int, p_resultCode int, p_data int) int:
     var l_requestCode int = p_requestCode
     var l_resultCode int = p_resultCode
     var l_data int = p_data
     return 0
-func InApplicationPurchaseFactory__m_onSaveState_1__pO(this int, p_anyType int) int:
+func InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return 0
 func InApplicationPurchaseFactory__m_onStop_0(this int) int:
     return 0
 func InApplicationPurchaseFactory__m_onDestroy_0(this int) int:
     return 0
-func InApplicationPurchaseFactory__m_purchase_1__pO(this int, p_lockableFeature int) int:
+func InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(this int, p_lockableFeature int) int:
     var l_lockableFeature int = p_lockableFeature
     return 0
-func InApplicationPurchaseFactory__m_isPurchased_1__pO(this int, p_lockableFeature int) int:
+func InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(this int, p_lockableFeature int) int:
     var l_lockableFeature int = p_lockableFeature
     return 0
-func InApplicationPurchaseFactory__m_add_1__pO(this int, p_lockableFeature int) int:
+func InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(this int, p_lockableFeature int) int:
     var l_lockableFeature int = p_lockableFeature
     return 0
 func InApplicationPurchaseFactory__m_getUserName_0(this int) int:

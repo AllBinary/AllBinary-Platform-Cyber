@@ -69,7 +69,7 @@ func AdjustedCircleAnimation__m_init_1__pI(this int, p_innerWidth int) int:
         AdjustedCircleAnimation__uset_xAdjustment(this, ji((0 - (ji(((jishr(AdjustedCircleAnimation__uget_width(this), 1)) - l_innerWidth))))))
         AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this))
     return 0
-func AdjustedCircleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

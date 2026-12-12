@@ -43,7 +43,7 @@ func GameMidletStateFactory__s_getInstance_0() int:
     return GameMidletStateFactory__sget_INSTANCE()
 func GameMidletStateFactory__m_getCurrentGameState_0(this int) int:
     return GameMidletStateFactory__uget_currentGameState(this)
-func GameMidletStateFactory__m_setCurrentGameState_1__pO(this int, p_currentGameState int) int:
+func GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(this int, p_currentGameState int) int:
     var l_currentGameState int = p_currentGameState
     jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(' GameState: ')), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str('setCurrentGameState'))
     if (0 != jexc):

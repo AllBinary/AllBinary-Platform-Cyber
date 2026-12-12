@@ -37,7 +37,7 @@ func HashtableUtil__new_0() int:
 func HashtableUtil__s_getInstance_0() int:
     HashtableUtil__clinit()
     return HashtableUtil__sget_instance()
-func HashtableUtil__m_putAll_2__pOO(this int, p_fromHashtable int, p_hashtable int) int:
+func HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this int, p_fromHashtable int, p_hashtable int) int:
     var l_fromHashtable int = p_fromHashtable
     var l_hashtable int = p_hashtable
     var l_enumeration int = jm_keys_0(l_fromHashtable)
@@ -61,7 +61,7 @@ func HashtableUtil__m_putAll_2__pOO(this int, p_fromHashtable int, p_hashtable i
     if (0 != jexc):
         return 0
     return 0
-func HashtableUtil__m_getKeysAsArray_1__pO(this int, p_hashtable int) int:
+func HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     var l_objectArray int = jr_newArray(jm_size_0(l_hashtable))
     if (0 != jexc):
@@ -77,7 +77,7 @@ func HashtableUtil__m_getKeysAsArray_1__pO(this int, p_hashtable int) int:
     if (0 != jexc):
         return 0
     return l_objectArray
-func HashtableUtil__m_getKeysAsList_1__pO(this int, p_hashtable int) int:
+func HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     var l_list int = BasicArrayListS__new_1(jm_size_0(l_hashtable))
     if (0 != jexc):
@@ -86,7 +86,7 @@ func HashtableUtil__m_getKeysAsList_1__pO(this int, p_hashtable int) int:
     if (0 != jexc):
         return 0
     while jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)):
-        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+        jm_add_1__hU__xAny(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if (0 != jexc):
             break
     if (0 != jexc):

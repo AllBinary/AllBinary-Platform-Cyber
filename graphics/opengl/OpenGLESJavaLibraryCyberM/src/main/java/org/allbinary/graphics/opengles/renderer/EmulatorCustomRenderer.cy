@@ -31,7 +31,7 @@ func EmulatorCustomRenderer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this int, p_gl int, p_eglConfig int) int:
+func EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this int, p_gl int, p_eglConfig int) int:
     var l_gl int = p_gl
     var l_eglConfig int = p_eglConfig
     jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)))

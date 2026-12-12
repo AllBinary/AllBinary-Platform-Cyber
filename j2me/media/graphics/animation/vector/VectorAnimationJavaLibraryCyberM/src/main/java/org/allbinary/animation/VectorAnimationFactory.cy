@@ -21,7 +21,7 @@ func VectorAnimationFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func VectorAnimationFactory__m_getInstance_2__pAO(this int, p_points int, p_basicColor int) int:
+func VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this int, p_points int, p_basicColor int) int:
     var l_points int = p_points
     var l_basicColor int = p_basicColor
     return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())

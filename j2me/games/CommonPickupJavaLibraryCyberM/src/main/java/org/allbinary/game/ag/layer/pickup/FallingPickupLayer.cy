@@ -32,7 +32,7 @@ func FallingPickupLayer__new_1(p_remoteInfo int) int:
     if (0 != jexc):
         return 0
     return this
-func FallingPickupLayer__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
+func FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji((FallingPickupLayer__uget_y(this) + 1)), FallingPickupLayer__uget_z(this))
     if (0 != jexc):

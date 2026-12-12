@@ -35,7 +35,7 @@ func AdConfiguration__new_1(p_advertIdArray int) int:
     return this
 func AdConfiguration__m_getValidAdSpots_0(this int) int:
     return jr_newArray(0)
-func AdConfiguration__m_process_1__pO(this int, p_gameState int) int:
+func AdConfiguration__m_process_1__pO__xGameState(this int, p_gameState int) int:
     var l_gameState int = p_gameState
     return 0
 func AdConfiguration__m_processDemo_1__pI(this int, p_state int) int:

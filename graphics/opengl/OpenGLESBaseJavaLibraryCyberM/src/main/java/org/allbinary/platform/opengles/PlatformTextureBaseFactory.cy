@@ -34,7 +34,7 @@ func PlatformTextureBaseFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func PlatformTextureBaseFactory__m_load_6__pOIIOIZ(this int, p_gl int, p_target int, p_level int, p_image int, p_border int, p_flip int) int:
+func PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this int, p_gl int, p_target int, p_level int, p_image int, p_border int, p_flip int) int:
     var l_gl int = p_gl
     var l_target int = p_target
     var l_level int = p_level

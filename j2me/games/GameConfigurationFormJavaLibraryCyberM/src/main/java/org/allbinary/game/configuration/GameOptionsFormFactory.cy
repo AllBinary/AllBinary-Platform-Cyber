@@ -38,13 +38,16 @@ func GameOptionsFormFactory__new_0() int:
 func GameOptionsFormFactory__s_getInstance_0() int:
     GameOptionsFormFactory__clinit()
     return GameOptionsFormFactory__sget_instance()
-func GameOptionsFormFactory__m_init_4__pOSOO(this int, p_commandListener int, p_title int, p_backgrounBasicColor int, p_foregroundBasicColor int) int:
+func GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this int, p_commandListener int, p_title int, p_backgrounBasicColor int, p_foregroundBasicColor int) int:
     var l_commandListener int = p_commandListener
     var l_title int = p_title
     var l_backgrounBasicColor int = p_backgrounBasicColor
     var l_foregroundBasicColor int = p_foregroundBasicColor
     while true:
-        return GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        var jreturn_N73987 int = GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0):
+            break
+        return jreturn_N73987
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

@@ -43,21 +43,21 @@ func NullCanvas__m_getCommandStack_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func NullCanvas__m_isCommand_1__pO(this int, p_command int) int:
+func NullCanvas__m_isCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
         return 0
     return 0
-func NullCanvas__m_addCommand_1__pO(this int, p_command int) int:
+func NullCanvas__m_addCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     return 0
-func NullCanvas__m_removeCommand_1__pO(this int, p_command int) int:
+func NullCanvas__m_removeCommand_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     return 0
 func NullCanvas__m_removeAllCommands_0(this int) int:
     return 0
-func NullCanvas__m_setCommandListener_1__pO(this int, p_l int) int:
+func NullCanvas__m_setCommandListener_1__pO__xCommandListener(this int, p_l int) int:
     var l_l int = p_l
     return 0
 func NullCanvas__m_getCustomCommandListener_0(this int) int:
@@ -78,7 +78,7 @@ func NullCanvas__m_unPause_0(this int) int:
     return 0
 func NullCanvas__m_process_0(this int) int:
     return 0
-func NullCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func NullCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func NullCanvas__m_destroy_0(this int) int:

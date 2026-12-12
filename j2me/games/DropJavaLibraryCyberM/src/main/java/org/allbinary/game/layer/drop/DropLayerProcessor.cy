@@ -34,7 +34,7 @@ func DropLayerProcessor__new_0() int:
 func DropLayerProcessor__s_getInstance_0() int:
     DropLayerProcessor__clinit()
     return DropLayerProcessor__sget_LAYER_PROCESSOR()
-func DropLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
+func DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_list int = jm_getList_0(this)
     if (0 != jexc):
@@ -46,11 +46,11 @@ func DropLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) 
     var l_dropLayerInterface int = 0
     if true:
         var l_index int = 0
-        var jfirst_N70131 bool = true
+        var jfirst_N72134 bool = true
         while true:
-            if (not jfirst_N70131):
+            if (not jfirst_N72134):
                 l_index = ji((l_index + 1))
-            jfirst_N70131 = false
+            jfirst_N72134 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -60,7 +60,7 @@ func DropLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) 
             l_layerInterface = jm_getDroppedLayer_0(l_dropLayerInterface)
             if (0 != jexc):
                 break
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if (0 != jexc):
                 break
     if (0 != jexc):

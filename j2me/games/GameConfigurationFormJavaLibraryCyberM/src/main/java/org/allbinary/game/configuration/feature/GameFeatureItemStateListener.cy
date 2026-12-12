@@ -72,7 +72,7 @@ func GameFeatureItemStateListener__s_add_1__pO(p_gameFeature int) int:
         if (0 != jexc):
             return 0
     return 0
-func GameFeatureItemStateListener__m_itemStateChanged_1__pO(this int, p_item int) int:
+func GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(this int, p_item int) int:
     var l_item int = p_item
     while true:
         var l_itemLabel int = jm_getLabel_0(l_item)

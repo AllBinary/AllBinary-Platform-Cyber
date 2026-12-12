@@ -55,7 +55,7 @@ func PaintableForm__new_4(p_title int, p_items int, p_backgroundBasicColor int, 
     if (0 != jexc):
         return 0
     return this
-func PaintableForm__m_init_2__pOO(this int, p_rectangle int, p_formType int) int:
+func PaintableForm__m_init_2__pOO__xRectangle_FormType(this int, p_rectangle int, p_formType int) int:
     var l_rectangle int = p_rectangle
     var l_formType int = p_formType
     PaintableForm__uset_rectangle(this, l_rectangle)

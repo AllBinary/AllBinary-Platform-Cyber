@@ -33,12 +33,12 @@ func OpenGLUtil__new_0() int:
 func OpenGLUtil__s_getInstance_0() int:
     OpenGLUtil__clinit()
     return OpenGLUtil__sget_instance()
-func OpenGLUtil__m_addImage_1__pO(this int, p_image int) int:
+func OpenGLUtil__m_addImage_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return l_image
 func OpenGLUtil__m_clear_0(this int) int:
     return 0
-func OpenGLUtil__m_addRunnable_1__pO(this int, p_runnable int) int:
+func OpenGLUtil__m_addRunnable_1__pO__xRunnable(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     return 0
 

@@ -41,13 +41,13 @@ func DefaultGameInitializationListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func DefaultGameInitializationListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func DefaultGameInitializationListener__m_onGameInitialized_1__pO(this int, p_gameInitializedEvent int) int:
+func DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(this int, p_gameInitializedEvent int) int:
     var l_gameInitializedEvent int = p_gameInitializedEvent
     var l_ON_GAME_INITIALIZED int = jr_str('onGameInitialized')
     var l_commonStrings int = CommonStrings__s_getInstance_0()

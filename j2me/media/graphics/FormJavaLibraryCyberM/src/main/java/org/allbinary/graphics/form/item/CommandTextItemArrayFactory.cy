@@ -28,7 +28,7 @@ func CommandTextItemArrayFactory__new_1(p_visitorInterface int) int:
     if (0 != jexc):
         return 0
     return this
-func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
+func CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this int, p_vector int, p_backgroundBasicColor int, p_foregroundBasicColor int) int:
     var l_vector int = p_vector
     var l_backgroundBasicColor int = p_backgroundBasicColor
     var l_foregroundBasicColor int = p_foregroundBasicColor
@@ -54,11 +54,11 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
     var l_command int = 0
     if true:
         var l_index int = 0
-        var jfirst_N73813 bool = true
+        var jfirst_N76139 bool = true
         while true:
-            if (not jfirst_N73813):
+            if (not jfirst_N76139):
                 l_index = ji((l_index + 1))
-            jfirst_N73813 = false
+            jfirst_N76139 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
@@ -83,11 +83,11 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int, p_vector int, 
     var l_size2 int = jr_alen(l_textItemArray)
     if true:
         var l_index int = 0
-        var jfirst_N74348 bool = true
+        var jfirst_N76674 bool = true
         while true:
-            if (not jfirst_N74348):
+            if (not jfirst_N76674):
                 l_index = ji((l_index + 1))
-            jfirst_N74348 = false
+            jfirst_N76674 = false
             if (not jt(jb((l_index < l_size2)))):
                 break
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))

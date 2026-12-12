@@ -46,7 +46,7 @@ func PickupBehavior__new_2(p_ownerLayerInterface int, p_countedIndex int) int:
     if (0 != jexc):
         return 0
     return this
-func PickupBehavior__m_doPickup_1__pO(this int, p_pickupProcessorInterface int) int:
+func PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(this int, p_pickupProcessorInterface int) int:
     var l_pickupProcessorInterface int = p_pickupProcessorInterface
     while true:
         var l_healthInterfaceCompositeInterface int = PickupBehavior__uget_ownerLayerInterface(this)
@@ -67,7 +67,7 @@ func PickupBehavior__m_doPickup_1__pO(this int, p_pickupProcessorInterface int) 
     if (0 != jexc):
         return 0
     return 0
-func PickupBehavior__m_doPickupLayer_1__pO(this int, p_pickupLayerInterface int) int:
+func PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(this int, p_pickupLayerInterface int) int:
     var l_pickupLayerInterface int = p_pickupLayerInterface
     while true:
         var l_pickedUpLayerInterfaceFactoryInterface int = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface)
@@ -111,7 +111,7 @@ func PickupBehavior__m_doPickupLayer_1__pO(this int, p_pickupLayerInterface int)
     if (0 != jexc):
         return 0
     return 0
-func PickupBehavior__m_add_1__pO(this int, p_countedPickedUpLayerInterfaceFactoryInterface int) int:
+func PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(this int, p_countedPickedUpLayerInterfaceFactoryInterface int) int:
     var l_countedPickedUpLayerInterfaceFactoryInterface int = p_countedPickedUpLayerInterfaceFactoryInterface
     var l_partIndex int = ji((jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this)))
     if (0 != jexc):
@@ -120,7 +120,7 @@ func PickupBehavior__m_add_1__pO(this int, p_countedPickedUpLayerInterfaceFactor
     if (0 != jexc):
         return 0
     return 0
-func PickupBehavior__m_addAt_2__pOI(this int, p_countedPickedUpLayerInterfaceFactoryInterface int, p_partIndex int) int:
+func PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this int, p_countedPickedUpLayerInterfaceFactoryInterface int, p_partIndex int) int:
     var l_countedPickedUpLayerInterfaceFactoryInterface int = p_countedPickedUpLayerInterfaceFactoryInterface
     var l_partIndex int = p_partIndex
     var l_collidableDestroyableDamageableLayer int = PickupBehavior__uget_ownerLayerInterface(this)
@@ -131,7 +131,7 @@ func PickupBehavior__m_addAt_2__pOI(this int, p_countedPickedUpLayerInterfaceFac
     if (0 != jexc):
         return 0
     return 0
-func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this int, p_pickedUpLayerTypeArray int) int:
+func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this int, p_pickedUpLayerTypeArray int) int:
     var l_pickedUpLayerTypeArray int = p_pickedUpLayerTypeArray
     var l_collidableDestroyableDamageableLayer int = PickupBehavior__uget_ownerLayerInterface(this)
     var l_partInterfaceArray int = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -142,11 +142,11 @@ func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this 
     var l_countedPickedUpLayerInterfaceFactory int = 0
     if true:
         var l_index int = PickupBehavior__uget_countedIndex(this)
-        var jfirst_N74677 bool = true
+        var jfirst_N76023 bool = true
         while true:
-            if (not jfirst_N74677):
+            if (not jfirst_N76023):
                 l_index = ji((l_index + 1))
-            jfirst_N74677 = false
+            jfirst_N76023 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
@@ -157,10 +157,12 @@ func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this 
                 break
             if true:
                 var l_index2 int = jr_alen(l_pickedUpLayerTypeArray)
-                var jfirst_N74775 bool = true
+                var jfirst_N76121 bool = true
                 while true:
-                    jfirst_N74775 = false
-                    if (not jt(jb((jr_predec(*l_index2) >= 0)))):
+                    jfirst_N76121 = false
+                    l_index2 = ji(l_index2 - 1)
+                    var jcond_N76121 int = l_index2
+                    if (not jt(jb((jcond_N76121 >= 0)))):
                         break
                     if jt(jb(jr_ieq(jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory), jr_aget(l_pickedUpLayerTypeArray, l_index2)))):
                         if jt(jb((jm_getTotal_0(l_nextCountedLayerInterfaceFactory) > 0))):
@@ -181,11 +183,11 @@ func PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this int, p_
     var l_nextCountedLayerInterfaceFactory int = 0
     if true:
         var l_index int = PickupBehavior__uget_countedIndex(this)
-        var jfirst_N75310 bool = true
+        var jfirst_N76656 bool = true
         while true:
-            if (not jfirst_N75310):
+            if (not jfirst_N76656):
                 l_index = ji((l_index + 1))
-            jfirst_N75310 = false
+            jfirst_N76656 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)

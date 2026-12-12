@@ -35,11 +35,11 @@ func CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this int, p_instance
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N67160 bool = true
+        var jfirst_N66797 bool = true
         while true:
-            if (not jfirst_N67160):
+            if (not jfirst_N66797):
                 l_index = ji((l_index + 1))
-            jfirst_N67160 = false
+            jfirst_N66797 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_instanceId))
@@ -47,25 +47,25 @@ func CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this int, p_instance
                 break
     if (0 != jexc):
         return 0
-    return jm_createAnimation_1__hA(this, l_animationInterfaceArray)
+    return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray)
 func CompoundAnimationInterfaceFactory__m_createArray_1__pI(this int, p_size int) int:
     var l_size int = p_size
     return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0())
-func CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this int, p_animationInterfaceArray int) int:
+func CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
 func CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(this int) int:
     return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)
-func CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     var l_size int = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
     if true:
         var l_index int = 0
-        var jfirst_N67688 bool = true
+        var jfirst_N67325 bool = true
         while true:
-            if (not jfirst_N67688):
+            if (not jfirst_N67325):
                 l_index = ji((l_index + 1))
-            jfirst_N67688 = false
+            jfirst_N67325 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)

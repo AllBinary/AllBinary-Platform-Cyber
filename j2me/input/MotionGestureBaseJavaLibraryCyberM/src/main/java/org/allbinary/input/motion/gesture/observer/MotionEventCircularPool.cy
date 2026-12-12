@@ -37,7 +37,7 @@ func MotionEventCircularPool__new_1(p_id int) int:
     if (0 != jexc):
         return 0
     return this
-func MotionEventCircularPool__m_getInstance_1__pO(this int, p_motionGestureInput int) int:
+func MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(this int, p_motionGestureInput int) int:
     var l_motionGestureInput int = p_motionGestureInput
     return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this))))
 

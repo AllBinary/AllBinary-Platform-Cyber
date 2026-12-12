@@ -49,7 +49,7 @@ func InputMapping__m_removeAll_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func InputMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInput int) int:
+func InputMapping__m_remove_2__pOO__xInput_Input(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
     var l_stringBuffer int = StringMaker__new_0()
@@ -121,13 +121,13 @@ func InputMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInput int) i
         if (0 != jexc):
             return 0
     return 0
-func InputMapping__m_addMapping_1__pO(this int, p_inputToGameKeyMapping int) int:
+func InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))))
     if (0 != jexc):
         return 0
     return 0
-func InputMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput int) int:
+func InputMapping__m_add_2__pOO__xInput_Input(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
     var l_list int = jm_getMappedInput_1__hO__xInput(this, l_input)
@@ -141,10 +141,10 @@ func InputMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput int) int:
         if (0 != jexc):
             return 0
     return 0
-func InputMapping__m_isMapped_1__pO(this int, p_input int) int:
+func InputMapping__m_isMapped_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
-func InputMapping__m_getMappedInput_1__pO(this int, p_id int) int:
+func InputMapping__m_getMappedInput_1__pO__xInput(this int, p_id int) int:
     var l_id int = p_id
     var l_mappingInputCanBeNullList int = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id)
     if (0 != jexc):

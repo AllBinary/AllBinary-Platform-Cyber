@@ -277,42 +277,42 @@ func PCKeyFactory__new_0() int:
 func PCKeyFactory__s_getInstance_0() int:
     PCKeyFactory__clinit()
     return PCKeyFactory__sget_SINGLETON()
-func PCKeyFactory__m_isSubmission_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isSubmission_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, PCKeyFactory__uget_ENTER(this)))):
         return 1
     return 0
-func PCKeyFactory__m_isDelete_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isDelete_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DEL(this)))):
         return 1
     return 0
-func PCKeyFactory__m_isBackSpace_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isBackSpace_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, PCKeyFactory__uget_BACK_SPACE(this)))):
         return 1
     return 0
-func PCKeyFactory__m_isUp_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isUp_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb((jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_UP(this)))) or jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_UP2(this))))))):
         return 1
     return 0
-func PCKeyFactory__m_isDown_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isDown_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb((jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_DOWN(this)))) or jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_DOWN2(this))))))):
         return 1
     return 0
-func PCKeyFactory__m_isLeft_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isLeft_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb((jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_LEFT(this)))) or jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_LEFT2(this))))))):
         return 1
     return 0
-func PCKeyFactory__m_isRight_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isRight_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb((jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_RIGHT(this)))) or jt(jb(jr_ieq(l_input, PCKeyFactory__uget_DPAD_RIGHT2(this))))))):
         return 1
     return 0
-func PCKeyFactory__m_isEnter_1__pO(this int, p_input int) int:
+func PCKeyFactory__m_isEnter_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     if jt(jb(jr_ieq(l_input, PCKeyFactory__uget_ENTER(this)))):
         return 1

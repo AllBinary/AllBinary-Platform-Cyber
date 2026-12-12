@@ -29,7 +29,7 @@ func Intermission__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Intermission__m_setListener_1__pO(this int, p_enableListener int) int:
+func Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this int, p_enableListener int) int:
     var l_enableListener int = p_enableListener
     Intermission__uset_intermissionEnableListener(this, l_enableListener)
     return 0

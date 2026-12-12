@@ -33,7 +33,7 @@ func OpenGLGLU__new_0() int:
 func OpenGLGLU__s_getInstance_0() int:
     OpenGLGLU__clinit()
     return OpenGLGLU__sget_instance()
-func OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this int, p_gl int, p_eyeX int, p_eyeY int, p_eyeZ int, p_centerX int, p_centerY int, p_centerZ int, p_upX int, p_upY int, p_upZ int) int:
+func OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(this int, p_gl int, p_eyeX int, p_eyeY int, p_eyeZ int, p_centerX int, p_centerY int, p_centerZ int, p_upX int, p_upY int, p_upZ int) int:
     var l_gl int = p_gl
     var l_eyeX int = p_eyeX
     var l_eyeY int = p_eyeY
@@ -48,7 +48,7 @@ func OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this int, p_gl int, p_eyeX int, p_ey
     if (0 != jexc):
         return 0
     return 0
-func OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this int, p_gl int, p_objX int, p_objY int, p_objZ int, p_model int, p_modelOffset int, p_project int, p_projectOffset int, p_view int, p_viewOffset int, p_win int, p_winOffset int) int:
+func OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this int, p_gl int, p_objX int, p_objY int, p_objZ int, p_model int, p_modelOffset int, p_project int, p_projectOffset int, p_view int, p_viewOffset int, p_win int, p_winOffset int) int:
     var l_gl int = p_gl
     var l_objX int = p_objX
     var l_objY int = p_objY
@@ -65,7 +65,7 @@ func OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this int, p_gl int, p_objX int, p
     if (0 != jexc):
         return 0
     return 0
-func OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this int, p_gl int, p_winX int, p_winY int, p_winZ int, p_model int, p_modelOffset int, p_project int, p_projectOffset int, p_view int, p_viewOffset int, p_obj int, p_objOffset int) int:
+func OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this int, p_gl int, p_winX int, p_winY int, p_winZ int, p_model int, p_modelOffset int, p_project int, p_projectOffset int, p_view int, p_viewOffset int, p_obj int, p_objOffset int) int:
     var l_gl int = p_gl
     var l_winX int = p_winX
     var l_winY int = p_winY
@@ -82,7 +82,7 @@ func OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this int, p_gl int, p_winX int,
     if (0 != jexc):
         return 0
     return 0
-func OpenGLGLU__m_glFrustumf_7__pODDDDDD(this int, p_gl int, p_lt int, p_rt int, p_btm int, p_top int, p_zNear int, p_zFar int) int:
+func OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(this int, p_gl int, p_lt int, p_rt int, p_btm int, p_top int, p_zNear int, p_zFar int) int:
     var l_gl int = p_gl
     var l_lt int = p_lt
     var l_rt int = p_rt

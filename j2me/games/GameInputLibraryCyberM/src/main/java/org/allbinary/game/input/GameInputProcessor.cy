@@ -34,24 +34,24 @@ func GameInputProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func GameInputProcessor__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func GameInputProcessor__m_processReleasedEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func GameInputProcessor__m_processAnalog_3__pOOI(this int, p_allbinaryLayerManager int, p_gameKeyEvent int, p_analogValue int) int:
+func GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this int, p_allbinaryLayerManager int, p_gameKeyEvent int, p_analogValue int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     var l_analogValue int = p_analogValue
     return 0
-func GameInputProcessor__m_process_2__pOO(this int, p_allbinaryLayerManager int, p_keyAsInteger int) int:
+func GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this int, p_allbinaryLayerManager int, p_keyAsInteger int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_keyAsInteger int = p_keyAsInteger
     return 0
-func GameInputProcessor__m_processReleased_2__pOO(this int, p_allbinaryLayerManager int, p_keyAsInteger int) int:
+func GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this int, p_allbinaryLayerManager int, p_keyAsInteger int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_keyAsInteger int = p_keyAsInteger
     return 0

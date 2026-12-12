@@ -3322,11 +3322,11 @@ func NoDecimalTrigTable__m_antiTan_2__pII(this int, p_dx int, p_dy int) int:
     if jt((jb((jt(jb((l_dx >= 0))) and jt(jb((l_dy < 0))))))):
         if true:
             var l_index int = 180
-            var jfirst_N106635 bool = true
+            var jfirst_N107422 bool = true
             while true:
-                if (not jfirst_N106635):
+                if (not jfirst_N107422):
                     l_index = ji((l_index - 1))
-                jfirst_N106635 = false
+                jfirst_N107422 = false
                 if (not jt(jb((l_index > 90)))):
                     break
                 if jt(jb((l_ratio <= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))):
@@ -3339,11 +3339,11 @@ func NoDecimalTrigTable__m_antiTan_2__pII(this int, p_dx int, p_dy int) int:
     else jt((jb((jt(jb((l_dx < 0))) and jt(jb((l_dy <= 0))))))):
         if true:
             var l_index int = 270
-            var jfirst_N106432 bool = true
+            var jfirst_N107219 bool = true
             while true:
-                if (not jfirst_N106432):
+                if (not jfirst_N107219):
                     l_index = ji((l_index - 1))
-                jfirst_N106432 = false
+                jfirst_N107219 = false
                 if (not jt(jb((l_index > 180)))):
                     break
                 if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))):
@@ -3353,11 +3353,11 @@ func NoDecimalTrigTable__m_antiTan_2__pII(this int, p_dx int, p_dy int) int:
     else jt((jb((jt(jb((l_dx < 0))) and jt(jb((l_dy > 0))))))):
         if true:
             var l_index int = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1)))
-            var jfirst_N106089 bool = true
+            var jfirst_N106876 bool = true
             while true:
-                if (not jfirst_N106089):
+                if (not jfirst_N106876):
                     l_index = ji((l_index - 1))
-                jfirst_N106089 = false
+                jfirst_N106876 = false
                 if (not jt(jb((l_index > 270)))):
                     break
                 if jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))):
@@ -3370,11 +3370,11 @@ func NoDecimalTrigTable__m_antiTan_2__pII(this int, p_dx int, p_dy int) int:
     else jt((jb((jt(jb((l_dx >= 0))) and jt(jb((l_dy >= 0))))))):
         if true:
             var l_index int = 90
-            var jfirst_N105886 bool = true
+            var jfirst_N106673 bool = true
             while true:
-                if (not jfirst_N105886):
+                if (not jfirst_N106673):
                     l_index = ji((l_index - 1))
-                jfirst_N105886 = false
+                jfirst_N106673 = false
                 if (not jt(jb((l_index > 0)))):
                     break
                 if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index - 1))))))))):
@@ -3466,20 +3466,20 @@ func NoDecimalTrigTable__m_antiTanDebug_4__pIIII(this int, p_screenX int, p_scre
     var l_angle int = 0
     if true:
         var l_index int = 0
-        var jfirst_N108493 bool = true
+        var jfirst_N109280 bool = true
         while true:
-            if (not jfirst_N108493):
+            if (not jfirst_N109280):
                 l_index = ji((l_index + 1))
-            jfirst_N108493 = false
+            jfirst_N109280 = false
             if (not jt(jb((l_index < jr_alen(l_dx))))):
                 break
             if true:
                 var l_index2 int = 0
-                var jfirst_N108501 bool = true
+                var jfirst_N109288 bool = true
                 while true:
-                    if (not jfirst_N108501):
+                    if (not jfirst_N109288):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N108501 = false
+                    jfirst_N109288 = false
                     if (not jt(jb((l_index2 < jr_alen(l_dy))))):
                         break
                     l_angleOfTarget = jm_antiTan_2__hII(this, jr_aget(l_dx, l_index), jr_aget(l_dy, l_index2))

@@ -57,7 +57,7 @@ func HighScoreTextBox__new_9(p_highScoresFactoryInterface int, p_highScoresHelpe
     if (0 != jexc):
         return 0
     return this
-func HighScoreTextBox__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -124,7 +124,7 @@ func HighScoreTextBox__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HighScoreTextBox__m_paint_1__pO(this int, p_graphics int) int:
+func HighScoreTextBox__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):

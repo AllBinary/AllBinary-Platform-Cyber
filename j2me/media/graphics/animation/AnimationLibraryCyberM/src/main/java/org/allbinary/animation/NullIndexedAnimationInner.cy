@@ -22,7 +22,7 @@ func NullIndexedAnimationInner__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullIndexedAnimationInner__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func NullIndexedAnimationInner__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

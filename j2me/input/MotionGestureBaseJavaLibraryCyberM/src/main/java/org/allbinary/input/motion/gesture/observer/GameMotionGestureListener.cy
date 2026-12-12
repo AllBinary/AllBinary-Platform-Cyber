@@ -40,70 +40,70 @@ func GameMotionGestureListener__new_1(p_signed int) int:
     if (0 != jexc):
         return 0
     return this
-func GameMotionGestureListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
-    jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
+    jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_released_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     while true:
-        jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
+        jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
         if (0 != jexc):
             break
         jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_touchGestureCollection(this))
@@ -122,7 +122,7 @@ func GameMotionGestureListener__m_released_1__pO(this int, p_ev int) int:
         jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)))
         if (0 != jexc):
             return 0
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
         if (0 != jexc):
             return 0
         jm_put_4__hSOSU(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('release'), l_e)
@@ -131,10 +131,10 @@ func GameMotionGestureListener__m_released_1__pO(this int, p_ev int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     return 0
-func GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this int, p_ev int) int:
+func GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_ev int) int:
     var l_ev int = p_ev
     while true:
         var l_motionGestureInput int = jm_getMotionGesture_0(l_ev)
@@ -171,7 +171,7 @@ func GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this int, p_ev int)
         jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this)))
         if (0 != jexc):
             return 0
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
         if (0 != jexc):
             return 0
         jm_put_4__hSOSU(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str('onMotionGestureEvent'), l_e)

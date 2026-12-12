@@ -29,11 +29,11 @@ func PrimitiveArrayToString__s_toString_1__pA(p_floats int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66068 bool = true
+        var jfirst_N66538 bool = true
         while true:
-            if (not jfirst_N66068):
+            if (not jfirst_N66538):
                 l_index = ji((l_index + 1))
-            jfirst_N66068 = false
+            jfirst_N66538 = false
             if (not jt(jb((l_index < jr_alen(l_floats))))):
                 break
             jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index))

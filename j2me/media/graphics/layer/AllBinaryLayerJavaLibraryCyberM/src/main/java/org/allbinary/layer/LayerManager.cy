@@ -46,10 +46,10 @@ func LayerManager__new_1(p_layerManagerLogging int) int:
     if (0 != jexc):
         return 0
     return this
-func LayerManager__m_contains_1__pO(this int, p_layerInterface int) int:
+func LayerManager__m_contains_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
-func LayerManager__m_update_1__pO(this int, p_layerInterface int) int:
+func LayerManager__m_update_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     var l_had int = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     if (0 != jexc):
@@ -61,11 +61,11 @@ func LayerManager__m_update_1__pO(this int, p_layerInterface int) int:
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N71513 bool = true
+            var jfirst_N72815 bool = true
             while true:
-                if (not jfirst_N71513):
+                if (not jfirst_N72815):
                     l_index = ji((l_index + 1))
-                jfirst_N71513 = false
+                jfirst_N72815 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
@@ -82,7 +82,7 @@ func LayerManager__m_update_1__pO(this int, p_layerInterface int) int:
         if (0 != jexc):
             return 0
     return 0
-func LayerManager__m_insert_1__pO(this int, p_layerInterface int) int:
+func LayerManager__m_insert_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     var l_nextLayerInterface int = 0
     var l_size int = jm_size_0(LayerManager__uget_list(this))
@@ -90,11 +90,11 @@ func LayerManager__m_insert_1__pO(this int, p_layerInterface int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N71915 bool = true
+        var jfirst_N73217 bool = true
         while true:
-            if (not jfirst_N71915):
+            if (not jfirst_N73217):
                 l_index = ji((l_index + 1))
-            jfirst_N71915 = false
+            jfirst_N73217 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
@@ -111,7 +111,7 @@ func LayerManager__m_insert_1__pO(this int, p_layerInterface int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerManager__m_append_1__pO(this int, p_layerInterface int) int:
+func LayerManager__m_append_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
     if (0 != jexc):
@@ -120,7 +120,7 @@ func LayerManager__m_append_1__pO(this int, p_layerInterface int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerManager__m_appendAt_2__pOI(this int, p_layerInterface int, p_index int) int:
+func LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this int, p_layerInterface int, p_index int) int:
     var l_layerInterface int = p_layerInterface
     var l_index int = p_index
     jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
@@ -130,7 +130,7 @@ func LayerManager__m_appendAt_2__pOI(this int, p_layerInterface int, p_index int
     if (0 != jexc):
         return 0
     return 0
-func LayerManager__m_remove_1__pO(this int, p_layerInterface int) int:
+func LayerManager__m_remove_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if true:
         jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
@@ -163,7 +163,7 @@ func LayerManager__m_cleanup_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func LayerManager__m_paint_3__pOII(this int, p_g int, p_x int, p_y int) int:
+func LayerManager__m_paint_3__pOII__xGraphics_int_int(this int, p_g int, p_x int, p_y int) int:
     var l_g int = p_g
     var l_x int = p_x
     var l_y int = p_y
@@ -171,10 +171,12 @@ func LayerManager__m_paint_3__pOII(this int, p_g int, p_x int, p_y int) int:
         var l_comp int = 0
         if true:
             var l_index int = jm_size_0(LayerManager__uget_list(this))
-            var jfirst_N73086 bool = true
+            var jfirst_N74388 bool = true
             while true:
-                jfirst_N73086 = false
-                if (not jt(jb((jr_predec(*l_index) >= 0)))):
+                jfirst_N74388 = false
+                l_index = ji(l_index - 1)
+                var jcond_N74388 int = l_index
+                if (not jt(jb((jcond_N74388 >= 0)))):
                     break
                 l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
                 if (0 != jexc):

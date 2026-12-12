@@ -30,7 +30,7 @@ func DragVelocityBehavior__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func DragVelocityBehavior__m_reduce_3__pOII(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
+func DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
     var l_velocityProperties int = p_velocityProperties
     var l_nominator int = p_nominator
     var l_denominator int = p_denominator
@@ -55,7 +55,7 @@ func DragVelocityBehavior__m_reduce_3__pOII(this int, p_velocityProperties int, 
         if (0 != jexc):
             return 0
     return 0
-func DragVelocityBehavior__m_reduceX_3__pOII(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
+func DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
     var l_velocityProperties int = p_velocityProperties
     var l_nominator int = p_nominator
     var l_denominator int = p_denominator
@@ -70,7 +70,7 @@ func DragVelocityBehavior__m_reduceX_3__pOII(this int, p_velocityProperties int,
         if (0 != jexc):
             return 0
     return 0
-func DragVelocityBehavior__m_reduceY_3__pOII(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
+func DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this int, p_velocityProperties int, p_nominator int, p_denominator int) int:
     var l_velocityProperties int = p_velocityProperties
     var l_nominator int = p_nominator
     var l_denominator int = p_denominator

@@ -43,7 +43,7 @@ func MyFormUtil__new_0() int:
 func MyFormUtil__s_getInstance_0() int:
     MyFormUtil__clinit()
     return MyFormUtil__sget_instance()
-func MyFormUtil__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):

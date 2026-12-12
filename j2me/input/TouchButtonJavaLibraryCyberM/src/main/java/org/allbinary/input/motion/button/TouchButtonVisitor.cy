@@ -21,7 +21,7 @@ func TouchButtonVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func TouchButtonVisitor__m_process_2__pOS(this int, p_touchButtonInput int, p_string int) int:
+func TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this int, p_touchButtonInput int, p_string int) int:
     var l_touchButtonInput int = p_touchButtonInput
     var l_string int = p_string
     return 0

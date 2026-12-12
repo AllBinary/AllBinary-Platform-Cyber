@@ -21,7 +21,7 @@ func AnalogLocationInputProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AnalogLocationInputProcessor__m_process_2__pOO(this int, p_allbinaryLayerManager int, p_analogLocationInput int) int:
+func AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this int, p_allbinaryLayerManager int, p_analogLocationInput int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_analogLocationInput int = p_analogLocationInput
     return 0

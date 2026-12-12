@@ -35,10 +35,12 @@ func RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1 int, p_re
     var l_point int = 0
     if true:
         var l_index int = jm_size_0(l_list)
-        var jfirst_N66480 bool = true
+        var jfirst_N66193 bool = true
         while true:
-            jfirst_N66480 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N66193 = false
+            l_index = ji(l_index - 1)
+            var jcond_N66193 int = l_index
+            if (not jt(jb((jcond_N66193 >= 0)))):
                 break
             l_point = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):
@@ -63,10 +65,12 @@ func RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_rectX1 int
     var l_point int = 0
     if true:
         var l_index int = jm_size_0(l_list)
-        var jfirst_N66902 bool = true
+        var jfirst_N66615 bool = true
         while true:
-            jfirst_N66902 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N66615 = false
+            l_index = ji(l_index - 1)
+            var jcond_N66615 int = l_index
+            if (not jt(jb((jcond_N66615 >= 0)))):
                 break
             l_point = jr_aget(jgetf_objectArray(l_list), l_index)
             if (0 != jexc):

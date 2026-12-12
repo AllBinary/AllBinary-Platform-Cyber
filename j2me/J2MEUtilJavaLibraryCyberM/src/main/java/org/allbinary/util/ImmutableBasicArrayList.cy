@@ -26,13 +26,13 @@ func ImmutableBasicArrayList__new_2(p_name int, p_size int) int:
     if (0 != jexc):
         return 0
     return this
-func ImmutableBasicArrayList__m_add_1__pO(this int, p_e int) int:
+func ImmutableBasicArrayList__m_add_1__pO__xAny(this int, p_e int) int:
     var l_e int = p_e
     ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
     if (0 != jexc):
         return 0
     return 1
-func ImmutableBasicArrayList__m_addAt_2__pIO(this int, p_index int, p_element int) int:
+func ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this int, p_index int, p_element int) int:
     var l_index int = p_index
     var l_element int = p_element
     ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)

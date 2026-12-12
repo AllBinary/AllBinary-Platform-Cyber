@@ -34,7 +34,7 @@ func Visitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Visitor__m_visit_1__pO(this int, p_anyType int) int:
+func Visitor__m_visit_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
 func Visitor__s_getInstance_0() int:

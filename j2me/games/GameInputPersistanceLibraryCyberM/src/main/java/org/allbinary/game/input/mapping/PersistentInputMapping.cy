@@ -67,7 +67,7 @@ func PersistentInputMapping__m_isDefaultNew_0(this int) int:
     return 0
 func PersistentInputMapping__m_getDefault_0(this int) int:
     return InputToGameKeyMapping__s_getNullInstance_0()
-func PersistentInputMapping__m_setDefault_1__pO(this int, p_abeClientInformation int) int:
+func PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_removeAll_0(jm_getInputMapping_0(this))
     if (0 != jexc):
@@ -79,7 +79,7 @@ func PersistentInputMapping__m_setDefault_1__pO(this int, p_abeClientInformation
     if (0 != jexc):
         return 0
     return 0
-func PersistentInputMapping__m_update_1__pO(this int, p_abeClientInformation int) int:
+func PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
     if (0 != jexc):
@@ -88,7 +88,7 @@ func PersistentInputMapping__m_update_1__pO(this int, p_abeClientInformation int
     if (0 != jexc):
         return 0
     return 0
-func PersistentInputMapping__m_save_1__pO(this int, p_abeClientInformation int) int:
+func PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
     if (0 != jexc):
@@ -101,7 +101,7 @@ func PersistentInputMapping__m_save_1__pO(this int, p_abeClientInformation int) 
         if (0 != jexc):
             return 0
     return 0
-func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) int:
+func PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this int, p_abeClientInformation int) int:
     var l_abeClientInformation int = p_abeClientInformation
     jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
     if (0 != jexc):
@@ -141,11 +141,11 @@ func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) 
     var l_gameActionInput int = 0
     if true:
         var l_index int = 0
-        var jfirst_N72051 bool = true
+        var jfirst_N71835 bool = true
         while true:
-            if (not jfirst_N72051):
+            if (not jfirst_N71835):
                 l_index = ji((l_index + 1))
-            jfirst_N72051 = false
+            jfirst_N71835 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -188,7 +188,7 @@ func PersistentInputMapping__m_init_1__pO(this int, p_abeClientInformation int) 
     if (0 != jexc):
         return 0
     return 0
-func PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this int, p_inputMappingEventListenerInterface int) int:
+func PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this int, p_inputMappingEventListenerInterface int) int:
     var l_inputMappingEventListenerInterface int = p_inputMappingEventListenerInterface
     PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
     return 0
@@ -196,13 +196,13 @@ func PersistentInputMapping__m_getInputMappingEventListenerInterface_0(this int)
     return PersistentInputMapping__uget_inputMappingEventListenerInterface(this)
 func PersistentInputMapping__m_getInputMapping_0(this int) int:
     return PersistentInputMapping__uget_inputMapping(this)
-func PersistentInputMapping__m_isDelete_1__pO(this int, p_input int) int:
+func PersistentInputMapping__m_isDelete_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
     if (0 != jexc):
         return 0
     return 0
-func PersistentInputMapping__m_isSystemInput_1__pO(this int, p_input int) int:
+func PersistentInputMapping__m_isSystemInput_1__pO__xInput(this int, p_input int) int:
     var l_input int = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
     if (0 != jexc):

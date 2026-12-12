@@ -30,7 +30,7 @@ func ConstantVelocityNotifyViewChangeMovement__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
+func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this int, p_speedBasicDecimal int, p_angle int, p_otherAngle int) int:
     var l_speedBasicDecimal int = p_speedBasicDecimal
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -38,11 +38,11 @@ func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this int, p_speedB
     var l_angleFactory int = AngleFactory__s_getInstance_0()
     if (0 != jexc):
         return 0
-    jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
     if (0 != jexc):
         return 0
     return 0
-func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this int, p_layer int, p_radius int, p_angle int, p_otherAngle int) int:
+func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this int, p_layer int, p_radius int, p_angle int, p_otherAngle int) int:
     var l_layer int = p_layer
     var l_radius int = p_radius
     var l_angle int = p_angle
@@ -63,7 +63,7 @@ func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this
     if (0 != jexc):
         return 0
     return 0
-func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this int, p_layer int) int:
+func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     var l_x int = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))
     if (0 != jexc):

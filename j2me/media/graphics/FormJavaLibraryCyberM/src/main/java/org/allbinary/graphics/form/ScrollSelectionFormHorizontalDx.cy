@@ -25,7 +25,7 @@ func ScrollSelectionFormHorizontalDx__new_1(p_scrollSelectionForm int) int:
     if (0 != jexc):
         return 0
     return this
-func ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_dx int = p_dx

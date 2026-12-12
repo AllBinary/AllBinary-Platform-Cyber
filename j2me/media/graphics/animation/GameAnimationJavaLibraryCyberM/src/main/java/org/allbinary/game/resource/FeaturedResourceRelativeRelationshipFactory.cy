@@ -38,7 +38,7 @@ func FeaturedResourceRelativeRelationshipFactory__new_0() int:
 func FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() int:
     FeaturedResourceRelativeRelationshipFactory__clinit()
     return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE()
-func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this int, p_resource int, p_layer int) int:
+func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this int, p_resource int, p_layer int) int:
     var l_resource int = p_resource
     var l_layer int = p_layer
     var l_featureReleaseList int = jm_getList_0(this)
@@ -49,11 +49,11 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69844 bool = true
+        var jfirst_N72705 bool = true
         while true:
-            if (not jfirst_N69844):
+            if (not jfirst_N72705):
                 l_index = ji((l_index + 1))
-            jfirst_N69844 = false
+            jfirst_N72705 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_featureInterface int = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index)
@@ -71,7 +71,7 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
     if (0 != jexc):
         return 0
     return 0
-func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this int, p_list int, p_layer int) int:
+func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this int, p_list int, p_layer int) int:
     var l_list int = p_list
     var l_layer int = p_layer
     var l_pointFactory int = PointFactory__s_getInstance_0()
@@ -85,11 +85,11 @@ func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this int, p
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N70436 bool = true
+        var jfirst_N73297 bool = true
         while true:
-            if (not jfirst_N70436):
+            if (not jfirst_N73297):
                 l_index = ji((l_index + 1))
-            jfirst_N70436 = false
+            jfirst_N73297 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_relativeRelationship int = jr_aget(jgetf_objectArray(l_list), l_index)

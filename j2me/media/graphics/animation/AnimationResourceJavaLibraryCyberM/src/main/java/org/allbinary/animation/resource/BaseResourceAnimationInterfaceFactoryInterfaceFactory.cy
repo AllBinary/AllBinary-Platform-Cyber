@@ -51,11 +51,11 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this in
     if (0 != jexc):
         return 0
     return 0
-func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this int, p_imageCache int, p_level int) int:
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this int, p_imageCache int, p_level int) int:
     var l_imageCache int = p_imageCache
     var l_level int = p_level
     return 0
-func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this int, p_resource int, p_animationInterfaceFactoryInterface int) int:
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this int, p_resource int, p_animationInterfaceFactoryInterface int) int:
     var l_resource int = p_resource
     var l_animationInterfaceFactoryInterface int = p_animationInterfaceFactoryInterface
     if jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)):
@@ -82,7 +82,7 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS
     if jt(jb((0 == l_rectangleCanBeNull))):
         return RectangleFactory__sget_SINGLETON()
     return l_rectangleCanBeNull
-func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this int, p_resource int, p_rectangle int) int:
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this int, p_resource int, p_rectangle int) int:
     var l_resource int = p_resource
     var l_rectangle int = p_rectangle
     jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
@@ -100,10 +100,10 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayO
     else:
         return RectangleFactory__sget_ARRAY_OF_ARRAYS()
     return 0
-func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this int, p_resource int, p_rectangleArrayOfArrays int) int:
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this int, p_resource int, p_rectangleArrayOfArrays int) int:
     var l_resource int = p_resource
     var l_rectangleArrayOfArrays int = p_rectangleArrayOfArrays
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
     if (0 != jexc):
         return 0
     return 0
@@ -120,7 +120,7 @@ func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__
         return 0
     return 0
 func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this int) int:
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classObject(jclass(this)))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
 func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this int) int:
     return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)
 func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleHashtable_0(this int) int:

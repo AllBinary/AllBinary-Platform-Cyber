@@ -36,7 +36,7 @@ func CircleAnimation__new_3(p_width int, p_height int, p_basicColor int) int:
     return this
 func CircleAnimation__m_nextFrame_0(this int) int:
     return 0
-func CircleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -49,7 +49,7 @@ func CircleAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y i
     return 0
 func CircleAnimation__m_getBasicColorP_0(this int) int:
     return Animation__m_getBasicColorP_0(this)
-func CircleAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func CircleAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):

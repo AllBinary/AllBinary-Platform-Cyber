@@ -22,7 +22,7 @@ func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this int, p_allBinaryLayerManager int, p_layerInterface int, p_startIndex int) int:
+func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this int, p_allBinaryLayerManager int, p_layerInterface int, p_startIndex int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_layerInterface int = p_layerInterface
     var l_startIndex int = p_startIndex
@@ -41,11 +41,11 @@ func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3_
         var l_collidableBase2 int = 0
         if true:
             var l_index int = ji((l_startIndex + 1))
-            var jfirst_N70569 bool = true
+            var jfirst_N72582 bool = true
             while true:
-                if (not jfirst_N70569):
+                if (not jfirst_N72582):
                     l_index = ji((l_index + 1))
-                jfirst_N70569 = false
+                jfirst_N72582 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
@@ -64,7 +64,7 @@ func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3_
         if (0 != jexc):
             return 0
     return 0
-func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this int, p_layerInterface int) int:
+func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     if jt(jm_implmentsCollidableInterface_0(l_layerInterface)):
         return 1

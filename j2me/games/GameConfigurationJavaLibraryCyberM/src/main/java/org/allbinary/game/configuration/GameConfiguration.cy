@@ -72,7 +72,7 @@ func GameConfiguration__new_4(p_name int, p_defaultValue int, p_minValue int, p_
     if (0 != jexc):
         return 0
     return this
-func GameConfiguration__m_setValue_1__pO(this int, p_value int) int:
+func GameConfiguration__m_setValue_1__pO__xInteger(this int, p_value int) int:
     var l_value int = p_value
     if jt(jb((not jr_ieq(GameConfiguration__uget_value(this), l_value)))):
         var l_oldValue int = GameConfiguration__uget_value(this)
@@ -83,13 +83,13 @@ func GameConfiguration__m_setValue_1__pO(this int, p_value int) int:
     return 0
 func GameConfiguration__m_getValue_0(this int) int:
     return GameConfiguration__uget_value(this)
-func GameConfiguration__m_setMaxValue_1__pO(this int, p_maxValue int) int:
+func GameConfiguration__m_setMaxValue_1__pO__xInteger(this int, p_maxValue int) int:
     var l_maxValue int = p_maxValue
     GameConfiguration__uset_maxValue(this, l_maxValue)
     return 0
 func GameConfiguration__m_getMaxValue_0(this int) int:
     return GameConfiguration__uget_maxValue(this)
-func GameConfiguration__m_setMinValue_1__pO(this int, p_minValue int) int:
+func GameConfiguration__m_setMinValue_1__pO__xInteger(this int, p_minValue int) int:
     var l_minValue int = p_minValue
     GameConfiguration__uset_minValue(this, l_minValue)
     return 0
@@ -101,7 +101,7 @@ func GameConfiguration__m_setName_1__pS(this int, p_name int) int:
     return 0
 func GameConfiguration__m_getName_0(this int) int:
     return GameConfiguration__uget_name(this)
-func GameConfiguration__m_setDefaultValue_1__pO(this int, p_defaultValue int) int:
+func GameConfiguration__m_setDefaultValue_1__pO__xInteger(this int, p_defaultValue int) int:
     var l_defaultValue int = p_defaultValue
     GameConfiguration__uset_defaultValue(this, l_defaultValue)
     return 0
@@ -153,7 +153,7 @@ func GameConfiguration__m_toString_0(this int) int:
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)
-func GameConfiguration__m_setModifiable_1__pO(this int, p_modifiable int) int:
+func GameConfiguration__m_setModifiable_1__pO__xBoolean(this int, p_modifiable int) int:
     var l_modifiable int = p_modifiable
     GameConfiguration__uset_modifiable(this, l_modifiable)
     return 0

@@ -35,7 +35,7 @@ func SequenceAI__new_3(p_artificialIntelligenceInterfaceArray int, p_ownerLayerI
     if (0 != jexc):
         return 0
     return this
-func SequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
     if (0 != jexc):

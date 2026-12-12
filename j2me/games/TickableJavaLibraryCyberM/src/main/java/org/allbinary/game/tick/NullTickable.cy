@@ -37,7 +37,7 @@ func NullTickable__new_0() int:
 func NullTickable__s_getInstance_0() int:
     NullTickable__clinit()
     return NullTickable__sget_SINGLETON()
-func NullTickable__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
+func NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     return 0
 func NullTickable__m_getName_0(this int) int:

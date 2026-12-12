@@ -41,7 +41,7 @@ func OverlayPaintable__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func OverlayPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func OverlayPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

@@ -30,10 +30,10 @@ func BaseSecretComposite__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BaseSecretComposite__m_encrypt_1__pA(this int, p_array int) int:
+func BaseSecretComposite__m_encrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
-func BaseSecretComposite__m_decrypt_1__pA(this int, p_array int) int:
+func BaseSecretComposite__m_decrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
 

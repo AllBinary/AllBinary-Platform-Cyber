@@ -49,7 +49,7 @@ func TextAnimation__new_2(p_text int, p_animationBehavior int) int:
     if (0 != jexc):
         return 0
     return this
-func TextAnimation__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func TextAnimation__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -73,7 +73,7 @@ func TextAnimation__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     return 0
 func TextAnimation__m_nextFrame_0(this int) int:
     return 0
-func TextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -84,7 +84,7 @@ func TextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int
     if (0 != jexc):
         return 0
     return 0
-func TextAnimation__m_paintXYNoUpdate_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -94,11 +94,11 @@ func TextAnimation__m_paintXYNoUpdate_3__pOII(this int, p_graphics int, p_x int,
     var l_size int = jr_alen(TextAnimation__uget_textArrayP(this))
     if true:
         var l_index int = 0
-        var jfirst_N77363 bool = true
+        var jfirst_N70862 bool = true
         while true:
-            if (not jfirst_N77363):
+            if (not jfirst_N70862):
                 l_index = ji((l_index + 1))
-            jfirst_N77363 = false
+            jfirst_N70862 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_drawString_4__hSIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji((ji((l_y + TextAnimation__uget_offsetY(this))) + (ji((l_index * TextAnimation__uget_fontHeight(this)))))), TextAnimation__uget_anchor(this))
@@ -107,7 +107,7 @@ func TextAnimation__m_paintXYNoUpdate_3__pOII(this int, p_graphics int, p_x int,
     if (0 != jexc):
         return 0
     return 0
-func TextAnimation__m_setTextWithOnMeasure_2__pSO(this int, p_text int, p_textChangeListener int) int:
+func TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this int, p_text int, p_textChangeListener int) int:
     var l_text int = p_text
     var l_textChangeListener int = p_textChangeListener
     jm_setText_1__hS(this, l_text)
@@ -151,11 +151,11 @@ func TextAnimation__m_setText_1__pS(this int, p_text int) int:
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N78436 bool = true
+            var jfirst_N71935 bool = true
             while true:
-                if (not jfirst_N78436):
+                if (not jfirst_N71935):
                     l_index = ji((l_index + 1))
-                jfirst_N78436 = false
+                jfirst_N71935 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index))

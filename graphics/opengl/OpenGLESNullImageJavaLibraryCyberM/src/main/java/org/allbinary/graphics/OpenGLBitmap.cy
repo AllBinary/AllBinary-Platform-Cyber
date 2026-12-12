@@ -25,7 +25,7 @@ func OpenGLBitmap__new_1(p_bitmap int) int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLBitmap__m_getPixels_7__pAIIIIII(this int, p_pixels int, p_offset int, p_stride int, p_x int, p_y int, p_width int, p_height int) int:
+func OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this int, p_pixels int, p_offset int, p_stride int, p_x int, p_y int, p_width int, p_height int) int:
     var l_pixels int = p_pixels
     var l_offset int = p_offset
     var l_stride int = p_stride
@@ -34,7 +34,7 @@ func OpenGLBitmap__m_getPixels_7__pAIIIIII(this int, p_pixels int, p_offset int,
     var l_width int = p_width
     var l_height int = p_height
     return 0
-func OpenGLBitmap__m_setPixels_7__pAIIIIII(this int, p_pixels int, p_offset int, p_stride int, p_x int, p_y int, p_width int, p_height int) int:
+func OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this int, p_pixels int, p_offset int, p_stride int, p_x int, p_y int, p_width int, p_height int) int:
     var l_pixels int = p_pixels
     var l_offset int = p_offset
     var l_stride int = p_stride

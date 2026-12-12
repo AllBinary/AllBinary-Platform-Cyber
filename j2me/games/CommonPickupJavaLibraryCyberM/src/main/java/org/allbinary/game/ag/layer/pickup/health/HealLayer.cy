@@ -22,10 +22,10 @@ func HealLayer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HealLayer__m_paint_1__pO(this int, p_graphics int) int:
+func HealLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func HealLayer__m_visit_1__pO(this int, p_healthInterface int) int:
+func HealLayer__m_visit_1__pO__xHealthInterface(this int, p_healthInterface int) int:
     var l_healthInterface int = p_healthInterface
     if jt(jm_isAlive_0(l_healthInterface)):
         jm_healMax_0(l_healthInterface)

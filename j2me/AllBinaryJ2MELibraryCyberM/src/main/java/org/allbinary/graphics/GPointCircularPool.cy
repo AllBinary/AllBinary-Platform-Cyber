@@ -23,11 +23,11 @@ func GPointCircularPool__init_1(this int, p_size int) int:
         return 0
     if true:
         var l_index int = ji((l_size - 1))
-        var jfirst_N66444 bool = true
+        var jfirst_N66086 bool = true
         while true:
-            if (not jfirst_N66444):
+            if (not jfirst_N66086):
                 l_index = ji((l_index - 1))
-            jfirst_N66444 = false
+            jfirst_N66086 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0))

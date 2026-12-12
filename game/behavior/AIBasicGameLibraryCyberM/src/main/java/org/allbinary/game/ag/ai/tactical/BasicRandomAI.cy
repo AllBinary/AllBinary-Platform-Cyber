@@ -38,7 +38,7 @@ func BasicRandomAI__new_4(p_ownerLayerInterface int, p_gameInput int, p_inputPro
     if (0 != jexc):
         return 0
     return this
-func BasicRandomAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))):
         BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))))
@@ -61,11 +61,11 @@ func BasicRandomAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int
             var l_likelyhoodIntegerKeyArray int = 0
             if true:
                 var l_index int = 0
-                var jfirst_N78216 bool = true
+                var jfirst_N84560 bool = true
                 while true:
-                    if (not jfirst_N78216):
+                    if (not jfirst_N84560):
                         l_index = ji((l_index + 1))
-                    jfirst_N78216 = false
+                    jfirst_N84560 = false
                     if (not jt(jb((l_index < l_size)))):
                         break
                     var l_key int = jr_aget(BasicRandomAI__uget_keyArray(this), l_index)

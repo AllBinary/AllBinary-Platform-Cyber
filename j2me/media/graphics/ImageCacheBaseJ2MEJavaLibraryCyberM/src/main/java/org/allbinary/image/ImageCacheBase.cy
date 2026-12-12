@@ -47,11 +47,11 @@ func ImageCacheBase__init_0(this int) int:
     ImageCacheBase__initFields(this)
     if true:
         var l_index int = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-        var jfirst_N74824 bool = true
+        var jfirst_N74507 bool = true
         while true:
-            if (not jfirst_N74824):
+            if (not jfirst_N74507):
                 l_index = ji((l_index - 1))
-            jfirst_N74824 = false
+            jfirst_N74507 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(ImageCacheBase__uget_listOfList(this), l_index, BasicArrayListD__new_0())
@@ -61,11 +61,11 @@ func ImageCacheBase__init_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
-        var jfirst_N74966 bool = true
+        var jfirst_N74649 bool = true
         while true:
-            if (not jfirst_N74966):
+            if (not jfirst_N74649):
                 l_index = ji((l_index - 1))
-            jfirst_N74966 = false
+            jfirst_N74649 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0())
@@ -81,7 +81,7 @@ func ImageCacheBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageCacheBase__m_getImage_1__pO(this int, p_resourceId int) int:
+func ImageCacheBase__m_getImage_1__pO__xAny(this int, p_resourceId int) int:
     var l_resourceId int = p_resourceId
     var l_imageCanBeNull int = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
     if (0 != jexc):
@@ -92,11 +92,11 @@ func ImageCacheBase__m_getImage_1__pO(this int, p_resourceId int) int:
 func ImageCacheBase__m_releaseAll_0(this int) int:
     if true:
         var l_index int = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-        var jfirst_N75322 bool = true
+        var jfirst_N75005 bool = true
         while true:
-            if (not jfirst_N75322):
+            if (not jfirst_N75005):
                 l_index = ji((l_index - 1))
-            jfirst_N75322 = false
+            jfirst_N75005 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_clear_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index))
@@ -118,11 +118,11 @@ func ImageCacheBase__m_getIndexWH_2__pII(this int, p_width int, p_height int) in
     var l_size int = jr_alen(ImageCacheBase__uget_widths(this))
     if true:
         var l_index int = 0
-        var jfirst_N75701 bool = true
+        var jfirst_N75384 bool = true
         while true:
-            if (not jfirst_N75701):
+            if (not jfirst_N75384):
                 l_index = ji((l_index + 1))
-            jfirst_N75701 = false
+            jfirst_N75384 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             if jt(jb((jt(jb(jr_ieq(jr_aget(ImageCacheBase__uget_widths(this), l_index), l_width))) and jt(jb(jr_ieq(jr_aget(ImageCacheBase__uget_heights(this), l_index), l_height)))))):
@@ -150,7 +150,7 @@ func ImageCacheBase__m_get_3__pSII(this int, p_caller int, p_width int, p_height
     if (0 != jexc):
         return 0
     return 0
-func ImageCacheBase__m_getWithKey_1__pO(this int, p_key int) int:
+func ImageCacheBase__m_getWithKey_1__pO__xAny(this int, p_key int) int:
     var l_key int = p_key
     jthrow(RuntimeException__new_0())
     if (0 != jexc):
@@ -161,7 +161,7 @@ func ImageCacheBase__m_createImage_3__pSII(this int, p_caller int, p_width int, 
     var l_width int = p_width
     var l_height int = p_height
     return jm_createImage_3__hSII(ImageCacheBase__uget_imageFactory(this), l_caller, l_width, l_height)
-func ImageCacheBase__m_createImageFromInputStream_2__pOO(this int, p_key int, p_inputStream int) int:
+func ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(this int, p_key int, p_inputStream int) int:
     var l_key int = p_key
     var l_inputStream int = p_inputStream
     return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
@@ -171,11 +171,11 @@ func ImageCacheBase__m_toString_0(this int) int:
         return 0
     if true:
         var l_index int = ji((ImageCacheBase__uget_nextIndex(this) - 1))
-        var jfirst_N76842 bool = true
+        var jfirst_N76525 bool = true
         while true:
-            if (not jfirst_N76842):
+            if (not jfirst_N76525):
                 l_index = ji((l_index - 1))
-            jfirst_N76842 = false
+            jfirst_N76525 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_width int = jr_aget(ImageCacheBase__uget_widths(this), l_index)
@@ -222,7 +222,7 @@ func ImageCacheBase__m_toString_0(this int) int:
     return jm_toString_0(l_stringBuffer)
 func ImageCacheBase__m_getHashtableP_0(this int) int:
     return ImageCacheBase__uget_hashtable(this)
-func ImageCacheBase__m_init_1__pO(this int, p_image int) int:
+func ImageCacheBase__m_init_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return 0
 func ImageCacheBase__m_initProgress_0(this int) int:

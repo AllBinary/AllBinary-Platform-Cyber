@@ -31,7 +31,7 @@ func ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList int, p_playerI
     if (0 != jexc):
         return 0
     return this
-func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
         CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
@@ -54,7 +54,7 @@ func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p
     if (0 != jexc):
         return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
         CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
@@ -77,7 +77,7 @@ func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_
     if (0 != jexc):
         return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     while true:
         CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
@@ -100,7 +100,7 @@ func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_ga
     if (0 != jexc):
         return 0
     return 0
-func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this int, p_motionGestureEvent int) int:
+func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this int, p_motionGestureEvent int) int:
     var l_motionGestureEvent int = p_motionGestureEvent
     while true:
         CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)

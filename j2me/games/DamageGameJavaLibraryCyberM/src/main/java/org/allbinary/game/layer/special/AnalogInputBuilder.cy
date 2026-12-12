@@ -33,7 +33,7 @@ func AnalogInputBuilder__new_0() int:
 func AnalogInputBuilder__s_getInstance_0() int:
     AnalogInputBuilder__clinit()
     return AnalogInputBuilder__sget_instance()
-func AnalogInputBuilder__m_disable_2__pAO(this int, p_inputProcessorArray int, p_collidableDestroyableDamageableLayer int) int:
+func AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this int, p_inputProcessorArray int, p_collidableDestroyableDamageableLayer int) int:
     var l_inputProcessorArray int = p_inputProcessorArray
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
@@ -55,7 +55,7 @@ func AnalogInputBuilder__m_disable_2__pAO(this int, p_inputProcessorArray int, p
     if (0 != jexc):
         return 0
     return 0
-func AnalogInputBuilder__m_enable_2__pAO(this int, p_inputProcessorArray int, p_collidableDestroyableDamageableLayer int) int:
+func AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this int, p_inputProcessorArray int, p_collidableDestroyableDamageableLayer int) int:
     var l_inputProcessorArray int = p_inputProcessorArray
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))

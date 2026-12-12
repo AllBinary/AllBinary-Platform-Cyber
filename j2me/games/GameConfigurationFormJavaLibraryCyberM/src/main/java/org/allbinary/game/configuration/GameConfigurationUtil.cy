@@ -52,7 +52,7 @@ func GameConfigurationUtil__new_0() int:
 func GameConfigurationUtil__s_getInstance_0() int:
     GameConfigurationUtil__clinit()
     return GameConfigurationUtil__sget_instance()
-func GameConfigurationUtil__m_change_2__pOO(this int, p_gameOptionsForm int, p_gauge int) int:
+func GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(this int, p_gameOptionsForm int, p_gauge int) int:
     var l_gameOptionsForm int = p_gameOptionsForm
     var l_gauge int = p_gauge
     jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
@@ -68,7 +68,7 @@ func GameConfigurationUtil__m_change_2__pOO(this int, p_gameOptionsForm int, p_g
     if (0 != jexc):
         return 0
     return 0
-func GameConfigurationUtil__m_update_1__pO(this int, p_gauge int) int:
+func GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this int, p_gauge int) int:
     var l_gauge int = p_gauge
     var l_gameConfigurationSingleton int = GameConfigurationSingleton__s_getInstance_0()
     if (0 != jexc):
@@ -110,7 +110,7 @@ func GameConfigurationUtil__m_update_1__pO(this int, p_gauge int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameConfigurationUtil__m_setDefault_1__pO(this int, p_gauge int) int:
+func GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(this int, p_gauge int) int:
     var l_gauge int = p_gauge
     var l_gameConfigurationSingleton int = GameConfigurationSingleton__s_getInstance_0()
     if (0 != jexc):
@@ -139,11 +139,11 @@ func GameConfigurationUtil__m_setDefault_1__pO(this int, p_gauge int) int:
     jm_setValue_1__hI(l_gauge, ji((jm_intValue_0(jm_getDefaultValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
     if (0 != jexc):
         return 0
-    jm_setValue_1__hU(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration))
+    jm_setValue_1__hU__xInteger(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration))
     if (0 != jexc):
         return 0
     return 0
-func GameConfigurationUtil__m_updateChallange_2__pOO(this int, p_gameOptionsForm int, p_gameConfiguration int) int:
+func GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(this int, p_gameOptionsForm int, p_gameConfiguration int) int:
     var l_gameOptionsForm int = p_gameOptionsForm
     var l_gameConfiguration int = p_gameConfiguration
     var l_gameConfigurationSingleton int = GameConfigurationSingleton__s_getInstance_0()
@@ -156,16 +156,16 @@ func GameConfigurationUtil__m_updateChallange_2__pOO(this int, p_gameOptionsForm
         jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str('updateChallange'))
         if (0 != jexc):
             return 0
-        jm_setValue_1__hU(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+        jm_setValue_1__hU__xInteger(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
         if (0 != jexc):
             return 0
-        jm_setValue_1__hU(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+        jm_setValue_1__hU__xInteger(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
         if (0 != jexc):
             return 0
-        jm_setValue_1__hU(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+        jm_setValue_1__hU__xInteger(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
         if (0 != jexc):
             return 0
-        jm_setValue_1__hU(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+        jm_setValue_1__hU__xInteger(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
         if (0 != jexc):
             return 0
         var l_size int = jm_size_0(l_gameOptionsForm)
@@ -173,11 +173,11 @@ func GameConfigurationUtil__m_updateChallange_2__pOO(this int, p_gameOptionsForm
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N80197 bool = true
+            var jfirst_N80561 bool = true
             while true:
-                if (not jfirst_N80197):
+                if (not jfirst_N80561):
                     l_index = ji((l_index + 1))
-                jfirst_N80197 = false
+                jfirst_N80561 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_item int = jm_get_1__hI(l_gameOptionsForm, l_index)

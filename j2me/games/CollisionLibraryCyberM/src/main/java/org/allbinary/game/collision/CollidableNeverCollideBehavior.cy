@@ -23,19 +23,19 @@ func CollidableNeverCollideBehavior__new_1(p_isCollidable int) int:
     if (0 != jexc):
         return 0
     return this
-func CollidableNeverCollideBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
+func CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_allbinaryCollidableLayer int = p_allbinaryCollidableLayer
     return 0
-func CollidableNeverCollideBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
+func CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_allbinaryCollidableLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_allbinaryCollidableLayer int = p_allbinaryCollidableLayer
     return 0
-func CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     return 0
-func CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     return 0

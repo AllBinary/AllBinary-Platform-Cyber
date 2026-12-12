@@ -23,7 +23,7 @@ func MultitouchReleaseHelper__new_1(p_touchButtonRecognizer int) int:
     if (0 != jexc):
         return 0
     return this
-func MultitouchReleaseHelper__m_release_2__pOI(this int, p_touchButtonInput int, p_deviceId int) int:
+func MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this int, p_touchButtonInput int, p_deviceId int) int:
     var l_touchButtonInput int = p_touchButtonInput
     var l_deviceId int = p_deviceId
     var l_cancelTouchButtonInput int = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
@@ -33,11 +33,11 @@ func MultitouchReleaseHelper__m_release_2__pOI(this int, p_touchButtonInput int,
     var l_gameKeyEvent int = 0
     if true:
         var l_index int = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1))
-        var jfirst_N67291 bool = true
+        var jfirst_N66987 bool = true
         while true:
-            if (not jfirst_N67291):
+            if (not jfirst_N66987):
                 l_index = ji((l_index - 1))
-            jfirst_N67291 = false
+            jfirst_N66987 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_nextTouchButtonInput = jm_get_1__hI(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index)

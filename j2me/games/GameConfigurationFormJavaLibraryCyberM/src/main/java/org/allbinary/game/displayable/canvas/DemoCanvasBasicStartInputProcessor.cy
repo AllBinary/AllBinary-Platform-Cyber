@@ -34,11 +34,11 @@ func DemoCanvasBasicStartInputProcessor__m_processInputList_0(this int) int:
     var l_gameKeyEvent int = 0
     if true:
         var l_index int = 0
-        var jfirst_N76742 bool = true
+        var jfirst_N84372 bool = true
         while true:
-            if (not jfirst_N76742):
+            if (not jfirst_N84372):
                 l_index = ji((l_index + 1))
-            jfirst_N76742 = false
+            jfirst_N84372 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)

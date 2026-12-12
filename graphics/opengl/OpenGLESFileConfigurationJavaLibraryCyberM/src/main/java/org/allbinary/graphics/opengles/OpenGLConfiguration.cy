@@ -231,13 +231,13 @@ func OpenGLConfiguration__m_write_0(this int) int:
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N75077 int = jexc
+        var jsave_N74402 int = jexc
         jexc = 0
         jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N75077
+            jexc = jsave_N74402
     if (0 != jexc):
         return 0
     return 0
@@ -299,7 +299,7 @@ func OpenGLConfiguration__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func OpenGLConfiguration__m_update_2__pOZ(this int, p_gameFeature int, p_colorLocked int) int:
+func OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this int, p_gameFeature int, p_colorLocked int) int:
     var l_gameFeature int = p_gameFeature
     var l_colorLocked int = p_colorLocked
     var l_features int = Features__s_getInstance_0()
@@ -373,25 +373,25 @@ func OpenGLConfiguration__m_setOpenGL_1__pZ(this int, p_opengl int) int:
     return 0
 func OpenGLConfiguration__m_isOpenGL_0(this int) int:
     return OpenGLConfiguration__uget_opengl(this)
-func OpenGLConfiguration__m_setImageColor_1__pO(this int, p_imageColor int) int:
+func OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this int, p_imageColor int) int:
     var l_imageColor int = p_imageColor
     OpenGLConfiguration__uset_imageColor(this, l_imageColor)
     return 0
 func OpenGLConfiguration__m_getImageColor_0(this int) int:
     return OpenGLConfiguration__uget_imageColor(this)
-func OpenGLConfiguration__m_setColor_1__pO(this int, p_color int) int:
+func OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this int, p_color int) int:
     var l_color int = p_color
     OpenGLConfiguration__uset_color(this, l_color)
     return 0
 func OpenGLConfiguration__m_getColor_0(this int) int:
     return OpenGLConfiguration__uget_color(this)
-func OpenGLConfiguration__m_setVersionSelector_1__pO(this int, p_versionSelector int) int:
+func OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this int, p_versionSelector int) int:
     var l_versionSelector int = p_versionSelector
     OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
     return 0
 func OpenGLConfiguration__m_getVersionSelector_0(this int) int:
     return OpenGLConfiguration__uget_versionSelector(this)
-func OpenGLConfiguration__m_setType_1__pO(this int, p_type int) int:
+func OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this int, p_type int) int:
     var l_type int = p_type
     OpenGLConfiguration__uset_type(this, l_type)
     return 0

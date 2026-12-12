@@ -54,7 +54,7 @@ func GameNotificationEvent__m_setString_1__pS(this int, p_string int) int:
     var l_string int = p_string
     GameNotificationEvent__uset_string(this, l_string)
     return 0
-func GameNotificationEvent__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     GameNotificationEvent__uset_basicColor(this, l_basicColor)
     return 0

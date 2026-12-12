@@ -32,37 +32,37 @@ func SecretComposite__new_3(p_secretKey int, p_cipher int, p_key int) int:
     if (0 != jexc):
         return 0
     return this
-func SecretComposite__m_encrypt_1__pA(this int, p_array int) int:
+func SecretComposite__m_encrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
-    l_array = jm_mutilate_1__hA(this, l_array)
+    l_array = jm_mutilate_1__hA__xbyteA(this, l_array)
     if (0 != jexc):
         return 0
-    jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this))
+    jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this))
     if (0 != jexc):
         return 0
-    return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array)
-func SecretComposite__m_decrypt_1__pA(this int, p_array int) int:
+    return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)
+func SecretComposite__m_decrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
-    jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
+    jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
     if (0 != jexc):
         return 0
-    return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array))
-func SecretComposite__m_mutilate_1__pA(this int, p_array int) int:
+    return jm_mutilate_1__hU__xbyteA(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array))
+func SecretComposite__m_mutilate_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     if true:
         var l_index int = 0
-        var jfirst_N66844 bool = true
+        var jfirst_N67022 bool = true
         while true:
-            if (not jfirst_N66844):
+            if (not jfirst_N67022):
                 l_index = ji((l_index + 1))
-            jfirst_N66844 = false
+            jfirst_N67022 = false
             if (not jt(jb((l_index < jr_alen(SecretComposite__uget_key(this)))))):
                 break
             var l_value int = jr_aget(SecretComposite__uget_key(this), l_index)
             if (0 != jexc):
                 break
             if jt(jb((jt(jb((l_value < 8))) and jt(jb((l_value > 0)))))):
-                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value)
+                l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value)
                 if (0 != jexc):
                     break
     if (0 != jexc):

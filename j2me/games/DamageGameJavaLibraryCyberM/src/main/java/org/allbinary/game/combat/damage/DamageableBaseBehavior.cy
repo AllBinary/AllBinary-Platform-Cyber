@@ -34,7 +34,7 @@ func DamageableBaseBehavior__s_getInstance_0() int:
     DamageableBaseBehavior__clinit()
     return DamageableBaseBehavior__sget_instance()
 func DamageableBaseBehavior__m_getName_0(this int) int:
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classObject(jclass(this)))
 func DamageableBaseBehavior__m_damage_2__pII(this int, p_damage int, p_damageType int) int:
     var l_damage int = p_damage
     var l_damageType int = p_damageType

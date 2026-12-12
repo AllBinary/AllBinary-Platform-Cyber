@@ -23,7 +23,7 @@ func SpecialAnalogRightGameInputProcessor__new_1(p_collidableDestroyableDamageab
     if (0 != jexc):
         return 0
     return this
-func SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(this int, p_allbinaryLayerManager int, p_gameKeyEvent int, p_xAnalogValue int) int:
+func SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this int, p_allbinaryLayerManager int, p_gameKeyEvent int, p_xAnalogValue int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     var l_xAnalogValue int = p_xAnalogValue

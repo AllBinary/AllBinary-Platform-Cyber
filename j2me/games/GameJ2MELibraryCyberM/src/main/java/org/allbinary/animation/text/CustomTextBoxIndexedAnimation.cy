@@ -34,19 +34,19 @@ func CustomTextBoxIndexedAnimation__new_1(p_customTextBox int) int:
     if (0 != jexc):
         return 0
     return this
-func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     if (0 != jexc):
         return 0
     return 0
-func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this int, p_basicColor int) int:
+func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
     if (0 != jexc):
         return 0
     return 0
-func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this int, p_text int, p_textChangeListener int) int:
+func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this int, p_text int, p_textChangeListener int) int:
     var l_text int = p_text
     var l_textChangeListener int = p_textChangeListener
     jm_setText_1__hS(this, l_text)
@@ -54,7 +54,7 @@ func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this int, p_te
         return 0
     CustomTextBoxIndexedAnimation__uset_textChangeListener(this, l_textChangeListener)
     return 0
-func CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -87,7 +87,7 @@ func CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ(this int, p_keyCode int
     return 0
 func CustomTextBoxIndexedAnimation__m_getFontHeight_0(this int) int:
     return jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)))
-func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -95,7 +95,7 @@ func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, 
     if (0 != jexc):
         return 0
     return 0
-func CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

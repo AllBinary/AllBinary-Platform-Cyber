@@ -21,7 +21,7 @@ func AllAnalogControllerVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllAnalogControllerVisitor__m_process_2__pOO(this int, p_allbinaryLayerManager int, p_analogLocationInputProcessor int) int:
+func AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this int, p_allbinaryLayerManager int, p_analogLocationInputProcessor int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_analogLocationInputProcessor int = p_analogLocationInputProcessor
     var l_analogLocationInputList int = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
@@ -30,11 +30,11 @@ func AllAnalogControllerVisitor__m_process_2__pOO(this int, p_allbinaryLayerMana
     var l_analogLocationInput int = 0
     if true:
         var l_index int = ji((jm_size_0(l_analogLocationInputList) - 1))
-        var jfirst_N68345 bool = true
+        var jfirst_N67777 bool = true
         while true:
-            if (not jfirst_N68345):
+            if (not jfirst_N67777):
                 l_index = ji((l_index - 1))
-            jfirst_N68345 = false
+            jfirst_N67777 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index)

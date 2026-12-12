@@ -21,18 +21,18 @@ func MotionInputMappingEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func MotionInputMappingEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(this int, p_inputMappingEvent int) int:
+func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this int, p_inputMappingEvent int) int:
     var l_inputMappingEvent int = p_inputMappingEvent
     jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
-    jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent))
+    jm_updateAll_1__hU__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent))
     if (0 != jexc):
         return 0
     return 0

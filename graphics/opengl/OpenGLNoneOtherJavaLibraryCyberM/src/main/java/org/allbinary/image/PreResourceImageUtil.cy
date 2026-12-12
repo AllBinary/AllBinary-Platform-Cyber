@@ -33,14 +33,14 @@ func PreResourceImageUtil__new_0() int:
 func PreResourceImageUtil__s_getInstance_0() int:
     PreResourceImageUtil__clinit()
     return PreResourceImageUtil__sget_instance()
-func PreResourceImageUtil__m_encapsulate_1__pO(this int, p_image int) int:
+func PreResourceImageUtil__m_encapsulate_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return l_image
-func PreResourceImageUtil__m_updateGL_2__pOO(this int, p_gl int, p_image int) int:
+func PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(this int, p_gl int, p_image int) int:
     var l_gl int = p_gl
     var l_image int = p_image
     return 0
-func PreResourceImageUtil__m_update_2__pOO(this int, p_graphics int, p_image int) int:
+func PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(this int, p_graphics int, p_image int) int:
     var l_graphics int = p_graphics
     var l_image int = p_image
     return 0

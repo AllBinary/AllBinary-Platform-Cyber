@@ -39,7 +39,7 @@ func CustomTextAnimation__new_3(p_text int, p_fontSize int, p_animationBehavior 
     if (0 != jexc):
         return 0
     return this
-func CustomTextAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -71,7 +71,7 @@ func CustomTextAnimation__m_setScale_2__pDD(this int, p_scaleX int, p_scaleY int
     if (0 != jexc):
         return 0
     return 0
-func CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this int, p_text int, p_textChangeListener int) int:
+func CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this int, p_text int, p_textChangeListener int) int:
     var l_text int = p_text
     var l_textChangeListener int = p_textChangeListener
     TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)

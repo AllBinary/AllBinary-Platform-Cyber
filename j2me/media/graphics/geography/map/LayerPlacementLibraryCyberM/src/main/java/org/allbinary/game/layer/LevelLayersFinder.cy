@@ -37,7 +37,7 @@ func LevelLayersFinder__new_0() int:
 func LevelLayersFinder__s_getInstance_0() int:
     LevelLayersFinder__clinit()
     return LevelLayersFinder__sget_instance()
-func LevelLayersFinder__m_get_1__pO(this int, p_hashtable int) int:
+func LevelLayersFinder__m_get_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     var l_smallIntegerSingletonFactory int = SmallIntegerSingletonFactory__s_getInstance_0()
     if (0 != jexc):

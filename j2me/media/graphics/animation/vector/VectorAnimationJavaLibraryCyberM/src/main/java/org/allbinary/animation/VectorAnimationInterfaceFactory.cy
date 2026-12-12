@@ -37,13 +37,13 @@ func VectorAnimationInterfaceFactory__new_3(p_currentPoints int, p_basicColor in
 func VectorAnimationInterfaceFactory__m_getInstance_1__pI(this int, p_instanceId int) int:
     var l_instanceId int = p_instanceId
     return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
-func VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
     return 0
 func VectorAnimationInterfaceFactory__m_getBasicColorP_0(this int) int:
     return VectorAnimationInterfaceFactory__uget_basicColor(this)
-func VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 

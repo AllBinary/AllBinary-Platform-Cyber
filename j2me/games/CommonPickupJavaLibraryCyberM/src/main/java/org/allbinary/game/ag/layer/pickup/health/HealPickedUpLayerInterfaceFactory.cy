@@ -46,7 +46,7 @@ func HealPickedUpLayerInterfaceFactory__m_getTotal_0(this int) int:
 func HealPickedUpLayerInterfaceFactory__s_getInstance_0() int:
     HealPickedUpLayerInterfaceFactory__clinit()
     return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
-func HealPickedUpLayerInterfaceFactory__m_process_1__pO(this int, p_sourceLayerInterface int) int:
+func HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if (0 != jexc):

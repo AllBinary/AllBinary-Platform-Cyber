@@ -58,7 +58,7 @@ func BasicUserRole__m_getSessionTimeout_0(this int) int:
     return BasicUserRole__uget_sessionTimeout(this)
 func BasicUserRole__m_getSessionInactivityTimeout_0(this int) int:
     return BasicUserRole__uget_sessionInactivityTimeout(this)
-func BasicUserRole__m_equals_1__pO(this int, p_basicUserRole int) int:
+func BasicUserRole__m_equals_1__pO__xBasicUserRole(this int, p_basicUserRole int) int:
     var l_basicUserRole int = p_basicUserRole
     if jt(jb(jr_ieq(jm_getRoleId_0(this), jm_getRoleId_0(l_basicUserRole)))):
         return 1

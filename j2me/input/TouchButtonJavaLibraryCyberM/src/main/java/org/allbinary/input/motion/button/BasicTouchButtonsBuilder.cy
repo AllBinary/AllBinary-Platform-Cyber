@@ -66,7 +66,10 @@ func BasicTouchButtonsBuilder__m_getList_0(this int) int:
         jm_add_1__hO__xTouchButton(l_list, l_DOWN)
         if (0 != jexc):
             break
-        return l_list
+        var jreturn_N69196 int = l_list
+        if (jexc != 0):
+            break
+        return jreturn_N69196
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

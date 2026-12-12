@@ -40,7 +40,7 @@ func GameNotification__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func GameNotification__m_add_3__pSOO(this int, p_string int, p_seconds int, p_basicColor int) int:
+func GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this int, p_string int, p_seconds int, p_basicColor int) int:
     var l_string int = p_string
     var l_seconds int = p_seconds
     var l_basicColor int = p_basicColor

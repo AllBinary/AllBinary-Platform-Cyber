@@ -33,7 +33,7 @@ func FullScreenUtil__new_0() int:
 func FullScreenUtil__s_getInstance_0() int:
     FullScreenUtil__clinit()
     return FullScreenUtil__sget_instance()
-func FullScreenUtil__m_initOnRun_2__pOO(this int, p_fullScreenInterface int, p_commandListener int) int:
+func FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this int, p_fullScreenInterface int, p_commandListener int) int:
     var l_fullScreenInterface int = p_fullScreenInterface
     var l_commandListener int = p_commandListener
     jm_waitOnNotify_1__hI((l_fullScreenInterface), 0)
@@ -44,7 +44,7 @@ func FullScreenUtil__m_initOnRun_2__pOO(this int, p_fullScreenInterface int, p_c
         if (0 != jexc):
             return 0
     return 0
-func FullScreenUtil__m_init_1__pO(this int, p_fullScreenInterface int) int:
+func FullScreenUtil__m_init_1__pO__xCanvas(this int, p_fullScreenInterface int) int:
     var l_fullScreenInterface int = p_fullScreenInterface
     var l_mainFeatureFactory int = MainFeatureFactory__s_getInstance_0()
     if (0 != jexc):
@@ -72,7 +72,7 @@ func FullScreenUtil__m_isScreenChange_1__pZ(this int, p_isFullScreen int) int:
     if jt(jb((not jr_ieq(jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)), l_isFullScreen)))):
         return 1
     return 0
-func FullScreenUtil__m_isScreenChangeCanvas_1__pO(this int, p_fullScreenInterface int) int:
+func FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this int, p_fullScreenInterface int) int:
     var l_fullScreenInterface int = p_fullScreenInterface
-    return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface))
+    return jm_isScreenChange_1__hU(this, jm_isFullScreenMode_0(l_fullScreenInterface))
 

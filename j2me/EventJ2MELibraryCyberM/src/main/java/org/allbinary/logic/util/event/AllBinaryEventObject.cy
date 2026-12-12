@@ -36,7 +36,7 @@ func AllBinaryEventObject__new_1(p_anyType int) int:
     return this
 func AllBinaryEventObject__m_getSource_0(this int) int:
     return AllBinaryEventObject__uget_source(this)
-func AllBinaryEventObject__m_setSource_1__pO(this int, p_source int) int:
+func AllBinaryEventObject__m_setSource_1__pO__xAny(this int, p_source int) int:
     var l_source int = p_source
     AllBinaryEventObject__uset_source(this, l_source)
     return 0

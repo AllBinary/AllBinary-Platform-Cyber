@@ -29,7 +29,7 @@ func AllBinaryEventCircularPool__new_1(p_max int) int:
     if (0 != jexc):
         return 0
     return this
-func AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this int, p_allBinaryEventObjectFactoryInterface int) int:
+func AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this int, p_allBinaryEventObjectFactoryInterface int) int:
     var l_allBinaryEventObjectFactoryInterface int = p_allBinaryEventObjectFactoryInterface
     jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
     if (0 != jexc):
@@ -39,11 +39,11 @@ func AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this int
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66453 bool = true
+        var jfirst_N66095 bool = true
         while true:
-            if (not jfirst_N66453):
+            if (not jfirst_N66095):
                 l_index = ji((l_index + 1))
-            jfirst_N66453 = false
+            jfirst_N66095 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface))

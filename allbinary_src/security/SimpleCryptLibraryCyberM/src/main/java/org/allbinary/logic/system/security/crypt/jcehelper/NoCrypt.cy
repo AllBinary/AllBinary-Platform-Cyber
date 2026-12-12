@@ -21,10 +21,10 @@ func NoCrypt__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoCrypt__m_encrypt_1__pA(this int, p_array int) int:
+func NoCrypt__m_encrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     return l_array
-func NoCrypt__m_decrypt_1__pA(this int, p_array int) int:
+func NoCrypt__m_decrypt_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     return l_array
 

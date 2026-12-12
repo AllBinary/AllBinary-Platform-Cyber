@@ -27,13 +27,13 @@ func CollidableDestroyableDamageableBehavior__new_1(p_collidable int) int:
     if (0 != jexc):
         return 0
     return this
-func CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
+func CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
     if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0), jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))):
         return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     return 0
-func CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_ownerCollidableDestroyableDamageableLayer int = l_ownerLayer
@@ -42,14 +42,14 @@ func CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this int, p_owner
     if (0 != jexc):
         return 0
     return 0
-func CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jr_str('No Longer Used'), this)
     if (0 != jexc):
         return 0
     return 0
-func CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jr_str('No Longer Used'), this)

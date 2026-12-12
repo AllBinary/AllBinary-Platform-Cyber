@@ -30,7 +30,7 @@ func LayerPlacer__new_2(p_layerInterfaceVisitor int, p_dimension int) int:
     if (0 != jexc):
         return 0
     return this
-func LayerPlacer__m_processList_1__pO(this int, p_list int) int:
+func LayerPlacer__m_processList_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_size int = jm_size_0(l_list)
     if (0 != jexc):
@@ -38,11 +38,11 @@ func LayerPlacer__m_processList_1__pO(this int, p_list int) int:
     var l_layerPlacementInterface int = 0
     if true:
         var l_index int = 0
-        var jfirst_N70008 bool = true
+        var jfirst_N72056 bool = true
         while true:
-            if (not jfirst_N70008):
+            if (not jfirst_N72056):
                 l_index = ji((l_index + 1))
-            jfirst_N70008 = false
+            jfirst_N72056 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -54,7 +54,7 @@ func LayerPlacer__m_processList_1__pO(this int, p_list int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerPlacer__m_process_1__pO(this int, p_layerPlacementInterface int) int:
+func LayerPlacer__m_process_1__pO__xLayerPlacementInterface(this int, p_layerPlacementInterface int) int:
     var l_layerPlacementInterface int = p_layerPlacementInterface
     var l_relativePoint int = jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
     if (0 != jexc):
@@ -99,7 +99,7 @@ func LayerPlacer__m_process_1__pO(this int, p_layerPlacementInterface int) int:
     if (0 != jexc):
         return 0
     return 0
-func LayerPlacer__m_getPoint_1__pO(this int, p_layerPlacementInterface int) int:
+func LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface(this int, p_layerPlacementInterface int) int:
     var l_layerPlacementInterface int = p_layerPlacementInterface
     var l_pointFactory int = PointFactory__s_getInstance_0()
     if (0 != jexc):

@@ -61,7 +61,7 @@ func BaseImageAnimationFactory__m_getImage_0(this int) int:
     return BaseImageAnimationFactory__uget_image(this)
 func BaseImageAnimationFactory__m_getSequenceArray_0(this int) int:
     return BaseImageAnimationFactory__uget_sequenceArray(this)
-func BaseImageAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     if jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))):

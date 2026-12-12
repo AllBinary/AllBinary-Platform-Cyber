@@ -28,7 +28,7 @@ func CommonGameInitialization__new_2(p_resourceInitializationArray int, p_portio
     if (0 != jexc):
         return 0
     return this
-func CommonGameInitialization__m_init_3__pOOI(this int, p_abeClientInformation int, p_commandListener int, p_level int) int:
+func CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this int, p_abeClientInformation int, p_commandListener int, p_level int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_commandListener int = p_commandListener
     var l_level int = p_level

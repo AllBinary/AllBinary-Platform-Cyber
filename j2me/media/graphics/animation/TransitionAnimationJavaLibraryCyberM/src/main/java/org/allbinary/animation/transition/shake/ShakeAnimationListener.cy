@@ -27,7 +27,7 @@ func ShakeAnimationListener__m_onMediumShakeEvent_0(this int) int:
     return 0
 func ShakeAnimationListener__m_onLargeShakeEvent_0(this int) int:
     return 0
-func ShakeAnimationListener__m_onShakeEvent_1__pO(this int, p_shakeEvent int) int:
+func ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this int, p_shakeEvent int) int:
     var l_shakeEvent int = p_shakeEvent
     return 0
 func ShakeAnimationListener__m_getType_0(this int) int:

@@ -34,7 +34,7 @@ func ImageJ2MEScaleUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this int, p_images int, p_width int, p_height int) int:
+func ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this int, p_images int, p_width int, p_height int) int:
     var l_images int = p_images
     var l_width int = p_width
     var l_height int = p_height
@@ -43,10 +43,12 @@ func ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this int, p_images int, p_width in
         return 0
     if true:
         var l_index int = jr_alen(l_images)
-        var jfirst_N71406 bool = true
+        var jfirst_N69724 bool = true
         while true:
-            jfirst_N71406 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N69724 = false
+            l_index = ji(l_index - 1)
+            var jcond_N69724 int = l_index
+            if (not jt(jb((jcond_N69724 >= 0)))):
                 break
             jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
             if (0 != jexc):
@@ -54,7 +56,7 @@ func ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this int, p_images int, p_width in
     if (0 != jexc):
         return 0
     return l_scaledImages
-func ImageJ2MEScaleUtil__m_scale_3__pOII(this int, p_image int, p_width int, p_height int) int:
+func ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this int, p_image int, p_width int, p_height int) int:
     var l_image int = p_image
     var l_width int = p_width
     var l_height int = p_height

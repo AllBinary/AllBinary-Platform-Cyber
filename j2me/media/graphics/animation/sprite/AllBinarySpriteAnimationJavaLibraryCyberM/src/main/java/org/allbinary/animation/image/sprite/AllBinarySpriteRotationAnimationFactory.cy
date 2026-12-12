@@ -116,7 +116,7 @@ func AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this int, p_in
     else:
         return AllBinarySpriteRotationAnimation__new_3(l_sprite, jm_getImage_0(this), jm_getOrCreateInstance_0(AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory(this)))
     return 0
-func AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+func AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     return jm_getInstance_1__hI(this, 0)
 

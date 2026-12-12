@@ -67,10 +67,13 @@ func WeakCrypt__new_1(p_key int) int:
 func WeakCrypt__m_encrypt_1__pS(this int, p_value int) int:
     var l_value int = p_value
     while true:
-        var l_crypted int = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
+        var l_crypted int = jm_encrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
         if (0 != jexc):
             break
-        return DatabaseEncoder__s_encode_1__hA(l_crypted)
+        var jreturn_N68030 int = DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
+        if (jexc != 0):
+            break
+        return jreturn_N68030
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -84,10 +87,13 @@ func WeakCrypt__m_encrypt_1__pS(this int, p_value int) int:
 func WeakCrypt__m_decrypt_1__pS(this int, p_value int) int:
     var l_value int = p_value
     while true:
-        var l_decrypted int = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
+        var l_decrypted int = jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
         if (0 != jexc):
             break
-        return jr_newString1(l_decrypted)
+        var jreturn_N68323 int = jr_newString1(l_decrypted)
+        if (jexc != 0):
+            break
+        return jreturn_N68323
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

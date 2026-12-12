@@ -28,7 +28,7 @@ func LayerProcessor__new_1(p_layerManager int) int:
     if (0 != jexc):
         return 0
     return this
-func LayerProcessor__m_processAt_3__pOOI(this int, p_allBinaryLayerManager int, p_layerInterface int, p_index int) int:
+func LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this int, p_allBinaryLayerManager int, p_layerInterface int, p_index int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_layerInterface int = p_layerInterface
     var l_index int = p_index
@@ -36,7 +36,7 @@ func LayerProcessor__m_processAt_3__pOOI(this int, p_allBinaryLayerManager int, 
     if (0 != jexc):
         return 0
     return 0
-func LayerProcessor__m_isProcessorLayer_1__pO(this int, p_layerInterface int) int:
+func LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))))
     if (0 != jexc):
@@ -44,7 +44,7 @@ func LayerProcessor__m_isProcessorLayer_1__pO(this int, p_layerInterface int) in
     return 0
 func LayerProcessor__m_getLayerManager_0(this int) int:
     return LayerProcessor__uget_layerManager(this)
-func LayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
+func LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_layerManager int = jm_getLayerManager_0(this)
     if (0 != jexc):
@@ -54,11 +54,11 @@ func LayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69925 bool = true
+        var jfirst_N71982 bool = true
         while true:
-            if (not jfirst_N69925):
+            if (not jfirst_N71982):
                 l_index = ji((l_index + 1))
-            jfirst_N69925 = false
+            jfirst_N71982 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)

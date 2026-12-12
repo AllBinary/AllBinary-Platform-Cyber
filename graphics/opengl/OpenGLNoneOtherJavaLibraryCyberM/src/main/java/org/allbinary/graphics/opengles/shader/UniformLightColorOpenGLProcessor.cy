@@ -24,7 +24,7 @@ func UniformLightColorOpenGLProcessor__new_2(p_shaderComposite int, p_handleInde
     if (0 != jexc):
         return 0
     return this
-func UniformLightColorOpenGLProcessor__m_process_2__pOO(this int, p_gl int, p_unused int) int:
+func UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(this int, p_gl int, p_unused int) int:
     var l_gl int = p_gl
     var l_unused int = p_unused
     return 0

@@ -38,7 +38,7 @@ func CompleteMotionGestureInputEventHandler__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func CompleteMotionGestureInputEventHandler__m_addListener_1__pO(this int, p_completeMotionGestureInputEventListener int) int:
+func CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(this int, p_completeMotionGestureInputEventListener int) int:
     var l_completeMotionGestureInputEventListener int = p_completeMotionGestureInputEventListener
     if jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))):
         jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
@@ -53,7 +53,7 @@ func CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this int) in
     if (0 != jexc):
         return 0
     return 0
-func CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -62,14 +62,16 @@ func CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this int, p_
     if (0 != jexc):
         return 0
     return 0
-func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this int, p_eventObject int) int:
+func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     if true:
         var l_index int = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this))
-        var jfirst_N67801 bool = true
+        var jfirst_N67514 bool = true
         while true:
-            jfirst_N67801 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67514 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67514 int = l_index
+            if (not jt(jb((jcond_N67514 >= 0)))):
                 break
             while true:
                 var l_completeMotionGestureInputEventListener int = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index)
@@ -93,7 +95,7 @@ func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this int, p_event
     if (0 != jexc):
         return 0
     return 0
-func CompleteMotionGestureInputEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_completeMotionGestureInputEventListenerInterface int = l_eventListenerInterface

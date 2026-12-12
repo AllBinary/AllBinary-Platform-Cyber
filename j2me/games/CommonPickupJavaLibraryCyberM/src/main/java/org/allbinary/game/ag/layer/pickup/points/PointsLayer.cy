@@ -25,10 +25,10 @@ func PointsLayer__new_1(p_points int) int:
     if (0 != jexc):
         return 0
     return this
-func PointsLayer__m_paint_1__pO(this int, p_graphics int) int:
+func PointsLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func PointsLayer__m_visit_1__pO(this int, p_scoreableInterface int) int:
+func PointsLayer__m_visit_1__pO__xScoreableInterface(this int, p_scoreableInterface int) int:
     var l_scoreableInterface int = p_scoreableInterface
     jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this))
     if (0 != jexc):

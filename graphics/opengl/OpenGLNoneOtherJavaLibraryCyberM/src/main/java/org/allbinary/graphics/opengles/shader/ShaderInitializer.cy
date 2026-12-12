@@ -37,7 +37,7 @@ func ShaderInitializer__new_0() int:
 func ShaderInitializer__s_getInstance_0() int:
     ShaderInitializer__clinit()
     return ShaderInitializer__sget_instance()
-func ShaderInitializer__m_init_3__pOAA(this int, p_gl int, p_shader int, p_attributeArray int) int:
+func ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this int, p_gl int, p_shader int, p_attributeArray int) int:
     var l_gl int = p_gl
     var l_shader int = p_shader
     var l_attributeArray int = p_attributeArray

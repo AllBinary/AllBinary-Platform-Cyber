@@ -60,11 +60,11 @@ func InputToGameKeyMapping__new_0() int:
 func InputToGameKeyMapping__m_clear_0(this int) int:
     if true:
         var l_index int = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1))
-        var jfirst_N75509 bool = true
+        var jfirst_N82291 bool = true
         while true:
-            if (not jfirst_N75509):
+            if (not jfirst_N82291):
                 l_index = ji((l_index - 1))
-            jfirst_N75509 = false
+            jfirst_N82291 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(InputToGameKeyMapping__uget_platformToGameKeyMapping(this), l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))
@@ -81,15 +81,15 @@ func InputToGameKeyMapping__m_removeAll_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_addMapping_1__pO(this int, p_inputToGameKeyMapping int) int:
+func InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     if true:
         var l_index int = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
-        var jfirst_N75745 bool = true
+        var jfirst_N82527 bool = true
         while true:
-            if (not jfirst_N75745):
+            if (not jfirst_N82527):
                 l_index = ji((l_index - 1))
-            jfirst_N75745 = false
+            jfirst_N82527 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_input int = jm_getInstance_1__hI(l_inputToGameKeyMapping, l_index)
@@ -102,16 +102,16 @@ func InputToGameKeyMapping__m_addMapping_1__pO(this int, p_inputToGameKeyMapping
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_addAll_2__pOO(this int, p_input int, p_list int) int:
+func InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(this int, p_input int, p_list int) int:
     var l_input int = p_input
     var l_list int = p_list
     if true:
         var l_index int = ji((jm_size_0(l_list) - 1))
-        var jfirst_N76064 bool = true
+        var jfirst_N82846 bool = true
         while true:
-            if (not jfirst_N76064):
+            if (not jfirst_N82846):
                 l_index = ji((l_index - 1))
-            jfirst_N76064 = false
+            jfirst_N82846 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_mappedToInput int = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -123,7 +123,7 @@ func InputToGameKeyMapping__m_addAll_2__pOO(this int, p_input int, p_list int) i
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput int) int:
+func InputToGameKeyMapping__m_add_2__pOO__xInput_Input(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
     InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
@@ -133,7 +133,7 @@ func InputToGameKeyMapping__m_add_2__pOO(this int, p_input int, p_mappedToInput 
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInput int) int:
+func InputToGameKeyMapping__m_remove_2__pOO__xInput_Input(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
     jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(' == ')), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str('InputToGameKeyMapping::remove'))
@@ -146,7 +146,7 @@ func InputToGameKeyMapping__m_remove_2__pOO(this int, p_input int, p_mappedToInp
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_set_2__pOO(this int, p_input int, p_mappedToInput int) int:
+func InputToGameKeyMapping__m_set_2__pOO__xInput_Input(this int, p_input int, p_mappedToInput int) int:
     var l_input int = p_input
     var l_mappedToInput int = p_mappedToInput
     var l_id int = jm_getId_0(l_mappedToInput)
@@ -169,11 +169,11 @@ func InputToGameKeyMapping__m_getReverseInstance_1__pI(this int, p_id int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N77178 bool = true
+        var jfirst_N83960 bool = true
         while true:
-            if (not jfirst_N77178):
+            if (not jfirst_N83960):
                 l_index = ji((l_index + 1))
-            jfirst_N77178 = false
+            jfirst_N83960 = false
             if (not jt(jb((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))))):
                 break
             if jt(jb(jr_ieq(jm_getId_0(jr_aget(InputToGameKeyMapping__uget_platformToGameKeyMapping(this), l_index)), l_id))):
@@ -187,7 +187,7 @@ func InputToGameKeyMapping__m_getReverseInstance_1__pI(this int, p_id int) int:
     if (0 != jexc):
         return 0
     return l_list
-func InputToGameKeyMapping__m_initGameKey_2__pOO(this int, p_canvas int, p_gameKey int) int:
+func InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(this int, p_canvas int, p_gameKey int) int:
     var l_canvas int = p_canvas
     var l_gameKey int = p_gameKey
     var l_key int = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(l_gameKey))
@@ -207,16 +207,18 @@ func InputToGameKeyMapping__m_initGameKey_2__pOO(this int, p_canvas int, p_gameK
         if (0 != jexc):
             return 0
     return 0
-func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this int, p_canvas int) int:
+func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     var l_nextKey int = 0
     var l_smallestKey int = 0
     if true:
         var l_index int = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-        var jfirst_N78087 bool = true
+        var jfirst_N84869 bool = true
         while true:
-            jfirst_N78087 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N84869 = false
+            l_index = ji(l_index - 1)
+            var jcond_N84869 int = l_index
+            if (not jt(jb((jcond_N84869 >= 0)))):
                 break
             l_nextKey = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this), l_index)))
             if (0 != jexc):
@@ -226,7 +228,7 @@ func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this int, p_can
     if (0 != jexc):
         return 0
     return l_smallestKey
-func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
+func InputToGameKeyMapping__m_init_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     while true:
         var l_negativePlatformToGameKeyMapping int = jr_newArray(0)
@@ -244,10 +246,12 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
                 break
             if true:
                 var l_index int = jr_alen(l_negativePlatformToGameKeyMapping)
-                var jfirst_N78612 bool = true
+                var jfirst_N85394 bool = true
                 while true:
-                    jfirst_N78612 = false
-                    if (not jt(jb((jr_predec(*l_index) >= 0)))):
+                    jfirst_N85394 = false
+                    l_index = ji(l_index - 1)
+                    var jcond_N85394 int = l_index
+                    if (not jt(jb((jcond_N85394 >= 0)))):
                         break
                     jr_aset(l_negativePlatformToGameKeyMapping, l_index, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))
                     if (0 != jexc):
@@ -257,10 +261,12 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping)
         if true:
             var l_index int = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-            var jfirst_N78762 bool = true
+            var jfirst_N85544 bool = true
             while true:
-                jfirst_N78762 = false
-                if (not jt(jb((jr_predec(*l_index) >= 0)))):
+                jfirst_N85544 = false
+                l_index = ji(l_index - 1)
+                var jcond_N85544 int = l_index
+                if (not jt(jb((jcond_N85544 >= 0)))):
                     break
                 jm_initGameKey_2__hOO(this, l_canvas, jr_aget(InputToGameKeyMapping__uget_mappedGameKeys(this), l_index))
                 if (0 != jexc):
@@ -277,7 +283,7 @@ func InputToGameKeyMapping__m_init_1__pO(this int, p_canvas int) int:
     if (0 != jexc):
         return 0
     return 0
-func InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI(this int, p_canvas int, p_id int) int:
+func InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int(this int, p_canvas int, p_id int) int:
     var l_canvas int = p_canvas
     var l_id int = p_id
     if jt(jb((jt(jb((l_id >= 0))) and jt(jb((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))))))):

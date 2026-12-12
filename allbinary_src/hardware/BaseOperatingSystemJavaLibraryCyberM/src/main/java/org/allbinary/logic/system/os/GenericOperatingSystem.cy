@@ -36,13 +36,13 @@ func GenericOperatingSystem__init_0(this int) int:
         GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties))
         if (0 != jexc):
             return 0
-    if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))):
+    if jt(jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties))):
         GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING)
     else:
         GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties))
         if (0 != jexc):
             return 0
-    if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))):
+    if jt(jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))):
         GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING)
     else:
         GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties))
@@ -90,13 +90,13 @@ func GenericOperatingSystem__m_toString_0(this int) int:
     jm_append_1__hS(l_osBuffer, l_NEW_LINE)
     if (0 != jexc):
         return 0
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)))
+    jm_append_1__hO(l_osBuffer, jm_getArch_0(this))
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_osBuffer, l_NEW_LINE)
     if (0 != jexc):
         return 0
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)))
+    jm_append_1__hO(l_osBuffer, jm_getVersion_0(this))
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_osBuffer, l_NEW_LINE)

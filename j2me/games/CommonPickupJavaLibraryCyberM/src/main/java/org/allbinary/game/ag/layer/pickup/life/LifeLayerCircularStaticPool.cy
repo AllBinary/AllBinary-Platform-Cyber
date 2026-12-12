@@ -27,7 +27,7 @@ func LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface int, p_
     if (0 != jexc):
         return 0
     return this
-func LifeLayerCircularStaticPool__m_visit_1__pO(this int, p_sourceLayerInterface int) int:
+func LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_lifeLayer int = jm_getNextInstance_0(this)
     if (0 != jexc):

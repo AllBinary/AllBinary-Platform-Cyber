@@ -34,7 +34,7 @@ func ByteUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ByteUtil__m_xor_2__pAI(this int, p_array int, p_mask int) int:
+func ByteUtil__m_xor_2__pAI__xbyteA_byte(this int, p_array int, p_mask int) int:
     var l_array int = p_array
     var l_mask int = p_mask
     var l_bytes int = jr_newArray(jr_alen(l_array))
@@ -54,7 +54,7 @@ func ByteUtil__m_xor_2__pAI(this int, p_array int, p_mask int) int:
     if (0 != jexc):
         return 0
     return l_bytes
-func ByteUtil__m_not_1__pA(this int, p_array int) int:
+func ByteUtil__m_not_1__pA__xbyteA(this int, p_array int) int:
     var l_array int = p_array
     var l_bytes int = jr_newArray(jr_alen(l_array))
     if (0 != jexc):
@@ -69,7 +69,7 @@ func ByteUtil__m_not_1__pA(this int, p_array int) int:
     if (0 != jexc):
         return 0
     return l_bytes
-func ByteUtil__m_xorByte_2__pAI(this int, p_array int, p_index int) int:
+func ByteUtil__m_xorByte_2__pAI__xbyteA_int(this int, p_array int, p_index int) int:
     var l_array int = p_array
     var l_index int = p_index
     var l_mask int = 0
@@ -89,8 +89,8 @@ func ByteUtil__m_xorByte_2__pAI(this int, p_array int, p_index int) int:
         l_mask = 64
     if jt(jb((7 == l_index))):
         l_mask = jr_i8((-127))
-    return jm_xor_2__hAI(this, l_array, l_mask)
-func ByteUtil__m_compare_2__pAA(this int, p_newByteArray int, p_oldByteArray int) int:
+    return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask)
+func ByteUtil__m_compare_2__pAA__xbyteA_byteA(this int, p_newByteArray int, p_oldByteArray int) int:
     var l_newByteArray int = p_newByteArray
     var l_oldByteArray int = p_oldByteArray
     if jt(jb((not jr_ieq(jr_alen(l_newByteArray), jr_alen(l_oldByteArray))))):
@@ -112,7 +112,7 @@ func ByteUtil__m_compare_2__pAA(this int, p_newByteArray int, p_oldByteArray int
     if (0 != jexc):
         return 0
     return 1
-func ByteUtil__m_compareWithStats_4__pAIAA(this int, p_newByteArray int, p_newSize int, p_oldByteArray int, p_stats int) int:
+func ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this int, p_newByteArray int, p_newSize int, p_oldByteArray int, p_stats int) int:
     var l_newByteArray int = p_newByteArray
     var l_newSize int = p_newSize
     var l_oldByteArray int = p_oldByteArray

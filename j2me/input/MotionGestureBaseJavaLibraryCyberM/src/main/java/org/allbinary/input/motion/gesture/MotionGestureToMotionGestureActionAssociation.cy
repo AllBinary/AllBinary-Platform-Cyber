@@ -29,17 +29,17 @@ func MotionGestureToMotionGestureActionAssociation__new_2(p_list int, p_commandA
     return this
 func MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(this int) int:
     return MotionGestureToMotionGestureActionAssociation__uget_list(this)
-func MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this int, p_list int) int:
+func MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
     return 0
 func MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(this int) int:
     return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this)
-func MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this int, p_commandAction int) int:
+func MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this int, p_commandAction int) int:
     var l_commandAction int = p_commandAction
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0
-func MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this int, p_aList int) int:
+func MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this int, p_aList int) int:
     var l_aList int = p_aList
     var l_size int = jm_size_0(l_aList)
     if (0 != jexc):
@@ -48,11 +48,11 @@ func MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals
         return 0
     if true:
         var l_i int = ji((l_size - 1))
-        var jfirst_N67100 bool = true
+        var jfirst_N66750 bool = true
         while true:
-            if (not jfirst_N67100):
+            if (not jfirst_N66750):
                 l_i = ji((l_i - 1))
-            jfirst_N67100 = false
+            jfirst_N66750 = false
             if (not jt(jb((l_i >= 0)))):
                 break
             if jt(jb((not jr_ieq(jr_aget(jgetf_objectArray(l_aList), l_i), jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i))))):

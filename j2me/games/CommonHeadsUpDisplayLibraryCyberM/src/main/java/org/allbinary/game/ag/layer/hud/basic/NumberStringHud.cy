@@ -45,7 +45,7 @@ func NumberStringHud__new_6(p_prependString int, p_max int, p_location int, p_di
     if (0 != jexc):
         return 0
     return this
-func NumberStringHud__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func NumberStringHud__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -83,13 +83,13 @@ func NumberStringHud__m_reduce_1__pI(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func NumberStringHud__m_paint_1__pO(this int, p_graphics int) int:
+func NumberStringHud__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this))
     if (0 != jexc):
         return 0
     return 0
-func NumberStringHud__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -103,14 +103,14 @@ func NumberStringHud__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y i
     jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
     if (0 != jexc):
         return 0
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0)
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0)
     if (0 != jexc):
         return 0
     return 0
-func NumberStringHud__m_paintThreed_1__pO(this int, p_graphics int) int:
+func NumberStringHud__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

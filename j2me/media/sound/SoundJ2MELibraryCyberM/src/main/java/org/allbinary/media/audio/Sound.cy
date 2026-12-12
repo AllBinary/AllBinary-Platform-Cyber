@@ -32,7 +32,7 @@ func Sound__m_getResource_0(this int) int:
     return Sound__uget_resource(this)
 func Sound__m_getPlayerP_0(this int) int:
     return Sound__uget_player(this)
-func Sound__m_setPlayerP_1__pO(this int, p_player int) int:
+func Sound__m_setPlayerP_1__pO__xPlayer(this int, p_player int) int:
     var l_player int = p_player
     Sound__uset_player(this, l_player)
     return 0

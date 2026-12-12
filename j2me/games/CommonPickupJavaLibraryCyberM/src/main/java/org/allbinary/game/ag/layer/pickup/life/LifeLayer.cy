@@ -22,10 +22,10 @@ func LifeLayer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LifeLayer__m_paint_1__pO(this int, p_graphics int) int:
+func LifeLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func LifeLayer__m_visit_1__pO(this int, p_lifeInterface int) int:
+func LifeLayer__m_visit_1__pO__xLife(this int, p_lifeInterface int) int:
     var l_lifeInterface int = p_lifeInterface
     jm_add_1__hI(l_lifeInterface, jr_i16(1))
     if (0 != jexc):

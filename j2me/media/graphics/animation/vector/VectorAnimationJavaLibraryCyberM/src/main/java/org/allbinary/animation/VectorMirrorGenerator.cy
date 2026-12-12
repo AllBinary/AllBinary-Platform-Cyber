@@ -41,7 +41,7 @@ func VectorMirrorGenerator__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width int) int:
+func VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this int, p_points int, p_width int) int:
     var l_points int = p_points
     var l_width int = p_width
     while true:
@@ -57,11 +57,11 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
             break
         if true:
             var l_frame int = 0
-            var jfirst_N68710 bool = true
+            var jfirst_N67557 bool = true
             while true:
-                if (not jfirst_N68710):
+                if (not jfirst_N67557):
                     l_frame = ji((l_frame + 1))
-                jfirst_N68710 = false
+                jfirst_N67557 = false
                 if (not jt(jb((l_frame < l_size)))):
                     break
                 l_nextPoints = jr_aget(l_points, l_frame)
@@ -73,14 +73,14 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
                     break
                 if true:
                     var l_index int = 0
-                    var jfirst_N68828 bool = true
+                    var jfirst_N67675 bool = true
                     while true:
-                        if (not jfirst_N68828):
+                        if (not jfirst_N67675):
                             l_index = ji((l_index + 1))
-                        jfirst_N68828 = false
+                        jfirst_N67675 = false
                         if (not jt(jb((l_index < l_size2)))):
                             break
-                        jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)))
+                        jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)))
                         if (0 != jexc):
                             break
                 if (0 != jexc):
@@ -92,11 +92,11 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
             break
         if true:
             var l_index int = 0
-            var jfirst_N69097 bool = true
+            var jfirst_N67944 bool = true
             while true:
-                if (not jfirst_N69097):
+                if (not jfirst_N67944):
                     l_index = ji((l_index + 1))
-                jfirst_N69097 = false
+                jfirst_N67944 = false
                 if (not jt(jb((l_index < jr_alen(l_points))))):
                     break
                 jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
@@ -107,7 +107,10 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
         var l_newPoints int = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
         if (0 != jexc):
             break
-        return l_newPoints
+        var jreturn_N68179 int = l_newPoints
+        if (jexc != 0):
+            break
+        return jreturn_N68179
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -121,7 +124,7 @@ func VectorMirrorGenerator__m_getInstance_2__pAI(this int, p_points int, p_width
     if (0 != jexc):
         return 0
     return 0
-func VectorMirrorGenerator__m_getInstance_2__pOI(this int, p_pointBasicArrayList int, p_width int) int:
+func VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this int, p_pointBasicArrayList int, p_width int) int:
     var l_pointBasicArrayList int = p_pointBasicArrayList
     var l_width int = p_width
     var l_graphicsPipe int = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)

@@ -53,7 +53,7 @@ func TouchButtonFactory__m_defaultList_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func TouchButtonFactory__m_toggle_2__pZO(this int, p_save int, p_list int) int:
+func TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this int, p_save int, p_list int) int:
     var l_save int = p_save
     var l_list int = p_list
     if jt(jb((not jr_ieq(l_list, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))))):
@@ -72,7 +72,7 @@ func TouchButtonFactory__m_toggle_2__pZO(this int, p_save int, p_list int) int:
             TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
             TouchButtonFactory__uset_saved(this, 0)
     return 0
-func TouchButtonFactory__m_setList_1__pO(this int, p_list int) int:
+func TouchButtonFactory__m_setList_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     if jt(jb((0 == l_list))):
         jthrow(Exception__new_1(jr_str('Null List')))

@@ -39,7 +39,7 @@ func LivesHudWidget__new_4(p_animationInterface int, p_lifeInterface int, p_loca
     if (0 != jexc):
         return 0
     return this
-func LivesHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if (0 != jexc):
@@ -49,11 +49,11 @@ func LivesHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69809 bool = true
+        var jfirst_N69309 bool = true
         while true:
-            if (not jfirst_N69809):
+            if (not jfirst_N69309):
                 l_index = ji((l_index + 1))
-            jfirst_N69809 = false
+            jfirst_N69309 = false
             if (not jt(jb((l_index < l_maxLives)))):
                 break
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji((jm_getX_0(this) + (ji((l_index * 16))))))
@@ -62,7 +62,7 @@ func LivesHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func LivesHudWidget__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
     if (0 != jexc):
@@ -76,17 +76,19 @@ func LivesHudWidget__m_setX_1__pI(this int, p_x int) int:
         return 0
     LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this))
     return 0
-func LivesHudWidget__m_paint_1__pO(this int, p_graphics int) int:
+func LivesHudWidget__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = jm_get_0(jm_getLifeInterface_0(this))
-        var jfirst_N70275 bool = true
+        var jfirst_N69775 bool = true
         while true:
-            jfirst_N70275 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N69775 = false
+            l_index = ji(l_index - 1)
+            var jcond_N69775 int = l_index
+            if (not jt(jb((jcond_N69775 >= 0)))):
                 break
             jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if (0 != jexc):
@@ -94,7 +96,7 @@ func LivesHudWidget__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func LivesHudWidget__m_paintThreed_1__pO(this int, p_graphics int) int:
+func LivesHudWidget__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func LivesHudWidget__m_getLifeInterface_0(this int) int:

@@ -39,11 +39,11 @@ func CancelTouchButtonInputFactory__init_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1))
-        var jfirst_N67580 bool = true
+        var jfirst_N67159 bool = true
         while true:
-            if (not jfirst_N67580):
+            if (not jfirst_N67159):
                 l_index = ji((l_index - 1))
-            jfirst_N67580 = false
+            jfirst_N67159 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory))
@@ -71,7 +71,7 @@ func CancelTouchButtonInputFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func CancelTouchButtonInputFactory__m_getCancel_1__pO(this int, p_touchButtonInput int) int:
+func CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this int, p_touchButtonInput int) int:
     var l_touchButtonInput int = p_touchButtonInput
     return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(l_touchButtonInput))
 

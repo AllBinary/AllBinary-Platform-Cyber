@@ -37,7 +37,7 @@ func CaptionAnimation__new_6(p_animationInterface int, p_overlayAnimationInterfa
     return this
 func CaptionAnimation__m_nextFrame_0(this int) int:
     return 0
-func CaptionAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -48,7 +48,7 @@ func CaptionAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y 
     if (0 != jexc):
         return 0
     return 0
-func CaptionAnimation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

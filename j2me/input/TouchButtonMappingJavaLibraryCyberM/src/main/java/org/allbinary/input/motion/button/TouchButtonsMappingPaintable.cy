@@ -75,20 +75,20 @@ func TouchButtonsMappingPaintable__m_createPaintableTable_0(this int) int:
         return 0
     if true:
         var l_index int = ji((l_totalColumns - 1))
-        var jfirst_N70377 bool = true
+        var jfirst_N69267 bool = true
         while true:
-            if (not jfirst_N70377):
+            if (not jfirst_N69267):
                 l_index = ji((l_index - 1))
-            jfirst_N70377 = false
+            jfirst_N69267 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if true:
                 var l_rowIndex int = ji((l_totalRows - 1))
-                var jfirst_N70385 bool = true
+                var jfirst_N69275 bool = true
                 while true:
-                    if (not jfirst_N70385):
+                    if (not jfirst_N69275):
                         l_rowIndex = ji((l_rowIndex - 1))
-                    jfirst_N70385 = false
+                    jfirst_N69275 = false
                     if (not jt(jb((l_rowIndex >= 0)))):
                         break
                     jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))))
@@ -99,7 +99,7 @@ func TouchButtonsMappingPaintable__m_createPaintableTable_0(this int) int:
     if (0 != jexc):
         return 0
     return l_paintableTable
-func TouchButtonsMappingPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_totalColumns int = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
     if (0 != jexc):
@@ -109,20 +109,20 @@ func TouchButtonsMappingPaintable__m_paint_1__pO(this int, p_graphics int) int:
         return 0
     if true:
         var l_index int = ji((l_totalColumns - 1))
-        var jfirst_N70882 bool = true
+        var jfirst_N69772 bool = true
         while true:
-            if (not jfirst_N70882):
+            if (not jfirst_N69772):
                 l_index = ji((l_index - 1))
-            jfirst_N70882 = false
+            jfirst_N69772 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if true:
                 var l_rowIndex int = ji((l_totalRows - 1))
-                var jfirst_N70890 bool = true
+                var jfirst_N69780 bool = true
                 while true:
-                    if (not jfirst_N70890):
+                    if (not jfirst_N69780):
                         l_rowIndex = ji((l_rowIndex - 1))
-                    jfirst_N70890 = false
+                    jfirst_N69780 = false
                     if (not jt(jb((l_rowIndex >= 0)))):
                         break
                     jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)

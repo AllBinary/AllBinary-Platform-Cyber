@@ -152,7 +152,7 @@ func Health__m_setHealth_1__pI(this int, p_health int) int:
     return 0
 func Health__m_getHealth_0(this int) int:
     return Health__uget_health(this)
-func Health__m_addListener_1__pO(this int, p_healthGraphic int) int:
+func Health__m_addListener_1__pO__xHealthListenerInterface(this int, p_healthGraphic int) int:
     var l_healthGraphic int = p_healthGraphic
     Health__uset_healthListenerInterface(this, l_healthGraphic)
     return 0

@@ -68,7 +68,7 @@ func ImageCopyUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageCopyUtil__m_createImageForRotation_1__pO(this int, p_originalImage int) int:
+func ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this int, p_originalImage int) int:
     var l_originalImage int = p_originalImage
     if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))):
         var l_image int = l_originalImage
@@ -79,7 +79,7 @@ func ImageCopyUtil__m_createImageForRotation_1__pO(this int, p_originalImage int
     else:
         return jm_createImage_1__hO__xImage(this, l_originalImage)
     return 0
-func ImageCopyUtil__m_createImage_1__pO(this int, p_originalImage int) int:
+func ImageCopyUtil__m_createImage_1__pO__xImage(this int, p_originalImage int) int:
     var l_originalImage int = p_originalImage
     if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))):
         jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
@@ -98,19 +98,19 @@ func ImageCopyUtil__m_createImage_1__pO(this int, p_originalImage int) int:
     var l_image int = 0
     if jt(jm_isMutable_0(l_originalImage2)):
         var l_originalMutableImage int = l_originalImage2
-        l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
+        l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
         if (0 != jexc):
             return 0
     else:
         var l_originalImmutableImage int = l_originalImage2
-        l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
+        l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
         if (0 != jexc):
             return 0
     l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
     if (0 != jexc):
         return 0
     return l_image
-func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int, p_originalImage int, p_width int, p_height int, p_mutable int) int:
+func ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this int, p_originalImage int, p_width int, p_height int, p_mutable int) int:
     var l_originalImage int = p_originalImage
     var l_width int = p_width
     var l_height int = p_height
@@ -141,7 +141,7 @@ func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int, p_originalImage int, p_wi
             var l_imageData int = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
             if (0 != jexc):
                 return 0
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
             if (0 != jexc):
                 return 0
         else:
@@ -158,7 +158,7 @@ func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int, p_originalImage int, p_wi
                 var l_imageData int = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
                 if (0 != jexc):
                     return 0
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (0 != jexc):
                     return 0
             else:
@@ -176,7 +176,7 @@ func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int, p_originalImage int, p_wi
     if (0 != jexc):
         return 0
     return l_image
-func ImageCopyUtil__m_createImage2_4__pOIIZ(this int, p_originalImage int, p_width int, p_height int, p_mutable int) int:
+func ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this int, p_originalImage int, p_width int, p_height int, p_mutable int) int:
     var l_originalImage int = p_originalImage
     var l_width int = p_width
     var l_height int = p_height
@@ -217,7 +217,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int, p_originalImage int, p_wid
                 return 0
         else:
             l_image = l_originalImage
-            var l_openGLESImage int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
+            var l_openGLESImage int = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
             if (0 != jexc):
                 return 0
             var l_openGLESImageProperties int = jgetf_openGLESImageProperties(l_openGLESImage)
@@ -271,7 +271,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int, p_originalImage int, p_wid
                 var l_imageData int = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
                 if (0 != jexc):
                     return 0
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (0 != jexc):
                     return 0
             else:
@@ -287,7 +287,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int, p_originalImage int, p_wid
                 var l_imageData int = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
                 if (0 != jexc):
                     return 0
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (0 != jexc):
                     return 0
             else:
@@ -298,7 +298,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int, p_originalImage int, p_wid
         if (0 != jexc):
             return 0
     return l_image
-func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_canvasScale int, p_resize int) int:
+func ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this int, p_originalImage int, p_canvasScale int, p_resize int) int:
     var l_originalImage int = p_originalImage
     var l_canvasScale int = p_canvasScale
     var l_resize int = p_resize
@@ -346,34 +346,34 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_
             return 0
         if true:
             var l_i int = 0
-            var jfirst_N91548 bool = true
+            var jfirst_N94348 bool = true
             while true:
-                if (not jfirst_N91548):
+                if (not jfirst_N94348):
                     l_i = ji((l_i + 1))
-                jfirst_N91548 = false
+                jfirst_N94348 = false
                 if (not jt(jb((l_i < l_height)))):
                     break
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
                 if (0 != jexc):
                     break
         if (0 != jexc):
             return 0
         if true:
             var l_index int = l_halfWidthDelta
-            var jfirst_N91698 bool = true
+            var jfirst_N94498 bool = true
             while true:
-                if (not jfirst_N91698):
+                if (not jfirst_N94498):
                     l_index = ji((l_index + 1))
-                jfirst_N91698 = false
+                jfirst_N94498 = false
                 if (not jt(jb((l_index < l_width)))):
                     break
                 if true:
                     var l_index2 int = l_halfHeightDelta
-                    var jfirst_N91706 bool = true
+                    var jfirst_N94506 bool = true
                     while true:
-                        if (not jfirst_N91706):
+                        if (not jfirst_N94506):
                             l_index2 = ji((l_index2 + 1))
-                        jfirst_N91706 = false
+                        jfirst_N94506 = false
                         if (not jt(jb((l_index2 < l_height)))):
                             break
                         jr_aset(l_newPixelArray, ji((l_index + (ji((l_index2 * l_width))))), jr_aget(l_originalPixelArray, ji(((ji((l_index - l_halfWidthDelta))) + (ji(((ji((l_index2 - l_halfHeightDelta))) * l_width)))))))
@@ -383,7 +383,7 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_
                     break
         if (0 != jexc):
             return 0
-        jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+        jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
         if (0 != jexc):
             return 0
         return l_image
@@ -412,34 +412,34 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_
             return 0
         if true:
             var l_i int = 0
-            var jfirst_N90394 bool = true
+            var jfirst_N93194 bool = true
             while true:
-                if (not jfirst_N90394):
+                if (not jfirst_N93194):
                     l_i = ji((l_i + 1))
-                jfirst_N90394 = false
+                jfirst_N93194 = false
                 if (not jt(jb((l_i < l_height)))):
                     break
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
                 if (0 != jexc):
                     break
         if (0 != jexc):
             return 0
         if true:
             var l_index int = l_halfWidthDelta
-            var jfirst_N90544 bool = true
+            var jfirst_N93344 bool = true
             while true:
-                if (not jfirst_N90544):
+                if (not jfirst_N93344):
                     l_index = ji((l_index + 1))
-                jfirst_N90544 = false
+                jfirst_N93344 = false
                 if (not jt(jb((l_index < l_width)))):
                     break
                 if true:
                     var l_index2 int = l_halfHeightDelta
-                    var jfirst_N90552 bool = true
+                    var jfirst_N93352 bool = true
                     while true:
-                        if (not jfirst_N90552):
+                        if (not jfirst_N93352):
                             l_index2 = ji((l_index2 + 1))
-                        jfirst_N90552 = false
+                        jfirst_N93352 = false
                         if (not jt(jb((l_index2 < l_height)))):
                             break
                         jr_aset(l_newPixelArray, ji((l_index + (ji((l_index2 * l_width))))), jr_aget(l_originalPixelArray, ji(((ji((l_index - l_halfWidthDelta))) + (ji(((ji((l_index2 - l_halfHeightDelta))) * l_width)))))))
@@ -449,7 +449,7 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int, p_originalImage int, p_
                     break
         if (0 != jexc):
             return 0
-        jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+        jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
         if (0 != jexc):
             return 0
         return l_image

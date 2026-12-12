@@ -29,7 +29,7 @@ func ThrustAIVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ThrustAIVisitor__m_visit_1__pO(this int, p_anyType int) int:
+func ThrustAIVisitor__m_visit_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     while true:
         var l_basicAI int = l_anyType

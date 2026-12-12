@@ -34,7 +34,7 @@ func MultiPlayerGameFeatureFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this int, p_anyType int) int:
+func MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     var l_gameCommandsFactory int = GameCommandsFactory__s_getInstance_0()
     if (0 != jexc):

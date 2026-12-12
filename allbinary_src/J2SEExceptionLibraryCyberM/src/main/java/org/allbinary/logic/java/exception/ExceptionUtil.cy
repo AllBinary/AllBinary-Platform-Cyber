@@ -47,7 +47,7 @@ func ExceptionUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ExceptionUtil__m_getStackTrace_1__pO(this int, p_e int) int:
+func ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this int, p_e int) int:
     var l_e int = p_e
     if jt(jb((0 != l_e))):
         var l_byteArrayOutputStream int = ByteArrayOutputStream__new_0()

@@ -73,7 +73,7 @@ func GameInputMappingCanvas__init_4(this int, p_abeClientInformation int, p_comm
     GameInputMappingCanvas__uset_paintable(this, ProcessPaintable__new_0())
     if (0 != jexc):
         return 0
-    GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+    GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
     if (0 != jexc):
         return 0
     return 0
@@ -97,7 +97,7 @@ func GameInputMappingCanvas__m_close_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameInputMappingCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -169,7 +169,7 @@ func GameInputMappingCanvas__m_addGameKey_2__pIZ(this int, p_keyCode int, p_repe
     if (0 != jexc):
         return 0
     return 0
-func GameInputMappingCanvas__m_processInputMapping_2__pOO(this int, p_gameKey int, p_input int) int:
+func GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this int, p_gameKey int, p_input int) int:
     var l_gameKey int = p_gameKey
     var l_input int = p_input
     var l_stringBuffer int = StringMaker__new_0()
@@ -199,7 +199,7 @@ func GameInputMappingCanvas__m_processInputMapping_2__pOO(this int, p_gameKey in
         if (0 != jexc):
             return 0
     return 0
-func GameInputMappingCanvas__m_setSelectedAction_1__pO(this int, p_gameKey int) int:
+func GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this int, p_gameKey int) int:
     var l_gameKey int = p_gameKey
     jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str('Selected GameKey: ')), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str('setSelectedAction'))
     if (0 != jexc):
@@ -213,7 +213,7 @@ func GameInputMappingCanvas__m_setSelectedAction_1__pO(this int, p_gameKey int) 
     if (0 != jexc):
         return 0
     return 0
-func GameInputMappingCanvas__m_gameActionCrud_2__pOO(this int, p_gameKey int, p_input int) int:
+func GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this int, p_gameKey int, p_input int) int:
     var l_gameKey int = p_gameKey
     var l_input int = p_input
     var l_stringBuffer int = StringMaker__new_0()
@@ -265,7 +265,7 @@ func GameInputMappingCanvas__m_gameActionCrud_2__pOO(this int, p_gameKey int, p_
         if (0 != jexc):
             return 0
     return 0
-func GameInputMappingCanvas__m_addNewMapping_2__pOO(this int, p_gameKey int, p_input int) int:
+func GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this int, p_gameKey int, p_input int) int:
     var l_gameKey int = p_gameKey
     var l_input int = p_input
     var l_METHOD_NAME int = jr_str('addNewMapping')
@@ -370,7 +370,7 @@ func GameInputMappingCanvas__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameInputMappingCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func GameInputMappingCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
     if (0 != jexc):

@@ -39,7 +39,7 @@ func CollidableCompositeLayer__init_4(this int, p_name int, p_layerInfo int, p_v
         return 0
     CollidableCompositeLayer__initFields(this)
     if jt(jb((not jr_ieq(l_collidableBaseBehaviorFactory, CollidableNeverCollideBehaviorFactory__s_getInstance_0())))):
-        jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
+        jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
         if (0 != jexc):
             return 0
     return 0
@@ -57,13 +57,13 @@ func CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0(this int) 
     return ArtificialIntelligence__s_getInstance_0()
 func CollidableCompositeLayer__m_getCollidableInferface_0(this int) int:
     return CollidableCompositeLayer__uget_collidableInferface(this)
-func CollidableCompositeLayer__m_setCollidableInferface_1__pO(this int, p_collidableInferface int) int:
+func CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this int, p_collidableInferface int) int:
     var l_collidableInferface int = p_collidableInferface
     CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
     return 0
 func CollidableCompositeLayer__m_implmentsCollidableInterface_0(this int) int:
     return 1
-func CollidableCompositeLayer__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
+func CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     var l_commonSeps int = CommonSeps__s_getInstance_0()
     if (0 != jexc):

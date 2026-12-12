@@ -43,7 +43,7 @@ func OpenGLLogUtil__new_0() int:
 func OpenGLLogUtil__s_getInstance_0() int:
     OpenGLLogUtil__clinit()
     return OpenGLLogUtil__sget_instance()
-func OpenGLLogUtil__m_logError_1__pO(this int, p_gl int) int:
+func OpenGLLogUtil__m_logError_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_error int = jm_glGetError_0(l_gl)
     if (0 != jexc):
@@ -65,7 +65,7 @@ func OpenGLLogUtil__m_logError_1__pO(this int, p_gl int) int:
             var l_maxTextureSize int = jr_newArray(1)
             if (0 != jexc):
                 return 0
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             if (0 != jexc):
                 return 0
             jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0))
@@ -80,7 +80,7 @@ func OpenGLLogUtil__m_logError_1__pO(this int, p_gl int) int:
             if (0 != jexc):
                 return 0
     return 0
-func OpenGLLogUtil__m_logError_2__pOO(this int, p_gl int, p_image int) int:
+func OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(this int, p_gl int, p_image int) int:
     var l_gl int = p_gl
     var l_image int = p_image
     var l_error int = jm_glGetError_0(l_gl)
@@ -103,7 +103,7 @@ func OpenGLLogUtil__m_logError_2__pOO(this int, p_gl int, p_image int) int:
             var l_maxTextureSize int = jr_newArray(1)
             if (0 != jexc):
                 return 0
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             if (0 != jexc):
                 return 0
             jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0))

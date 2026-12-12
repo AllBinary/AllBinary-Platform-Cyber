@@ -49,7 +49,7 @@ func GameFeatureUtil__new_0() int:
 func GameFeatureUtil__s_getInstance_0() int:
     GameFeatureUtil__clinit()
     return GameFeatureUtil__sget_instance()
-func GameFeatureUtil__m_setDefault_1__pO(this int, p_choiceGroup int) int:
+func GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this int, p_choiceGroup int) int:
     var l_choiceGroup int = p_choiceGroup
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
@@ -60,7 +60,7 @@ func GameFeatureUtil__m_setDefault_1__pO(this int, p_choiceGroup int) int:
     var l_selectedArray_return int = jr_newArray(jm_size_0(l_choiceGroup))
     if (0 != jexc):
         return 0
-    var l_total int = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    var l_total int = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jr_str('Multiple Total Choices: '))
@@ -77,11 +77,11 @@ func GameFeatureUtil__m_setDefault_1__pO(this int, p_choiceGroup int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N75207 bool = true
+        var jfirst_N79692 bool = true
         while true:
-            if (not jfirst_N75207):
+            if (not jfirst_N79692):
                 l_index = ji((l_index + 1))
-            jfirst_N75207 = false
+            jfirst_N79692 = false
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))):
                 break
             var l_isSelected int = jr_aget(l_selectedArray_return, l_index)
@@ -128,7 +128,7 @@ func GameFeatureUtil__m_setDefault_1__pO(this int, p_choiceGroup int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameFeatureUtil__m_updateMultiple_1__pO(this int, p_choiceGroup int) int:
+func GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this int, p_choiceGroup int) int:
     var l_choiceGroup int = p_choiceGroup
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
@@ -139,7 +139,7 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this int, p_choiceGroup int) int:
     var l_selectedArray_return int = jr_newArray(jm_size_0(l_choiceGroup))
     if (0 != jexc):
         return 0
-    var l_total int = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    var l_total int = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jr_str('Multiple Total Choices: '))
@@ -156,11 +156,11 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this int, p_choiceGroup int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N76309 bool = true
+        var jfirst_N80794 bool = true
         while true:
-            if (not jfirst_N76309):
+            if (not jfirst_N80794):
                 l_index = ji((l_index + 1))
-            jfirst_N76309 = false
+            jfirst_N80794 = false
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))):
                 break
             var l_isSelected int = jr_aget(l_selectedArray_return, l_index)
@@ -201,7 +201,7 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this int, p_choiceGroup int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this int, p_choiceGroup int) int:
+func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this int, p_choiceGroup int) int:
     var l_choiceGroup int = p_choiceGroup
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):
@@ -212,7 +212,7 @@ func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this int, p_choiceGr
     var l_selectedArray_return int = jr_newArray(jm_size_0(l_choiceGroup))
     if (0 != jexc):
         return 0
-    var l_total int = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    var l_total int = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, jr_str('Exclusive Total Choices: 1=='))
@@ -226,11 +226,11 @@ func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this int, p_choiceGr
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N77365 bool = true
+        var jfirst_N81850 bool = true
         while true:
-            if (not jfirst_N77365):
+            if (not jfirst_N81850):
                 l_index = ji((l_index + 1))
-            jfirst_N77365 = false
+            jfirst_N81850 = false
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))):
                 break
             var l_isSelected int = jr_aget(l_selectedArray_return, l_index)
@@ -298,11 +298,11 @@ func GameFeatureUtil__m_updateExclusive_1__pS(this int, p_selectedChoiceLabel in
     var l_size int = jr_alen(l_objectArray)
     if true:
         var l_index int = 0
-        var jfirst_N78590 bool = true
+        var jfirst_N83075 bool = true
         while true:
-            if (not jfirst_N78590):
+            if (not jfirst_N83075):
                 l_index = ji((l_index + 1))
-            jfirst_N78590 = false
+            jfirst_N83075 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_anyType = jr_aget(l_objectArray, l_index)
@@ -317,7 +317,7 @@ func GameFeatureUtil__m_updateExclusive_1__pS(this int, p_selectedChoiceLabel in
     if (0 != jexc):
         return 0
     return 0
-func GameFeatureUtil__m_updateExclusiveList_2__pOO(this int, p_gameFeature int, p_list int) int:
+func GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this int, p_gameFeature int, p_list int) int:
     var l_gameFeature int = p_gameFeature
     var l_list int = p_list
     if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)):
@@ -332,11 +332,11 @@ func GameFeatureUtil__m_updateExclusiveList_2__pOO(this int, p_gameFeature int, 
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N79033 bool = true
+            var jfirst_N83518 bool = true
             while true:
-                if (not jfirst_N79033):
+                if (not jfirst_N83518):
                     l_index = ji((l_index + 1))
-                jfirst_N79033 = false
+                jfirst_N83518 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 if jt(jb((not jr_ieq(l_addIndex, l_index)))):

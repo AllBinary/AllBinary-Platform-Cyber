@@ -33,26 +33,26 @@ func BaseMenuBehavior__new_0() int:
 func BaseMenuBehavior__s_getInstance_0() int:
     BaseMenuBehavior__clinit()
     return BaseMenuBehavior__sget_instance()
-func BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(this int, p_allBinaryGameCanvas int, p_displayChangeEvent int) int:
+func BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this int, p_allBinaryGameCanvas int, p_displayChangeEvent int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     var l_displayChangeEvent int = p_displayChangeEvent
     return 0
-func BaseMenuBehavior__m_initSpecialPaint_1__pO(this int, p_allBinaryGameCanvas int) int:
+func BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
-    jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+    jm_setNonBotPaintableP_1__hU__xPaintable(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     if (0 != jexc):
         return 0
     return 0
-func BaseMenuBehavior__m_initMenu_1__pO(this int, p_allBinaryGameCanvas int) int:
+func BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func BaseMenuBehavior__m_updateMenu_1__pO(this int, p_allBinaryGameCanvas int) int:
+func BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func BaseMenuBehavior__m_popupMenu_1__pO(this int, p_allBinaryGameCanvas int) int:
+func BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
-func BaseMenuBehavior__m_closeMenu_1__pO(this int, p_allBinaryGameCanvas int) int:
+func BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this int, p_allBinaryGameCanvas int) int:
     var l_allBinaryGameCanvas int = p_allBinaryGameCanvas
     return 0
 

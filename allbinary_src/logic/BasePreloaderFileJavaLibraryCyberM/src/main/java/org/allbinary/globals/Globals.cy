@@ -38,7 +38,7 @@ func Globals__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func Globals__m_init_2__pOS(this int, p_classLoader int, p_pathString int) int:
+func Globals__m_init_2__pOS__xClassLoader_String(this int, p_classLoader int, p_pathString int) int:
     var l_classLoader int = p_classLoader
     var l_pathString int = p_pathString
     var l_commonStrings int = CommonStrings__s_getInstance_0()
@@ -68,7 +68,7 @@ func Globals__m_init_2__pOS(this int, p_classLoader int, p_pathString int) int:
     jm_append_1__hS(l_stringBuffer, jr_str(' ClassLoader: '))
     if (0 != jexc):
         return 0
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jclass(l_classLoader))))
     if (0 != jexc):
         return 0
     jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))

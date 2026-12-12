@@ -38,10 +38,13 @@ func HardwareFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HardwareFactory__m_getInstance_1__pO(this int, p_os int) int:
+func HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this int, p_os int) int:
     var l_os int = p_os
     while true:
-        return HardwareFactory__uget_SINGLETON(this)
+        var jreturn_N66742 int = HardwareFactory__uget_SINGLETON(this)
+        if (jexc != 0):
+            break
+        return jreturn_N66742
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

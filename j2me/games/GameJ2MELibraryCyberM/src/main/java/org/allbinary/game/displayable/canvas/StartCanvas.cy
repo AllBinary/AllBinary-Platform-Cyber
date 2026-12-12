@@ -167,13 +167,13 @@ func StartCanvas__new_7(p_abeClientInformation int, p_commandListener int, p_hig
     if (0 != jexc):
         return 0
     return this
-func StartCanvas__m_onEvent_1__pO(this int, p_eventObject int) int:
+func StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func StartCanvas__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     while true:
         var l_scrollSelectionForm int = jm_getMenuForm_0(this)
@@ -264,7 +264,7 @@ func StartCanvas__m_getCustomCommands_0(this int) int:
             return 0
         return l_commandArray
     return 0
-func StartCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func StartCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -275,11 +275,11 @@ func StartCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
     var l_size int = jr_alen(l_commandArray)
     if true:
         var l_index int = 0
-        var jfirst_N100582 bool = true
+        var jfirst_N105469 bool = true
         while true:
-            if (not jfirst_N100582):
+            if (not jfirst_N105469):
                 l_index = ji((l_index + 1))
-            jfirst_N100582 = false
+            jfirst_N105469 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
@@ -297,11 +297,11 @@ func StartCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
 func StartCanvas__m_initPostPaint_0(this int) int:
     return 0
 func StartCanvas__m_mediaInit_0(this int) int:
-    AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0())
+    AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0())
     if (0 != jexc):
         return 0
     return 0
-func StartCanvas__m_itemStateChanged_1__pO(this int, p_item int) int:
+func StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(this int, p_item int) int:
     var l_item int = p_item
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this)), this)
     if (0 != jexc):
@@ -456,7 +456,7 @@ func StartCanvas__m_isGameOver_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func StartCanvas__m_setLoadStateHashtable_1__pO(this int, p_hashtable int) int:
+func StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str('Trying to continue a demo lol - only continue a game canvas not the demo'), this, jr_str('setLoadStateHashtable'))
     if (0 != jexc):
@@ -475,7 +475,7 @@ func StartCanvas__m_getCurrentStateHashtable_0(this int) int:
 func StartCanvas__m_setHighScoreSubmitted_1__pZ(this int, p_isNotUsed int) int:
     var l_isNotUsed int = p_isNotUsed
     return 0
-func StartCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func StartCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
     if (0 != jexc):
@@ -496,7 +496,7 @@ func StartCanvas__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func StartCanvas__m_paintThreed_1__pO(this int, p_graphics int) int:
+func StartCanvas__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
     if (0 != jexc):
@@ -752,7 +752,7 @@ func StartCanvas__m_end_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func StartCanvas__m_setGameState_1__pO(this int, p_gameState int) int:
+func StartCanvas__m_setGameState_1__pO__xGameState(this int, p_gameState int) int:
     var l_gameState int = p_gameState
     return 0
 func StartCanvas__m_getGameState_0(this int) int:
@@ -770,7 +770,7 @@ func StartCanvas__m_isHighScoreSubmitted_0(this int) int:
     return 0
 func StartCanvas__m_getRealHighScoresPaintable_0(this int) int:
     return StartCanvas__uget_realHighScoresPaintable(this)
-func StartCanvas__m_setSpecialAnimationInterface_1__pO(this int, p_specialAnimationInterface int) int:
+func StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this int, p_specialAnimationInterface int) int:
     var l_specialAnimationInterface int = p_specialAnimationInterface
     jm_setFrame_1__hI(l_specialAnimationInterface, 0)
     if (0 != jexc):
@@ -779,13 +779,13 @@ func StartCanvas__m_setSpecialAnimationInterface_1__pO(this int, p_specialAnimat
     return 0
 func StartCanvas__m_getSpecialAnimationInterface_0(this int) int:
     return StartCanvas__uget_specialAnimationInterface(this)
-func StartCanvas__m_setPaintableInterface_1__pO(this int, p_paintableInterface int) int:
+func StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this int, p_paintableInterface int) int:
     var l_paintableInterface int = p_paintableInterface
     StartCanvas__uset_paintableInterface(this, l_paintableInterface)
     return 0
 func StartCanvas__m_getPaintableInterface_0(this int) int:
     return StartCanvas__uget_paintableInterface(this)
-func StartCanvas__m_setDefaultPaintableInterface_1__pO(this int, p_defaultPaintableInterface int) int:
+func StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this int, p_defaultPaintableInterface int) int:
     var l_defaultPaintableInterface int = p_defaultPaintableInterface
     StartCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface)
     return 0
@@ -793,7 +793,7 @@ func StartCanvas__m_getDefaultPaintableInterface_0(this int) int:
     return StartCanvas__uget_defaultPaintableInterface(this)
 func StartCanvas__m_getHighScoresFactoryInterface_0(this int) int:
     return StartCanvas__uget_highScoresFactoryInterface(this)
-func StartCanvas__m_setMenuInputProcessor_1__pO(this int, p_menuInputProcessor int) int:
+func StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this int, p_menuInputProcessor int) int:
     var l_menuInputProcessor int = p_menuInputProcessor
     StartCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0
@@ -801,7 +801,7 @@ func StartCanvas__m_getMenuInputProcessor_0(this int) int:
     return StartCanvas__uget_menuInputProcessor(this)
 func StartCanvas__m_getMenuForm_0(this int) int:
     return StartCanvas__uget_menuForm(this)
-func StartCanvas__m_setMenuForm_1__pO(this int, p_menuForm int) int:
+func StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this int, p_menuForm int) int:
     var l_menuForm int = p_menuForm
     StartCanvas__uset_menuForm(this, l_menuForm)
     return 0
@@ -809,7 +809,7 @@ func StartCanvas__m_isInitialized_0(this int) int:
     return StartCanvas__uget_initialized(this)
 func StartCanvas__m_getOverlayPaintable_0(this int) int:
     return StartCanvas__uget_overlayPaintable(this)
-func StartCanvas__m_setBasicGameDemoPaintable_1__pO(this int, p_basicGameDemoPaintable int) int:
+func StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this int, p_basicGameDemoPaintable int) int:
     var l_basicGameDemoPaintable int = p_basicGameDemoPaintable
     StartCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable)
     return 0

@@ -34,7 +34,7 @@ func ScoreHudWidget__new_5(p_maxscore int, p_location int, p_direction int, p_bu
     if (0 != jexc):
         return 0
     return this
-func ScoreHudWidget__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):

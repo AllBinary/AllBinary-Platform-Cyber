@@ -53,14 +53,14 @@ func Line__m_getP1_0(this int) int:
     return Line__uget_p1(this)
 func Line__m_getP2_0(this int) int:
     return Line__uget_p2(this)
-func Line__m_setP1_1__pO(this int, p_p1 int) int:
+func Line__m_setP1_1__pO__xGPoint(this int, p_p1 int) int:
     var l_p1 int = p_p1
     Line__uset_p1(this, l_p1)
     jm_update_0(this)
     if (0 != jexc):
         return 0
     return 0
-func Line__m_setP2_1__pO(this int, p_p2 int) int:
+func Line__m_setP2_1__pO__xGPoint(this int, p_p2 int) int:
     var l_p2 int = p_p2
     Line__uset_p2(this, l_p2)
     jm_update_0(this)

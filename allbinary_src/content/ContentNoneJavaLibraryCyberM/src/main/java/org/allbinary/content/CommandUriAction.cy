@@ -37,11 +37,11 @@ func CommandUriAction__new_0() int:
 func CommandUriAction__s_getInstance_0() int:
     CommandUriAction__clinit()
     return CommandUriAction__sget_instance()
-func CommandUriAction__m_add_2__pOS(this int, p_command int, p_url int) int:
+func CommandUriAction__m_add_2__pOS__xCommand_String(this int, p_command int, p_url int) int:
     var l_command int = p_command
     var l_url int = p_url
     return 0
-func CommandUriAction__m_process_1__pO(this int, p_command int) int:
+func CommandUriAction__m_process_1__pO__xCommand(this int, p_command int) int:
     var l_command int = p_command
     return 0
 

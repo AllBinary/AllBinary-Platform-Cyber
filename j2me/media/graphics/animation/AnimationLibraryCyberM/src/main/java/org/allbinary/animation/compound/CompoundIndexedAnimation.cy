@@ -56,7 +56,7 @@ func CompoundIndexedAnimation__m_previousFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CompoundIndexedAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func CompoundIndexedAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func CompoundIndexedAnimation__m_getSequence_0(this int) int:
@@ -66,7 +66,7 @@ func CompoundIndexedAnimation__m_nextFrame_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CompoundIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -74,7 +74,7 @@ func CompoundIndexedAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x i
     if (0 != jexc):
         return 0
     return 0
-func CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this int, p_graphics int, p_x int, p_y int, p_z int) int:
+func CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_x int, p_y int, p_z int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -121,18 +121,20 @@ func CompoundIndexedAnimation__m_setAnimation_1__pI(this int, p_index int) int:
     return 0
 func CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this int) int:
     return CompoundIndexedAnimation__uget_animationInterfaceArray(this)
-func CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this int, p_animationInterfaceArray int) int:
+func CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this int, p_animationInterfaceArray int) int:
     var l_animationInterfaceArray int = p_animationInterfaceArray
     CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0
-func CompoundIndexedAnimation__m_set_1__pO(this int, p_gl int) int:
+func CompoundIndexedAnimation__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     if true:
         var l_index int = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))
-        var jfirst_N70214 bool = true
+        var jfirst_N69738 bool = true
         while true:
-            jfirst_N70214 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N69738 = false
+            l_index = ji(l_index - 1)
+            var jcond_N69738 int = l_index
+            if (not jt(jb((jcond_N69738 >= 0)))):
                 break
             jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if (0 != jexc):

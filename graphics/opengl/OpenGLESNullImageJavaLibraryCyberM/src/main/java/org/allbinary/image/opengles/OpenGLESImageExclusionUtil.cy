@@ -37,7 +37,7 @@ func OpenGLESImageExclusionUtil__new_0() int:
 func OpenGLESImageExclusionUtil__s_getInstance_0() int:
     OpenGLESImageExclusionUtil__clinit()
     return OpenGLESImageExclusionUtil__sget_instance()
-func OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this int, p_image int) int:
+func OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return 0
 

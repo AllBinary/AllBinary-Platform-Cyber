@@ -32,7 +32,7 @@ func NullReader__new_0() int:
     return this
 func NullReader__m_read_0(this int) int:
     return (-1)
-func NullReader__m_read_3__pAII(this int, p_cbuf int, p_off int, p_len int) int:
+func NullReader__m_read_3__pAII__xcharA_int_int(this int, p_cbuf int, p_off int, p_len int) int:
     var l_cbuf int = p_cbuf
     var l_off int = p_off
     var l_len int = p_len

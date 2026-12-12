@@ -27,7 +27,7 @@ func ColorChangeEvent__new_1(p_anyType int) int:
     if (0 != jexc):
         return 0
     return this
-func ColorChangeEvent__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     ColorChangeEvent__uset_basicColor(this, l_basicColor)
     return 0

@@ -46,7 +46,7 @@ func AllBinaryGameLayer__new_3(p_name int, p_layerInfo int, p_viewPosition int) 
     if (0 != jexc):
         return 0
     return this
-func AllBinaryGameLayer__m_set_1__pO(this int, p_gl int) int:
+func AllBinaryGameLayer__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if (0 != jexc):
@@ -56,19 +56,19 @@ func AllBinaryGameLayer__m_move_0(this int) int:
     return 0
 func AllBinaryGameLayer__m_getGameKeyEventList_0(this int) int:
     return AllBinaryGameLayer__uget_gameKeyEventList(this)
-func AllBinaryGameLayer__m_processInput_1__pO(this int, p_allBinaryLayerManager int) int:
+func AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameLayer__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
+func AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameLayer__m_onEvent_1__pO(this int, p_eventObject int) int:
+func AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
@@ -79,7 +79,7 @@ func AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameLayer__m_onChangeEvent_1__pO(this int, p_layerManagerEvent int) int:
+func AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     if jt(GameLayerUtil__s_isOnScreen_1__hO(this)):
         jm_setVisible_1__hZ(this, 1)
@@ -90,13 +90,13 @@ func AllBinaryGameLayer__m_onChangeEvent_1__pO(this int, p_layerManagerEvent int
         if (0 != jexc):
             return 0
     return 0
-func AllBinaryGameLayer__m_paintFirst_1__pO(this int, p_graphics int) int:
+func AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryGameLayer__m_paintDebug_1__pO(this int, p_graphics int) int:
+func AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(this)
     if (0 != jexc):

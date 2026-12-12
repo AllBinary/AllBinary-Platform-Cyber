@@ -27,7 +27,7 @@ func InputMappingEvent__new_1(p_anyType int) int:
     if (0 != jexc):
         return 0
     return this
-func InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this int, p_inputToGameKeyMapping int) int:
+func InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)
     return 0

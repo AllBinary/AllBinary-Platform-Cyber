@@ -38,7 +38,7 @@ func SWTProcessor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SWTProcessor__m_process_1__pO(this int, p_display int) int:
+func SWTProcessor__m_process_1__pO__xEclipseDisplay(this int, p_display int) int:
     var l_display int = p_display
     jm_sleep_0(l_display)
     if (0 != jexc):

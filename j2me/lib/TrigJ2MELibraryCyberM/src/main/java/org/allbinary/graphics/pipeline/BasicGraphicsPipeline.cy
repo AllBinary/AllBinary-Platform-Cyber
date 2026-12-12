@@ -28,7 +28,7 @@ func BasicGraphicsPipeline__new_1(p_points int) int:
     if (0 != jexc):
         return 0
     return this
-func BasicGraphicsPipeline__m_setInitMatrix_1__pO(this int, p_points int) int:
+func BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this int, p_points int) int:
     var l_points int = p_points
     BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
     return 0
@@ -49,18 +49,18 @@ func BasicGraphicsPipeline__m_translate_2__pII(this int, p_x int, p_y int) int:
     var l_secondPoint int = 0
     if true:
         var l_index int = 0
-        var jfirst_N67185 bool = true
+        var jfirst_N66901 bool = true
         while true:
-            if (not jfirst_N67185):
+            if (not jfirst_N66901):
                 l_index = ji((l_index + 1))
-            jfirst_N67185 = false
+            jfirst_N66901 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index)
             if (0 != jexc):
                 break
             if jt(jb((1000 != jm_getX_0(l_secondPoint)))):
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
+                jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
                 if (0 != jexc):
                     break
             else:
@@ -71,7 +71,7 @@ func BasicGraphicsPipeline__m_translate_2__pII(this int, p_x int, p_y int) int:
         return 0
     BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList)
     return 0
-func BasicGraphicsPipeline__m_rotateToAngle_1__pO(this int, p_angle int) int:
+func BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this int, p_angle int) int:
     var l_angle int = p_angle
     jm_rotate_1__hI(this, jm_getValue_0(l_angle))
     if (0 != jexc):
@@ -97,11 +97,11 @@ func BasicGraphicsPipeline__m_rotate_1__pI(this int, p_angle int) int:
     var l_cos int = 0
     if true:
         var l_index int = 0
-        var jfirst_N68031 bool = true
+        var jfirst_N67747 bool = true
         while true:
-            if (not jfirst_N68031):
+            if (not jfirst_N67747):
                 l_index = ji((l_index + 1))
-            jfirst_N68031 = false
+            jfirst_N67747 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index)
@@ -154,11 +154,11 @@ func BasicGraphicsPipeline__m_mirror_1__pI(this int, p_width int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69012 bool = true
+        var jfirst_N68728 bool = true
         while true:
-            if (not jfirst_N69012):
+            if (not jfirst_N68728):
                 l_index = ji((l_index + 1))
-            jfirst_N69012 = false
+            jfirst_N68728 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index)

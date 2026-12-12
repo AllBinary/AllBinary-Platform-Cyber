@@ -55,7 +55,7 @@ func CountedLayerInterfaceFactoryPart__new_2(p_total int, p_countedPickedUpLayer
     if (0 != jexc):
         return 0
     return this
-func CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -67,7 +67,7 @@ func CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this int, p_gra
     if (0 != jexc):
         return 0
     return 0
-func CountedLayerInterfaceFactoryPart__m_init_2__pIO(this int, p_total int, p_countedPickedUpLayerInterfaceFactory int) int:
+func CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(this int, p_total int, p_countedPickedUpLayerInterfaceFactory int) int:
     var l_total int = p_total
     var l_countedPickedUpLayerInterfaceFactory int = p_countedPickedUpLayerInterfaceFactory
     jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
@@ -75,7 +75,7 @@ func CountedLayerInterfaceFactoryPart__m_init_2__pIO(this int, p_total int, p_co
         return 0
     CountedLayerInterfaceFactoryPart__uset_total(this, l_total)
     return 0
-func CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
+func CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
     var l_hashtable int = p_hashtable
     var l_x int = p_x
     var l_y int = p_y
@@ -100,18 +100,18 @@ func CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this int, p_total int) i
         return 0
     CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this))
     return 0
-func CountedLayerInterfaceFactoryPart__m_paint_1__pO(this int, p_graphics int) int:
+func CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this int, p_graphics int) int:
+func CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(this int) int:
     return CountedLayerInterfaceFactoryPart__uget_animationInterface(this)
-func CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this int, p_animationInterface int) int:
+func CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -125,7 +125,7 @@ func CountedLayerInterfaceFactoryPart__m_getTotalString_0(this int) int:
     return CountedLayerInterfaceFactoryPart__uget_totalString(this)
 func CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0(this int) int:
     return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this)
-func CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this int, p_countedPickedUpLayerInterfaceFactory int) int:
+func CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(this int, p_countedPickedUpLayerInterfaceFactory int) int:
     var l_countedPickedUpLayerInterfaceFactory int = p_countedPickedUpLayerInterfaceFactory
     CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
     return 0

@@ -42,7 +42,7 @@ func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0(this int)
 func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() int:
     ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit()
     return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
-func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this int, p_hashtable int) int:
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     var l_typeInteger int = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
     if (0 != jexc):
@@ -54,7 +54,7 @@ func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCo
     if (0 != jexc):
         return 0
     return l_artificialIntelligenceInterfaceFactoryInterface
-func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this int, p_artificialIntelligenceInterfaceFactoryInterface int) int:
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(this int, p_artificialIntelligenceInterfaceFactoryInterface int) int:
     var l_artificialIntelligenceInterfaceFactoryInterface int = p_artificialIntelligenceInterfaceFactoryInterface
     jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
     if (0 != jexc):

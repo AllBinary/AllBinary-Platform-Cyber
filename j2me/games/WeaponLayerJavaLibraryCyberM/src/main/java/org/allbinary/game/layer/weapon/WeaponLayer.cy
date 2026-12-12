@@ -56,7 +56,7 @@ func WeaponLayer__new_8(p_name int, p_remoteInfo int, p_multiPlayerType int, p_m
     if (0 != jexc):
         return 0
     return this
-func WeaponLayer__m_setCollidableInferface_1__pO(this int, p_collidableInferface int) int:
+func WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this int, p_collidableInferface int) int:
     var l_collidableInferface int = p_collidableInferface
     MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
     if (0 != jexc):
@@ -73,7 +73,7 @@ func WeaponLayer__m_initXYZ_3__pIII(this int, p_x int, p_y int, p_z int) int:
     WeaponLayer__uset_y(this, l_y)
     WeaponLayer__uset_z(this, l_z)
     return 0
-func WeaponLayer__m_init_5__pOIIOO(this int, p_sourceLayerInterface int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreable int) int:
+func WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this int, p_sourceLayerInterface int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreable int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_angle int = p_angle
     var l_otherAngle int = p_otherAngle
@@ -106,7 +106,7 @@ func WeaponLayer__m_init_5__pOIIOO(this int, p_sourceLayerInterface int, p_angle
     jm_setDestroyed_1__hZ(this, 0)
     if (0 != jexc):
         return 0
-    jm_init_3__hUII(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
+    jm_init_3__hUII__xBasicDecimal_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
     if (0 != jexc):
         return 0
     return 0
@@ -119,11 +119,11 @@ func WeaponLayer__m_setGroupInterfaces_0(this int) int:
         if (0 != jexc):
             return 0
     else:
-        jm_setGroupInterface_1__hU(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)))
+        jm_setGroupInterface_1__hU__xGroupA(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)))
         if (0 != jexc):
             return 0
     return 0
-func WeaponLayer__m_processTick_1__pO(this int, p_allBinaryLayerManager int) int:
+func WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jb((jt(jm_isExhausted_0(this)) and jt(jnot(jm_isDestroyed_0(this)))))):
         if jt(jm_isReadyForExplosion_0(this)):
@@ -209,7 +209,7 @@ func WeaponLayer__m_setDestroyed_1__pZ(this int, p_destroyed int) int:
     return 0
 func WeaponLayer__m_getInitDamage_0(this int) int:
     return WeaponLayer__uget_initDamage(this)
-func WeaponLayer__m_setAnimationInterface_1__pO(this int, p_animationInterface int) int:
+func WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     WeaponLayer__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -217,7 +217,7 @@ func WeaponLayer__m_getAnimationInterface_0(this int) int:
     return WeaponLayer__uget_animationInterface(this)
 func WeaponLayer__m_getInitAnimationInterfaceP_0(this int) int:
     return WeaponLayer__uget_initAnimationInterface(this)
-func WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this int, p_initAnimationInterface int) int:
+func WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this int, p_initAnimationInterface int) int:
     var l_initAnimationInterface int = p_initAnimationInterface
     WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface)
     return 0
@@ -225,11 +225,11 @@ func WeaponLayer__m_getDestroyedAnimationInterface_0(this int) int:
     return WeaponLayer__uget_destroyedAnimationInterface(this)
 func WeaponLayer__m_getOwnerLayerInterface_0(this int) int:
     return WeaponLayer__uget_sourceLayerInterface(this)
-func WeaponLayer__m_setOwnerLayerInterface_1__pO(this int, p_sourceLayerInterface int) int:
+func WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0
-func WeaponLayer__m_paint_1__pO(this int, p_graphics int) int:
+func WeaponLayer__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(this)
     if (0 != jexc):
@@ -238,7 +238,7 @@ func WeaponLayer__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func WeaponLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
+func WeaponLayer__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(this)
     if (0 != jexc):
@@ -249,7 +249,7 @@ func WeaponLayer__m_paintThreed_1__pO(this int, p_graphics int) int:
     return 0
 func WeaponLayer__m_getMovement_0(this int) int:
     return WeaponLayer__uget_movement(this)
-func WeaponLayer__m_setMovement_1__pO(this int, p_movement int) int:
+func WeaponLayer__m_setMovement_1__pO__xMovement(this int, p_movement int) int:
     var l_movement int = p_movement
     WeaponLayer__uset_movement(this, l_movement)
     return 0
@@ -260,7 +260,7 @@ func WeaponLayer__s_getStaticType_0() int:
     return 0
 func WeaponLayer__m_getMultiPlayerType_0(this int) int:
     return WeaponLayer__uget_multiPlayerType(this)
-func WeaponLayer__m_setWeaponPropertiesP_1__pO(this int, p_weaponProperties int) int:
+func WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this int, p_weaponProperties int) int:
     var l_weaponProperties int = p_weaponProperties
     WeaponLayer__uset_weaponProperties(this, l_weaponProperties)
     return 0
@@ -268,7 +268,7 @@ func WeaponLayer__m_getWeaponPropertiesP_0(this int) int:
     return WeaponLayer__uget_weaponProperties(this)
 func WeaponLayer__m_implmentsTickableInterface_0(this int) int:
     return 1
-func WeaponLayer__m_set_1__pO(this int, p_gl int) int:
+func WeaponLayer__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
     if (0 != jexc):

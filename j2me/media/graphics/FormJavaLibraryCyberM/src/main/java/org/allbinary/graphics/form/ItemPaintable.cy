@@ -21,7 +21,7 @@ func ItemPaintable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ItemPaintable__m_paint_4__pOIII(this int, p_graphics int, p_currentIndex int, p_x int, p_y int) int:
+func ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_currentIndex int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_currentIndex int = p_currentIndex
     var l_x int = p_x

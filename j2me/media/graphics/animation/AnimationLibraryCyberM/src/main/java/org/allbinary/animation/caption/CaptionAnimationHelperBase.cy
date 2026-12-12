@@ -34,11 +34,11 @@ func CaptionAnimationHelperBase__m_isShowing_0(this int) int:
     return 0
 func CaptionAnimationHelperBase__m_tick_0(this int) int:
     return 0
-func CaptionAnimationHelperBase__m_update_2__pSO(this int, p_message int, p_basicColor int) int:
+func CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor(this int, p_message int, p_basicColor int) int:
     var l_message int = p_message
     var l_basicColor int = p_basicColor
     return 0
-func CaptionAnimationHelperBase__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

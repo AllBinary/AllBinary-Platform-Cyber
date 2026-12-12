@@ -35,7 +35,7 @@ func HighScores__new_3(p_name int, p_heading int, p_columnTwoHeading int) int:
     if (0 != jexc):
         return 0
     return this
-func HighScores__m_setList_1__pO(this int, p_orderedHighScoresList int) int:
+func HighScores__m_setList_1__pO__xBasicArrayList(this int, p_orderedHighScoresList int) int:
     var l_orderedHighScoresList int = p_orderedHighScoresList
     HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList)
     return 0
@@ -45,7 +45,7 @@ func HighScores__m_getName_0(this int) int:
     return HighScores__uget_name(this)
 func HighScores__m_getTotal_0(this int) int:
     return jm_size_0(jm_getList_0(this))
-func HighScores__m_addHighScore_1__pO(this int, p_newHighScore int) int:
+func HighScores__m_addHighScore_1__pO__xHighScore(this int, p_newHighScore int) int:
     var l_newHighScore int = p_newHighScore
     jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
     if (0 != jexc):
@@ -57,7 +57,7 @@ func HighScores__m_getColumnOneHeading_0(this int) int:
     return HighScores__uget_columnOneHeading(this)
 func HighScores__m_getColumnTwoHeading_0(this int) int:
     return HighScores__uget_columnTwoHeading(this)
-func HighScores__m_isBestScore_1__pO(this int, p_newHighScore int) int:
+func HighScores__m_isBestScore_1__pO__xHighScore(this int, p_newHighScore int) int:
     var l_newHighScore int = p_newHighScore
     return 0
 func HighScores__m_toString_0(this int) int:

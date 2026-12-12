@@ -29,7 +29,7 @@ func HighScoresCanvasInputProcessor__m_open_0(this int) int:
     return 0
 func HighScoresCanvasInputProcessor__m_close_0(this int) int:
     return 0
-func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
@@ -38,7 +38,7 @@ func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this int, p_gam
     if (0 != jexc):
         return 0
     return 0
-func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
@@ -47,7 +47,7 @@ func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this int, p_game
     if (0 != jexc):
         return 0
     return 0
-func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if (0 != jexc):
@@ -56,7 +56,7 @@ func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this int, p_gameKe
     if (0 != jexc):
         return 0
     return 0
-func HighScoresCanvasInputProcessor__m_paint_1__pO(this int, p_graphics int) int:
+func HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0(this int) int:

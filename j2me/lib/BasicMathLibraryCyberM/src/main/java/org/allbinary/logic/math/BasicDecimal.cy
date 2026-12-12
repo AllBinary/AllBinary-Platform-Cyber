@@ -61,7 +61,7 @@ func BasicDecimal__m_setlong_1__pL(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicDecimal__m_set_1__pO(this int, p_bigDecimal int) int:
+func BasicDecimal__m_set_1__pO__xBasicDecimal(this int, p_bigDecimal int) int:
     var l_bigDecimal int = p_bigDecimal
     BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal))
     if (0 != jexc):
@@ -84,7 +84,7 @@ func BasicDecimal__m_addlong_1__pL(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicDecimal__m_add_1__pO(this int, p_bigDecimal int) int:
+func BasicDecimal__m_add_1__pO__xBasicDecimal(this int, p_bigDecimal int) int:
     var l_bigDecimal int = p_bigDecimal
     BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
     if (0 != jexc):
@@ -107,7 +107,7 @@ func BasicDecimal__m_subtractlong_1__pL(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicDecimal__m_subtract_1__pO(this int, p_bigDecimal int) int:
+func BasicDecimal__m_subtract_1__pO__xBasicDecimal(this int, p_bigDecimal int) int:
     var l_bigDecimal int = p_bigDecimal
     BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
     if (0 != jexc):
@@ -130,7 +130,7 @@ func BasicDecimal__m_multiplylong_1__pL(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicDecimal__m_multiply_1__pO(this int, p_bigDecimal int) int:
+func BasicDecimal__m_multiply_1__pO__xBasicDecimal(this int, p_bigDecimal int) int:
     var l_bigDecimal int = p_bigDecimal
     BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
     if (0 != jexc):
@@ -153,7 +153,7 @@ func BasicDecimal__m_dividelong_1__pL(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func BasicDecimal__m_divide_1__pO(this int, p_bigDecimal int) int:
+func BasicDecimal__m_divide_1__pO__xBasicDecimal(this int, p_bigDecimal int) int:
     var l_bigDecimal int = p_bigDecimal
     BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
     if (0 != jexc):

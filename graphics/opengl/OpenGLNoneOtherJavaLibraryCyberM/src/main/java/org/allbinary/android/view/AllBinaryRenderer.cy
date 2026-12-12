@@ -33,7 +33,7 @@ func AllBinaryRenderer__new_0() int:
 func AllBinaryRenderer__s_getInstance_0() int:
     AllBinaryRenderer__clinit()
     return AllBinaryRenderer__sget_instance()
-func AllBinaryRenderer__m_setRunnable_1__pO(this int, p_runnable int) int:
+func AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     return 0
 func AllBinaryRenderer__m_clearRunnable_0(this int) int:

@@ -92,7 +92,7 @@ func GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this int, p_keyCode i
     if (0 != jexc):
         return 0
     return 0
-func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this int, p_canvas int, p_keyCode int, p_deviceId int) int:
+func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this int, p_canvas int, p_keyCode int, p_deviceId int) int:
     var l_canvas int = p_canvas
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId
@@ -100,7 +100,7 @@ func GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this int, p_canvas 
     if (0 != jexc):
         return 0
     return 0
-func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this int, p_canvas int, p_keyCode int, p_deviceId int, p_repeated int) int:
+func GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this int, p_canvas int, p_keyCode int, p_deviceId int, p_repeated int) int:
     var l_canvas int = p_canvas
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId

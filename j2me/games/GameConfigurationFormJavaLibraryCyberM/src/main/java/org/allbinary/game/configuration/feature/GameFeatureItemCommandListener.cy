@@ -28,7 +28,7 @@ func GameFeatureItemCommandListener__new_1(p_gameOptionsForm int) int:
     if (0 != jexc):
         return 0
     return this
-func GameFeatureItemCommandListener__m_commandAction_2__pOO(this int, p_command int, p_item int) int:
+func GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this int, p_command int, p_item int) int:
     var l_command int = p_command
     var l_item int = p_item
     while true:

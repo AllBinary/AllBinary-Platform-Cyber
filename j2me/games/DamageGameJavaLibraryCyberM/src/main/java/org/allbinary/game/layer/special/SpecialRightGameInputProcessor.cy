@@ -23,7 +23,7 @@ func SpecialRightGameInputProcessor__new_1(p_collidableDestroyableDamageableLaye
     if (0 != jexc):
         return 0
     return this
-func SpecialRightGameInputProcessor__m_processEvent_2__pOO(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
+func SpecialRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_allbinaryLayerManager int, p_gameKeyEvent int) int:
     var l_allbinaryLayerManager int = p_allbinaryLayerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     jm_right_0(SpecialRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))

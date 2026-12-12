@@ -30,7 +30,7 @@ func NullRecordComparator__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullRecordComparator__m_compare_2__pAA(this int, p_rec1 int, p_rec2 int) int:
+func NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this int, p_rec1 int, p_rec2 int) int:
     var l_rec1 int = p_rec1
     var l_rec2 int = p_rec2
     return 0

@@ -43,7 +43,7 @@ func IndependentVectorExplosionRotationAnimationFactory__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+func IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     var l_frame int = 0
     if jt(jb((0 != l_animationInterface))):

@@ -100,7 +100,7 @@ func RunnableCanvas__new_3(p_commandListener int, p_childNameList int, p_hasPara
     if (0 != jexc):
         return 0
     return this
-func RunnableCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func RunnableCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str('initCommands'))
     if (0 != jexc):
@@ -112,7 +112,7 @@ func RunnableCanvas__m_isMainCanvas_0(this int) int:
     else:
         return 0
     return 0
-func RunnableCanvas__m_setThread_1__pO(this int, p_thread int) int:
+func RunnableCanvas__m_setThread_1__pO__xThread(this int, p_thread int) int:
     var l_thread int = p_thread
     RunnableCanvas__uset_thread(this, l_thread)
     return 0

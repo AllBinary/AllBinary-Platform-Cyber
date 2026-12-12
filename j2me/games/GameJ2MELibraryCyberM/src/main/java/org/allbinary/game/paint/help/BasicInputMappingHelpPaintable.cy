@@ -32,7 +32,7 @@ func BasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray int, p_basicC
     if (0 != jexc):
         return 0
     return this
-func BasicInputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey int, p_selectedInput int) int:
+func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this int, p_selectedGameKey int, p_selectedInput int) int:
     var l_selectedGameKey int = p_selectedGameKey
     var l_selectedInput int = p_selectedInput
     var l_gameKeyMapping int = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -51,11 +51,11 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey
     var l_list int = 0
     if true:
         var l_index int = 0
-        var jfirst_N69665 bool = true
+        var jfirst_N70015 bool = true
         while true:
-            if (not jfirst_N69665):
+            if (not jfirst_N70015):
                 l_index = ji((l_index + 1))
-            jfirst_N69665 = false
+            jfirst_N70015 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -70,16 +70,16 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this int, p_selectedGameKey
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
             if (0 != jexc):
                 break
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
             if (0 != jexc):
                 break
     if (0 != jexc):
         return 0
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
     if (0 != jexc):
         return 0
     return 0
-func BasicInputMappingHelpPaintable__m_get_1__pO(this int, p_keyList int) int:
+func BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this int, p_keyList int) int:
     var l_keyList int = p_keyList
     var l_commonSeps int = CommonSeps__s_getInstance_0()
     if (0 != jexc):
@@ -94,11 +94,11 @@ func BasicInputMappingHelpPaintable__m_get_1__pO(this int, p_keyList int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N70340 bool = true
+        var jfirst_N70690 bool = true
         while true:
-            if (not jfirst_N70340):
+            if (not jfirst_N70690):
                 l_index = ji((l_index + 1))
-            jfirst_N70340 = false
+            jfirst_N70690 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)

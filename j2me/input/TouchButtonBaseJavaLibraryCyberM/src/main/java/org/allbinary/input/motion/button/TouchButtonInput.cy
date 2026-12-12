@@ -43,7 +43,7 @@ func TouchButtonInput__new_2(p_id int, p_name int) int:
     if (0 != jexc):
         return 0
     return this
-func TouchButtonInput__m_update_1__pO(this int, p_inputToGameKeyMapping int) int:
+func TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this int, p_inputToGameKeyMapping int) int:
     var l_inputToGameKeyMapping int = p_inputToGameKeyMapping
     while true:
         var l_gameKey int = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this))

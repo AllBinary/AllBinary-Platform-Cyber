@@ -47,7 +47,7 @@ func ScrollCurrentSelectionForm__new_8(p_title int, p_items int, p_formPaintable
     if (0 != jexc):
         return 0
     return this
-func ScrollCurrentSelectionForm__m_init_2__pOO(this int, p_rectangle int, p_formType int) int:
+func ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(this int, p_rectangle int, p_formType int) int:
     var l_rectangle int = p_rectangle
     var l_formType int = p_formType
     ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
@@ -85,7 +85,7 @@ func ScrollCurrentSelectionForm__m_init_2__pOO(this int, p_rectangle int, p_form
             return 0
     ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this))
     return 0
-func ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
     if (0 != jexc):
@@ -105,11 +105,11 @@ func ScrollCurrentSelectionForm__m_processHorizontalForm_0(this int) int:
     var l_item int = 0
     if true:
         var l_index int = 0
-        var jfirst_N75084 bool = true
+        var jfirst_N78773 bool = true
         while true:
-            if (not jfirst_N75084):
+            if (not jfirst_N78773):
                 l_index = ji((l_index + 1))
-            jfirst_N75084 = false
+            jfirst_N78773 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_item = jm_get_1__hI(this, l_index)
@@ -139,11 +139,11 @@ func ScrollCurrentSelectionForm__m_processVerticalForm_0(this int) int:
     var l_item2 int = 0
     if true:
         var l_index int = 0
-        var jfirst_N75641 bool = true
+        var jfirst_N79330 bool = true
         while true:
-            if (not jfirst_N75641):
+            if (not jfirst_N79330):
                 l_index = ji((l_index + 1))
-            jfirst_N75641 = false
+            jfirst_N79330 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_item2 = jm_get_1__hI(this, l_index)
@@ -172,32 +172,32 @@ func ScrollCurrentSelectionForm__m_processVerticalForm_0(this int) int:
     else:
         ScrollCurrentSelectionForm__uset_dy(this, ScrollCurrentSelectionForm__uget_y(this))
     return 0
-func ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
     return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
-func ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
     return 0
-func ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_dx int = p_dx
     var l_dy int = p_dy
     return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
-func ScrollCurrentSelectionForm__m_getDiffX_1__pO(this int, p_item int) int:
+func ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(this int, p_item int) int:
     var l_item int = p_item
     return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)))), 1))
 func ScrollCurrentSelectionForm__m_getDx_0(this int) int:
     return ScrollCurrentSelectionForm__uget_dx(this)
 func ScrollCurrentSelectionForm__m_getDy_0(this int) int:
     return ScrollCurrentSelectionForm__uget_dy(this)
-func ScrollCurrentSelectionForm__m_paint_1__pO(this int, p_graphics int) int:
+func ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -219,11 +219,11 @@ func ScrollCurrentSelectionForm__m_paint_1__pO(this int, p_graphics int) int:
         var l_item int = 0
         if true:
             var l_index int = 0
-            var jfirst_N77097 bool = true
+            var jfirst_N80786 bool = true
             while true:
-                if (not jfirst_N77097):
+                if (not jfirst_N80786):
                     l_index = ji((l_index + 1))
-                jfirst_N77097 = false
+                jfirst_N80786 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_item = jm_get_1__hI(this, l_index)

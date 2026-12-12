@@ -81,7 +81,7 @@ func ShaderComposite__new_8(p_requiresOpenGLVersion int, p_shaderArray int, p_co
     if (0 != jexc):
         return 0
     return this
-func ShaderComposite__m_init_1__pO(this int, p_gl int) int:
+func ShaderComposite__m_init_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))
     if (0 != jexc):

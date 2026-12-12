@@ -38,7 +38,10 @@ func KeylessBasicArrayListCache__m_get_0(this int) int:
         var l_list int = jm_getAt_1__hU(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1)))
         if (0 != jexc):
             break
-        return l_list
+        var jreturn_N68032 int = l_list
+        if (jexc != 0):
+            break
+        return jreturn_N68032
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -56,11 +59,11 @@ func KeylessBasicArrayListCache__m_clear_0(this int) int:
     var l_basicArrayList int = 0
     if true:
         var l_index int = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1))
-        var jfirst_N68422 bool = true
+        var jfirst_N68248 bool = true
         while true:
-            if (not jfirst_N68422):
+            if (not jfirst_N68248):
                 l_index = ji((l_index - 1))
-            jfirst_N68422 = false
+            jfirst_N68248 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index))
@@ -86,11 +89,11 @@ func KeylessBasicArrayListCache__m_log_0(this int) int:
     var l_basicArrayList int = 0
     if true:
         var l_index int = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1))
-        var jfirst_N68816 bool = true
+        var jfirst_N68642 bool = true
         while true:
-            if (not jfirst_N68816):
+            if (not jfirst_N68642):
                 l_index = ji((l_index - 1))
-            jfirst_N68816 = false
+            jfirst_N68642 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_append_1__hS(l_stringBuffer, l_S_LABEL)

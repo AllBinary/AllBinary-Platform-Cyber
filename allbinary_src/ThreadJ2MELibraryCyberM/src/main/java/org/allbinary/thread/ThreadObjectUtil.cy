@@ -37,26 +37,26 @@ func ThreadObjectUtil__new_0() int:
 func ThreadObjectUtil__s_getInstance_0() int:
     ThreadObjectUtil__clinit()
     return ThreadObjectUtil__sget_instance()
-func ThreadObjectUtil__m_notifyObject_1__pO(this int, p_anyType int) int:
+func ThreadObjectUtil__m_notifyObject_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jm_notify_0(l_anyType)
     if (0 != jexc):
         return 0
     return 0
-func ThreadObjectUtil__m_waitObject_1__pO(this int, p_anyType int) int:
+func ThreadObjectUtil__m_waitObject_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jm_wait_0(l_anyType)
     if (0 != jexc):
         return 0
     return 0
-func ThreadObjectUtil__m_waitObjectFor_2__pOL(this int, p_anyType int, p_delay int) int:
+func ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(this int, p_anyType int, p_delay int) int:
     var l_anyType int = p_anyType
     var l_delay int = p_delay
     jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
     if (0 != jexc):
         return 0
     return 0
-func ThreadObjectUtil__m_processThread_1__pO(this int, p_runnable int) int:
+func ThreadObjectUtil__m_processThread_1__pO__xRunnable(this int, p_runnable int) int:
     var l_runnable int = p_runnable
     var l_thread int = Thread__new_1(l_runnable)
     if (0 != jexc):

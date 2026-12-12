@@ -38,16 +38,16 @@ func LockedFeatureNotificationUtil__s_getInstance_0() int:
     LockedFeatureNotificationUtil__clinit()
     return LockedFeatureNotificationUtil__sget_instance()
 func LockedFeatureNotificationUtil__m_fire_0(this int) int:
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
     if (0 != jexc):
         return 0
     return 0
-func LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this int, p_basicColor int) int:
+func LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
     if (0 != jexc):
         return 0
     jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)

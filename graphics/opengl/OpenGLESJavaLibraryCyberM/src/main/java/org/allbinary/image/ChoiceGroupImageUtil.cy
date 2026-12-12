@@ -50,11 +50,11 @@ func ChoiceGroupImageUtil__m_init_0(this int) int:
         var l_size int = jr_alen(l_imageArray)
         if true:
             var l_index int = 0
-            var jfirst_N71876 bool = true
+            var jfirst_N70260 bool = true
             while true:
-                if (not jfirst_N71876):
+                if (not jfirst_N70260):
                     l_index = ji((l_index + 1))
-                jfirst_N71876 = false
+                jfirst_N70260 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 jr_aset(l_imageArray, l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(l_imageArray, l_index)))
@@ -62,7 +62,7 @@ func ChoiceGroupImageUtil__m_init_0(this int) int:
                     break
         if (0 != jexc):
             return 0
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if (0 != jexc):
             return 0
     return 0
@@ -84,11 +84,11 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGL(this int, p_gl int) int:
         var l_size int = jr_alen(l_imageArray)
         if true:
             var l_index int = 0
-            var jfirst_N72379 bool = true
+            var jfirst_N70763 bool = true
             while true:
-                if (not jfirst_N72379):
+                if (not jfirst_N70763):
                     l_index = ji((l_index + 1))
-                jfirst_N72379 = false
+                jfirst_N70763 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index))
@@ -96,7 +96,7 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGL(this int, p_gl int) int:
                     break
         if (0 != jexc):
             return 0
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     if (0 != jexc):
         return 0
     return 0
@@ -118,11 +118,11 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this int, p_graphics int) i
         var l_size int = jr_alen(l_imageArray)
         if true:
             var l_index int = 0
-            var jfirst_N72885 bool = true
+            var jfirst_N71269 bool = true
             while true:
-                if (not jfirst_N72885):
+                if (not jfirst_N71269):
                     l_index = ji((l_index + 1))
-                jfirst_N72885 = false
+                jfirst_N71269 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index))
@@ -130,7 +130,7 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this int, p_graphics int) i
                     break
         if (0 != jexc):
             return 0
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     if (0 != jexc):
         return 0
     return 0

@@ -38,10 +38,10 @@ func ImageCache__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageCache__m_addListener_1__pO(this int, p_renderer int) int:
+func ImageCache__m_addListener_1__pO__xAny(this int, p_renderer int) int:
     var l_renderer int = p_renderer
     return 0
-func ImageCache__m_getIndex_1__pO(this int, p_key int) int:
+func ImageCache__m_getIndex_1__pO__xAny(this int, p_key int) int:
     var l_key int = p_key
     var l_gdResources int = GDResources__s_getInstance_0()
     if (0 != jexc):
@@ -50,11 +50,11 @@ func ImageCache__m_getIndex_1__pO(this int, p_key int) int:
     var l_size int = jr_alen(l_resourceStringArray)
     if true:
         var l_index int = 0
-        var jfirst_N75331 bool = true
+        var jfirst_N73300 bool = true
         while true:
-            if (not jfirst_N75331):
+            if (not jfirst_N73300):
                 l_index = ji((l_index + 1))
-            jfirst_N75331 = false
+            jfirst_N73300 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             if jt(jb(jr_ieq(jr_aget(l_resourceStringArray, l_index), l_key))):
@@ -103,7 +103,7 @@ func ImageCache__m_get_3__pSII(this int, p_caller int, p_width int, p_height int
             if (0 != jexc):
                 return 0
     return l_image
-func ImageCache__m_getWithKey_1__pO(this int, p_key int) int:
+func ImageCache__m_getWithKey_1__pO__xAny(this int, p_key int) int:
     var l_key int = p_key
     var l_image int = jm_getImage_1__hO__xAny(this, l_key)
     if (0 != jexc):

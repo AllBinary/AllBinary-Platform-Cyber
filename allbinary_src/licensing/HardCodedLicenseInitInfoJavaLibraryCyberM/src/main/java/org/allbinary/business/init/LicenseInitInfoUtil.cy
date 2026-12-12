@@ -50,7 +50,7 @@ func LicenseInitInfoUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LicenseInitInfoUtil__m_write_1__pO(this int, p_initData int) int:
+func LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this int, p_initData int) int:
     var l_initData int = p_initData
     return 0
 func LicenseInitInfoUtil__m_read_0(this int) int:

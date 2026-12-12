@@ -30,7 +30,7 @@ func CommandCurrentSelectionForm__init_6(this int, p_title int, p_items int, p_b
     jm_initAnimations_0(this)
     if (0 != jexc):
         return 0
-    jm_addAll_1__hA(this, l_items)
+    jm_addAll_1__hA__xABCustomItemA(this, l_items)
     if (0 != jexc):
         return 0
     return 0
@@ -41,7 +41,7 @@ func CommandCurrentSelectionForm__new_6(p_title int, p_items int, p_border int, 
     if (0 != jexc):
         return 0
     return this
-func CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
     if (0 != jexc):
@@ -56,10 +56,12 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this int) int:
         return 0
     if true:
         var l_index int = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-        var jfirst_N75324 bool = true
+        var jfirst_N79020 bool = true
         while true:
-            jfirst_N75324 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N79020 = false
+            l_index = ji(l_index - 1)
+            var jcond_N79020 int = l_index
+            if (not jt(jb((jcond_N79020 >= 0)))):
                 break
             jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation)
             if (0 != jexc):
@@ -68,10 +70,12 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this int) int:
         return 0
     if true:
         var l_index int = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-        var jfirst_N75438 bool = true
+        var jfirst_N79134 bool = true
         while true:
-            jfirst_N75438 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N79134 = false
+            l_index = ji(l_index - 1)
+            var jcond_N79134 int = l_index
+            if (not jt(jb((jcond_N79134 >= 0)))):
                 break
             jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
             if (0 != jexc):
@@ -79,14 +83,16 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_addAll_1__pA(this int, p_items int) int:
+func CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this int, p_items int) int:
     var l_items int = p_items
     if true:
         var l_index int = jr_alen(l_items)
-        var jfirst_N75577 bool = true
+        var jfirst_N79273 bool = true
         while true:
-            jfirst_N75577 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N79273 = false
+            l_index = ji(l_index - 1)
+            var jcond_N79273 int = l_index
+            if (not jt(jb((jcond_N79273 >= 0)))):
                 break
             jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
             if (0 != jexc):
@@ -94,7 +100,7 @@ func CommandCurrentSelectionForm__m_addAll_1__pA(this int, p_items int) int:
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_addAt_2__pIO(this int, p_index int, p_item int) int:
+func CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this int, p_index int, p_item int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_basicColorFactory int = BasicColorFactory__s_getInstance_0()
@@ -130,15 +136,17 @@ func CommandCurrentSelectionForm__m_addAt_2__pIO(this int, p_index int, p_item i
         if (0 != jexc):
             return 0
     return 0
-func CommandCurrentSelectionForm__m_updateAll_2__pOA(this int, p_graphics int, p_items int) int:
+func CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this int, p_graphics int, p_items int) int:
     var l_graphics int = p_graphics
     var l_items int = p_items
     if true:
         var l_index int = jr_alen(l_items)
-        var jfirst_N76762 bool = true
+        var jfirst_N80458 bool = true
         while true:
-            jfirst_N76762 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N80458 = false
+            l_index = ji(l_index - 1)
+            var jcond_N80458 int = l_index
+            if (not jt(jb((jcond_N80458 >= 0)))):
                 break
             jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
             if (0 != jexc):
@@ -149,7 +157,7 @@ func CommandCurrentSelectionForm__m_updateAll_2__pOA(this int, p_graphics int, p
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_updateAt_2__pIO(this int, p_index int, p_item int) int:
+func CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this int, p_index int, p_item int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_basicColorFactory int = BasicColorFactory__s_getInstance_0()
@@ -253,7 +261,7 @@ func CommandCurrentSelectionForm__m_getSelectedCommand_0(this int) int:
     if (0 != jexc):
         return 0
     return jm_getCommand_0(l_commandTextItem)
-func CommandCurrentSelectionForm__m_append_1__pO(this int, p_item int) int:
+func CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this int, p_item int) int:
     var l_item int = p_item
     var l_result int = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
     if (0 != jexc):
@@ -276,21 +284,21 @@ func CommandCurrentSelectionForm__m_deleteAll_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_insert_2__pIO(this int, p_itemNum int, p_item int) int:
+func CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this int, p_itemNum int, p_item int) int:
     var l_itemNum int = p_itemNum
     var l_item int = p_item
     ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_set_2__pIO(this int, p_itemNum int, p_item int) int:
+func CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this int, p_itemNum int, p_item int) int:
     var l_itemNum int = p_itemNum
     var l_item int = p_item
     ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_paint_1__pO(this int, p_graphics int) int:
+func CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -299,7 +307,7 @@ func CommandCurrentSelectionForm__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_x int, p_y int) int:
+func CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item
@@ -309,7 +317,7 @@ func CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this int, p_graphics int
     if (0 != jexc):
         return 0
     return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
-func CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this int, p_graphics int, p_index int, p_item int, p_x int, p_y int) int:
+func CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this int, p_graphics int, p_index int, p_item int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_index int = p_index
     var l_item int = p_item

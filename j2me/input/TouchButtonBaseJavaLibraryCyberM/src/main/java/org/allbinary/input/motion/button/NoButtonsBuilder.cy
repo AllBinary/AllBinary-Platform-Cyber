@@ -33,7 +33,10 @@ func NoButtonsBuilder__m_getList_0(this int) int:
         var l_list int = jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
         if (0 != jexc):
             break
-        return l_list
+        var jreturn_N66960 int = l_list
+        if (jexc != 0):
+            break
+        return jreturn_N66960
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

@@ -39,7 +39,7 @@ func DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this int) int:
     if (0 != jexc):
         return 0
     return NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()
-func DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this int, p_allBinaryGameLayerManager int) int:
+func DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this int, p_allBinaryGameLayerManager int) int:
     var l_allBinaryGameLayerManager int = p_allBinaryGameLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))))
     if (0 != jexc):

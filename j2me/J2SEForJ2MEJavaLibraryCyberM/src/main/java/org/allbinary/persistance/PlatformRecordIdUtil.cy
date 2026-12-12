@@ -37,7 +37,7 @@ func PlatformRecordIdUtil__new_0() int:
 func PlatformRecordIdUtil__s_getInstance_0() int:
     PlatformRecordIdUtil__clinit()
     return PlatformRecordIdUtil__sget_instance()
-func PlatformRecordIdUtil__m_getRecordId_2__pOS(this int, p_abeClientInformation int, p_baseRecordId int) int:
+func PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this int, p_abeClientInformation int, p_baseRecordId int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_baseRecordId int = p_baseRecordId
     return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId))

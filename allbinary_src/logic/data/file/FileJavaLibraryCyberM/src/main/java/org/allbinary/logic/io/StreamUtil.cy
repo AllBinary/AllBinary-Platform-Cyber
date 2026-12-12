@@ -38,35 +38,38 @@ func StreamUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func StreamUtil__m_get_3__pOOA(this int, p_inputStream int, p_outputStream int, p_buffer int) int:
+func StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(this int, p_inputStream int, p_outputStream int, p_buffer int) int:
     var l_inputStream int = p_inputStream
     var l_outputStream int = p_outputStream
     var l_buffer int = p_buffer
     var l_len int = 0
     while jt(1):
-        l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
+        l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
         if (0 != jexc):
             break
         if jt(jb((not jr_ieq(l_len, (-1))))):
             pass
         else:
             break
-        jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len)
+        jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len)
         if (0 != jexc):
             break
     if (0 != jexc):
         return 0
     return l_outputStream
-func StreamUtil__m_getByteArray_3__pOOA(this int, p_inputStream int, p_outputStream2 int, p_byteArray int) int:
+func StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(this int, p_inputStream int, p_outputStream2 int, p_byteArray int) int:
     var l_inputStream int = p_inputStream
     var l_outputStream2 int = p_outputStream2
     var l_byteArray int = p_byteArray
     var l_outputStream int = l_outputStream2
     while true:
-        jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
+        jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray)
         if (0 != jexc):
             break
-        return jm_toByteArray_0(l_outputStream)
+        var jreturn_N68295 int = jm_toByteArray_0(l_outputStream)
+        if (jexc != 0):
+            break
+        return jreturn_N68295
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -74,24 +77,27 @@ func StreamUtil__m_getByteArray_3__pOOA(this int, p_inputStream int, p_outputStr
         if (0 != jexc):
             return 0
     if true:
-        var jsave_N69233 int = jexc
+        var jsave_N68212 int = jexc
         jexc = 0
         jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
         if (0 != jexc):
             return 0
         if (0 == jexc):
-            jexc = jsave_N69233
+            jexc = jsave_N68212
     if (0 != jexc):
         return 0
     return 0
-func StreamUtil__m_close_1__pO(this int, p_closeable int) int:
+func StreamUtil__m_close_1__pO__xCloseable(this int, p_closeable int) int:
     var l_closeable int = p_closeable
     while true:
         if jt(jb((0 != l_closeable))):
             jm_close_0(l_closeable)
             if (0 != jexc):
                 break
-        return 1
+        var jreturn_N68542 int = 1
+        if (jexc != 0):
+            break
+        return jreturn_N68542
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

@@ -28,9 +28,9 @@ func HighScoresHelper__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HighScoresHelper__m_setHighScoresArray_1__pA(this int, p_highScoresArrayP int) int:
+func HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this int, p_highScoresArrayP int) int:
     var l_highScoresArrayP int = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
     if (0 != jexc):
         return 0
     jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))
@@ -63,11 +63,11 @@ func HighScoresHelper__m_isAnyHighScores_0(this int) int:
     var l_highScores int = 0
     if true:
         var l_index int = ji((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1))
-        var jfirst_N67266 bool = true
+        var jfirst_N66933 bool = true
         while true:
-            if (not jfirst_N67266):
+            if (not jfirst_N66933):
                 l_index = ji((l_index - 1))
-            jfirst_N67266 = false
+            jfirst_N66933 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index)

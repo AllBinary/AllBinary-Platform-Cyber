@@ -44,7 +44,7 @@ func ViewPosition__m_getY2_0(this int) int:
     return ji((jm_getY_0(this) + jm_getHeight_0(ViewPosition__uget_allbinaryLayer(this))))
 func ViewPosition__m_getZ2_0(this int) int:
     return ji((jladd(jm_getZ_0(this), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this)))))
-func ViewPosition__m_setAllbinaryLayer_1__pO(this int, p_allbinaryLayer int) int:
+func ViewPosition__m_setAllbinaryLayer_1__pO__xAny(this int, p_allbinaryLayer int) int:
     var l_allbinaryLayer int = p_allbinaryLayer
     ViewPosition__uset_allbinaryLayer(this, l_allbinaryLayer)
     return 0

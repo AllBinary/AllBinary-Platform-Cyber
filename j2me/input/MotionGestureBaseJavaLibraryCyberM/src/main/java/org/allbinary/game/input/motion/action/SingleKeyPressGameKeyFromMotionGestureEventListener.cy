@@ -25,13 +25,13 @@ func SingleKeyPressGameKeyFromMotionGestureEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this int, p_completeMotionGestureInputEvent int) int:
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this int, p_completeMotionGestureInputEvent int) int:
     var l_completeMotionGestureInputEvent int = p_completeMotionGestureInputEvent
     while true:
         var l_gameKeyCompleteMotionGestureInputEvent int = l_completeMotionGestureInputEvent

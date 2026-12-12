@@ -41,7 +41,7 @@ func LogUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LogUtil__m_putL_1__pO(this int, p_log int) int:
+func LogUtil__m_putL_1__pO__xLog(this int, p_log int) int:
     var l_log int = p_log
     var l_specialMessage int = jm_getSpecialMessage_0(l_log)
     if (0 != jexc):
@@ -59,15 +59,15 @@ func LogUtil__m_putL_1__pO(this int, p_log int) int:
     if (0 != jexc):
         return 0
     return 0
-func LogUtil__m_putF_3__pSOS(this int, p_specialMessage int, p_anyType int, p_functionName int) int:
+func LogUtil__m_putF_3__pSOS__xString_Any_String(this int, p_specialMessage int, p_anyType int, p_functionName int) int:
     var l_specialMessage int = p_specialMessage
     var l_anyType int = p_anyType
     var l_functionName int = p_functionName
     var l_className int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if (0 != jexc):
         return 0
-    if jt(jb((0 != jr_classNameOf(l_anyType)))):
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+    if jt(jb((0 != jm_getName_0(jr_classObject(jclass(l_anyType)))))):
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classObject(jclass(l_anyType)))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         if (0 != jexc):
             return 0
     var l_message int = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
@@ -94,7 +94,7 @@ func LogUtil__m_putFS_3__pSSS(this int, p_specialMessage int, p_className int, p
     if (0 != jexc):
         return 0
     return 0
-func LogUtil__m_put_4__pSOSO(this int, p_specialMessage int, p_anyType int, p_functionName int, p_exception int) int:
+func LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this int, p_specialMessage int, p_anyType int, p_functionName int, p_exception int) int:
     var l_specialMessage int = p_specialMessage
     var l_anyType int = p_anyType
     var l_functionName int = p_functionName
@@ -102,14 +102,14 @@ func LogUtil__m_put_4__pSOSO(this int, p_specialMessage int, p_anyType int, p_fu
     var l_className int = jgetf_EMPTY(CommonStrings__s_getInstance_0())
     if (0 != jexc):
         return 0
-    if jt(jb((0 != jr_classNameOf(l_anyType)))):
+    if jt(jb((0 != jm_getName_0(jr_classObject(jclass(l_anyType)))))):
         var l_hashCodeValue int = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
         if (0 != jexc):
             return 0
         var l_hexString int = Integer__s_toHexString_1__hI(l_hashCodeValue)
         if (0 != jexc):
             return 0
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classObject(jclass(l_anyType)))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)))
         if (0 != jexc):
             return 0
     var l_message int = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)

@@ -21,7 +21,7 @@ func LoadTextures__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LoadTextures__m_load_1__pO(this int, p_gl int) int:
+func LoadTextures__m_load_1__pO__xGL10(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 

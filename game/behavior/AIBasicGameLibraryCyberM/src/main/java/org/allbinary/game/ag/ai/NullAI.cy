@@ -22,7 +22,7 @@ func NullAI__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func NullAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     return 0
 

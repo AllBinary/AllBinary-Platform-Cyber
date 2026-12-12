@@ -40,7 +40,7 @@ func GameKeyCompleteMotionGestureInputEventFactory__new_0() int:
 func GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() int:
     GameKeyCompleteMotionGestureInputEventFactory__clinit()
     return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON()
-func GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this int, p_gameKeyCompleteMotionGestureInputEvent int) int:
+func GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(this int, p_gameKeyCompleteMotionGestureInputEvent int) int:
     var l_gameKeyCompleteMotionGestureInputEvent int = p_gameKeyCompleteMotionGestureInputEvent
     jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
     if (0 != jexc):
@@ -52,11 +52,11 @@ func GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)) - 1))
-        var jfirst_N68532 bool = true
+        var jfirst_N67547 bool = true
         while true:
-            if (not jfirst_N68532):
+            if (not jfirst_N67547):
                 l_index = ji((l_index - 1))
-            jfirst_N68532 = false
+            jfirst_N67547 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_gameKeyCompleteMotionGestureInputEvent int = jr_aget(jgetf_objectArray(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)), l_index)

@@ -37,7 +37,7 @@ func ScreenListenerHandler__new_0() int:
 func ScreenListenerHandler__s_getInstance_0() int:
     ScreenListenerHandler__clinit()
     return ScreenListenerHandler__sget_instance()
-func ScreenListenerHandler__m_setListener_1__pO(this int, p_screenListenerInterface int) int:
+func ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this int, p_screenListenerInterface int) int:
     var l_screenListenerInterface int = p_screenListenerInterface
     ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)
     return 0

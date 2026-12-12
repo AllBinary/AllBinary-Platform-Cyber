@@ -54,7 +54,7 @@ func PartnerIdentifierFileUtil__m_get_0(this int) int:
         var l_chars int = jr_newArray(30)
         if (0 != jexc):
             break
-        var l_size int = jm_read_1__hA(l_inputStreamReader, l_chars)
+        var l_size int = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
         if (0 != jexc):
             break
         var l_partnerString int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
@@ -67,7 +67,10 @@ func PartnerIdentifierFileUtil__m_get_0(this int) int:
         jm_close_0(l_inputStreamReader)
         if (0 != jexc):
             break
-        return l_partnerString
+        var jreturn_N69278 int = l_partnerString
+        if (jexc != 0):
+            break
+        return jreturn_N69278
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

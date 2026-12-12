@@ -22,7 +22,7 @@ func NoThirdPartyStore__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoThirdPartyStore__m_authorize_1__pO(this int, p_clientInformationInterface int) int:
+func NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this int, p_clientInformationInterface int) int:
     var l_clientInformationInterface int = p_clientInformationInterface
     jm_setAuthorized_1__hZ(this, 1)
     if (0 != jexc):

@@ -64,7 +64,7 @@ func RawKeyEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func RawKeyEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
+func RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this int, p_vector int) int:
     var l_vector int = p_vector
     var l_eventListenerInterface int = 0
     var l_size int = jm_size_0(l_vector)
@@ -72,11 +72,11 @@ func RawKeyEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N68223 bool = true
+        var jfirst_N68049 bool = true
         while true:
-            if (not jfirst_N68223):
+            if (not jfirst_N68049):
                 l_index = ji((l_index + 1))
-            jfirst_N68223 = false
+            jfirst_N68049 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index)
@@ -88,27 +88,27 @@ func RawKeyEventHandler__m_addListeners_1__pO(this int, p_vector int) int:
     if (0 != jexc):
         return 0
     return 0
-func RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))):
         jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
-func RawKeyEventHandler__m_addListener_1__pO(this int, p_eventListenerInterface int) int:
+func RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))):
         jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (0 != jexc):
             return 0
     return 0
-func RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (0 != jexc):
         return 0
     return 0
-func RawKeyEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -144,7 +144,7 @@ func RawKeyEventHandler__m_fireEvent_3__pIIZ(this int, p_keyCode int, p_deviceId
     if (0 != jexc):
         return 0
     return 0
-func RawKeyEventHandler__m_process_4__pIIZO(this int, p_keyCode int, p_deviceId int, p_repeated int, p_eventListenerInterface int) int:
+func RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this int, p_keyCode int, p_deviceId int, p_repeated int, p_eventListenerInterface int) int:
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId
     var l_repeated int = p_repeated

@@ -30,7 +30,7 @@ func NullRecordFilter__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullRecordFilter__m_matches_1__pA(this int, p_candidate int) int:
+func NullRecordFilter__m_matches_1__pA__xbyteA(this int, p_candidate int) int:
     var l_candidate int = p_candidate
     return 1
 

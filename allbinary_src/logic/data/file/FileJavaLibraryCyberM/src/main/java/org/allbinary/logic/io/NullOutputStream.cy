@@ -33,7 +33,7 @@ func NullOutputStream__new_0() int:
 func NullOutputStream__m_write_1__pI(this int, p_b int) int:
     var l_b int = p_b
     return 0
-func NullOutputStream__m_write_3__pAII(this int, p_b int, p_off int, p_len int) int:
+func NullOutputStream__m_write_3__pAII__xbyteA_int_int(this int, p_b int, p_off int, p_len int) int:
     var l_b int = p_b
     var l_off int = p_off
     var l_len int = p_len

@@ -28,7 +28,7 @@ func SWTBlackPaintable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func SWTBlackPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func SWTBlackPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))
     if (0 != jexc):

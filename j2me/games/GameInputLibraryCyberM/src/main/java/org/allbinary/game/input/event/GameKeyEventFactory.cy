@@ -63,17 +63,21 @@ func GameKeyEventFactory__m_init_0(this int) int:
         return 0
     if true:
         var l_index int = GameKeyEventFactory__uget_MAX_SOURCES(this)
-        var jfirst_N68434 bool = true
+        var jfirst_N67359 bool = true
         while true:
-            jfirst_N68434 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N67359 = false
+            l_index = ji(l_index - 1)
+            var jcond_N67359 int = l_index
+            if (not jt(jb((jcond_N67359 >= 0)))):
                 break
             if true:
                 var l_index2 int = l_size
-                var jfirst_N68442 bool = true
+                var jfirst_N67367 bool = true
                 while true:
-                    jfirst_N68442 = false
-                    if (not jt(jb((jr_predec(*l_index2) >= 0)))):
+                    jfirst_N67367 = false
+                    l_index2 = ji(l_index2 - 1)
+                    var jcond_N67367 int = l_index2
+                    if (not jt(jb((jcond_N67367 >= 0)))):
                         break
                     jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
                     if (0 != jexc):
@@ -83,14 +87,14 @@ func GameKeyEventFactory__m_init_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameKeyEventFactory__m_getInstanceForKey_2__pOI(this int, p_anyType int, p_key int) int:
+func GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this int, p_anyType int, p_key int) int:
     var l_anyType int = p_anyType
     var l_key int = p_key
     var l_gameKeyEvent int = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key)
     if (0 != jexc):
         return 0
     return l_gameKeyEvent
-func GameKeyEventFactory__m_getInstanceForInput_2__pOO(this int, p_anyType int, p_input int) int:
+func GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this int, p_anyType int, p_input int) int:
     var l_anyType int = p_anyType
     var l_input int = p_input
     var l_gameKeyEvent int = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))

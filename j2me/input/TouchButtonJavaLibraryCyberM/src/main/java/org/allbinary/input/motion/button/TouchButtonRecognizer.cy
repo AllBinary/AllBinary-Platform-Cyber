@@ -49,7 +49,7 @@ func TouchButtonRecognizer__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func TouchButtonRecognizer__m_processRelease_2__pOI(this int, p_touchButtonInput int, p_deviceId int) int:
+func TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int(this int, p_touchButtonInput int, p_deviceId int) int:
     var l_touchButtonInput int = p_touchButtonInput
     var l_deviceId int = p_deviceId
     jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId)
@@ -90,11 +90,11 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this int, p_x int,
         var l_touchButton int = 0
         if true:
             var l_index int = ji((jm_size_0(l_list) - 1))
-            var jfirst_N70813 bool = true
+            var jfirst_N69783 bool = true
             while true:
-                if (not jfirst_N70813):
+                if (not jfirst_N69783):
                     l_index = ji((l_index - 1))
-                jfirst_N70813 = false
+                jfirst_N69783 = false
                 if (not jt(jb((l_index >= 0)))):
                     break
                 l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -131,11 +131,11 @@ func TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this int, p_x int, p
     var l_gameKeyEvent int = 0
     if true:
         var l_index int = ji((jm_size_0(l_list) - 1))
-        var jfirst_N71611 bool = true
+        var jfirst_N70581 bool = true
         while true:
-            if (not jfirst_N71611):
+            if (not jfirst_N70581):
                 l_index = ji((l_index - 1))
-            jfirst_N71611 = false
+            jfirst_N70581 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)

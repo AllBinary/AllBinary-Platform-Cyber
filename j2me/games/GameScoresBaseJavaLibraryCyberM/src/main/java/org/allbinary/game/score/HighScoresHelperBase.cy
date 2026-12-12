@@ -28,7 +28,7 @@ func HighScoresHelperBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HighScoresHelperBase__m_setHighScoresArray_1__pA(this int, p_highScoresArrayP int) int:
+func HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this int, p_highScoresArrayP int) int:
     var l_highScoresArrayP int = p_highScoresArrayP
     if jt(jb((0 != l_highScoresArrayP))):
         var l_commonStrings int = CommonStrings__s_getInstance_0()
@@ -53,7 +53,7 @@ func HighScoresHelperBase__m_isAnyHighScores_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HighScoresHelperBase__m_setSelectedHighScores_1__pO(this int, p_selectedHighScores int) int:
+func HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this int, p_selectedHighScores int) int:
     var l_selectedHighScores int = p_selectedHighScores
     return 0
 func HighScoresHelperBase__m_getSelectedHighScores_0(this int) int:

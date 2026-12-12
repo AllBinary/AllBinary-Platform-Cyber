@@ -21,13 +21,13 @@ func LayerManagerEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LayerManagerEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     return 0
-func LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this int, p_layerManagerEvent int) int:
+func LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     return 0
-func LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this int, p_layerManagerEvent int) int:
+func LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this int, p_layerManagerEvent int) int:
     var l_layerManagerEvent int = p_layerManagerEvent
     return 0
 

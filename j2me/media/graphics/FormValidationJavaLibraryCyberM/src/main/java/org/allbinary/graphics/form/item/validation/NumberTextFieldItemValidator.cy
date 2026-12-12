@@ -31,10 +31,10 @@ func NumberTextFieldItemValidator__new_4(p_textFieldItem int, p_maxChars int, p_
     if (0 != jexc):
         return 0
     return this
-func NumberTextFieldItemValidator__m_isNumberValid_1__pO(this int, p_value int) int:
+func NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this int, p_value int) int:
     var l_value int = p_value
     return jgetf_TRUE(BooleanFactory__s_getInstance_0())
-func NumberTextFieldItemValidator__m_toNumberVector_1__pO(this int, p_value int) int:
+func NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this int, p_value int) int:
     var l_value int = p_value
     return BasicArrayListD__new_0()
 func NumberTextFieldItemValidator__m_isValid_0(this int) int:

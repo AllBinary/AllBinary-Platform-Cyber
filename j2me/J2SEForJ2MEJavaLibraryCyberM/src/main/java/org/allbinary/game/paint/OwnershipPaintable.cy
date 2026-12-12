@@ -47,7 +47,7 @@ func OwnershipPaintable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OwnershipPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -62,7 +62,7 @@ func OwnershipPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int
     if (0 != jexc):
         return 0
     return 0
-func OwnershipPaintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     OwnershipPaintable__uset_basicColor(this, l_basicColor)
     OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor))
@@ -71,7 +71,7 @@ func OwnershipPaintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
     return 0
 func OwnershipPaintable__m_getBasicColorP_0(this int) int:
     return OwnershipPaintable__uget_basicColor(this)
-func OwnershipPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func OwnershipPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):

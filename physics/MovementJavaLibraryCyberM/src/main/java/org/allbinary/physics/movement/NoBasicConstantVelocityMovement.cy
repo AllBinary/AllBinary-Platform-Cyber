@@ -22,7 +22,7 @@ func NoBasicConstantVelocityMovement__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoBasicConstantVelocityMovement__m_process_1__pO(this int, p_layer int) int:
+func NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this int, p_layer int) int:
     var l_layer int = p_layer
     return 0
 

@@ -30,7 +30,7 @@ func NullXmlRpcHandler__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullXmlRpcHandler__m_execute_2__pSO(this int, p_method int, p_params int) int:
+func NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this int, p_method int, p_params int) int:
     var l_method int = p_method
     var l_params int = p_params
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())

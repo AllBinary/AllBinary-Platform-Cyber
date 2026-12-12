@@ -34,7 +34,7 @@ func VectorAnimationUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this int, p_vector int, p_pointsPerFrame int) int:
+func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this int, p_vector int, p_pointsPerFrame int) int:
     var l_vector int = p_vector
     var l_pointsPerFrame int = p_pointsPerFrame
     var l_size int = jm_size_0(l_vector)
@@ -47,11 +47,11 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFram
     var l_framePoints int = 0
     if true:
         var l_index int = 0
-        var jfirst_N66680 bool = true
+        var jfirst_N66393 bool = true
         while true:
-            if (not jfirst_N66680):
+            if (not jfirst_N66393):
                 l_index = ji((l_index + 1))
-            jfirst_N66680 = false
+            jfirst_N66393 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
@@ -62,11 +62,11 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFram
                 break
             if true:
                 var l_pointIndex int = 0
-                var jfirst_N66784 bool = true
+                var jfirst_N66497 bool = true
                 while true:
-                    if (not jfirst_N66784):
+                    if (not jfirst_N66497):
                         l_pointIndex = ji((l_pointIndex + 1))
-                    jfirst_N66784 = false
+                    jfirst_N66497 = false
                     if (not jt(jb((l_pointIndex < jr_alen(l_framePoints))))):
                         break
                     jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
@@ -80,7 +80,7 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFram
     if (0 != jexc):
         return 0
     return l_points
-func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this int, p_vector int) int:
+func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this int, p_vector int) int:
     var l_vector int = p_vector
     var l_size int = jm_size_0(l_vector)
     if (0 != jexc):
@@ -92,11 +92,11 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this int, 
     var l_framePoints int = 0
     if true:
         var l_index int = 0
-        var jfirst_N67376 bool = true
+        var jfirst_N67089 bool = true
         while true:
-            if (not jfirst_N67376):
+            if (not jfirst_N67089):
                 l_index = ji((l_index + 1))
-            jfirst_N67376 = false
+            jfirst_N67089 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index)
@@ -110,11 +110,11 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this int, 
                 break
             if true:
                 var l_pointIndex int = 0
-                var jfirst_N67548 bool = true
+                var jfirst_N67261 bool = true
                 while true:
-                    if (not jfirst_N67548):
+                    if (not jfirst_N67261):
                         l_pointIndex = ji((l_pointIndex + 1))
-                    jfirst_N67548 = false
+                    jfirst_N67261 = false
                     if (not jt(jb((l_pointIndex < jr_alen(l_framePoints))))):
                         break
                     jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0))
@@ -128,7 +128,7 @@ func VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this int, 
     if (0 != jexc):
         return 0
     return l_points
-func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this int, p_list int) int:
+func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_points int = jr_newArray2(jm_size_0(l_list), 2)
     if (0 != jexc):
@@ -138,11 +138,11 @@ func VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this int, 
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N68045 bool = true
+        var jfirst_N67758 bool = true
         while true:
-            if (not jfirst_N68045):
+            if (not jfirst_N67758):
                 l_index = ji((l_index + 1))
-            jfirst_N68045 = false
+            jfirst_N67758 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_nextPoint int = jr_aget(jgetf_objectArray(l_list), l_index)

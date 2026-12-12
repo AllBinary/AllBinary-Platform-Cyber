@@ -33,7 +33,7 @@ func MidletExitProcessorFactory__new_0() int:
 func MidletExitProcessorFactory__s_getInstance_0() int:
     MidletExitProcessorFactory__clinit()
     return MidletExitProcessorFactory__sget_instance()
-func MidletExitProcessorFactory__m_getExitInstance_1__pO(this int, p_midlet int) int:
+func MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this int, p_midlet int) int:
     var l_midlet int = p_midlet
     if jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) or jt(J2MEUtil__s_isJ2ME_0())))):
         return Processor__s_getInstance_0()

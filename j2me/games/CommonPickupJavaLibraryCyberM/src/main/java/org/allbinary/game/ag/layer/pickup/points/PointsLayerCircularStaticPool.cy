@@ -27,7 +27,7 @@ func PointsLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface int, 
     if (0 != jexc):
         return 0
     return this
-func PointsLayerCircularStaticPool__m_visit_1__pO(this int, p_sourceLayerInterface int) int:
+func PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_pointsLayer int = jm_getNextInstance_0(this)
     if (0 != jexc):

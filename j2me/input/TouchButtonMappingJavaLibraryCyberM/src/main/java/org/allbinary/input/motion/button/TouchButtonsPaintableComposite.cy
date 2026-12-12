@@ -56,13 +56,13 @@ func TouchButtonsPaintableComposite__new_2(p_inputMappingInterface int, p_basicC
     if (0 != jexc):
         return 0
     return this
-func TouchButtonsPaintableComposite__m_onEvent_1__pO(this int, p_eventObject int) int:
+func TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this int, p_completeMotionGestureInputEvent int) int:
+func TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this int, p_completeMotionGestureInputEvent int) int:
     var l_completeMotionGestureInputEvent int = p_completeMotionGestureInputEvent
     while true:
         jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_START(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, jr_str('onCompleteMotionGestureInputEvent'))

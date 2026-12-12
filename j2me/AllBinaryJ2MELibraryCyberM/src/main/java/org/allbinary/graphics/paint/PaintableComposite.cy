@@ -25,15 +25,15 @@ func PaintableComposite__new_1(p_paintableArray int) int:
     if (0 != jexc):
         return 0
     return this
-func PaintableComposite__m_paint_1__pO(this int, p_graphics int) int:
+func PaintableComposite__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if true:
         var l_index int = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
-        var jfirst_N66519 bool = true
+        var jfirst_N66464 bool = true
         while true:
-            if (not jfirst_N66519):
+            if (not jfirst_N66464):
                 l_index = ji((l_index - 1))
-            jfirst_N66519 = false
+            jfirst_N66464 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
@@ -42,15 +42,15 @@ func PaintableComposite__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func PaintableComposite__m_paintThreed_1__pO(this int, p_graphics int) int:
+func PaintableComposite__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if true:
         var l_index int = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
-        var jfirst_N66722 bool = true
+        var jfirst_N66667 bool = true
         while true:
-            if (not jfirst_N66722):
+            if (not jfirst_N66667):
                 l_index = ji((l_index - 1))
-            jfirst_N66722 = false
+            jfirst_N66667 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)

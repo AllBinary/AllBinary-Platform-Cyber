@@ -80,7 +80,7 @@ func ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this int, p_instan
         if (0 != jexc):
             return 0
     return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this), ImageCaptionIndexedAnimationFactory__uget_captionDy(this), ImageCaptionIndexedAnimationFactory__uget_dx(this), ImageCaptionIndexedAnimationFactory__uget_dy(this), ImageCaptionIndexedAnimationFactory__uget_time(this), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)))
-func ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     return 0

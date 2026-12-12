@@ -45,13 +45,13 @@ func ShaderManager__new_2(p_GL_VERTEX_SHADER int, p_GL_FRAGMENT_SHADER int) int:
     if (0 != jexc):
         return 0
     return this
-func ShaderManager__m_load_4__pOSAI(this int, p_gl int, p_resource int, p_shaderAsStringArray int, p_shaderType int) int:
+func ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(this int, p_gl int, p_resource int, p_shaderAsStringArray int, p_shaderType int) int:
     var l_gl int = p_gl
     var l_resource int = p_resource
     var l_shaderAsStringArray int = p_shaderAsStringArray
     var l_shaderType int = p_shaderType
     return (-1)
-func ShaderManager__m_loadShader_4__pOSOI(this int, p_gl int, p_resource int, p_stringList int, p_shaderType int) int:
+func ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(this int, p_gl int, p_resource int, p_stringList int, p_shaderType int) int:
     var l_gl int = p_gl
     var l_resource int = p_resource
     var l_stringList int = p_stringList

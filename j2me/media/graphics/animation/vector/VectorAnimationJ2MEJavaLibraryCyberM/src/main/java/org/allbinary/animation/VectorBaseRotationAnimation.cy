@@ -22,7 +22,7 @@ func VectorBaseRotationAnimation__init_4(this int, p_angleInfo int, p_currentPoi
     if (0 != jexc):
         return 0
     VectorBaseRotationAnimation__initFields(this)
-    jm_setPoints_1__hA(this, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
     if (0 != jexc):
         return 0
     jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
@@ -58,12 +58,12 @@ func VectorBaseRotationAnimation__m_previousFrame_0(this int) int:
     return 0
 func VectorBaseRotationAnimation__m_getSize_0(this int) int:
     return jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this))
-func VectorBaseRotationAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func VectorBaseRotationAnimation__m_getSequence_0(this int) int:
     return PrimitiveIntUtil__s_getArrayInstance_0()
-func VectorBaseRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y
@@ -80,7 +80,11 @@ func VectorBaseRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_
             break
         var l_size int = jr_alen(l_currentPointsFrame)
         var l_index int = ji((l_size - 2))
-        while jt(jb((jr_predec(*l_index) >= 0))):
+        while true:
+            l_index = ji(l_index - 1)
+            var jcond_N69321 int = l_index
+            if (not jt(jb((jcond_N69321 >= 0)))):
+                break
             l_nextPoint = jr_aget(l_currentPointsFrame, l_index)
             if (0 != jexc):
                 break
@@ -114,7 +118,7 @@ func VectorBaseRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_
 func VectorBaseRotationAnimation__m_getPoints_1__pI(this int, p_frame int) int:
     var l_frame int = p_frame
     return jr_aget(VectorBaseRotationAnimation__uget_currentPoints(this), l_frame)
-func VectorBaseRotationAnimation__m_setPoints_1__pA(this int, p_currentPoints int) int:
+func VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this int, p_currentPoints int) int:
     var l_currentPoints int = p_currentPoints
     VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints)
     VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this))))
@@ -123,7 +127,7 @@ func VectorBaseRotationAnimation__m_setPoints_1__pA(this int, p_currentPoints in
     return 0
 func VectorBaseRotationAnimation__m_getBasicColorP_0(this int) int:
     return RotationAnimation__m_getBasicColorP_0(this)
-func VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if (0 != jexc):

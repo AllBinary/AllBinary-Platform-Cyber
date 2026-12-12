@@ -29,10 +29,10 @@ func OpenGLESGraphics__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLESGraphics__m_updateGL_1__pO(this int, p_gl int) int:
+func OpenGLESGraphics__m_updateGL_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
-func OpenGLESGraphics__m_set_1__pO(this int, p_gl int) int:
+func OpenGLESGraphics__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 func OpenGLESGraphics__m_init_0(this int) int:
@@ -45,7 +45,7 @@ func OpenGLESGraphics__m_setCameraMode_0(this int) int:
     return 0
 func OpenGLESGraphics__m_getGl10_0(this int) int:
     return OpenGLESGraphics__uget_gl(this)
-func OpenGLESGraphics__m_setFontDebug_2__pOO(this int, p_font int, p_fontDebug int) int:
+func OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this int, p_font int, p_fontDebug int) int:
     var l_font int = p_font
     var l_fontDebug int = p_fontDebug
     jthrow(RuntimeException__new_0())

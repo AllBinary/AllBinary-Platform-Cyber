@@ -52,7 +52,10 @@ func AbPath__s_createAbPath_0() int:
         var l_EMPTY_STRING int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (0 != jexc):
             break
-        return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        var jreturn_N67586 int = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING)
+        if (jexc != 0):
+            break
+        return jreturn_N67586
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_ex int = jexc
         jexc = 0
@@ -159,7 +162,7 @@ func AbPath__m_toString_0(this int) int:
         jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP())
         if (0 != jexc):
             return 0
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)))
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this))
     if (0 != jexc):
         return 0
     jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this))

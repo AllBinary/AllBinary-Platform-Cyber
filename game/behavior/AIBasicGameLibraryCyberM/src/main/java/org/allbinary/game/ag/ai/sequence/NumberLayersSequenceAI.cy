@@ -28,7 +28,7 @@ func NumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft int, p_artificialIntell
     if (0 != jexc):
         return 0
     return this
-func NumberLayersSequenceAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(jb((0 == jm_getIndex_0(this)))):
         if jt(jb((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this)))):

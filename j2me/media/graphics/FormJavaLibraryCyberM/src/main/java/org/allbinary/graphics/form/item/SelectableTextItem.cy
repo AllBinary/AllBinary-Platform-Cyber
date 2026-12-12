@@ -29,7 +29,7 @@ func SelectableTextItem__new_5(p_label int, p_layout int, p_altText int, p_backg
     return this
 func SelectableTextItem__m_isFocusable_0(this int) int:
     return 1
-func SelectableTextItem__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

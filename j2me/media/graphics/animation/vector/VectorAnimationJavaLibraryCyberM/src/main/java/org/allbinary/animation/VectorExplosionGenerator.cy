@@ -47,7 +47,7 @@ func VectorExplosionGenerator__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func VectorExplosionGenerator__m_createList_3__pOIO(this int, p_list int, p_howMuch int, p_type int) int:
+func VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(this int, p_list int, p_howMuch int, p_type int) int:
     var l_list int = p_list
     var l_howMuch int = p_howMuch
     var l_type int = p_type
@@ -60,11 +60,11 @@ func VectorExplosionGenerator__m_createList_3__pOIO(this int, p_list int, p_howM
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N67412 bool = true
+        var jfirst_N67128 bool = true
         while true:
-            if (not jfirst_N67412):
+            if (not jfirst_N67128):
                 l_index = ji((l_index + 1))
-            jfirst_N67412 = false
+            jfirst_N67128 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_point = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -78,12 +78,12 @@ func VectorExplosionGenerator__m_createList_3__pOIO(this int, p_list int, p_howM
                 break
     if (0 != jexc):
         return 0
-    return jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type)
-func VectorExplosionGenerator__m_getInstance_3__pAIO(this int, p_points int, p_howMuch int, p_type int) int:
+    return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type)
+func VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(this int, p_points int, p_howMuch int, p_type int) int:
     var l_points int = p_points
     var l_howMuch int = p_howMuch
     var l_type int = p_type
-    var l_pointsBasicArrayList int = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1)
+    var l_pointsBasicArrayList int = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1)
     if (0 != jexc):
         return 0
     var l_tempBasicArrayList int = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), 0)
@@ -93,7 +93,7 @@ func VectorExplosionGenerator__m_getInstance_3__pAIO(this int, p_points int, p_h
     if (0 != jexc):
         return 0
     return l_newPoints
-func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_points int, p_howMuch int, p_type int, p_startFrame int) int:
+func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(this int, p_points int, p_howMuch int, p_type int, p_startFrame int) int:
     var l_points int = p_points
     var l_howMuch int = p_howMuch
     var l_type int = p_type
@@ -102,7 +102,7 @@ func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_poin
         var l_pointsBasicArrayList int = BasicArrayListS__new_1(l_howMuch)
         if (0 != jexc):
             break
-        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points))
+        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points))
         if (0 != jexc):
             break
         var l_frameIndex int = 0
@@ -112,7 +112,7 @@ func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_poin
             l_tempBasicArrayList = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_frameIndex)
             if (0 != jexc):
                 break
-            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
+            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
             if (0 != jexc):
                 break
             jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
@@ -125,7 +125,10 @@ func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_poin
             jm_removeAt_1__hI(l_pointsBasicArrayList, 0)
             if (0 != jexc):
                 break
-        return l_pointsBasicArrayList
+        var jreturn_N68351 int = l_pointsBasicArrayList
+        if (jexc != 0):
+            break
+        return jreturn_N68351
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -135,7 +138,7 @@ func VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this int, p_poin
     if (0 != jexc):
         return 0
     return 0
-func VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this int, p_tempBasicArrayList int, p_points int, p_howMuch int, p_type int) int:
+func VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this int, p_tempBasicArrayList int, p_points int, p_howMuch int, p_type int) int:
     var l_tempBasicArrayList int = p_tempBasicArrayList
     var l_points int = p_points
     var l_howMuch int = p_howMuch
@@ -170,11 +173,11 @@ func VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this int, p_tempB
             break
         if true:
             var l_index2 int = 0
-            var jfirst_N69374 bool = true
+            var jfirst_N69090 bool = true
             while true:
-                if (not jfirst_N69374):
+                if (not jfirst_N69090):
                     l_index2 = ji((l_index2 + 1))
-                jfirst_N69374 = false
+                jfirst_N69090 = false
                 if (not jt(jb((l_index2 < l_size)))):
                     break
                 jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2))
@@ -192,7 +195,7 @@ func VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this int, p_tempB
     if (0 != jexc):
         return 0
     return l_pointBasicArrayList
-func VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this int, p_points int) int:
+func VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this int, p_points int) int:
     var l_points int = p_points
     if jt(jb((0 == jr_alen(l_points)))):
         jthrow(Exception__new_1(jr_str('Not Points Provided')))
@@ -206,14 +209,14 @@ func VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this int, p_po
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N70022 bool = true
+        var jfirst_N69738 bool = true
         while true:
-            if (not jfirst_N70022):
+            if (not jfirst_N69738):
                 l_index = ji((l_index + 1))
-            jfirst_N70022 = false
+            jfirst_N69738 = false
             if (not jt(jb((l_index < jr_alen(l_points))))):
                 break
-            jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+            jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
             if (0 != jexc):
                 break
     if (0 != jexc):

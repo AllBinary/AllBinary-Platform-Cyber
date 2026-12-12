@@ -44,7 +44,7 @@ func UpGameKeyEventHandlerBase__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func UpGameKeyEventHandlerBase__m_addListener_1__pO(this int, p_playerGameInput int) int:
+func UpGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this int, p_playerGameInput int) int:
     var l_playerGameInput int = p_playerGameInput
     if jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))):
         jm_add_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)
@@ -59,7 +59,7 @@ func UpGameKeyEventHandlerBase__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -68,7 +68,7 @@ func UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this int, p
     if (0 != jexc):
         return 0
     return 0
-func UpGameKeyEventHandlerBase__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if (0 != jexc):
@@ -77,14 +77,16 @@ func UpGameKeyEventHandlerBase__m_removeListener_1__pO(this int, p_eventListener
     if (0 != jexc):
         return 0
     return 0
-func UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this int, p_eventObject int) int:
+func UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     if true:
         var l_index int = jm_size_0(UpGameKeyEventHandlerBase__uget_list(this))
-        var jfirst_N68264 bool = true
+        var jfirst_N68702 bool = true
         while true:
-            jfirst_N68264 = false
-            if (not jt(jb((jr_predec(*l_index) >= 0)))):
+            jfirst_N68702 = false
+            l_index = ji(l_index - 1)
+            var jcond_N68702 int = l_index
+            if (not jt(jb((jcond_N68702 >= 0)))):
                 break
             while true:
                 var l_playerGameInput int = jr_aget(jgetf_objectArray(UpGameKeyEventHandlerBase__uget_list(this)), l_index)
@@ -108,7 +110,7 @@ func UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this int, p_eventObject int) i
     if (0 != jexc):
         return 0
     return 0
-func UpGameKeyEventHandlerBase__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func UpGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_upGameKeyEventListenerInterface int = l_eventListenerInterface
@@ -134,11 +136,11 @@ func UpGameKeyEventHandlerBase__m_toString_0(this int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69155 bool = true
+        var jfirst_N69593 bool = true
         while true:
-            if (not jfirst_N69155):
+            if (not jfirst_N69593):
                 l_index = ji((l_index + 1))
-            jfirst_N69155 = false
+            jfirst_N69593 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             while true:

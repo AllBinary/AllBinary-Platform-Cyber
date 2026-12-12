@@ -53,10 +53,10 @@ func NullAnimationFactory__s_getFactoryInstance_0() int:
 func NullAnimationFactory__m_getInstance_1__pI(this int, p_instanceId int) int:
     var l_instanceId int = p_instanceId
     return NullAnimationFactory__uget_NULL_ANIMATION(this)
-func NullAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+func NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     return NullAnimationFactory__uget_NULL_ANIMATION(this)
-func NullAnimationFactory__m_setInitialScale_1__pO(this int, p_scaleProperties int) int:
+func NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this int, p_scaleProperties int) int:
     var l_scaleProperties int = p_scaleProperties
     return 0
 -- jclass NullAnimationFactory_1 extends Animation
@@ -76,7 +76,7 @@ func NullAnimationFactory_1__new_1(p_jouter int) int:
     if (0 != jexc):
         return 0
     return this
-func NullAnimationFactory_1__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

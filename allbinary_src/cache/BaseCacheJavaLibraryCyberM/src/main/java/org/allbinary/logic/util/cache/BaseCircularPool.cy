@@ -36,7 +36,7 @@ func BaseCircularPool__m_getNextInstance_0(this int) int:
     if (0 != jexc):
         return 0
     return l_anyType
-func BaseCircularPool__m_init_1__pO(this int, p_allBinaryObjectFactoryInterface int) int:
+func BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this int, p_allBinaryObjectFactoryInterface int) int:
     var l_allBinaryObjectFactoryInterface int = p_allBinaryObjectFactoryInterface
     jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)
     if (0 != jexc):
@@ -46,11 +46,11 @@ func BaseCircularPool__m_init_1__pO(this int, p_allBinaryObjectFactoryInterface 
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N66710 bool = true
+        var jfirst_N66415 bool = true
         while true:
-            if (not jfirst_N66710):
+            if (not jfirst_N66415):
                 l_index = ji((l_index + 1))
-            jfirst_N66710 = false
+            jfirst_N66415 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface))

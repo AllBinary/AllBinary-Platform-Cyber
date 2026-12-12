@@ -95,7 +95,7 @@ func PCClipWavPlayer__m_start2_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func PCClipWavPlayer__m_create_1__pO(this int, p_audioInputStream int) int:
+func PCClipWavPlayer__m_create_1__pO__xAudioInputStream(this int, p_audioInputStream int) int:
     var l_audioInputStream int = p_audioInputStream
     var l_clip int = AudioSystem__s_getClip_0()
     if (0 != jexc):
@@ -136,7 +136,7 @@ func PCClipWavPlayer__m_getVolume_0(this int) int:
     var l_masterGainFloatControl int = jm_getControl_1__hU(PCClipWavPlayer__uget_clip(this), jgetf_MASTER_GAIN(FloatControl__sget_Type()))
     if (0 != jexc):
         return 0
-    return jd2f(Math__s_pow_2(jd(10.0), jl2d(jd2f(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(jd(20.0))))))))
+    return jd2f(Math__s_pow_2(jd(10.0), jd2f(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(jd(20.0)))))))
 func PCClipWavPlayer__m_setVolumeF_1__pD(this int, p_volume int) int:
     var l_volume int = p_volume
     if jt(jb((jt(jb((jf(l_volume) < jf(jd(0.0))))) or jt(jb((jf(l_volume) > jf(jd(1.0)))))))):
@@ -152,7 +152,7 @@ func PCClipWavPlayer__m_setVolumeF_1__pD(this int, p_volume int) int:
     return 0
 func PCClipWavPlayer__m_getDuration_0(this int) int:
     return jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this)), 1000)
-func PCClipWavPlayer__m_update_1__pO(this int, p_event int) int:
+func PCClipWavPlayer__m_update_1__pO__xLineEvent(this int, p_event int) int:
     var l_event int = p_event
     if jt(jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type()))):
         var l_size int = jm_size_0(PCClipWavPlayer__uget_listenersList(this))
@@ -160,11 +160,11 @@ func PCClipWavPlayer__m_update_1__pO(this int, p_event int) int:
             return 0
         if true:
             var l_index int = 0
-            var jfirst_N85687 bool = true
+            var jfirst_N85264 bool = true
             while true:
-                if (not jfirst_N85687):
+                if (not jfirst_N85264):
                     l_index = ji((l_index + 1))
-                jfirst_N85687 = false
+                jfirst_N85264 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 var l_listener int = jm_get_1__hI(PCClipWavPlayer__uget_listenersList(this), l_size)

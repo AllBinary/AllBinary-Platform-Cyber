@@ -33,12 +33,12 @@ func ImageBaseRotationAnimation__new_4(p_image int, p_angleInfo int, p_totalAngl
     return this
 func ImageBaseRotationAnimation__m_getAnimationSize_0(this int) int:
     return jm_getSize_0(this)
-func ImageBaseRotationAnimation__m_setSequence_1__pA(this int, p_sequence int) int:
+func ImageBaseRotationAnimation__m_setSequence_1__pA__xintA(this int, p_sequence int) int:
     var l_sequence int = p_sequence
     return 0
 func ImageBaseRotationAnimation__m_getSequence_0(this int) int:
     return PrimitiveIntUtil__s_getArrayInstance_0()
-func ImageBaseRotationAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

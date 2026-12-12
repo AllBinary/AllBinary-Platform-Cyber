@@ -34,7 +34,7 @@ func ScreenRepaintProcessorFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ScreenRepaintProcessorFactory__m_create_1__pO(this int, p_displayable int) int:
+func ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this int, p_displayable int) int:
     var l_displayable int = p_displayable
     if jt(jnot(J2MEUtil__s_isJ2ME_0())):
         return ScreenRepaintProcessor__new_1(l_displayable)

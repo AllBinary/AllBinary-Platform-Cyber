@@ -51,7 +51,7 @@ func BaseGameInitialization__new_2(p_resourceInitializationArray int, p_portion 
 func BaseGameInitialization__m_initKey_1__pI(this int, p_portion int) int:
     var l_portion int = p_portion
     return 0
-func BaseGameInitialization__m_initKeyMapping_2__pOI(this int, p_abeClientInformation int, p_portion int) int:
+func BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this int, p_abeClientInformation int, p_portion int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_portion int = p_portion
     if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))):
@@ -65,7 +65,7 @@ func BaseGameInitialization__m_initKeyMapping_2__pOI(this int, p_abeClientInform
         if (0 != jexc):
             return 0
     return 0
-func BaseGameInitialization__m_init_3__pOOI(this int, p_abeClientInformation int, p_commandListener int, p_level int) int:
+func BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this int, p_abeClientInformation int, p_commandListener int, p_level int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_commandListener int = p_commandListener
     var l_level int = p_level

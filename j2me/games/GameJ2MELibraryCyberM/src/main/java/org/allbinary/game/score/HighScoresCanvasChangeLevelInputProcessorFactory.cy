@@ -21,7 +21,7 @@ func HighScoresCanvasChangeLevelInputProcessorFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(this int, p_highScoresCanvas int) int:
+func HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this int, p_highScoresCanvas int) int:
     var l_highScoresCanvas int = p_highScoresCanvas
     return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas)
 

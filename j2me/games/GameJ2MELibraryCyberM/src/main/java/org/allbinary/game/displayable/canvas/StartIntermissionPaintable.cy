@@ -72,7 +72,7 @@ func StartIntermissionPaintable__new_4(p_gameCanvas int, p_stringArray int, p_ba
     if (0 != jexc):
         return 0
     return this
-func StartIntermissionPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -84,7 +84,7 @@ func StartIntermissionPaintable__m_updateMeasurement_1__pO(this int, p_graphics 
     if (0 != jexc):
         return 0
     return 0
-func StartIntermissionPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func StartIntermissionPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -104,11 +104,11 @@ func StartIntermissionPaintable__m_paint_1__pO(this int, p_graphics int) int:
     var l_beginWidth int = 0
     if true:
         var l_index int = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1))
-        var jfirst_N83722 bool = true
+        var jfirst_N92265 bool = true
         while true:
-            if (not jfirst_N83722):
+            if (not jfirst_N92265):
                 l_index = ji((l_index - 1))
-            jfirst_N83722 = false
+            jfirst_N92265 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(StartIntermissionPaintable__uget_hasChanged(this)):
@@ -137,11 +137,11 @@ func StartIntermissionPaintable__m_update_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1))
-        var jfirst_N84468 bool = true
+        var jfirst_N93011 bool = true
         while true:
-            if (not jfirst_N84468):
+            if (not jfirst_N93011):
                 l_index = ji((l_index - 1))
-            jfirst_N84468 = false
+            jfirst_N93011 = false
             if (not jt(jb((l_index >= 1)))):
                 break
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this))
@@ -150,7 +150,7 @@ func StartIntermissionPaintable__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func StartIntermissionPaintable__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     StartIntermissionPaintable__uset_basicColor(this, l_basicColor)
     return 0

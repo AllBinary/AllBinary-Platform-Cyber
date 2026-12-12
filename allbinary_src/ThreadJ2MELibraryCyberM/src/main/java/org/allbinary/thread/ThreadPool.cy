@@ -77,11 +77,11 @@ func ThreadPool__m_init_0(this int) int:
         var l_pooledThread int = 0
         if true:
             var l_i int = 0
-            var jfirst_N70721 bool = true
+            var jfirst_N69255 bool = true
             while true:
-                if (not jfirst_N70721):
+                if (not jfirst_N69255):
                     l_i = ji((l_i + 1))
-                jfirst_N70721 = false
+                jfirst_N69255 = false
                 if (not jt(jb((l_i < ThreadPool__uget_numThreads(this))))):
                     break
                 l_pooledThread = PooledThread__new_1(this)
@@ -101,7 +101,7 @@ func ThreadPool__m_runAPriorityTask_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func ThreadPool__m_runTaskWithPriority_1__pO(this int, p_task int) int:
+func ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this int, p_task int) int:
     var l_task int = p_task
     if true:
         if jt(jnot(ThreadPool__uget_isAlive(this))):
@@ -116,11 +116,11 @@ func ThreadPool__m_runTaskWithPriority_1__pO(this int, p_task int) int:
             var l_lowerPriorityRunnable int = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
             if true:
                 var l_index int = 0
-                var jfirst_N71167 bool = true
+                var jfirst_N69701 bool = true
                 while true:
-                    if (not jfirst_N71167):
+                    if (not jfirst_N69701):
                         l_index = ji((l_index + 1))
-                    jfirst_N71167 = false
+                    jfirst_N69701 = false
                     if (not jt(jb((l_index < l_size)))):
                         break
                     l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index)
@@ -146,7 +146,7 @@ func ThreadPool__m_runTaskWithPriority_1__pO(this int, p_task int) int:
             if (0 != jexc):
                 return 0
     return 0
-func ThreadPool__m_runTask_1__pO(this int, p_task int) int:
+func ThreadPool__m_runTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     if true:
         if jt(jnot(ThreadPool__uget_isAlive(this))):
@@ -218,10 +218,10 @@ func ThreadPool__m_threadStopped_0(this int) int:
         if (0 != jexc):
             return 0
     return 0
-func ThreadPool__m_startTask_1__pO(this int, p_task int) int:
+func ThreadPool__m_startTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     return 0
-func ThreadPool__m_completedTask_1__pO(this int, p_task int) int:
+func ThreadPool__m_completedTask_1__pO__xRunnable(this int, p_task int) int:
     var l_task int = p_task
     return 0
 func ThreadPool__m_createName_0(this int) int:

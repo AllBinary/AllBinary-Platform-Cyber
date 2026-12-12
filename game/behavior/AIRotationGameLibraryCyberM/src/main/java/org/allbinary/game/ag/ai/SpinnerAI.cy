@@ -27,7 +27,7 @@ func SpinnerAI__new_3(p_direction int, p_ownerLayerInterface int, p_gameInput in
     if (0 != jexc):
         return 0
     return this
-func SpinnerAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     if jt(SpinnerAI__uget_isEven(this)):
         BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0))

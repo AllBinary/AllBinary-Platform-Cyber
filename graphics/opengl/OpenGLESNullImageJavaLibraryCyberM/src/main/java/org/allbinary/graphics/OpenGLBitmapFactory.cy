@@ -37,15 +37,15 @@ func OpenGLBitmapFactory__new_0() int:
 func OpenGLBitmapFactory__s_getInstance_0() int:
     OpenGLBitmapFactory__clinit()
     return OpenGLBitmapFactory__sget_instance()
-func OpenGLBitmapFactory__m_createBitmap_3__pIIO(this int, p_width int, p_height int, p_config int) int:
+func OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(this int, p_width int, p_height int, p_config int) int:
     var l_width int = p_width
     var l_height int = p_height
     var l_config int = p_config
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-func OpenGLBitmapFactory__m_decodeStream_1__pO(this int, p_inputStream int) int:
+func OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(this int, p_inputStream int) int:
     var l_inputStream int = p_inputStream
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-func OpenGLBitmapFactory__m_createBitmap_1__pO(this int, p_image int) int:
+func OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(this int, p_image int) int:
     var l_image int = p_image
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
 

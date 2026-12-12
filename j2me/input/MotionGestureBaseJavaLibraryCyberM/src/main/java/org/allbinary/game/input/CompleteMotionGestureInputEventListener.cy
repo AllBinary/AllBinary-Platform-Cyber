@@ -21,10 +21,10 @@ func CompleteMotionGestureInputEventListener__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this int, p_eventObject int) int:
+func CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     return 0
-func CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this int, p_completeMotionGestureInputEvent int) int:
+func CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this int, p_completeMotionGestureInputEvent int) int:
     var l_completeMotionGestureInputEvent int = p_completeMotionGestureInputEvent
     return 0
 

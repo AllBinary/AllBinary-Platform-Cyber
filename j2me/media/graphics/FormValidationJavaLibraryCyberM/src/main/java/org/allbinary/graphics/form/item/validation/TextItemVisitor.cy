@@ -22,7 +22,7 @@ func TextItemVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func TextItemVisitor__m_visit_1__pO(this int, p_anyType int) int:
+func TextItemVisitor__m_visit_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     var l_value int = l_anyType
     if jt(jb((jm_length_0(l_value) < 2))):

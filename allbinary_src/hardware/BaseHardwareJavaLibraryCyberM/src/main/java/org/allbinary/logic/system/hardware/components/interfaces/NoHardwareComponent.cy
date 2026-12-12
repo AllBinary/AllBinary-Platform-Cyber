@@ -33,7 +33,7 @@ func NoHardwareComponent__new_0() int:
 func NoHardwareComponent__s_getInstance_0() int:
     NoHardwareComponent__clinit()
     return NoHardwareComponent__sget_instance()
-func NoHardwareComponent__m_compareTo_1__pO(this int, p_componentInterface int) int:
+func NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this int, p_componentInterface int) int:
     var l_componentInterface int = p_componentInterface
     if jt(jb(jr_ieq(this, l_componentInterface))):
         return 1

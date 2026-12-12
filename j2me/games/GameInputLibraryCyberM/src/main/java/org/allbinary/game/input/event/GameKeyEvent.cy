@@ -55,7 +55,7 @@ func GameKeyEvent__new_6(p_anyType int, p_sourceId int, p_originalKey int, p_gam
     if (0 != jexc):
         return 0
     return this
-func GameKeyEvent__m_init_1__pO(this int, p_anyType int) int:
+func GameKeyEvent__m_init_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jm_setSource_1__hO__xAny(this, l_anyType)
     if (0 != jexc):

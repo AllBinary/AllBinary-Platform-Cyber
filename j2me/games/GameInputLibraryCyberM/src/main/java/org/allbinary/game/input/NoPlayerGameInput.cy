@@ -34,10 +34,10 @@ func NoPlayerGameInput__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this int, p_gameKeyEvent int) int:
+func NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this int, p_gameKeyEvent int) int:
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
 

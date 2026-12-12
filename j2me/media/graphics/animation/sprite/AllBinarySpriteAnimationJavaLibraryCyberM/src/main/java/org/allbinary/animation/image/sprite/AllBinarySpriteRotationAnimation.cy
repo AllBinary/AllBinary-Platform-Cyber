@@ -17,7 +17,7 @@ func AllBinarySpriteRotationAnimation__init_3(this int, p_sprite int, p_image in
     if (0 != jexc):
         return 0
     AllBinarySpriteRotationAnimation__initFields(this)
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
     if (0 != jexc):
         return 0
     return 0
@@ -32,7 +32,7 @@ func AllBinarySpriteRotationAnimation__m_nextRotation_0(this int) int:
     jm_nextFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this))
     if (0 != jexc):
         return 0
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
     if (0 != jexc):
         return 0
     return 0
@@ -40,11 +40,11 @@ func AllBinarySpriteRotationAnimation__m_previousRotation_0(this int) int:
     jm_prevFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this))
     if (0 != jexc):
         return 0
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
     if (0 != jexc):
         return 0
     return 0
-func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this int, p_direction int) int:
+func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this int, p_direction int) int:
     var l_direction int = p_direction
     var l_angle int = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
     if (0 != jexc):
@@ -53,7 +53,7 @@ func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this int, p_d
     if (0 != jexc):
         return 0
     return 0
-func AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this int, p_angle int) int:
+func AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this int, p_angle int) int:
     var l_angle int = p_angle
     jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if (0 != jexc):
@@ -68,7 +68,7 @@ func AllBinarySpriteRotationAnimation__m_setFrame_1__pI(this int, p_index int) i
     if (0 != jexc):
         return 0
     return 0
-func AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this int, p_angle int) int:
+func AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this int, p_angle int) int:
     var l_angle int = p_angle
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle))
     if (0 != jexc):

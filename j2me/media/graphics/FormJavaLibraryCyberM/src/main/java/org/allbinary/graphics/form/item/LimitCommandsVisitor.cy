@@ -29,7 +29,7 @@ func LimitCommandsVisitor__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func LimitCommandsVisitor__m_visit_1__pO(this int, p_anyType int) int:
+func LimitCommandsVisitor__m_visit_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     var l_command int = l_anyType
     var l_booleanFactory int = BooleanFactory__s_getInstance_0()

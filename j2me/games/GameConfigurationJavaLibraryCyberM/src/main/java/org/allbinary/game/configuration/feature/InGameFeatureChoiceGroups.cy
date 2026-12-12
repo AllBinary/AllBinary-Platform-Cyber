@@ -52,7 +52,7 @@ func InGameFeatureChoiceGroups__s_getMultipleInstance_0() int:
     return InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
 func InGameFeatureChoiceGroups__m_get_0(this int) int:
     return InGameFeatureChoiceGroups__uget_hashtable(this)
-func InGameFeatureChoiceGroups__m_add_2__pSO(this int, p_name int, p_list int) int:
+func InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this int, p_name int, p_list int) int:
     var l_name int = p_name
     var l_list int = p_list
     jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)

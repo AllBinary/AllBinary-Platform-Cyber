@@ -41,7 +41,7 @@ func NoHighScoresFactory__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NoHighScoresFactory__m_fetchHighScores_2__pOO(this int, p_gameInfo int, p_highScoresResultsListener int) int:
+func NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this int, p_gameInfo int, p_highScoresResultsListener int) int:
     var l_gameInfo int = p_gameInfo
     var l_highScoresResultsListener int = p_highScoresResultsListener
     jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str('Getting No HighScores'), this, jr_str('fetchHighScores'))

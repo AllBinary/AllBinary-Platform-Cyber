@@ -81,7 +81,7 @@ func ProgressCanvas__new_3(p_title int, p_backgroundBasicColor int, p_foreground
     if (0 != jexc):
         return 0
     return this
-func ProgressCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -93,14 +93,14 @@ func ProgressCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func ProgressCanvas__m_init_1__pO(this int, p_gameMidlet int) int:
+func ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this int, p_gameMidlet int) int:
     var l_gameMidlet int = p_gameMidlet
     ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
-func ProgressCanvas__m_update_1__pO(this int, p_graphics int) int:
+func ProgressCanvas__m_update_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func ProgressCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func ProgressCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     return 0
 func ProgressCanvas__m_getMaxValue_0(this int) int:
@@ -243,13 +243,13 @@ func ProgressCanvas__m_setValue_1__pI(this int, p_value int) int:
     if (0 != jexc):
         return 0
     return 0
-func ProgressCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func ProgressCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
     if (0 != jexc):
         return 0
     return 0
-func ProgressCanvas__m_paint2_1__pO(this int, p_graphics int) int:
+func ProgressCanvas__m_paint2_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -265,7 +265,7 @@ func ProgressCanvas__m_paint2_1__pO(this int, p_graphics int) int:
         return 0
     ProgressCanvas__uset_hasPainted(this, 1)
     return 0
-func ProgressCanvas__m_paintThreed_1__pO(this int, p_graphics int) int:
+func ProgressCanvas__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 func ProgressCanvas__m_getValue_0(this int) int:

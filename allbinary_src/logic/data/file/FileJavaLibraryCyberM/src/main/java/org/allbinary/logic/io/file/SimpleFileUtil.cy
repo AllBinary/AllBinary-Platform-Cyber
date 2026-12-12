@@ -61,12 +61,12 @@ func SimpleFileUtil__s_nullWriter_0() int:
 func SimpleFileUtil__s_nullReader_0() int:
     SimpleFileUtil__clinit()
     return NullReader__sget_NULL_READER()
-func SimpleFileUtil__m_loadFileAsList_3__pOIA(this int, p_inputStream int, p_max int, p_byteArray1 int) int:
+func SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this int, p_inputStream int, p_max int, p_byteArray1 int) int:
     var l_inputStream int = p_inputStream
     var l_max int = p_max
     var l_byteArray1 int = p_byteArray1
-    return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0)
-func SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this int, p_inputStream int, p_max int, p_byteArray1 int, p_includeReturnLine int) int:
+    return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0)
+func SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this int, p_inputStream int, p_max int, p_byteArray1 int, p_includeReturnLine int) int:
     var l_inputStream int = p_inputStream
     var l_max int = p_max
     var l_byteArray1 int = p_byteArray1
@@ -81,7 +81,7 @@ func SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this int, p_inputStream
         var l_outputStream2 int = ByteArrayOutputStream__new_1(l_max)
         if (0 != jexc):
             break
-        l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
+        l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
         if (0 != jexc):
             break
         jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
@@ -126,7 +126,7 @@ func SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this int, p_inputStream
     if (0 != jexc):
         return 0
     return l_stringList
-func SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this int, p_stringArray int) int:
+func SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this int, p_stringArray int) int:
     var l_stringArray int = p_stringArray
     var l_stringMaker int = StringMaker__new_0()
     if (0 != jexc):
@@ -134,11 +134,11 @@ func SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this int, p_stringAr
     var l_size int = jr_alen(l_stringArray)
     if true:
         var l_index int = 0
-        var jfirst_N71858 bool = true
+        var jfirst_N71680 bool = true
         while true:
-            if (not jfirst_N71858):
+            if (not jfirst_N71680):
                 l_index = ji((l_index + 1))
-            jfirst_N71858 = false
+            jfirst_N71680 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index))

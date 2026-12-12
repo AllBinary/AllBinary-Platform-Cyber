@@ -52,11 +52,11 @@ func PtsDamageFloaters__init_1(this int, p_layerInterface int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1))
-        var jfirst_N70656 bool = true
+        var jfirst_N72743 bool = true
         while true:
-            if (not jfirst_N70656):
+            if (not jfirst_N72743):
                 l_index = ji((l_index - 1))
-            jfirst_N70656 = false
+            jfirst_N72743 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY)
@@ -90,7 +90,7 @@ func PtsDamageFloaters__m_add_1__pI(this int, p_damage int) int:
     if (0 != jexc):
         return 0
     return 0
-func PtsDamageFloaters__m_paint_1__pO(this int, p_graphics int) int:
+func PtsDamageFloaters__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_viewPosition int = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this))
     if (0 != jexc):
@@ -103,11 +103,11 @@ func PtsDamageFloaters__m_paint_1__pO(this int, p_graphics int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1))
-        var jfirst_N71316 bool = true
+        var jfirst_N73403 bool = true
         while true:
-            if (not jfirst_N71316):
+            if (not jfirst_N73403):
                 l_index = ji((l_index - 1))
-            jfirst_N71316 = false
+            jfirst_N73403 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             if jt(jb((0 != jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index)))):

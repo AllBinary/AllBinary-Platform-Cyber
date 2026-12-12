@@ -68,7 +68,7 @@ func GameDifficultyOptions__m_save_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameDifficultyOptions__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     var l_gameCommandsFactory int = GameCommandsFactory__s_getInstance_0()
     if (0 != jexc):
@@ -94,7 +94,7 @@ func GameDifficultyOptions__m_update_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameDifficultyOptions__m_add_3__pOSI(this int, p_list int, p_name int, p_option int) int:
+func GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this int, p_list int, p_name int, p_option int) int:
     var l_list int = p_list
     var l_name int = p_name
     var l_option int = p_option
@@ -109,7 +109,7 @@ func GameDifficultyOptions__m_add_3__pOSI(this int, p_list int, p_name int, p_op
     if (0 != jexc):
         return 0
     return 0
-func GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this int, p_list int, p_name int, p_option int) int:
+func GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this int, p_list int, p_name int, p_option int) int:
     var l_list int = p_list
     var l_name int = p_name
     var l_option int = p_option
@@ -124,11 +124,11 @@ func GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this int, p_list int, p_nam
     var l_anyType int = 0
     if true:
         var l_index int = 0
-        var jfirst_N80069 bool = true
+        var jfirst_N82669 bool = true
         while true:
-            if (not jfirst_N80069):
+            if (not jfirst_N82669):
                 l_index = ji((l_index + 1))
-            jfirst_N80069 = false
+            jfirst_N82669 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)

@@ -37,7 +37,7 @@ func AnimationFactoryImageScaleUtil__new_0() int:
 func AnimationFactoryImageScaleUtil__s_getInstance_0() int:
     AnimationFactoryImageScaleUtil__clinit()
     return AnimationFactoryImageScaleUtil__sget_instance()
-func AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this int, p_image int, p_width int, p_height int, p_scaleWidth int, p_scaleHeight int) int:
+func AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this int, p_image int, p_width int, p_height int, p_scaleWidth int, p_scaleHeight int) int:
     var l_image int = p_image
     var l_width int = p_width
     var l_height int = p_height
@@ -58,7 +58,7 @@ func AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this int, p_image i
     else:
         l_scaledImage = l_image
     return l_scaledImage
-func AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this int, p_baseImageAnimationFactory int) int:
+func AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(this int, p_baseImageAnimationFactory int) int:
     var l_baseImageAnimationFactory int = p_baseImageAnimationFactory
     var l_scaleProperties int = jm_getScalePropertiesP_0(l_baseImageAnimationFactory)
     if (0 != jexc):

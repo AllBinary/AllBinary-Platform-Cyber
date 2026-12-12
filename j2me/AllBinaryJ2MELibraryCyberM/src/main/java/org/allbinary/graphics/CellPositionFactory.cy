@@ -75,20 +75,20 @@ func CellPositionFactory__m_init_2__pII(this int, p_columns int, p_rows int) int
     CellPositionFactory__uset_rows(this, l_rows)
     if true:
         var l_column int = 0
-        var jfirst_N68153 bool = true
+        var jfirst_N67260 bool = true
         while true:
-            if (not jfirst_N68153):
+            if (not jfirst_N67260):
                 l_column = ji((l_column + 1))
-            jfirst_N68153 = false
+            jfirst_N67260 = false
             if (not jt(jb((l_column < l_columns)))):
                 break
             if true:
                 var l_row int = 0
-                var jfirst_N68161 bool = true
+                var jfirst_N67268 bool = true
                 while true:
-                    if (not jfirst_N68161):
+                    if (not jfirst_N67268):
                         l_row = ji((l_row + 1))
-                    jfirst_N68161 = false
+                    jfirst_N67268 = false
                     if (not jt(jb((l_row < l_rows)))):
                         break
                     jm_createInstance_2__hII(this, l_column, l_row)
@@ -103,7 +103,10 @@ func CellPositionFactory__m_getInstanceColRow_2__pII(this int, p_i_column int, p
     var l_i_column int = p_i_column
     var l_i_row int = p_i_row
     while true:
-        return jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+        var jreturn_N67512 int = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+        if (jexc != 0):
+            break
+        return jreturn_N67512
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

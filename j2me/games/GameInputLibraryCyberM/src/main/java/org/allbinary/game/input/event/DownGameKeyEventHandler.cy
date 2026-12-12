@@ -62,11 +62,11 @@ func DownGameKeyEventHandler__m_removeAllListeners_0(this int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-        var jfirst_N67439 bool = true
+        var jfirst_N67113 bool = true
         while true:
-            if (not jfirst_N67439):
+            if (not jfirst_N67113):
                 l_index = ji((l_index - 1))
-            jfirst_N67439 = false
+            jfirst_N67113 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_removeAllListeners_0(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index))
@@ -75,18 +75,18 @@ func DownGameKeyEventHandler__m_removeAllListeners_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_eventListenerInterface int) int:
+func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-        var jfirst_N67640 bool = true
+        var jfirst_N67314 bool = true
         while true:
-            if (not jfirst_N67640):
+            if (not jfirst_N67314):
                 l_index = ji((l_index - 1))
-            jfirst_N67640 = false
+            jfirst_N67314 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
@@ -95,18 +95,18 @@ func DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this int, p_e
     if (0 != jexc):
         return 0
     return 0
-func DownGameKeyEventHandler__m_removeListener_1__pO(this int, p_eventListenerInterface int) int:
+func DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this int, p_eventListenerInterface int) int:
     var l_eventListenerInterface int = p_eventListenerInterface
     DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-        var jfirst_N67872 bool = true
+        var jfirst_N67546 bool = true
         while true:
-            if (not jfirst_N67872):
+            if (not jfirst_N67546):
                 l_index = ji((l_index - 1))
-            jfirst_N67872 = false
+            jfirst_N67546 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)

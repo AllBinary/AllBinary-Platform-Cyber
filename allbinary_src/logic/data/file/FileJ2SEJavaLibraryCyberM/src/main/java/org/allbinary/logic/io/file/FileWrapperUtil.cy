@@ -30,11 +30,11 @@ func FileWrapperUtil__s_wrapFiles_1__pA(p_files int) int:
             break
         if true:
             var l_index int = ji((jr_alen(l_files) - 1))
-            var jfirst_N67319 bool = true
+            var jfirst_N66825 bool = true
             while true:
-                if (not jfirst_N67319):
+                if (not jfirst_N66825):
                     l_index = ji((l_index - 1))
-                jfirst_N67319 = false
+                jfirst_N66825 = false
                 if (not jt(jb((l_index >= 0)))):
                     break
                 jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)))
@@ -42,7 +42,10 @@ func FileWrapperUtil__s_wrapFiles_1__pA(p_files int) int:
                     break
         if (0 != jexc):
             break
-        return l_abFileArray
+        var jreturn_N66992 int = l_abFileArray
+        if (jexc != 0):
+            break
+        return jreturn_N66992
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -57,7 +60,10 @@ func FileWrapperUtil__s_wrapFile_1__pO(p_file int) int:
     FileWrapperUtil__clinit()
     var l_file int = p_file
     while true:
-        return AbFile__new_1(l_file)
+        var jreturn_N67184 int = AbFile__new_1(l_file)
+        if (jexc != 0):
+            break
+        return jreturn_N67184
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

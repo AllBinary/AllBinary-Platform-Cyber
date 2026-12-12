@@ -9,7 +9,7 @@ func OpenGLESGL10Image__clinit() int:
     OpenGLESImage__clinit()
     return 0
 func OpenGLESGL10Image__initFields(this int) int:
-    OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     OpenGLESGL10Image__uset_realOpenGLESImageDraw(this, OpenGLESGL10Image_1__new_1(this))
@@ -67,7 +67,7 @@ func OpenGLESGL10Image__m_initVertices_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL10Image__m_set_1__pO(this int, p_gl int) int:
+func OpenGLESGL10Image__m_set_1__pO__xGL(this int, p_gl int) int:
     var l_gl int = p_gl
     var l_gl10 int = l_gl
     if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)):
@@ -82,7 +82,7 @@ func OpenGLESGL10Image__m_set_1__pO(this int, p_gl int) int:
         if (0 != jexc):
             return 0
     return 0
-func OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_viewHeight int = p_viewHeight
     var l_x_src int = p_x_src
@@ -96,7 +96,7 @@ func OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHei
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL10Image__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_x int = p_x
     var l_y int = p_y
@@ -123,13 +123,13 @@ func OpenGLESGL10Image_1__initFields(this int) int:
     OpenGLESGL10Image_1__uset_regionTextureRectangleFloatArray(this, jr_newArray(8))
     if (0 != jexc):
         return 0
-    OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     OpenGLESGL10Image_1__uset_regionRectangleFloatArray(this, jr_arrayOf(List[any]{jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0)}))
     if (0 != jexc):
         return 0
-    OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
+    OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0())))
     if (0 != jexc):
         return 0
     OpenGLESGL10Image_1__uset_openGLESImageProperties(this, OpenGLESGL10Image_1__uget_openGLESImageProperties(this))
@@ -146,7 +146,7 @@ func OpenGLESGL10Image_1__new_1(p_jouter int) int:
     if (0 != jexc):
         return 0
     return this
-func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this int, p_gl int, p_viewHeight int, p_x_src int, p_y_src int, p_width int, p_height int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_viewHeight int = p_viewHeight
     var l_x_src int = p_x_src
@@ -220,10 +220,10 @@ func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewH
     jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))))
     if (0 != jexc):
         return 0
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if (0 != jexc):
         return 0
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if (0 != jexc):
         return 0
     jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
@@ -275,7 +275,7 @@ func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this int, p_gl int, p_viewH
     if (0 != jexc):
         return 0
     return 0
-func OpenGLESGL10Image_1__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, p_z int) int:
+func OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int(this int, p_gl int, p_x int, p_y int, p_z int) int:
     var l_gl int = p_gl
     var l_x int = p_x
     var l_y int = p_y
@@ -335,10 +335,10 @@ func OpenGLESGL10Image_1__m_draw_4__pOIII(this int, p_gl int, p_x int, p_y int, 
     if (0 != jexc):
         return 0
     var l_imageProcessor int = OpenGLESGL10Image_1__uget_imageProcessor(this)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if (0 != jexc):
         return 0
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if (0 != jexc):
         return 0
     jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))

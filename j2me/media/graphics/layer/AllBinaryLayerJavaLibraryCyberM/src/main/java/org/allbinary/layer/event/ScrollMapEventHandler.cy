@@ -34,7 +34,7 @@ func ScrollMapEventHandler__new_0() int:
 func ScrollMapEventHandler__s_getInstance_0() int:
     ScrollMapEventHandler__clinit()
     return ScrollMapEventHandler__sget_SINGLETON()
-func ScrollMapEventHandler__m_process_2__pOO(this int, p_eventObject int, p_eventListenerInterface int) int:
+func ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this int, p_eventObject int, p_eventListenerInterface int) int:
     var l_eventObject int = p_eventObject
     var l_eventListenerInterface int = p_eventListenerInterface
     var l_scrollMapEventListenerInterface int = (l_eventListenerInterface)

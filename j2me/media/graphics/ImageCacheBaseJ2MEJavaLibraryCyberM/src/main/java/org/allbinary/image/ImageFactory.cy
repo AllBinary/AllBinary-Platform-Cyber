@@ -41,14 +41,14 @@ func ImageFactory__m_createImage_3__pSII(this int, p_caller int, p_width int, p_
     var l_width int = p_width
     var l_height int = p_height
     return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height)
-func ImageFactory__m_createImageFromInputStream_2__pOO(this int, p_key int, p_inputStream int) int:
+func ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this int, p_key int, p_inputStream int) int:
     var l_key int = p_key
     var l_inputStream int = p_inputStream
     var l_image int = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     if (0 != jexc):
         return 0
     return l_image
-func ImageFactory__m_createImageFromInputStream_1__pO(this int, p_inputStream int) int:
+func ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this int, p_inputStream int) int:
     var l_inputStream int = p_inputStream
     return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
 

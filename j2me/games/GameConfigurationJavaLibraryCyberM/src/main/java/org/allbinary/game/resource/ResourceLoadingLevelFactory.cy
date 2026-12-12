@@ -59,11 +59,11 @@ func ResourceLoadingLevelFactory__m_getLevelString_1__pI(this int, p_level int) 
     var l_level int = p_level
     if true:
         var l_index int = 0
-        var jfirst_N66737 bool = true
+        var jfirst_N67550 bool = true
         while true:
-            if (not jfirst_N66737):
+            if (not jfirst_N67550):
                 l_index = ji((l_index + 1))
-            jfirst_N66737 = false
+            jfirst_N67550 = false
             if (not jt(jb((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))))):
                 break
             if jt(jb(jr_ieq(l_level, jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))))):

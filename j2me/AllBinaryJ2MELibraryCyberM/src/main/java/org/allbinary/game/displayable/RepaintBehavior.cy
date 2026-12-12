@@ -40,10 +40,10 @@ func RepaintBehavior__new_0() int:
 func RepaintBehavior__s_getInstance_0() int:
     RepaintBehavior__clinit()
     return RepaintBehavior__sget_instance()
-func RepaintBehavior__m_repaint_1__pO(this int, p_canvas int) int:
+func RepaintBehavior__m_repaint_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     return 0
-func RepaintBehavior__m_onChangeRepaint_1__pO(this int, p_canvas int) int:
+func RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this int, p_canvas int) int:
     var l_canvas int = p_canvas
     var l_features int = Features__s_getInstance_0()
     if (0 != jexc):

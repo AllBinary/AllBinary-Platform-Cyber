@@ -33,7 +33,7 @@ func ItemIndexDx__new_0() int:
 func ItemIndexDx__s_getInstance_0() int:
     ItemIndexDx__clinit()
     return ItemIndexDx__sget_instance()
-func ItemIndexDx__m_getDx_4__pIOII(this int, p_index int, p_item int, p_dx int, p_dy int) int:
+func ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this int, p_index int, p_item int, p_dx int, p_dy int) int:
     var l_index int = p_index
     var l_item int = p_item
     var l_dx int = p_dx

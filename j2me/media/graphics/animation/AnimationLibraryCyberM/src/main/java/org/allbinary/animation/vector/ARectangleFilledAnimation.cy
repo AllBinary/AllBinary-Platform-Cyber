@@ -25,7 +25,7 @@ func ARectangleFilledAnimation__new_0() int:
     return this
 func ARectangleFilledAnimation__m_nextFrame_0(this int) int:
     return 0
-func ARectangleFilledAnimation__m_paintXY_3__pOII(this int, p_graphics int, p_unusedX int, p_unusedY int) int:
+func ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_unusedX int, p_unusedY int) int:
     var l_graphics int = p_graphics
     var l_unusedX int = p_unusedX
     var l_unusedY int = p_unusedY

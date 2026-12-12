@@ -68,7 +68,7 @@ func InGameOptionsForm__new_4(p_commandListener int, p_title int, p_backgrounBas
     if (0 != jexc):
         return 0
     return this
-func InGameOptionsForm__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):

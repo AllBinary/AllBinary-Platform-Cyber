@@ -44,7 +44,7 @@ func InGameOptionsFormFactory__s_getInstance_0() int:
         if (0 != jexc):
             return 0
     return InGameOptionsFormFactory__sget_instance()
-func InGameOptionsFormFactory__m_init_5__pOOSOO(this int, p_commandListener int, p_initInterface int, p_title int, p_backgrounBasicColor int, p_foregroundBasicColor int) int:
+func InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this int, p_commandListener int, p_initInterface int, p_title int, p_backgrounBasicColor int, p_foregroundBasicColor int) int:
     var l_commandListener int = p_commandListener
     var l_initInterface int = p_initInterface
     var l_title int = p_title

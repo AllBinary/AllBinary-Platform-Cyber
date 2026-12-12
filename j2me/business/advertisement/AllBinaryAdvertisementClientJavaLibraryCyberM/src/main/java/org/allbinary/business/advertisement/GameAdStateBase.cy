@@ -28,10 +28,10 @@ func GameAdStateBase__new_1(p_adConfiguration int) int:
     if (0 != jexc):
         return 0
     return this
-func GameAdStateBase__m_initViewArray_1__pA(this int, p_viewArray int) int:
+func GameAdStateBase__m_initViewArray_1__pA__xAnyA(this int, p_viewArray int) int:
     var l_viewArray int = p_viewArray
     return 0
-func GameAdStateBase__m_onStart_1__pO(this int, p_anyType int) int:
+func GameAdStateBase__m_onStart_1__pO__xAny(this int, p_anyType int) int:
     var l_anyType int = p_anyType
     jm_init_0(this)
     if (0 != jexc):
@@ -48,13 +48,13 @@ func GameAdStateBase__m_show_0(this int) int:
     return 0
 func GameAdStateBase__m_hide_0(this int) int:
     return 0
-func GameAdStateBase__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func GameAdStateBase__m_processAdState_2__pOO(this int, p_gameState int, p_gameType int) int:
+func GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this int, p_gameState int, p_gameType int) int:
     var l_gameState int = p_gameState
     var l_gameType int = p_gameType
     return 0

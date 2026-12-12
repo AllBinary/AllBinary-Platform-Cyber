@@ -61,13 +61,13 @@ func MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this int, p_range int)
     else:
         return jm_abs_1__hI(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI(this, l_range))
     return 0
-func MyRandomFactory__m_shuffle_1__pA(this int, p_intArray int) int:
+func MyRandomFactory__m_shuffle_1__pA__xintA(this int, p_intArray int) int:
     var l_intArray int = p_intArray
-    jm_shuffleTotal_2__hAI(this, l_intArray, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji((jr_alen(l_intArray) * 7)))
     if (0 != jexc):
         return 0
     return 0
-func MyRandomFactory__m_shuffleTotal_2__pAI(this int, p_intArray int, p_shuffleTotal int) int:
+func MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this int, p_intArray int, p_shuffleTotal int) int:
     var l_intArray int = p_intArray
     var l_shuffleTotal int = p_shuffleTotal
     var l_size int = jr_alen(l_intArray)
@@ -76,11 +76,11 @@ func MyRandomFactory__m_shuffleTotal_2__pAI(this int, p_intArray int, p_shuffleT
     var l_value int = 0
     if true:
         var l_index int = 0
-        var jfirst_N68038 bool = true
+        var jfirst_N69133 bool = true
         while true:
-            if (not jfirst_N68038):
+            if (not jfirst_N69133):
                 l_index = ji((l_index + 1))
-            jfirst_N68038 = false
+            jfirst_N69133 = false
             if (not jt(jb((l_index < l_shuffleTotal)))):
                 break
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size)
@@ -101,14 +101,14 @@ func MyRandomFactory__m_shuffleTotal_2__pAI(this int, p_intArray int, p_shuffleT
     if (0 != jexc):
         return 0
     return 0
-func MyRandomFactory__m_shuffle2_2__pAA(this int, p_intArray int, p_intArray2 int) int:
+func MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this int, p_intArray int, p_intArray2 int) int:
     var l_intArray int = p_intArray
     var l_intArray2 int = p_intArray2
-    jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
     if (0 != jexc):
         return 0
     return 0
-func MyRandomFactory__m_shuffle2Total_3__pAAI(this int, p_intArray int, p_intArray2 int, p_shuffleTotal int) int:
+func MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this int, p_intArray int, p_intArray2 int, p_shuffleTotal int) int:
     var l_intArray int = p_intArray
     var l_intArray2 int = p_intArray2
     var l_shuffleTotal int = p_shuffleTotal
@@ -119,11 +119,11 @@ func MyRandomFactory__m_shuffle2Total_3__pAAI(this int, p_intArray int, p_intArr
     var l_value2 int = 0
     if true:
         var l_index int = 0
-        var jfirst_N68683 bool = true
+        var jfirst_N69778 bool = true
         while true:
-            if (not jfirst_N68683):
+            if (not jfirst_N69778):
                 l_index = ji((l_index + 1))
-            jfirst_N68683 = false
+            jfirst_N69778 = false
             if (not jt(jb((l_index < l_shuffleTotal)))):
                 break
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size)
@@ -168,11 +168,11 @@ func MyRandomFactory__s_main_1__pA(p_args int) int:
     var l_size2 int = 100
     if true:
         var l_index int = 0
-        var jfirst_N69370 bool = true
+        var jfirst_N70465 bool = true
         while true:
-            if (not jfirst_N69370):
+            if (not jfirst_N70465):
                 l_index = ji((l_index + 1))
-            jfirst_N69370 = false
+            jfirst_N70465 = false
             if (not jt(jb((l_index < l_size2)))):
                 break
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps))
@@ -195,11 +195,11 @@ func MyRandomFactory__s_main_1__pA(p_args int) int:
     var l_size int = jr_alen(l_intArray)
     if true:
         var l_index int = 0
-        var jfirst_N69761 bool = true
+        var jfirst_N70856 bool = true
         while true:
-            if (not jfirst_N69761):
+            if (not jfirst_N70856):
                 l_index = ji((l_index + 1))
-            jfirst_N69761 = false
+            jfirst_N70856 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(l_intArray, l_index, l_index)
@@ -210,16 +210,16 @@ func MyRandomFactory__s_main_1__pA(p_args int) int:
                 break
     if (0 != jexc):
         return 0
-    jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+    jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
     if (0 != jexc):
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N69948 bool = true
+        var jfirst_N71043 bool = true
         while true:
-            if (not jfirst_N69948):
+            if (not jfirst_N71043):
                 l_index = ji((l_index + 1))
-            jfirst_N69948 = false
+            jfirst_N71043 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps))
@@ -235,11 +235,11 @@ func MyRandomFactory__s_main_1__pA(p_args int) int:
         return 0
     if true:
         var l_index int = 0
-        var jfirst_N70182 bool = true
+        var jfirst_N71277 bool = true
         while true:
-            if (not jfirst_N70182):
+            if (not jfirst_N71277):
                 l_index = ji((l_index + 1))
-            jfirst_N70182 = false
+            jfirst_N71277 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps))
@@ -253,21 +253,21 @@ func MyRandomFactory__s_main_1__pA(p_args int) int:
     var l_found int = 0
     if true:
         var l_index int = 0
-        var jfirst_N70400 bool = true
+        var jfirst_N71495 bool = true
         while true:
-            if (not jfirst_N70400):
+            if (not jfirst_N71495):
                 l_index = ji((l_index + 1))
-            jfirst_N70400 = false
+            jfirst_N71495 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             l_found = 0
             if true:
                 var l_index2 int = 0
-                var jfirst_N70429 bool = true
+                var jfirst_N71524 bool = true
                 while true:
-                    if (not jfirst_N70429):
+                    if (not jfirst_N71524):
                         l_index2 = ji((l_index2 + 1))
-                    jfirst_N70429 = false
+                    jfirst_N71524 = false
                     if (not jt(jb((l_index2 < l_size)))):
                         break
                     if jt(jb(jr_ieq(jr_aget(l_intArray, l_index2), l_index))):

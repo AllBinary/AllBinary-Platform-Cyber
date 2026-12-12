@@ -49,7 +49,7 @@ func CollidableWeaponBehavior__new_1(p_collidable int) int:
     if (0 != jexc):
         return 0
     return this
-func CollidableWeaponBehavior__m_init_1__pO(this int, p_sourceLayerInterface int) int:
+func CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer(this int, p_sourceLayerInterface int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     jm_setCollided_1__hZ(this, 0)
     if (0 != jexc):
@@ -58,14 +58,14 @@ func CollidableWeaponBehavior__m_init_1__pO(this int, p_sourceLayerInterface int
     if (0 != jexc):
         return 0
     return 0
-func CollidableWeaponBehavior__m_isCollision_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
+func CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
     if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)):
         if jt(jb((not jr_ieq(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0), jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))):
             return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     return 0
-func CollidableWeaponBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_collisionLayer int) int:
+func CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this int, p_ownerLayer int, p_collisionLayer int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collisionLayer int = p_collisionLayer
     CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
@@ -73,7 +73,7 @@ func CollidableWeaponBehavior__m_collide_2__pOO(this int, p_ownerLayer int, p_co
         return 0
     CollidableWeaponBehavior__uset_collided(this, 1)
     return 0
-func CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)):
@@ -82,7 +82,7 @@ func CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this int, p_ownerLa
             if jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)):
                 return 1
     return 0
-func CollidableWeaponBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
+func CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this int, p_ownerLayer int, p_collidableInterfaceCompositeInterface int) int:
     var l_ownerLayer int = p_ownerLayer
     var l_collidableInterfaceCompositeInterface int = p_collidableInterfaceCompositeInterface
     var l_ownerDamageableInterface int = l_ownerLayer
@@ -92,7 +92,7 @@ func CollidableWeaponBehavior__m_collideInterface_2__pOO(this int, p_ownerLayer 
         return 0
     CollidableWeaponBehavior__uset_collided(this, 1)
     return 0
-func CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(this int, p_layerInterface int) int:
+func CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())
 func CollidableWeaponBehavior__m_isCollided_0(this int) int:

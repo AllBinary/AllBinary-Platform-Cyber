@@ -40,7 +40,7 @@ func DestroyedLayerProcessor__s_init_0() int:
 func DestroyedLayerProcessor__s_getInstance_0() int:
     DestroyedLayerProcessor__clinit()
     return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR()
-func DestroyedLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager int) int:
+func DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_list int = jm_getList_0(this)
     if (0 != jexc):
@@ -58,11 +58,11 @@ func DestroyedLayerProcessor__m_process_1__pO(this int, p_allBinaryLayerManager 
     var l_layerInterface int = 0
     if true:
         var l_index int = 0
-        var jfirst_N74046 bool = true
+        var jfirst_N75570 bool = true
         while true:
-            if (not jfirst_N74046):
+            if (not jfirst_N75570):
                 l_index = ji((l_index + 1))
-            jfirst_N74046 = false
+            jfirst_N75570 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             var l_layerInterfaceCanBeNull int = jr_aget(jgetf_objectArray(l_list), l_index)

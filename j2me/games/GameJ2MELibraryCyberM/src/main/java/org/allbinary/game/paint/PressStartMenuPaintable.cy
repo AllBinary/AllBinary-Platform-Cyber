@@ -53,7 +53,7 @@ func PressStartMenuPaintable__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func PressStartMenuPaintable__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     var l_font int = jm_getFont_0(l_graphics)
     if (0 != jexc):
@@ -68,7 +68,7 @@ func PressStartMenuPaintable__m_updateMeasurement_1__pO(this int, p_graphics int
     if (0 != jexc):
         return 0
     return 0
-func PressStartMenuPaintable__m_paint_1__pO(this int, p_graphics int) int:
+func PressStartMenuPaintable__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     if jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))):
         if jt(jm_isFlash_0(this)):

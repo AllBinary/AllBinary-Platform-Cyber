@@ -30,13 +30,13 @@ func NullClip__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func NullClip__m_open_4__pOAII(this int, p_format int, p_data int, p_offset int, p_bufferSize int) int:
+func NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this int, p_format int, p_data int, p_offset int, p_bufferSize int) int:
     var l_format int = p_format
     var l_data int = p_data
     var l_offset int = p_offset
     var l_bufferSize int = p_bufferSize
     return 0
-func NullClip__m_open_1__pO(this int, p_stream int) int:
+func NullClip__m_open_1__pO__xAudioInputStream(this int, p_stream int) int:
     var l_stream int = p_stream
     return 0
 func NullClip__m_getFrameLength_0(this int) int:
@@ -83,7 +83,7 @@ func NullClip__m_getMicrosecondPosition_0(this int) int:
 func NullClip__m_getLevel_0(this int) int:
     return jd(0.0)
 func NullClip__m_getLineInfo_0(this int) int:
-    return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+    return Info__new_2(jr_classObject(jclass(this)), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
 func NullClip__m_open_0(this int) int:
     return 0
 func NullClip__m_close_0(this int) int:
@@ -92,16 +92,16 @@ func NullClip__m_isOpen_0(this int) int:
     return 0
 func NullClip__m_getControls_0(this int) int:
     return jr_newArray(0)
-func NullClip__m_isControlSupported_1__pO(this int, p_control int) int:
+func NullClip__m_isControlSupported_1__pO__xType(this int, p_control int) int:
     var l_control int = p_control
     return 0
-func NullClip__m_getControl_1__pO(this int, p_control int) int:
+func NullClip__m_getControl_1__pO__xType(this int, p_control int) int:
     var l_control int = p_control
     return NullClip__sget_NULL_CONTROL()
-func NullClip__m_addLineListener_1__pO(this int, p_listener int) int:
+func NullClip__m_addLineListener_1__pO__xLineListener(this int, p_listener int) int:
     var l_listener int = p_listener
     return 0
-func NullClip__m_removeLineListener_1__pO(this int, p_listener int) int:
+func NullClip__m_removeLineListener_1__pO__xLineListener(this int, p_listener int) int:
     var l_listener int = p_listener
     return 0
 

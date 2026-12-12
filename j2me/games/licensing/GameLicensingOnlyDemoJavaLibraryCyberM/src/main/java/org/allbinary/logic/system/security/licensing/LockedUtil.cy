@@ -35,7 +35,7 @@ func LockedUtil__s_getInstance_0() int:
     return LockedUtil__sget_instance()
 func LockedUtil__m_isLocked_0(this int) int:
     return 1
-func LockedUtil__m_isLockedFeature_1__pO(this int, p_lockableFeatrue int) int:
+func LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this int, p_lockableFeatrue int) int:
     var l_lockableFeatrue int = p_lockableFeatrue
     return 1
 

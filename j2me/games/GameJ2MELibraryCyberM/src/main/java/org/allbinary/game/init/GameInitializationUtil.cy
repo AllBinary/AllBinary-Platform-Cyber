@@ -34,7 +34,7 @@ func GameInitializationUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func GameInitializationUtil__m_initDemo_3__pOOO(this int, p_abeClientInformation int, p_canvas int, p_gameInitializationInterfaceFactoryInterface int) int:
+func GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this int, p_abeClientInformation int, p_canvas int, p_gameInitializationInterfaceFactoryInterface int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_canvas int = p_canvas
     var l_gameInitializationInterfaceFactoryInterface int = p_gameInitializationInterfaceFactoryInterface
@@ -56,7 +56,7 @@ func GameInitializationUtil__m_initDemo_3__pOOO(this int, p_abeClientInformation
             var l_resourceLoadingLevelFactory int = ResourceLoadingLevelFactory__s_getInstance_0()
             if (0 != jexc):
                 return 0
-            jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))
+            jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))
             if (0 != jexc):
                 return 0
             jm_setResourceLoadingLevel_1__hU(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))
@@ -70,7 +70,7 @@ func GameInitializationUtil__m_initDemo_3__pOOO(this int, p_abeClientInformation
         if (0 != jexc):
             return 0
     return 0
-func GameInitializationUtil__m_initGame_3__pOOO(this int, p_abeClientInformation int, p_canvas int, p_gameInitializationInterfaceFactoryInterface int) int:
+func GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this int, p_abeClientInformation int, p_canvas int, p_gameInitializationInterfaceFactoryInterface int) int:
     var l_abeClientInformation int = p_abeClientInformation
     var l_canvas int = p_canvas
     var l_gameInitializationInterfaceFactoryInterface int = p_gameInitializationInterfaceFactoryInterface
@@ -81,7 +81,7 @@ func GameInitializationUtil__m_initGame_3__pOOO(this int, p_abeClientInformation
         var l_resourceLoadingLevelFactory int = ResourceLoadingLevelFactory__s_getInstance_0()
         if (0 != jexc):
             return 0
-        jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))
+        jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))
         if (0 != jexc):
             return 0
         jm_setResourceLoadingLevel_1__hU(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))

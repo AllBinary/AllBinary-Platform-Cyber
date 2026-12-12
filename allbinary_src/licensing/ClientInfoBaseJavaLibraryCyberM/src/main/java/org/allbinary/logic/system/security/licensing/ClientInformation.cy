@@ -98,7 +98,7 @@ func ClientInformation__m_toHashtable_0(this int) int:
     jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSARCH(l_abeClientInformationData), jm_getArch_0(l_genericOperatingSystem))
     if (0 != jexc):
         return 0
-    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem))
+    jm_put_2__hSU__xString_String(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem))
     if (0 != jexc):
         return 0
     jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem))
@@ -121,7 +121,7 @@ func ClientInformation__m_isSameId_1__pS(this int, p_alicenseId int) int:
     else:
         return 0
     return 0
-func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this int, p_list int) int:
+func ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this int, p_list int) int:
     var l_list int = p_list
     var l_size int = ji((jm_size_0(l_list) - 1))
     if (0 != jexc):
@@ -133,11 +133,11 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this int, p_list i
         return 1
     if true:
         var l_index int = l_size
-        var jfirst_N89900 bool = true
+        var jfirst_N91239 bool = true
         while true:
-            if (not jfirst_N89900):
+            if (not jfirst_N91239):
                 l_index = ji((l_index - 1))
-            jfirst_N89900 = false
+            jfirst_N91239 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             var l_newServerName int = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -145,11 +145,11 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this int, p_list i
                 break
             if true:
                 var l_index2 int = l_currentSize
-                var jfirst_N89982 bool = true
+                var jfirst_N91321 bool = true
                 while true:
-                    if (not jfirst_N89982):
+                    if (not jfirst_N91321):
                         l_index2 = ji((l_index2 - 1))
-                    jfirst_N89982 = false
+                    jfirst_N91321 = false
                     if (not jt(jb((l_index2 >= 0)))):
                         break
                     var l_nextOldServerName int = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
@@ -168,7 +168,7 @@ func ClientInformation__m_setHardSale_1__pZ(this int, p_hardSale int) int:
     return 0
 func ClientInformation__m_isHardSale_0(this int) int:
     return ClientInformation__uget_hardSale(this)
-func ClientInformation__m_setOperatingSystemInterface_1__pO(this int, p_operatingSystemInterface int) int:
+func ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this int, p_operatingSystemInterface int) int:
     var l_operatingSystemInterface int = p_operatingSystemInterface
     ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
     return 0
@@ -176,7 +176,7 @@ func ClientInformation__m_setLicenseId_1__pS(this int, p_licenseId int) int:
     var l_licenseId int = p_licenseId
     ClientInformation__uset_licenseId(this, l_licenseId)
     return 0
-func ClientInformation__m_setLicenseServers_1__pO(this int, p_licenseServers int) int:
+func ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this int, p_licenseServers int) int:
     var l_licenseServers int = p_licenseServers
     ClientInformation__uset_licenseServers(this, l_licenseServers)
     return 0

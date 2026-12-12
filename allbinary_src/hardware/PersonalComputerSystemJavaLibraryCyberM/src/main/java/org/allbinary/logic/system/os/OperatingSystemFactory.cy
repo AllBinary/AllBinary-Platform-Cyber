@@ -106,7 +106,10 @@ func OperatingSystemFactory__m_getOperatingSystemInstance_0(this int) int:
             jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log)
             if (0 != jexc):
                 break
-        return OperatingSystemFactory__uget_genericOperatingSystem(this)
+        var jreturn_N70235 int = OperatingSystemFactory__uget_genericOperatingSystem(this)
+        if (jexc != 0):
+            break
+        return jreturn_N70235
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0

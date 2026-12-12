@@ -33,34 +33,34 @@ func SpecialGameInput__m_strafeLeft_0(this int) int:
     return 0
 func SpecialGameInput__m_strafeRight_0(this int) int:
     return 0
-func SpecialGameInput__m_fire_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_special1_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_special2_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_special3_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_special4_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_special5_2__pOO(this int, p_layerManager int, p_gameKeyEvent int) int:
+func SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this int, p_layerManager int, p_gameKeyEvent int) int:
     var l_layerManager int = p_layerManager
     var l_gameKeyEvent int = p_gameKeyEvent
     return 0
-func SpecialGameInput__m_paint_1__pO(this int, p_graphics int) int:
+func SpecialGameInput__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func SpecialGameInput__m_paintThreed_1__pO(this int, p_graphics int) int:
+func SpecialGameInput__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

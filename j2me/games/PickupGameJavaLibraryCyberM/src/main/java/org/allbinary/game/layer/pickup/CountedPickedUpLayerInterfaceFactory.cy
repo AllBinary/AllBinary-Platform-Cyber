@@ -44,7 +44,7 @@ func CountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType int, p_iconL
     if (0 != jexc):
         return 0
     return this
-func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
+func CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this int, p_hashtable int, p_x int, p_y int, p_z int) int:
     var l_hashtable int = p_hashtable
     var l_x int = p_x
     var l_y int = p_y

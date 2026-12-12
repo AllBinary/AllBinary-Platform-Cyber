@@ -60,7 +60,7 @@ func LicenseInitInfo__m_addServer_1__pS(this int, p_value int) int:
     return 0
 func LicenseInitInfo__m_getServerList_0(this int) int:
     return LicenseInitInfo__uget_serverList(this)
-func LicenseInitInfo__m_setServerList_1__pO(this int, p_servers int) int:
+func LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this int, p_servers int) int:
     var l_servers int = p_servers
     if jt(jb(jr_ieq(DebugFactory__s_getInstance_0(), NoDebug__s_getInstance_0()))):
         LicenseInitInfo__uset_serverList(this, l_servers)

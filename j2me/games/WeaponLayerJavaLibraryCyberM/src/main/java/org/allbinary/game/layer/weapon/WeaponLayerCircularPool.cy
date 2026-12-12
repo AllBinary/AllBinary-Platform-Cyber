@@ -22,7 +22,7 @@ func WeaponLayerCircularPool__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this int, p_sourceLayerInterface int, p_x int, p_y int, p_z int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreable int) int:
+func WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(this int, p_sourceLayerInterface int, p_x int, p_y int, p_z int, p_angle int, p_otherAngle int, p_weaponProperties int, p_scoreable int) int:
     var l_sourceLayerInterface int = p_sourceLayerInterface
     var l_x int = p_x
     var l_y int = p_y

@@ -40,7 +40,7 @@ func AnalogControllerHelper__new_1(p_reduceTimeFactor int) int:
     if (0 != jexc):
         return 0
     return this
-func AnalogControllerHelper__m_right_2__pOI(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
+func AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     var l_xAnalogValue int = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_rightTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))))
@@ -49,7 +49,7 @@ func AnalogControllerHelper__m_right_2__pOI(this int, p_collidableDestroyableDam
         if (0 != jexc):
             return 0
     return 0
-func AnalogControllerHelper__m_left_2__pOI(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
+func AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     var l_xAnalogValue int = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_leftTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))))
@@ -58,7 +58,7 @@ func AnalogControllerHelper__m_left_2__pOI(this int, p_collidableDestroyableDama
         if (0 != jexc):
             return 0
     return 0
-func AnalogControllerHelper__m_up_2__pOI(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
+func AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     var l_xAnalogValue int = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_upTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))))
@@ -67,7 +67,7 @@ func AnalogControllerHelper__m_up_2__pOI(this int, p_collidableDestroyableDamage
         if (0 != jexc):
             return 0
     return 0
-func AnalogControllerHelper__m_down_2__pOI(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
+func AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this int, p_collidableDestroyableDamageableLayer int, p_xAnalogValue int) int:
     var l_collidableDestroyableDamageableLayer int = p_collidableDestroyableDamageableLayer
     var l_xAnalogValue int = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_downTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))))

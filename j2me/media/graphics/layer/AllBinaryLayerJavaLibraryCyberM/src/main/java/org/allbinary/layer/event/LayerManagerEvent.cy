@@ -31,7 +31,7 @@ func LayerManagerEvent__new_2(p_layerManager int, p_crud int) int:
     return this
 func LayerManagerEvent__m_getLayerInterface_0(this int) int:
     return LayerManagerEvent__uget_layerInterface(this)
-func LayerManagerEvent__m_setLayerInterface_1__pO(this int, p_layerInterface int) int:
+func LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this int, p_layerInterface int) int:
     var l_layerInterface int = p_layerInterface
     LayerManagerEvent__uset_layerInterface(this, l_layerInterface)
     return 0

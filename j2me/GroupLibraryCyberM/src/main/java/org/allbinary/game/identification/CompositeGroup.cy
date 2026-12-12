@@ -36,7 +36,7 @@ func CompositeGroup__m_clear_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func CompositeGroup__m_add_1__pO(this int, p_groupInterface int) int:
+func CompositeGroup__m_add_1__pO__xGroup(this int, p_groupInterface int) int:
     var l_groupInterface int = p_groupInterface
     var l_commonStrings int = CommonStrings__s_getInstance_0()
     if (0 != jexc):
@@ -66,7 +66,7 @@ func CompositeGroup__m_add_1__pO(this int, p_groupInterface int) int:
     if (0 != jexc):
         return 0
     return 0
-func CompositeGroup__m_isInGroup_1__pO(this int, p_groupInterface int) int:
+func CompositeGroup__m_isInGroup_1__pO__xGroup(this int, p_groupInterface int) int:
     var l_groupInterface int = p_groupInterface
     if jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)):
         return 1

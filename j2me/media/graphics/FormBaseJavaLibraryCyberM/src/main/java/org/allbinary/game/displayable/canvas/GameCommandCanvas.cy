@@ -109,7 +109,7 @@ func GameCommandCanvas__new_4(p_cmdListener int, p_name int, p_backgroundBasicCo
     if (0 != jexc):
         return 0
     return this
-func GameCommandCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
+func GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     while true:
         var l_font int = jm_getFont_0(l_graphics)
@@ -143,20 +143,20 @@ func GameCommandCanvas__m_updateMeasurement_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameCommandCanvas__m_onEvent_1__pO(this int, p_eventObject int) int:
+func GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this int, p_eventObject int) int:
     var l_eventObject int = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if (0 != jexc):
         return 0
     return 0
-func GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this int, p_displayChangeEvent int) int:
+func GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this int, p_displayChangeEvent int) int:
     var l_displayChangeEvent int = p_displayChangeEvent
     jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(this)))
     if (0 != jexc):
         return 0
     GameCommandCanvas__uset_myFontProcessor(this, GameCommandCanvas__uget_updateMyFontProcessor(this))
     return 0
-func GameCommandCanvas__m_initCommands_1__pO(this int, p_cmdListener int) int:
+func GameCommandCanvas__m_initCommands_1__pO__xCommandListener(this int, p_cmdListener int) int:
     var l_cmdListener int = p_cmdListener
     jm_removeAllCommands_0(this)
     if (0 != jexc):
@@ -347,7 +347,7 @@ func GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this int, p_keyCode int, p_
     if (0 != jexc):
         return 0
     return 0
-func GameCommandCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func GameCommandCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
     if (0 != jexc):
@@ -359,7 +359,7 @@ func GameCommandCanvas__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func GameCommandCanvas__m_setMenuInputProcessor_1__pO(this int, p_menuInputProcessor int) int:
+func GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this int, p_menuInputProcessor int) int:
     var l_menuInputProcessor int = p_menuInputProcessor
     GameCommandCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0

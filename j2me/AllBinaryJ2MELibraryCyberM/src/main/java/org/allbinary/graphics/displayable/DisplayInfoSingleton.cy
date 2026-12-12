@@ -126,11 +126,11 @@ func DisplayInfoSingleton__init_0(this int) int:
     var l_size int = jr_alen(DisplayInfoSingleton__uget_last(this))
     if true:
         var l_index int = 0
-        var jfirst_N78942 bool = true
+        var jfirst_N74100 bool = true
         while true:
-            if (not jfirst_N78942):
+            if (not jfirst_N74100):
                 l_index = ji((l_index + 1))
-            jfirst_N78942 = false
+            jfirst_N74100 = false
             if (not jt(jb((l_index < l_size)))):
                 break
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)
@@ -359,7 +359,7 @@ func DisplayInfoSingleton__m_processForced_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func DisplayInfoSingleton__m_update_2__pOS(this int, p_displayable int, p_reason int) int:
+func DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this int, p_displayable int, p_reason int) int:
     var l_displayable int = p_displayable
     var l_reason int = p_reason
     var l_aLastWidth int = jm_getWidth_0(l_displayable)
@@ -485,7 +485,7 @@ func DisplayInfoSingleton__m_toString_0(this int) int:
     if (0 != jexc):
         return 0
     return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
-func DisplayInfoSingleton__m_toStringAppend_1__pO(this int, p_stringBuffer int) int:
+func DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this int, p_stringBuffer int) int:
     var l_stringBuffer int = p_stringBuffer
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
     if (0 != jexc):
@@ -562,7 +562,7 @@ func DisplayInfoSingleton__m_toStringAppend_1__pO(this int, p_stringBuffer int) 
     jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this)))
     if (0 != jexc):
         return 0
-    jm_append_1(l_stringBuffer, jr_strOf((if (jt(jm_isPortrait_0(this))) DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this))))
+    jm_append_1__hO(l_stringBuffer, (if (jt(jm_isPortrait_0(this))) DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this)))
     if (0 != jexc):
         return 0
     return jm_toString_0(l_stringBuffer)
@@ -602,7 +602,7 @@ func DisplayInfoSingleton__m_setCustom_2__pII(this int, p_width int, p_height in
     if (0 != jexc):
         return 0
     return 0
-func DisplayInfoSingleton__m_setScalableListener_1__pO(this int, p_scalableListener int) int:
+func DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this int, p_scalableListener int) int:
     var l_scalableListener int = p_scalableListener
     DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)
     return 0

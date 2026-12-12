@@ -57,7 +57,7 @@ func BasicAI__new_2(p_ownerLayerInterface int, p_gameInput int) int:
     if (0 != jexc):
         return 0
     return this
-func BasicAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
     if (0 != jexc):
@@ -66,7 +66,7 @@ func BasicAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
 func BasicAI__m_processKeyAI_1__pI(this int, p_key int) int:
     var l_key int = p_key
     if jt(jb((not jr_ieq(l_key, (-1))))):
-        jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
+        jm_add_1__hU__xGameKeyEvent(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
         if (0 != jexc):
             return 0
     return 0
@@ -81,7 +81,7 @@ func BasicAI__m_getOwnerLayerInterface_0(this int) int:
 func BasicAI__m_getGameInput_0(this int) int:
     return BasicAI__uget_gameInput(this)
 func BasicAI__m_getName_0(this int) int:
-    return jr_classNameOf(this)
+    return jm_getName_0(jr_classObject(jclass(this)))
 func BasicAI__m_toString_0(this int) int:
     var l_stringBuffer int = StringMaker__new_0()
     if (0 != jexc):

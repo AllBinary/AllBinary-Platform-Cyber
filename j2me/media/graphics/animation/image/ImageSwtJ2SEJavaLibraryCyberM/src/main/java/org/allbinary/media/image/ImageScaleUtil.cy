@@ -53,7 +53,7 @@ func ImageScaleUtil__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func ImageScaleUtil__m_createImage2_7__pOODDDDZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int) int:
+func ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int) int:
     var l_imageCache int = p_imageCache
     var l_originalImage int = p_originalImage
     var l_scaleNominatorX int = p_scaleNominatorX
@@ -62,7 +62,7 @@ func ImageScaleUtil__m_createImage2_7__pOODDDDZ(this int, p_imageCache int, p_or
     var l_scaleDenominatorY int = p_scaleDenominatorY
     var l_cached int = p_cached
     return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
-func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int, p_mutable int) int:
+func ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this int, p_imageCache int, p_originalImage int, p_scaleNominatorX int, p_scaleDenominatorX int, p_scaleNominatorY int, p_scaleDenominatorY int, p_cached int, p_mutable int) int:
     var l_imageCache int = p_imageCache
     var l_originalImage int = p_originalImage
     var l_scaleNominatorX int = p_scaleNominatorX
@@ -88,7 +88,7 @@ func ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this int, p_imageCache int, p_o
     if (0 != jexc):
         return 0
     return l_scaledImage
-func ImageScaleUtil__m_scale2_8__pOAAIDDDD(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int) int:
+func ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int) int:
     var l_originalImage int = p_originalImage
     var l_originalImageArray int = p_originalImageArray
     var l_ximageToShowArray int = p_ximageToShowArray
@@ -97,11 +97,11 @@ func ImageScaleUtil__m_scale2_8__pOAAIDDDD(this int, p_originalImage int, p_orig
     var l_scaleY int = p_scaleY
     var l_maxScaleX int = p_maxScaleX
     var l_maxScaleY int = p_maxScaleY
-    jm_scale_9__hOAAIDDDDZ(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1)
+    jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1)
     if (0 != jexc):
         return 0
     return 0
-func ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int, p_mutable int) int:
+func ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(this int, p_originalImage int, p_originalImageArray int, p_ximageToShowArray int, p_unused int, p_scaleX int, p_scaleY int, p_maxScaleX int, p_maxScaleY int, p_mutable int) int:
     var l_originalImage int = p_originalImage
     var l_originalImageArray int = p_originalImageArray
     var l_ximageToShowArray int = p_ximageToShowArray

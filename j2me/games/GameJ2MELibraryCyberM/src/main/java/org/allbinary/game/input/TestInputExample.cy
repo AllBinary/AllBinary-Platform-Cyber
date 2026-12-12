@@ -36,10 +36,10 @@ func TestInputExample__m_strafeLeft_0(this int) int:
     return 0
 func TestInputExample__m_strafeRight_0(this int) int:
     return 0
-func TestInputExample__m_paint_1__pO(this int, p_graphics int) int:
+func TestInputExample__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
-func TestInputExample__m_paintThreed_1__pO(this int, p_graphics int) int:
+func TestInputExample__m_paintThreed_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

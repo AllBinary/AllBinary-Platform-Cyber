@@ -40,7 +40,7 @@ func BouncyCastleProvider__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func BouncyCastleProvider__m_setParameter_2__pSO(this int, p_parameterName int, p_parameter int) int:
+func BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this int, p_parameterName int, p_parameter int) int:
     var l_parameterName int = p_parameterName
     var l_parameter int = p_parameter
     return 0

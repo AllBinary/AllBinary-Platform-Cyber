@@ -69,7 +69,7 @@ func HorizontaRotationManeuverAI__m_transition_0(this int) int:
     if (0 != jexc):
         return 0
     return 0
-func HorizontaRotationManeuverAI__m_processAI_1__pO(this int, p_allBinaryLayerManager int) int:
+func HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this int, p_allBinaryLayerManager int) int:
     var l_allBinaryLayerManager int = p_allBinaryLayerManager
     var l_rotationAnimationInterface int = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))
     var l_angleIncrementInfo int = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))

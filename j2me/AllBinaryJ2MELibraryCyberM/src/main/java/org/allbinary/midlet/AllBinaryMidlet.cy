@@ -63,7 +63,7 @@ func AllBinaryMidlet__new_0() int:
     if (0 != jexc):
         return 0
     return this
-func AllBinaryMidlet__m_setDisplay_1__pO(this int, p_newDisplay int) int:
+func AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this int, p_newDisplay int) int:
     var l_newDisplay int = p_newDisplay
     var l_title int = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     if (0 != jexc):
@@ -129,7 +129,7 @@ func AllBinaryMidlet__m_destroyApp_1__pZ(this int, p_unconditional int) int:
     if (0 != jexc):
         return 0
     return 0
-func AllBinaryMidlet__m_setStartStateHashtable_1__pO(this int, p_hashtable int) int:
+func AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this int, p_hashtable int) int:
     var l_hashtable int = p_hashtable
     jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str('setStartStateHashtable'))
     if (0 != jexc):
@@ -146,7 +146,7 @@ func AllBinaryMidlet__m_getCurrentStateHashtable_0(this int) int:
     if (0 != jexc):
         return 0
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
-func AllBinaryMidlet__m_commandAction_2__pOO(this int, p_command int, p_displayable int) int:
+func AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this int, p_command int, p_displayable int) int:
     var l_command int = p_command
     var l_displayable int = p_displayable
     return 0

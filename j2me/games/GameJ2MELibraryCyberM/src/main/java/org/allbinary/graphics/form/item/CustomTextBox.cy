@@ -113,7 +113,7 @@ func CustomTextBox__m_keyReleasedByDevice_2__pII(this int, p_keyCode int, p_devi
     var l_keyCode int = p_keyCode
     var l_deviceId int = p_deviceId
     return 0
-func CustomTextBox__m_paint_1__pO(this int, p_graphics int) int:
+func CustomTextBox__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this))
     if (0 != jexc):
@@ -135,7 +135,7 @@ func CustomTextBox__m_paint_1__pO(this int, p_graphics int) int:
     if (0 != jexc):
         return 0
     return 0
-func CustomTextBox__m_paintXY_3__pOII(this int, p_graphics int, p_x int, p_y int) int:
+func CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(this int, p_graphics int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_x int = p_x
     var l_y int = p_y

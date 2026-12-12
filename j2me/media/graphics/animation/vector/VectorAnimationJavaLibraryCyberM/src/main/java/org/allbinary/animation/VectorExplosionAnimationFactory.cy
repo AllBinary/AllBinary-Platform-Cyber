@@ -35,7 +35,7 @@ func VectorExplosionAnimationFactory__new_2(p_basicColor int, p_animationBehavio
     if (0 != jexc):
         return 0
     return this
-func VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_animationInterface int) int:
+func VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this int, p_animationInterface int) int:
     var l_animationInterface int = p_animationInterface
     var l_vectorRotationAnimationInterface int = l_animationInterface
     var l_frame int = jm_getFrame_0(l_vectorRotationAnimationInterface)
@@ -48,7 +48,7 @@ func VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this int, p_a
     if (0 != jexc):
         return 0
     return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this)))
-func VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)
     return 0

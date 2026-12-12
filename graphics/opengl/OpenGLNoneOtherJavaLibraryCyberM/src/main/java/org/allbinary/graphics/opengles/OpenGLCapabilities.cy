@@ -73,7 +73,7 @@ func OpenGLCapabilities__new_0() int:
     return this
 func OpenGLCapabilities__m_isInitialized_0(this int) int:
     return 1
-func OpenGLCapabilities__m_initCapabilities_1__pO(this int, p_gl int) int:
+func OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this int, p_gl int) int:
     var l_gl int = p_gl
     return 0
 func OpenGLCapabilities__m_isGlExtensionDrawTexture_0(this int) int:

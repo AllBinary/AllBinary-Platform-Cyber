@@ -33,7 +33,7 @@ func AboutCommandProcessor__new_0() int:
 func AboutCommandProcessor__s_getInstance_0() int:
     AboutCommandProcessor__clinit()
     return AboutCommandProcessor__sget_instance()
-func AboutCommandProcessor__m_process_3__pOOO(this int, p_midletCommandListener int, p_command int, p_canvas int) int:
+func AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this int, p_midletCommandListener int, p_command int, p_canvas int) int:
     var l_midletCommandListener int = p_midletCommandListener
     var l_command int = p_command
     var l_canvas int = p_canvas

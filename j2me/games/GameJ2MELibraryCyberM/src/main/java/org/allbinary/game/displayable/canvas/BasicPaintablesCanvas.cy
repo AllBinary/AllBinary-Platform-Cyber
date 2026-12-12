@@ -20,7 +20,7 @@ func BasicPaintablesCanvas__init_4(this int, p_cmdListener int, p_name int, p_al
         return 0
     BasicPaintablesCanvas__initFields(this)
     BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray)
-    BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+    BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
     if (0 != jexc):
         return 0
     return 0
@@ -31,7 +31,7 @@ func BasicPaintablesCanvas__new_4(p_cmdListener int, p_name int, p_allBinaryGame
     if (0 != jexc):
         return 0
     return this
-func BasicPaintablesCanvas__m_paint_1__pO(this int, p_graphics int) int:
+func BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
     if (0 != jexc):
@@ -41,11 +41,11 @@ func BasicPaintablesCanvas__m_paint_1__pO(this int, p_graphics int) int:
         return 0
     if true:
         var l_index int = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1))
-        var jfirst_N78999 bool = true
+        var jfirst_N87287 bool = true
         while true:
-            if (not jfirst_N78999):
+            if (not jfirst_N87287):
                 l_index = ji((l_index - 1))
-            jfirst_N78999 = false
+            jfirst_N87287 = false
             if (not jt(jb((l_index >= 0)))):
                 break
             jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)

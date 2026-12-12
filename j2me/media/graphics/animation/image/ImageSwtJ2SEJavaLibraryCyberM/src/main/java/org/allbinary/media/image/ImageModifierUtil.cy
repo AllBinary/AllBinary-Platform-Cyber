@@ -43,10 +43,10 @@ func ImageModifierUtil__new_0() int:
 func ImageModifierUtil__s_getInstanceOrCreate_0() int:
     ImageModifierUtil__clinit()
     return ImageModifierUtil__sget_instance()
-func ImageModifierUtil__m_setBasicColorP_1__pO(this int, p_basicColor int) int:
+func ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this int, p_basicColor int) int:
     var l_basicColor int = p_basicColor
     return 0
-func ImageModifierUtil__m_setColor_4__pOOIO(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_basicColor int) int:
+func ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_basicColor int) int:
     var l_unusedOriginalImage int = p_unusedOriginalImage
     var l_image int = p_image
     var l_imageIndex int = p_imageIndex
@@ -81,20 +81,20 @@ func ImageModifierUtil__m_setColor_4__pOOIO(this int, p_unusedOriginalImage int,
         var l_index3 int = 0
         if true:
             var l_index int = 0
-            var jfirst_N74799 bool = true
+            var jfirst_N72441 bool = true
             while true:
-                if (not jfirst_N74799):
+                if (not jfirst_N72441):
                     l_index = ji((l_index + 1))
-                jfirst_N74799 = false
+                jfirst_N72441 = false
                 if (not jt(jb((l_index < l_width)))):
                     break
                 if true:
                     var l_index2 int = 0
-                    var jfirst_N74807 bool = true
+                    var jfirst_N72449 bool = true
                     while true:
-                        if (not jfirst_N74807):
+                        if (not jfirst_N72449):
                             l_index2 = ji((l_index2 + 1))
-                        jfirst_N74807 = false
+                        jfirst_N72449 = false
                         if (not jt(jb((l_index2 < l_height)))):
                             break
                         l_index3 = ji(((ji((l_index2 * jgetf_bytesPerLine(l_imageData)))) + (ji((l_index * 4)))))
@@ -122,7 +122,7 @@ func ImageModifierUtil__m_setColor_4__pOOIO(this int, p_unusedOriginalImage int,
         if (0 != jexc):
             return 0
     return 0
-func ImageModifierUtil__m_changeColor_4__pOOIO(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_basicColor int) int:
+func ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_basicColor int) int:
     var l_unusedOriginalImage int = p_unusedOriginalImage
     var l_image int = p_image
     var l_imageIndex int = p_imageIndex
@@ -170,11 +170,11 @@ func ImageModifierUtil__m_changeColor_4__pOOIO(this int, p_unusedOriginalImage i
         var l_size int = jr_alen(jgetf_data(l_imageData))
         if true:
             var l_index int = 0
-            var jfirst_N76794 bool = true
+            var jfirst_N74436 bool = true
             while true:
-                if (not jfirst_N76794):
+                if (not jfirst_N74436):
                     l_index = ji((l_index + 4))
-                jfirst_N76794 = false
+                jfirst_N74436 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_rx = jishl(((jr_aget(jgetf_data(l_imageData), l_index) & 0xFF)), 16)
@@ -201,7 +201,7 @@ func ImageModifierUtil__m_changeColor_4__pOOIO(this int, p_unusedOriginalImage i
         if (0 != jexc):
             return 0
     return 0
-func ImageModifierUtil__m_setAlpha_4__pOOII(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_alphaInt int) int:
+func ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this int, p_unusedOriginalImage int, p_image int, p_imageIndex int, p_alphaInt int) int:
     var l_unusedOriginalImage int = p_unusedOriginalImage
     var l_image int = p_image
     var l_imageIndex int = p_imageIndex
@@ -220,7 +220,7 @@ func ImageModifierUtil__m_setAlpha_4__pOOII(this int, p_unusedOriginalImage int,
     if (0 != jexc):
         return 0
     return 0
-func ImageModifierUtil__m_setAlphaSWT_2__pOI(this int, p_image int, p_alphaInt int) int:
+func ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(this int, p_image int, p_alphaInt int) int:
     var l_image int = p_image
     var l_alphaInt int = p_alphaInt
     var l_alpha int = jr_i8(l_alphaInt)
@@ -239,7 +239,7 @@ func ImageModifierUtil__m_setAlphaSWT_2__pOI(this int, p_image int, p_alphaInt i
     if (0 != jexc):
         return 0
     return 0
-func ImageModifierUtil__m_getImageArray_1__pA(this int, p_originalImageArray int) int:
+func ImageModifierUtil__m_getImageArray_1__pA__xImageA(this int, p_originalImageArray int) int:
     var l_originalImageArray int = p_originalImageArray
     while true:
         var l_newImageArray int = jr_newArray(jr_alen(l_originalImageArray))
@@ -249,11 +249,11 @@ func ImageModifierUtil__m_getImageArray_1__pA(this int, p_originalImageArray int
         var l_originalImage int = 0
         if true:
             var l_index int = 0
-            var jfirst_N78557 bool = true
+            var jfirst_N76199 bool = true
             while true:
-                if (not jfirst_N78557):
+                if (not jfirst_N76199):
                     l_index = ji((l_index + 1))
-                jfirst_N78557 = false
+                jfirst_N76199 = false
                 if (not jt(jb((l_index < l_size)))):
                     break
                 l_originalImage = jr_aget(l_originalImageArray, l_index)
@@ -267,7 +267,10 @@ func ImageModifierUtil__m_getImageArray_1__pA(this int, p_originalImageArray int
                     break
         if (0 != jexc):
             break
-        return l_newImageArray
+        var jreturn_N76415 int = l_newImageArray
+        if (jexc != 0):
+            break
+        return jreturn_N76415
     if ((0 != jexc) and (jr_catch(jcid_Exception))):
         var l_e int = jexc
         jexc = 0
@@ -281,7 +284,7 @@ func ImageModifierUtil__m_getImageArray_1__pA(this int, p_originalImageArray int
     if (0 != jexc):
         return 0
     return 0
-func ImageModifierUtil__m_handleImage_3__pAIO(this int, p_imageArray int, p_index int, p_image int) int:
+func ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this int, p_imageArray int, p_index int, p_image int) int:
     var l_imageArray int = p_imageArray
     var l_index int = p_index
     var l_image int = p_image

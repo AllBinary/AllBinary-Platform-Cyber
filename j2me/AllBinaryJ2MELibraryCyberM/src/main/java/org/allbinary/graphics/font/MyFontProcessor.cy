@@ -42,7 +42,7 @@ func MyFontProcessor__s_defaultStringWidth_2__pOI(p_font int, p_size int) int:
 func MyFontProcessor__s_getInstance_0() int:
     MyFontProcessor__clinit()
     return MyFontProcessor__sget_instance()
-func MyFontProcessor__m_process_1__pO(this int, p_graphics int) int:
+func MyFontProcessor__m_process_1__pO__xGraphics(this int, p_graphics int) int:
     var l_graphics int = p_graphics
     return 0
 

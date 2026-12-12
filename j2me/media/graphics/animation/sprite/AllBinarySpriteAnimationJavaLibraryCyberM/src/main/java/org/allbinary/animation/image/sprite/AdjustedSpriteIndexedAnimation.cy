@@ -31,7 +31,7 @@ func AdjustedSpriteIndexedAnimation__new_6(p_sprite int, p_image int, p_basicCol
     if (0 != jexc):
         return 0
     return this
-func AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
+func AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this int, p_graphics int, p_frame int, p_x int, p_y int) int:
     var l_graphics int = p_graphics
     var l_frame int = p_frame
     var l_x int = p_x
@@ -46,7 +46,7 @@ func AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this int, p_graphics 
     if (0 != jexc):
         return 0
     return 0
-func AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_x int, p_y int) int:
+func AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this int, p_g int, p_x int, p_y int) int:
     var l_g int = p_g
     var l_x int = p_x
     var l_y int = p_y
@@ -57,7 +57,7 @@ func AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this int, p_g int, p_x in
     if (0 != jexc):
         return 0
     return 0
-func AdjustedSpriteIndexedAnimation__m_paint_1__pO(this int, p_g int) int:
+func AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this int, p_g int) int:
     var l_g int = p_g
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
     if (0 != jexc):
